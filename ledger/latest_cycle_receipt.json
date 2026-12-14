@@ -1,6 +1,6 @@
 {
-  "cycle_id": "CYCLE-20261214T225642Z",
-  "prev_cycle_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "cycle_id": "CYCLE-20261214T234126Z",
+  "prev_cycle_sha256": "60339fef2bb53071ce647fd2657d8edb281e6fbcf224e0ee5a4d7e29313b8b89",
   "teacher_used": 0,
   "teacher_quota": 2,
   "local_solved": 0,
@@ -10,8 +10,8 @@
   "summary": {
     "hardware_lease": "LEASE_GRANTED:idle_cpu_audit:0MiB",
     "gpu_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
-    "free_ram_gib": 17.27,
-    "gpu_used_vram_mib": 3184,
+    "free_ram_gib": 16.71,
+    "gpu_used_vram_mib": 3220,
     "gpu_temp_c": 32,
     "portfolio_present_repos": 18,
     "portfolio_total_repos": 18,
@@ -23,9 +23,9 @@
       "rust_live_7b_8788": false
     },
     "backlog_seeded": {
-      "inserted_code": 2,
-      "inserted_lean": 2,
-      "inserted_mathpy": 25
+      "inserted_code": 0,
+      "inserted_lean": 0,
+      "inserted_mathpy": 0
     },
     "attempts": [
       {
@@ -46,7 +46,7 @@
           "hidden_passed": true,
           "has_cech_obstruction": false,
           "verdict": "CERTIFIED_GLOBAL_DESCENT",
-          "duration_ms": 53.55
+          "duration_ms": 54.18
         }
       },
       {
@@ -67,7 +67,7 @@
           "hidden_passed": true,
           "has_cech_obstruction": false,
           "verdict": "CERTIFIED_GLOBAL_DESCENT",
-          "duration_ms": 51.12
+          "duration_ms": 51.0
         }
       },
       {
@@ -86,7 +86,7 @@
           "axiom_tier": "LITERAL_ZERO_AXIOM",
           "axioms_used": [],
           "theorem_name": "mk_schoenberg_pos_shift",
-          "duration_ms": 649.97
+          "duration_ms": 736.52
         }
       },
       {
@@ -105,7 +105,7 @@
           "axiom_tier": "LITERAL_ZERO_AXIOM",
           "axioms_used": [],
           "theorem_name": "v4_subgroup_mobius_sum_zero",
-          "duration_ms": 627.57
+          "duration_ms": 671.02
         }
       }
     ],
@@ -115,10 +115,10 @@
         "READY_LOCAL": 4
       },
       "verified_trajectories_count": 0,
-      "harness_reference_probes_passed": 4,
+      "harness_reference_probes_passed": 8,
       "sleep_consolidation_eligible": false,
       "pending_teacher_escalation_tasks": []
     }
   },
-  "receipt_sha256": "60339fef2bb53071ce647fd2657d8edb281e6fbcf224e0ee5a4d7e29313b8b89"
+  "receipt_sha256": "ec2d60edf492ac98557948b8b5fb462e8f67f51f6be2747b3eba901d4a77d91c"
 }
