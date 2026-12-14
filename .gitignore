@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+lean/.lake/
+ledger/*.sqlite3
+ledger/*.sqlite3-shm
+ledger/*.sqlite3-wal
+ledger/runtime_locks/
+.env
+.env.*
+*secret*
+*token*.txt

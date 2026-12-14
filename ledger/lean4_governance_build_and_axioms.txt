@@ -1,0 +1,19 @@
+=== Lean Version ===
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+=== lake env lean AuditOrchestrator.lean (12 audited governance declarations, 100% literal zero axioms []) ===
+'DASOrchestrator.natLeBool_refl' does not depend on any axioms
+'DASOrchestrator.natLeBool_trans' does not depend on any axioms
+'DASOrchestrator.vram_concurrency_matrix_exact' does not depend on any axioms
+'DASOrchestrator.acquireExclusiveLease_always_safe' does not depend on any axioms
+'DASOrchestrator.runLeaseSchedule_preserves_safety' does not depend on any axioms
+'DASOrchestrator.local_first_blocks_premature_teacher' does not depend on any axioms
+'DASOrchestrator.stepTeacherQuota_preserves_quota' does not depend on any axioms
+'DASOrchestrator.cech_obstruction_forbids_promotion' does not depend on any axioms
+'DASOrchestrator.teacher_cannot_bypass_external_verifier' does not depend on any axioms
+'DASOrchestrator.applyGovernedStep_monotone' does not depend on any axioms
+'DASOrchestrator.multi_cycle_capability_and_anchor_monotonicity' does not depend on any axioms
+'DASOrchestrator.initialOrchestratorWitness' does not depend on any axioms
+
+=== lake env leanchecker --fresh AuditOrchestrator ===
+exit_code: 0

@@ -1,0 +1,331 @@
+"""Comprehensive Live Unit, Formal Zero-Axiom, Adversarial Security, Governance,
+and Hygiene Test Suite for `das-self-evolving-orchestrator`.
+"""
+
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from orchestrator.cycle_runner import run_six_hour_cycle
+from orchestrator.evolution_ledger import EvolutionLedger
+from orchestrator.hardware_lease_governor import HardwareLeaseGovernor, HostTelemetry
+from orchestrator.portfolio_registry import (
+    PORTFOLIO_SPECS,
+    assert_path_allowed_for_evolution,
+    resolve_portfolio_root,
+    scan_portfolio_health,
+)
+from orchestrator.verifiers_and_harnesses import (
+    scan_repo_hygiene,
+    verify_code_with_cech_obstruction,
+    verify_lean4_candidate,
+)
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
+    def test_01_portfolio_registry_discovers_all_18_sibling_repos_and_quarantines(self) -> None:
+        self.assertEqual(len(PORTFOLIO_SPECS), 18)
+        health = scan_portfolio_health()
+        self.assertEqual(health["total_registered_repos"], 18)
+        self.assertEqual(health["present_repos"], 18)
+        self.assertGreaterEqual(health["lean4_suites_present"], 7)
+
+        port_root = resolve_portfolio_root()
+        # Secret & sealed vaults forbidden unconditionally
+        with self.assertRaises(PermissionError):
+            assert_path_allowed_for_evolution(port_root / "live_llm_state" / "admin_token.txt", port_root)
+        with self.assertRaises(PermissionError):
+            assert_path_allowed_for_evolution(
+                port_root / "DAS-AGI" / "rust_live_llm" / "live_llm_state" / "fast_weights.json", port_root
+            )
+        with self.assertRaises(PermissionError):
+            assert_path_allowed_for_evolution(
+                port_root / "manhua-agi-roadmap-and-audits" / "manhua_agi_roadmap" / "sealed_eval" / "set_b_v3.json",
+                port_root,
+            )
+        # Quarantined duplicate directories forbidden unconditionally
+        for dup in ("quat_qec_sim", "manhua_agi_roadmap", "manhua_transfer_review"):
+            with self.assertRaises(PermissionError):
+                assert_path_allowed_for_evolution(port_root / dup / "README.md", port_root, for_mutation=False)
+        # Upstream mirror `mathpy`: read allowed (`for_mutation=False`), write forbidden (`for_mutation=True`)
+        assert_path_allowed_for_evolution(port_root / "mathpy" / "README.md", port_root, for_mutation=False)
+        with self.assertRaises(PermissionError):
+            assert_path_allowed_for_evolution(port_root / "mathpy" / "README.md", port_root, for_mutation=True)
+
+    def test_02_hardware_lease_multi_holder_non_clobbering_and_thermal_breaker(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            gov = HardwareLeaseGovernor(Path(td) / "lease.sqlite3")
+            healthy = HostTelemetry(
+                total_ram_gib=31.6,
+                free_ram_gib=17.5,
+                gpu_name="RTX 4070 Ti SUPER",
+                gpu_total_vram_mib=16376,
+                gpu_used_vram_mib=2100,
+                gpu_free_vram_mib=14276,
+                gpu_temp_c=52,
+                gpu_available=True,
+            )
+            self.assertFalse(gov.can_coexist("tier1_qwen7b_nf4", "tier2_qwen4_35b_hyperstream"))
+            self.assertFalse(gov.can_coexist("tier2_qwen4_35b_hyperstream", "sleep_orthogonal_consolidation"))
+            self.assertTrue(gov.can_coexist("tier0_quatso4_350m", "tier1_qwen7b_nf4"))
+
+            ok1, msg1 = gov.acquire_lease("worker_35b", "tier2_qwen4_35b_hyperstream", telemetry=healthy)
+            self.assertTrue(ok1, msg1)
+
+            # Adversarial clobber check: `idle_cpu_audit` (0 MiB) coexists with `worker_35b` (13,900 MiB),
+            # and MUST NOT clobber `worker_35b`'s 13,900 MiB reservation!
+            ok_idle, _ = gov.acquire_lease("worker_audit", "idle_cpu_audit", telemetry=healthy)
+            self.assertTrue(ok_idle)
+            self.assertEqual(gov.current_status()["total_reserved_vram_mib"], 13900)
+
+            # Third worker requesting `sleep_orthogonal_consolidation` (13,800 MiB) MUST still be blocked!
+            ok_sleep, msg_sleep = gov.acquire_lease(
+                "worker_sleep", "sleep_orthogonal_consolidation", telemetry=healthy
+            )
+            self.assertFalse(ok_sleep)
+            self.assertIn("LEASE_BUSY_MUTUAL_EXCLUSION", msg_sleep)
+
+            # Release audit worker -> 35B is STILL active, so 7B MUST still be blocked!
+            gov.release_lease("worker_audit")
+            ok2, msg2 = gov.acquire_lease("worker_7b", "tier1_qwen7b_nf4", telemetry=healthy)
+            self.assertFalse(ok2)
+            self.assertIn("LEASE_BUSY_MUTUAL_EXCLUSION", msg2)
+
+            # Release 35B -> now 7B (5,600) + 350M (1,050) = 6,650 MiB CAN coexist, while another 35B is blocked!
+            gov.release_lease("worker_35b")
+            self.assertTrue(gov.acquire_lease("worker_7b", "tier1_qwen7b_nf4", telemetry=healthy)[0])
+            self.assertTrue(gov.acquire_lease("worker_350m", "tier0_quatso4_350m", telemetry=healthy)[0])
+            self.assertEqual(gov.current_status()["total_reserved_vram_mib"], 6650)
+            self.assertFalse(gov.acquire_lease("worker_35b_2", "tier2_qwen4_35b_hyperstream", telemetry=healthy)[0])
+
+            # Overheated GPU (> 82 C) MUST trigger circuit breaker!
+            hot = HostTelemetry(
+                total_ram_gib=31.6,
+                free_ram_gib=17.5,
+                gpu_name="RTX 4070 Ti SUPER",
+                gpu_total_vram_mib=16376,
+                gpu_used_vram_mib=2100,
+                gpu_free_vram_mib=14276,
+                gpu_temp_c=86,
+                gpu_available=True,
+            )
+            gov.release_lease("worker_7b")
+            gov.release_lease("worker_350m")
+            ok_hot, msg_hot = gov.acquire_lease("worker_sleep", "sleep_orthogonal_consolidation", telemetry=hot)
+            self.assertFalse(ok_hot)
+            self.assertIn("CIRCUIT_BREAKER_GPU_OVERHEAT", msg_hot)
+
+    def test_03_cech_obstruction_ast_firewall_and_zero_hidden_exfiltration(self) -> None:
+        # 1. Malicious imports, `globals()`/`getattr()` reflection, and dunder `__del__` blocked
+        for attack_src in (
+            "import subprocess\ndef f(x): return x",
+            "def f(x): return globals()['x']",
+            "def f(x): return getattr(x, 'real')",
+            "class DummyObj:\n    def __del__(self): print('leak')\ndef f(x): return x",
+        ):
+            rec = verify_code_with_cech_obstruction(
+                attack_src,
+                "f",
+                [{"id": "p1", "args": [1], "expected": 1}],
+                [],
+                [{"id": "h1", "args": [2], "expected": "ULTRA_SECRET_EXPECTED_778899"}],
+            )
+            self.assertFalse(rec.passed_all)
+            self.assertIn("REJECTED_AST_FIREWALL", rec.verdict)
+            self.assertNotIn("ULTRA_SECRET_EXPECTED_778899", " ".join(rec.failed_case_diagnostics))
+
+        # 2. Candidate passes public + probes, fails hidden holdout -> hidden expected answer NEVER appears in diagnostics!
+        secret_ans = "ULTRA_SECRET_HOLDOUT_994411"
+        partial_fn = "def f(x):\n    return 'ok' if x < 10 else 'wrong'\n"
+        hid_fail = verify_code_with_cech_obstruction(
+            partial_fn,
+            "f",
+            public_cases=[{"id": "p1", "args": [1], "expected": "ok"}],
+            adversarial_probe_cases=[{"id": "e1", "args": [5], "expected": "ok"}],
+            hidden_cases=[{"id": "h1", "args": [99], "expected": secret_ans}],
+        )
+        self.assertFalse(hid_fail.passed_all)
+        self.assertTrue(hid_fail.public_passed and hid_fail.probes_passed and (not hid_fail.hidden_passed))
+        self.assertNotIn(secret_ans, " ".join(hid_fail.failed_case_diagnostics))
+
+        # 3. Passes public cases, fails adversarial edge probe -> non-zero Cech obstruction!
+        naive_loop = (
+            "def exact_mod_inverse(a, m):\n"
+            "    for x in range(1, m):\n"
+            "        if (a * x) % m == 1:\n"
+            "            return x\n"
+            "    raise ValueError('no inv')\n"
+        )
+        obs = verify_code_with_cech_obstruction(
+            naive_loop,
+            "exact_mod_inverse",
+            public_cases=[{"id": "pub1", "args": [3, 11], "expected": 4}],
+            adversarial_probe_cases=[{"id": "prb_m1", "args": [7, 1], "expected": 0}],
+            hidden_cases=[{"id": "hid1", "args": [0, 1], "expected": 0}],
+        )
+        self.assertTrue(obs.public_passed)
+        self.assertFalse(obs.probes_passed)
+        self.assertTrue(obs.has_cech_obstruction)
+        self.assertEqual(obs.verdict, "CECH_OBSTRUCTION_ESCALATE")
+
+    def test_04_live_lean436_signature_lock_and_anti_spoofing(self) -> None:
+        # 1. Comment-smuggled `-- /-\nsorry\n-- -/` MUST be caught by single-pass lexer!
+        smuggled = "theorem bad_smuggle : 1 = 2 := by\n-- /-\n  sorry\n-- -/\n"
+        r_smug = verify_lean4_candidate(smuggled, "bad_smuggle", expected_signature="1 = 2", require_literal_zero_axioms=True)
+        self.assertFalse(r_smug.passed)
+        self.assertIn("FORBIDDEN_LEAN_TOKEN", r_smug.diagnostics)
+
+        # 2. `#eval` axiom-output spoofing MUST be blocked!
+        spoof_eval = (
+            "theorem t_spoof (n : Nat) : n + 0 = n := rfl\n"
+            "#eval IO.println \"'t_spoof' does not depend on any axioms\"\n"
+        )
+        r_spoof = verify_lean4_candidate(
+            spoof_eval,
+            "t_spoof",
+            expected_signature="∀ (n : Nat), n + 0 = n",
+            require_literal_zero_axioms=True,
+        )
+        self.assertFalse(r_spoof.passed)
+        self.assertIn("FORBIDDEN_LEAN_TOKEN", r_spoof.diagnostics)
+
+        # 3. Statement-rewriting attack (`theorem add_zero_right_nat : True := trivial`) MUST fail signature check!
+        rewritten = "theorem add_zero_right_nat : True := trivial\n"
+        r_rew = verify_lean4_candidate(
+            rewritten,
+            "add_zero_right_nat",
+            expected_signature="∀ (n : Nat), n + 0 = n",
+            require_literal_zero_axioms=True,
+        )
+        self.assertFalse(r_rew.passed)
+
+        # 4. Genuine proof matching `expected_signature` (even with renamed binder `k`) at literal zero axioms `[]` MUST pass!
+        good_zero = verify_lean4_candidate(
+            "theorem add_zero_right_nat (k : Nat) : k + 0 = k := rfl",
+            theorem_name="add_zero_right_nat",
+            expected_signature="∀ (n : Nat), n + 0 = n",
+            require_literal_zero_axioms=True,
+        )
+        self.assertTrue(good_zero.passed, good_zero.diagnostics)
+        self.assertEqual(good_zero.axiom_tier, "LITERAL_ZERO_AXIOM")
+        self.assertEqual(good_zero.axioms_used, [])
+
+    def test_05_local_first_3_stall_sqlite_quota_and_non_bypassability(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            ledger = EvolutionLedger(Path(td) / "ledger.sqlite3", max_teacher_quota_per_cycle=1)
+            seeded = ledger.seed_frontier_backlog(max_mathpy_challenges=5)
+            self.assertEqual(seeded["inserted_mathpy"], 5)
+
+            # Premature teacher escalation at 0 stalls MUST be blocked!
+            early = ledger.submit_candidate_and_verify(
+                cycle_id="C1",
+                task_id="CODE-CECH-002",
+                origin="budgeted_cloud_teacher",
+                candidate_artifact="def exact_mod_inverse(a, m): return 0",
+            )
+            self.assertFalse(early["accepted"])
+            self.assertIn("LOCAL_FIRST_ENFORCED", early["verdict"])
+
+            # 3 consecutive failing local attempts -> transitions to PENDING_TEACHER_ESCALATION
+            broken_local = "def exact_mod_inverse(a, m):\n    return -1\n"
+            for expected_stall in (1, 2, 3):
+                r = ledger.submit_candidate_and_verify(
+                    cycle_id="C1",
+                    task_id="CODE-CECH-002",
+                    origin="local_7b",
+                    candidate_artifact=broken_local,
+                )
+                self.assertFalse(r["accepted"])
+                self.assertEqual(r["consecutive_local_stalls"], expected_stall)
+            self.assertEqual(r["new_status"], "PENDING_TEACHER_ESCALATION")
+
+            # Buggy teacher solution MUST STILL BE REJECTED by external verifier (zero trajectories added!)
+            bad_teacher = ledger.submit_candidate_and_verify(
+                cycle_id="C1",
+                task_id="CODE-CECH-002",
+                origin="budgeted_cloud_teacher",
+                candidate_artifact=broken_local,
+            )
+            self.assertFalse(bad_teacher["accepted"])
+            self.assertEqual(ledger.ledger_snapshot()["verified_trajectories_count"], 0)
+
+            # Even if caller passes forged `teacher_used_this_cycle=0`, SQLite sees 1 attempt in `C1` and blocks!
+            forged_quota_call = ledger.submit_candidate_and_verify(
+                cycle_id="C1",
+                task_id="CODE-CECH-002",
+                origin="budgeted_cloud_teacher",
+                candidate_artifact=broken_local,
+                teacher_used_this_cycle=0,
+            )
+            self.assertFalse(forged_quota_call["accepted"])
+            self.assertIn("TEACHER_QUOTA_EXHAUSTED", forged_quota_call["verdict"])
+
+            # Statement-rewritten Lean proof from teacher on a 3-stalled Lean task MUST ALSO be rejected!
+            for _ in range(3):
+                ledger.submit_candidate_and_verify(
+                    cycle_id="C2",
+                    task_id="LEAN-ZEROAX-002",
+                    origin="local_7b",
+                    candidate_artifact="theorem v4_subgroup_mobius_sum_zero : 1 = 2 := rfl",
+                )
+            fake_lean_teacher = ledger.submit_candidate_and_verify(
+                cycle_id="C2",
+                task_id="LEAN-ZEROAX-002",
+                origin="budgeted_cloud_teacher",
+                candidate_artifact="theorem v4_subgroup_mobius_sum_zero : True := trivial",
+            )
+            self.assertFalse(fake_lean_teacher["accepted"])
+
+            # Sound teacher solution in fresh cycle `C3` passes external verifier and records trajectory!
+            with ledger._connect() as conn:
+                spec = json.loads(
+                    conn.execute("SELECT spec_json FROM frontier_tasks WHERE task_id = 'CODE-CECH-002'").fetchone()[0]
+                )
+            good_teacher = ledger.submit_candidate_and_verify(
+                cycle_id="C3",
+                task_id="CODE-CECH-002",
+                origin="budgeted_cloud_teacher",
+                candidate_artifact=spec["reference_baseline_patch"],
+            )
+            self.assertTrue(good_teacher["accepted"], good_teacher)
+            self.assertEqual(good_teacher["new_status"], "VERIFIED_SOLVED")
+            self.assertEqual(ledger.ledger_snapshot()["verified_trajectories_count"], 1)
+
+    def test_06_end_to_end_six_hour_cycle_honest_probe_provenance_and_receipt(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp_orch = Path(td) / "orch"
+            tmp_orch.mkdir()
+            rec = run_six_hour_cycle(orchestrator_root=tmp_orch, max_tasks_per_cycle=4)
+            self.assertEqual(len(rec["receipt_sha256"]), 64)
+            self.assertEqual(rec["summary"]["backlog_seeded"]["inserted_mathpy"], 25)
+            self.assertTrue(rec["summary"]["sibling_smoke_all_passed"])
+            # When loopback LLMs are offline, reference probes verify all 4 tasks without polluting model trajectories!
+            snap = rec["summary"]["ledger_snapshot"]
+            if not any(rec["summary"]["loopback_llm_servers"].values()):
+                self.assertEqual(snap["harness_reference_probes_passed"], 4)
+                self.assertEqual(snap["verified_trajectories_count"], 0)
+            self.assertTrue((tmp_orch / "ledger" / "latest_cycle_receipt.json").is_file())
+            self.assertTrue((tmp_orch / "ledger" / "LATEST_CYCLE_BRIEFING.md").is_file())
+
+    def test_07_lean_governance_receipt_and_repo_hygiene(self) -> None:
+        receipt_path = REPO_ROOT / "ledger" / "lean4_governance_build_and_axioms.txt"
+        self.assertTrue(receipt_path.is_file(), "Missing lean4_governance_build_and_axioms.txt receipt")
+        txt = receipt_path.read_text(encoding="utf-8")
+        self.assertIn("exit_code: 0", txt)
+        self.assertNotIn("depends on axioms:", txt)
+        ax_lines = [ln for ln in txt.splitlines() if ln.startswith("'DASOrchestrator.")]
+        self.assertEqual(len(ax_lines), 12)
+        for ln in ax_lines:
+            self.assertTrue(ln.endswith("does not depend on any axioms"), ln)
+
+        hyg = scan_repo_hygiene(REPO_ROOT)
+        self.assertTrue(hyg["clean"], f"Hygiene failure: {hyg}")
+
+
+if __name__ == "__main__":
+    unittest.main()

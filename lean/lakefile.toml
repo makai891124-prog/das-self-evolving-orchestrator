@@ -1,0 +1,9 @@
+name = "das_self_evolving_orchestrator"
+version = "0.1.0"
+defaultTargets = ["OrchestratorGovernance", "AuditOrchestrator"]
+
+[[lean_lib]]
+name = "OrchestratorGovernance"
+
+[[lean_lib]]
+name = "AuditOrchestrator"

@@ -1,0 +1,124 @@
+{
+  "cycle_id": "CYCLE-20261214T225642Z",
+  "prev_cycle_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "teacher_used": 0,
+  "teacher_quota": 2,
+  "local_solved": 0,
+  "teacher_solved": 0,
+  "pending_teacher_queue": 0,
+  "total_verified_trajectories": 0,
+  "summary": {
+    "hardware_lease": "LEASE_GRANTED:idle_cpu_audit:0MiB",
+    "gpu_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "free_ram_gib": 17.27,
+    "gpu_used_vram_mib": 3184,
+    "gpu_temp_c": 32,
+    "portfolio_present_repos": 18,
+    "portfolio_total_repos": 18,
+    "orchestrator_hygiene_clean": true,
+    "sibling_smoke_all_passed": true,
+    "loopback_llm_servers": {
+      "qwen4_hyperstream_35b_8789": false,
+      "ollama_local_7b_11434": false,
+      "rust_live_7b_8788": false
+    },
+    "backlog_seeded": {
+      "inserted_code": 2,
+      "inserted_lean": 2,
+      "inserted_mathpy": 25
+    },
+    "attempts": [
+      {
+        "task_id": "CODE-CECH-001",
+        "domain": "code_maintenance",
+        "origin": "local_reference_verifier_probe",
+        "accepted": true,
+        "verdict": "CERTIFIED_GLOBAL_DESCENT",
+        "new_status": "READY_LOCAL",
+        "consecutive_local_stalls": 0,
+        "trajectory_sha256": null,
+        "teacher_consumed": false,
+        "receipt": {
+          "kind": "code_cech_verifier",
+          "passed_all": true,
+          "public_passed": true,
+          "probes_passed": true,
+          "hidden_passed": true,
+          "has_cech_obstruction": false,
+          "verdict": "CERTIFIED_GLOBAL_DESCENT",
+          "duration_ms": 53.55
+        }
+      },
+      {
+        "task_id": "CODE-CECH-002",
+        "domain": "code_maintenance",
+        "origin": "local_reference_verifier_probe",
+        "accepted": true,
+        "verdict": "CERTIFIED_GLOBAL_DESCENT",
+        "new_status": "READY_LOCAL",
+        "consecutive_local_stalls": 0,
+        "trajectory_sha256": null,
+        "teacher_consumed": false,
+        "receipt": {
+          "kind": "code_cech_verifier",
+          "passed_all": true,
+          "public_passed": true,
+          "probes_passed": true,
+          "hidden_passed": true,
+          "has_cech_obstruction": false,
+          "verdict": "CERTIFIED_GLOBAL_DESCENT",
+          "duration_ms": 51.12
+        }
+      },
+      {
+        "task_id": "LEAN-ZEROAX-001",
+        "domain": "lean4_zero_axiom",
+        "origin": "local_reference_verifier_probe",
+        "accepted": true,
+        "verdict": "LEAN_LITERAL_ZERO_AXIOM",
+        "new_status": "READY_LOCAL",
+        "consecutive_local_stalls": 0,
+        "trajectory_sha256": null,
+        "teacher_consumed": false,
+        "receipt": {
+          "kind": "lean4_kernel_verifier",
+          "passed": true,
+          "axiom_tier": "LITERAL_ZERO_AXIOM",
+          "axioms_used": [],
+          "theorem_name": "mk_schoenberg_pos_shift",
+          "duration_ms": 649.97
+        }
+      },
+      {
+        "task_id": "LEAN-ZEROAX-002",
+        "domain": "lean4_zero_axiom",
+        "origin": "local_reference_verifier_probe",
+        "accepted": true,
+        "verdict": "LEAN_LITERAL_ZERO_AXIOM",
+        "new_status": "READY_LOCAL",
+        "consecutive_local_stalls": 0,
+        "trajectory_sha256": null,
+        "teacher_consumed": false,
+        "receipt": {
+          "kind": "lean4_kernel_verifier",
+          "passed": true,
+          "axiom_tier": "LITERAL_ZERO_AXIOM",
+          "axioms_used": [],
+          "theorem_name": "v4_subgroup_mobius_sum_zero",
+          "duration_ms": 627.57
+        }
+      }
+    ],
+    "ledger_snapshot": {
+      "tasks_by_status": {
+        "CATALOGUED_FRONTIER": 25,
+        "READY_LOCAL": 4
+      },
+      "verified_trajectories_count": 0,
+      "harness_reference_probes_passed": 4,
+      "sleep_consolidation_eligible": false,
+      "pending_teacher_escalation_tasks": []
+    }
+  },
+  "receipt_sha256": "60339fef2bb53071ce647fd2657d8edb281e6fbcf224e0ee5a4d7e29313b8b89"
+}
