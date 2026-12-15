@@ -45,7 +45,7 @@ Full formal & cryptographic receipts: [`docs/FINAL_ACCEPTANCE_REPORT.md`](docs/F
   - [`lean/AuditOrchestrator.lean`](lean/AuditOrchestrator.lean): Full `#print axioms` audit over all 48 declarations (`ledger/lean4_governance_build_and_axioms.txt`).
 - **Promoted Compact Checkpoints (`checkpoints/`):**
   - `checkpoints/promoted_H-LoRA_r16_qwen25_7b_v2.pt` (`4.886 MiB`, `4×` Hamilton quaternion `H-LoRA` rank-16 adapter for `Qwen/Qwen2.5-7B-Instruct`).
-  - `checkpoints/promoted_quatso4_350m_orth_nl_v2.pt` (`14.659 MiB`, SVD core-subspace orthogonal `so(4)` Lie + output-tangent adapter for `QuatSO4-QuantumAgent-350M`; stored in 4 pure-Git shards `.part00..part03` + `.sha256` and auto-reassembled with SHA-256 verification on first load or `unittest`, requiring zero Git LFS).
+  - `checkpoints/promoted_quatso4_350m_orth_nl_v2.pt` (`14.659 MiB`, SVD core-subspace orthogonal `so(4)` Lie + output-tangent adapter for `QuatSO4-QuantumAgent-350M`; stored in 20 pure-Git `768 KiB` shards `.part00..part19` + `.sha256` and auto-reassembled with SHA-256 verification on first load or `unittest`, requiring zero Git LFS).
 
 ---
 
