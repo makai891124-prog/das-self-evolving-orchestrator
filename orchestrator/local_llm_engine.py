@@ -314,7 +314,23 @@ def default_promoted_hlora_path(orchestrator_root: Optional[Path] = None) -> Pat
 
 def default_promoted_quatso4_adapter_path(orchestrator_root: Optional[Path] = None) -> Path:
     orch = (orchestrator_root or Path(__file__).resolve().parents[1]).resolve()
-    return orch / "checkpoints" / "promoted_quatso4_350m_orth_nl_v2.pt"
+    target = orch / "checkpoints" / "promoted_quatso4_350m_orth_nl_v2.pt"
+    if not target.is_file():
+        parts = sorted((orch / "checkpoints").glob("promoted_quatso4_350m_orth_nl_v2.pt.part*"))
+        if parts:
+            raw = b"".join(p.read_bytes() for p in parts)
+            expected_file_sha = (orch / "checkpoints" / "promoted_quatso4_350m_orth_nl_v2.sha256").read_text(
+                encoding="utf-8"
+            ).strip().split()[0]
+            actual_sha = hashlib.sha256(raw).hexdigest()
+            if actual_sha != expected_file_sha:
+                raise RuntimeError(
+                    f"Checkpoint shard SHA-256 mismatch: expected {expected_file_sha}, got {actual_sha}"
+                )
+            tmp = target.with_suffix(".pt.tmp")
+            tmp.write_bytes(raw)
+            tmp.replace(target)
+    return target
 
 
 # ---------------------------------------------------------------------------

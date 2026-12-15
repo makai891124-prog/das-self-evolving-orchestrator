@@ -343,8 +343,10 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
             self.assertTrue(ln.endswith("does not depend on any axioms"), ln)
 
         # Verify promoted 4x H-LoRA (7B) and SVD Null-Space Orthogonal (350M) checkpoints exist on disk
+        from orchestrator.local_llm_engine import default_promoted_quatso4_adapter_path
+
         hlora_pt = REPO_ROOT / "checkpoints" / "promoted_H-LoRA_r16_qwen25_7b_v2.pt"
-        qso4_pt = REPO_ROOT / "checkpoints" / "promoted_quatso4_350m_orth_nl_v2.pt"
+        qso4_pt = default_promoted_quatso4_adapter_path(REPO_ROOT)
         self.assertTrue(hlora_pt.is_file(), "Missing promoted 7B H-LoRA checkpoint")
         self.assertTrue(qso4_pt.is_file(), "Missing promoted 350M orthogonal checkpoint")
 
