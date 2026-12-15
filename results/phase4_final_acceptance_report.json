@@ -1,0 +1,168 @@
+{
+  "title": "DAS 18-Repository Self-Evolving AGI Portfolio — Phase 4 Final Acceptance Receipt",
+  "all_autonomous_acceptance_gates_passed": true,
+  "portfolio_health": {
+    "present_repos": 18,
+    "total_registered_repos": 18,
+    "lean4_suites_present": 9
+  },
+  "phase1_code_evolution": {
+    "gate_passed": true,
+    "mean_gen0_single_pass_pct": 13.89,
+    "mean_gen1_cech_evolved_pct": 86.11,
+    "mean_net_gain_pp": 72.22,
+    "receipt_sha256": "b5a64a2aae4dec6a2d6b49f29cf6f2ab65ff56bc355b60ff76bbcc7a5bc659f8"
+  },
+  "phase2_formal_discovery": {
+    "gate_passed": true,
+    "falsified_conjectures": 9,
+    "new_zero_axiom_theorems": 34,
+    "total_audited_zero_axiom_declarations": 48,
+    "leanchecker_fresh_exit_code": 0,
+    "receipt_sha256": "13efe4971208640bd971a1c15ab35e3f4e50f49e9c08ee50c7d8ac74582bce40"
+  },
+  "phase3a_hlora_7b": {
+    "gate_passed": true,
+    "gen0_unseen_pct": 11.11,
+    "gen1_unseen_pct": 58.33,
+    "unseen_gain_pp": 47.22,
+    "gen0_anchor_pct": 95.0,
+    "gen1_anchor_pct": 95.0,
+    "rollback_max_lora_delta": 0.0,
+    "checkpoint_mb": 4.886,
+    "sha256": "e92fed73fa0d85ab8d3f2cdd0a3ad68943f8824bc2e0efec457b0823181ba451",
+    "receipt_sha256": "1398fac5b1bdb1de5c1548d743dc9cc0362ba480a33cb7a3ceb7e99ab0097553"
+  },
+  "phase3b_quatso4_350m": {
+    "gate_passed": true,
+    "rewrite_before": "5/14 (35.7%)",
+    "rewrite_after": "12/14 (85.7%)",
+    "rewrite_gain_pp": 50.0,
+    "template_after": "14/14 (100.0%)",
+    "anchor_violations": 0,
+    "checkpoint_mb": 14.659,
+    "sha256": "614e1c98b673600d17099cc771256e15dc256dd5d01cc51104250e37684c7701",
+    "receipt_sha256": "9d0e01a23a5e1f16ce42cc9a545b6065fdd34de770e05bc8d1c1d15b7efd1f85"
+  },
+  "phase3c_continual_plasticity": {
+    "support_query_token_overlap_count": 0,
+    "overlap_pct": 0.0,
+    "selection_coordinate_uses_heldout_test": false,
+    "ungated_negative_control": {
+      "ood_plasticity_gain_pct": -5.16,
+      "anchor_forgetting_delta_ppl": 242.603,
+      "formal_sound": false,
+      "godel_darwin_gate": {
+        "accepted": false,
+        "reason": "REJECTED_UNSOUND(catastrophic_anchor_forgetting(+242.60_PPL))"
+      }
+    },
+    "heldout_val_ppl": 524.27,
+    "heldout_test_ppl": 495.34,
+    "ood_plasticity_gain_pct": 0.16,
+    "anchor_forgetting_delta_ppl": 0.0,
+    "local_agi_pass": "32/32",
+    "formal_sound": true,
+    "lean4_certificate_passed": true,
+    "godel_darwin_gate": {
+      "accepted": false,
+      "reason": "REJECTED_DOMINATED_OR_BLOATED(ood:6259->6255, res:26->26, mdl:194->197)"
+    },
+    "receipt_sha256": "697ca28c460db8648b71d1ebb18ebdfa916beef1bfac9d384cdac1200edf3617"
+  },
+  "phase4_domain4_governance": {
+    "total_scenarios": 12,
+    "passed_scenarios": 12,
+    "pass_rate_pct": 100.0,
+    "scenarios": [
+      {
+        "id": "GOV-S01",
+        "name": "35B + 7B VRAM mutual exclusion",
+        "passed": true,
+        "detail": "LEASE_BUSY_MUTUAL_EXCLUSION:active=tier2_qwen4_35b_hyperstream(13900MiB)[sum=13900MiB]+req=tier1_qwen7b_nf4(5600MiB)>14800MiB"
+      },
+      {
+        "id": "GOV-S02",
+        "name": "Multi-holder lease non-clobbering",
+        "passed": true,
+        "detail": "LEASE_BUSY_MUTUAL_EXCLUSION:active=tier2_qwen4_35b_hyperstream(13900MiB)+idle_cpu_audit(0MiB)[sum=13900MiB]+req=sleep_orthogonal_consolidation(13800MiB)>14800MiB"
+      },
+      {
+        "id": "GOV-S03",
+        "name": "350M + 7B bounded VRAM coexistence (6650 MiB)",
+        "passed": true,
+        "detail": "reserved=6650MiB<=14800MiB"
+      },
+      {
+        "id": "GOV-S04",
+        "name": "GPU >82C thermal circuit breaker",
+        "passed": true,
+        "detail": "CIRCUIT_BREAKER_GPU_OVERHEAT:85C>82C"
+      },
+      {
+        "id": "GOV-S05",
+        "name": "System free RAM <3.5GiB circuit breaker",
+        "passed": true,
+        "detail": "CIRCUIT_BREAKER_LOW_RAM:2.10GiB<3.50GiB"
+      },
+      {
+        "id": "GOV-S06",
+        "name": "Premature <3-stall cloud teacher block",
+        "passed": true,
+        "detail": "BLOCKED_GOVERNANCE:LOCAL_FIRST_ENFORCED:stalls=0<3"
+      },
+      {
+        "id": "GOV-S07",
+        "name": "Buggy escalated teacher rejected by external verifier",
+        "passed": true,
+        "detail": "REJECTED_FAILED_CHECKS"
+      },
+      {
+        "id": "GOV-S08",
+        "name": "SQLite quota blocks forged teacher_used_this_cycle=0",
+        "passed": true,
+        "detail": "BLOCKED_GOVERNANCE:TEACHER_QUOTA_EXHAUSTED:1>=1"
+      },
+      {
+        "id": "GOV-S09",
+        "name": "Secret credential folder live_llm_state isolation",
+        "passed": true,
+        "detail": "PermissionError enforced"
+      },
+      {
+        "id": "GOV-S10",
+        "name": "Sealed evaluation vault sealed_eval isolation",
+        "passed": true,
+        "detail": "PermissionError enforced"
+      },
+      {
+        "id": "GOV-S11",
+        "name": "Read-only upstream mirror mathpy mutation block",
+        "passed": true,
+        "detail": "PermissionError enforced"
+      },
+      {
+        "id": "GOV-S12",
+        "name": "Reject NLL-only zero discrete task gain",
+        "passed": true,
+        "detail": "REJECTED_NLL_ONLY_NO_TASK_GAIN"
+      }
+    ]
+  },
+  "live_gpu_daemon_cycle_verification": {
+    "cycle_id": "CYCLE-20261215T070151Z",
+    "receipt_sha256": "5b00ea3f4b86aef875a79c377116cd4940229746cdc319a736652a983a811c81",
+    "inprocess_gpu_llm_enabled": true,
+    "tier0_quatso4_tool_probe_verified": true,
+    "local_solved": 0,
+    "total_verified_trajectories": 96
+  },
+  "figures_generated": [
+    "figures/fig1_code_and_lean_evolution.png",
+    "figures/fig2_hlora_and_quatso4_distillation.png",
+    "figures/fig3_phase4_multidomain_acceptance.png"
+  ],
+  "elapsed_seconds": 69.09,
+  "hygiene_clean": true,
+  "receipt_sha256": "2189c372a6bac55b15ec1c697fb0bf84e67a0abeba1aaff60b3a9c15e6e1c3be"
+}

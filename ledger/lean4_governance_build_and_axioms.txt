@@ -1,7 +1,56 @@
-=== Lean Version ===
-Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== lake build ===
+ℹ [11/13] Replayed AuditOrchestrator
+info: AuditOrchestrator.lean:12:0: 'DASOrchestrator.natLeBool_refl' does not depend on any axioms
+info: AuditOrchestrator.lean:13:0: 'DASOrchestrator.natLeBool_trans' does not depend on any axioms
+info: AuditOrchestrator.lean:14:0: 'DASOrchestrator.vram_concurrency_matrix_exact' does not depend on any axioms
+info: AuditOrchestrator.lean:15:0: 'DASOrchestrator.acquireExclusiveLease_always_safe' does not depend on any axioms
+info: AuditOrchestrator.lean:16:0: 'DASOrchestrator.runLeaseSchedule_preserves_safety' does not depend on any axioms
+info: AuditOrchestrator.lean:17:0: 'DASOrchestrator.local_first_blocks_premature_teacher' does not depend on any axioms
+info: AuditOrchestrator.lean:18:0: 'DASOrchestrator.stepTeacherQuota_preserves_quota' does not depend on any axioms
+info: AuditOrchestrator.lean:19:0: 'DASOrchestrator.cech_obstruction_forbids_promotion' does not depend on any axioms
+info: AuditOrchestrator.lean:20:0: 'DASOrchestrator.teacher_cannot_bypass_external_verifier' does not depend on any axioms
+info: AuditOrchestrator.lean:21:0: 'DASOrchestrator.applyGovernedStep_monotone' does not depend on any axioms
+info: AuditOrchestrator.lean:22:0: 'DASOrchestrator.multi_cycle_capability_and_anchor_monotonicity' does not depend on any axioms
+info: AuditOrchestrator.lean:23:0: 'DASOrchestrator.initialOrchestratorWitness' does not depend on any axioms
+info: AuditOrchestrator.lean:24:0: 'DASZeroAxiom.mpoly_eq' does not depend on any axioms
+info: AuditOrchestrator.lean:25:0: 'DASZeroAxiom.nat_mpoly_eq' does not depend on any axioms
+info: AuditOrchestrator.lean:26:0: 'DASDiscovered.thm01_ennola_su3_steinberg_sign' does not depend on any axioms
+info: AuditOrchestrator.lean:27:0: 'DASDiscovered.thm02_ennola_su3_cuspidal_degree' does not depend on any axioms
+info: AuditOrchestrator.lean:28:0: 'DASDiscovered.thm03_ennola_su3_principal_degree' does not depend on any axioms
+info: AuditOrchestrator.lean:29:0: 'DASDiscovered.thm04_mk_schoenberg_gram_det_shift' does not depend on any axioms
+info: AuditOrchestrator.lean:30:0: 'DASDiscovered.thm05_projective_plane_flag_factorization' does not depend on any axioms
+info: AuditOrchestrator.lean:31:0: 'DASDiscovered.thm06_abel_summation_by_parts_two_step' does not depend on any axioms
+info: AuditOrchestrator.lean:32:0: 'DASDiscovered.thm07_diamond_mk_mobius_total_cancellation' does not depend on any axioms
+info: AuditOrchestrator.lean:33:0: 'DASDiscovered.thm08_ep2_mobius_character_isolation' does not depend on any axioms
+info: AuditOrchestrator.lean:34:0: 'DASDiscovered.thm09_boolean_cube_b3_annihilates_quadratics' does not depend on any axioms
+info: AuditOrchestrator.lean:35:0: 'DASDiscovered.thm10_boolean_cube_b4_annihilates_cubics' does not depend on any axioms
+info: AuditOrchestrator.lean:36:0: 'DASDiscovered.thm11_hall_rota_pg2q_subspace_mobius_zero' does not depend on any axioms
+info: AuditOrchestrator.lean:37:0: 'DASDiscovered.thm12_hall_rota_pg3q_subspace_mobius_zero' does not depend on any axioms
+info: AuditOrchestrator.lean:38:0: 'DASDiscovered.thm13_quatZ_conj_involutive' does not depend on any axioms
+info: AuditOrchestrator.lean:39:0: 'DASDiscovered.thm14_quatZ_conj_anti_automorphism' does not depend on any axioms
+info: AuditOrchestrator.lean:40:0: 'DASDiscovered.thm15_quatZ_mul_associative' does not depend on any axioms
+info: AuditOrchestrator.lean:41:0: 'DASDiscovered.thm16_quatZ_euler_four_square_norm_mul' does not depend on any axioms
+info: AuditOrchestrator.lean:42:0: 'DASDiscovered.thm17_quatZ_pure_imag_square_neg_norm' does not depend on any axioms
+info: AuditOrchestrator.lean:43:0: 'DASDiscovered.thm18_brahmagupta_fibonacci_two_square_mul' does not depend on any axioms
+info: AuditOrchestrator.lean:44:0: 'DASDiscovered.thm19_z2_cech_coboundary_sq_zero' does not depend on any axioms
+info: AuditOrchestrator.lean:45:0: 'DASDiscovered.thm20_z2_plaquette_gauge_invariance' does not depend on any axioms
+info: AuditOrchestrator.lean:46:0: 'DASDiscovered.thm21_z2_frustrated_plaquette_forbids_global_section' does not depend on any axioms
+info: AuditOrchestrator.lean:47:0: 'DASDiscovered.thm22_z2_quad_cycle_coboundary_telescopes' does not depend on any axioms
+info: AuditOrchestrator.lean:48:0: 'DASDiscovered.thm23_z2_double_cover_trivializes_mobius_holonomy' does not depend on any axioms
+info: AuditOrchestrator.lean:49:0: 'DASDiscovered.thm24_stellar_triangle_subdivision_preserves_euler' does not depend on any axioms
+info: AuditOrchestrator.lean:50:0: 'DASDiscovered.thm25_symplectic_revnet_single_step_inverse' does not depend on any axioms
+info: AuditOrchestrator.lean:51:0: 'DASDiscovered.thm26_symplectic_revnet_multi_layer_exact' does not depend on any axioms
+info: AuditOrchestrator.lean:52:0: 'DASDiscovered.thm27_orthogonal_null_projector_dot_zero' does not depend on any axioms
+info: AuditOrchestrator.lean:53:0: 'DASDiscovered.thm28_orthogonal_null_projector_annihilates_basis' does not depend on any axioms
+info: AuditOrchestrator.lean:54:0: 'DASDiscovered.thm29_orthogonal_gram_pythagorean_split' does not depend on any axioms
+info: AuditOrchestrator.lean:55:0: 'DASDiscovered.thm30_gauss_triangular_sum_twice' does not depend on any axioms
+info: AuditOrchestrator.lean:56:0: 'DASDiscovered.thm31_odd_prefix_sum_eq_square' does not depend on any axioms
+info: AuditOrchestrator.lean:57:0: 'DASDiscovered.thm32_faulhaber_sum_of_squares_six' does not depend on any axioms
+info: AuditOrchestrator.lean:58:0: 'DASDiscovered.thm33_nicomachus_sum_of_cubes_four' does not depend on any axioms
+info: AuditOrchestrator.lean:59:0: 'DASDiscovered.thm34_cassini_fibonacci_determinant' does not depend on any axioms
+Build completed successfully (13 jobs).
 
-=== lake env lean AuditOrchestrator.lean (12 audited governance declarations, 100% literal zero axioms []) ===
+=== lean AuditOrchestrator.lean (#print axioms) ===
 'DASOrchestrator.natLeBool_refl' does not depend on any axioms
 'DASOrchestrator.natLeBool_trans' does not depend on any axioms
 'DASOrchestrator.vram_concurrency_matrix_exact' does not depend on any axioms
@@ -14,6 +63,43 @@ Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6
 'DASOrchestrator.applyGovernedStep_monotone' does not depend on any axioms
 'DASOrchestrator.multi_cycle_capability_and_anchor_monotonicity' does not depend on any axioms
 'DASOrchestrator.initialOrchestratorWitness' does not depend on any axioms
+'DASZeroAxiom.mpoly_eq' does not depend on any axioms
+'DASZeroAxiom.nat_mpoly_eq' does not depend on any axioms
+'DASDiscovered.thm01_ennola_su3_steinberg_sign' does not depend on any axioms
+'DASDiscovered.thm02_ennola_su3_cuspidal_degree' does not depend on any axioms
+'DASDiscovered.thm03_ennola_su3_principal_degree' does not depend on any axioms
+'DASDiscovered.thm04_mk_schoenberg_gram_det_shift' does not depend on any axioms
+'DASDiscovered.thm05_projective_plane_flag_factorization' does not depend on any axioms
+'DASDiscovered.thm06_abel_summation_by_parts_two_step' does not depend on any axioms
+'DASDiscovered.thm07_diamond_mk_mobius_total_cancellation' does not depend on any axioms
+'DASDiscovered.thm08_ep2_mobius_character_isolation' does not depend on any axioms
+'DASDiscovered.thm09_boolean_cube_b3_annihilates_quadratics' does not depend on any axioms
+'DASDiscovered.thm10_boolean_cube_b4_annihilates_cubics' does not depend on any axioms
+'DASDiscovered.thm11_hall_rota_pg2q_subspace_mobius_zero' does not depend on any axioms
+'DASDiscovered.thm12_hall_rota_pg3q_subspace_mobius_zero' does not depend on any axioms
+'DASDiscovered.thm13_quatZ_conj_involutive' does not depend on any axioms
+'DASDiscovered.thm14_quatZ_conj_anti_automorphism' does not depend on any axioms
+'DASDiscovered.thm15_quatZ_mul_associative' does not depend on any axioms
+'DASDiscovered.thm16_quatZ_euler_four_square_norm_mul' does not depend on any axioms
+'DASDiscovered.thm17_quatZ_pure_imag_square_neg_norm' does not depend on any axioms
+'DASDiscovered.thm18_brahmagupta_fibonacci_two_square_mul' does not depend on any axioms
+'DASDiscovered.thm19_z2_cech_coboundary_sq_zero' does not depend on any axioms
+'DASDiscovered.thm20_z2_plaquette_gauge_invariance' does not depend on any axioms
+'DASDiscovered.thm21_z2_frustrated_plaquette_forbids_global_section' does not depend on any axioms
+'DASDiscovered.thm22_z2_quad_cycle_coboundary_telescopes' does not depend on any axioms
+'DASDiscovered.thm23_z2_double_cover_trivializes_mobius_holonomy' does not depend on any axioms
+'DASDiscovered.thm24_stellar_triangle_subdivision_preserves_euler' does not depend on any axioms
+'DASDiscovered.thm25_symplectic_revnet_single_step_inverse' does not depend on any axioms
+'DASDiscovered.thm26_symplectic_revnet_multi_layer_exact' does not depend on any axioms
+'DASDiscovered.thm27_orthogonal_null_projector_dot_zero' does not depend on any axioms
+'DASDiscovered.thm28_orthogonal_null_projector_annihilates_basis' does not depend on any axioms
+'DASDiscovered.thm29_orthogonal_gram_pythagorean_split' does not depend on any axioms
+'DASDiscovered.thm30_gauss_triangular_sum_twice' does not depend on any axioms
+'DASDiscovered.thm31_odd_prefix_sum_eq_square' does not depend on any axioms
+'DASDiscovered.thm32_faulhaber_sum_of_squares_six' does not depend on any axioms
+'DASDiscovered.thm33_nicomachus_sum_of_cubes_four' does not depend on any axioms
+'DASDiscovered.thm34_cassini_fibonacci_determinant' does not depend on any axioms
 
 === lake env leanchecker --fresh AuditOrchestrator ===
 exit_code: 0
+

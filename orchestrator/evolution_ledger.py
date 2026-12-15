@@ -498,7 +498,8 @@ class EvolutionLedger:
                 / "lib"
                 / "lean"
             )
-            lean_paths = [cotg_build_lib] if cotg_build_lib.is_dir() else []
+            orch_build_lib = self.db_path.resolve().parents[1] / "lean" / ".lake" / "build" / "lib" / "lean"
+            lean_paths = [p for p in (orch_build_lib, cotg_build_lib) if p.is_dir()]
             l_rec: LeanVerificationReceipt = verify_lean4_candidate(
                 lean_source=candidate_artifact,
                 theorem_name=spec["theorem_name"],

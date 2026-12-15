@@ -1,0 +1,878 @@
+{
+  "phase": "Phase 3B — QuatSO4-QuantumAgent-350M SVD Null-Space Orthogonal NL Distillation",
+  "base_model": "QuatSO4-QuantumAgent-350M (353,193,912 params)",
+  "anti_leakage_audit": {
+    "agent_probe_read_during_synthesis": false,
+    "exact_prompt_overlap_with_agent_probe": 0,
+    "synthesized_nl_train_trajectories": 650,
+    "live_7b_neural_paraphrases_included": 90,
+    "synthesized_nl_val_trajectories": 42,
+    "canonical_core7_calibration_trajectories": 56
+  },
+  "qevo_v2_training": {
+    "stage_name": "stage_nl_bilingual_orth_v2",
+    "lie_rank": 24,
+    "output_rank": 64,
+    "added_stage_params": 1679360,
+    "mean_core_subspace_rank": 55.37,
+    "init_target_nll": 0.22858,
+    "final_target_nll": 0.02111,
+    "init_anchor_nll": 0.01152,
+    "final_anchor_nll": 0.00018,
+    "accepted_steps": 136,
+    "rejected_steps": 0,
+    "anchor_violations": 0,
+    "peak_vram_mib": 10559.33
+  },
+  "checkpoint": {
+    "relpath": "checkpoints/promoted_quatso4_350m_orth_nl_v2.pt",
+    "size_mb": 14.659,
+    "sha256": "614e1c98b673600d17099cc771256e15dc256dd5d01cc51104250e37684c7701"
+  },
+  "blind_agent_probe_evaluation": {
+    "gen0_baseline_summary": {
+      "template": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 14,
+        "archive_args_match": 14,
+        "exact_object": 14,
+        "semantic_exec_match": 14
+      },
+      "rewrite": {
+        "n": 14,
+        "parsed": 12,
+        "right_tool": 10,
+        "archive_args_match": 5,
+        "exact_object": 5,
+        "semantic_exec_match": 5
+      }
+    },
+    "gen1_orthogonal_greedy_summary": {
+      "template": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 14,
+        "archive_args_match": 14,
+        "exact_object": 14,
+        "semantic_exec_match": 14
+      },
+      "rewrite": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 13,
+        "archive_args_match": 12,
+        "exact_object": 12,
+        "semantic_exec_match": 12
+      }
+    },
+    "gen1_low_temp_trial1_summary": {
+      "template": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 14,
+        "archive_args_match": 14,
+        "exact_object": 14,
+        "semantic_exec_match": 14
+      },
+      "rewrite": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 13,
+        "archive_args_match": 12,
+        "exact_object": 12,
+        "semantic_exec_match": 12
+      }
+    },
+    "gen1_low_temp_trial2_summary": {
+      "template": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 14,
+        "archive_args_match": 14,
+        "exact_object": 14,
+        "semantic_exec_match": 14
+      },
+      "rewrite": {
+        "n": 14,
+        "parsed": 14,
+        "right_tool": 13,
+        "archive_args_match": 12,
+        "exact_object": 12,
+        "semantic_exec_match": 12
+      }
+    },
+    "rewrite_archive_match_before": "5/14 (35.7%)",
+    "rewrite_archive_match_after": "12/14 (85.7%)",
+    "rewrite_gain_pp": 50.0,
+    "rewrite_pass_pow_3": "12/14 (85.7%)",
+    "template_retention_after": "14/14 (100.0%)",
+    "gen1_cases": [
+      {
+        "pair": 1,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 5,
+            "preset": "ghz"
+          }
+        },
+        "parsed_call": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 5,
+            "preset": "ghz"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 1,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 5,
+            "preset": "ghz"
+          }
+        },
+        "parsed_call": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 5,
+            "preset": "ghz"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 2,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 4,
+            "preset": "w_state"
+          }
+        },
+        "parsed_call": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 4,
+            "preset": "w_state"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 2,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 4,
+            "preset": "w_state"
+          }
+        },
+        "parsed_call": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 4,
+            "preset": "w_state"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 3,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.137,
+            "axis": "X",
+            "logical_state": "0"
+          }
+        },
+        "parsed_call": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.137,
+            "axis": "X",
+            "logical_state": "0"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 3,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.137,
+            "axis": "X",
+            "logical_state": "0"
+          }
+        },
+        "parsed_call": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.137,
+            "axis": "X",
+            "logical_state": "0"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 4,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.24,
+            "axis": "Y",
+            "logical_state": "1"
+          }
+        },
+        "parsed_call": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.24,
+            "axis": "Y",
+            "logical_state": "1"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 4,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.24,
+            "axis": "Y",
+            "logical_state": "1"
+          }
+        },
+        "parsed_call": {
+          "tool": "qec513_verify",
+          "args": {
+            "theta_rad": 0.24,
+            "axis": "Y",
+            "logical_state": "1"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 5,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "bAaBbAb"
+          }
+        },
+        "parsed_call": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "bAaBbAb"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 5,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "bAaBbAb"
+          }
+        },
+        "parsed_call": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "bAaBbAb"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 6,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "aBabbAB"
+          }
+        },
+        "parsed_call": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "aBabbAB"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 6,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "aBabbAB"
+          }
+        },
+        "parsed_call": {
+          "tool": "a5_word_reduce",
+          "args": {
+            "word": "aBabbAB"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 7,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              0.31,
+              -0.27,
+              0.82
+            ],
+            "wR": [
+              0.93,
+              0.14,
+              -0.57
+            ],
+            "h": [
+              0.43,
+              0.68,
+              -0.19,
+              -0.25
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              0.31,
+              -0.27,
+              0.82
+            ],
+            "wR": [
+              0.93,
+              0.14,
+              -0.57
+            ],
+            "h": [
+              0.43,
+              0.68,
+              -0.19,
+              -0.25
+            ]
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 7,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              0.31,
+              -0.27,
+              0.82
+            ],
+            "wR": [
+              0.93,
+              0.14,
+              -0.57
+            ],
+            "h": [
+              0.43,
+              0.68,
+              -0.19,
+              -0.25
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              0.31,
+              -0.27,
+              0.82
+            ],
+            "wR": [
+              0.93,
+              0.14,
+              -0.57
+            ],
+            "h": [
+              0.43,
+              0.68,
+              -0.19,
+              -0.25
+            ]
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 8,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              -0.41,
+              0.28,
+              0.22
+            ],
+            "wR": [
+              0.11,
+              0.63,
+              -0.17
+            ],
+            "h": [
+              0.55,
+              0.61,
+              -0.37,
+              0.02
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              -0.41,
+              0.28,
+              0.22
+            ],
+            "wR": [
+              0.11,
+              0.63,
+              -0.17
+            ],
+            "h": [
+              0.55,
+              0.61,
+              -0.37,
+              0.02
+            ]
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 8,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              -0.41,
+              0.28,
+              0.22
+            ],
+            "wR": [
+              0.11,
+              0.63,
+              -0.17
+            ],
+            "h": [
+              0.55,
+              0.61,
+              -0.37,
+              0.02
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "so4_group_eval",
+          "args": {
+            "wL": [
+              0.11,
+              0.63,
+              -0.17
+            ],
+            "wR": [
+              0.11,
+              0.63,
+              -0.17
+            ],
+            "h": [
+              0.55,
+              0.61,
+              -0.37,
+              0.02
+            ]
+          }
+        },
+        "archive_args_match": false,
+        "exact_object": false,
+        "semantic_exec_match": false
+      },
+      {
+        "pair": 9,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "H",
+              "T",
+              "X",
+              "S"
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "H",
+              "T",
+              "X",
+              "S"
+            ]
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 9,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "H",
+              "T",
+              "X",
+              "S"
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "qsv_simulate",
+          "args": {
+            "n_qubits": 2,
+            "preset": "ghz"
+          }
+        },
+        "archive_args_match": false,
+        "exact_object": false,
+        "semantic_exec_match": false
+      },
+      {
+        "pair": 10,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "S",
+              "H",
+              "TDG",
+              "Y"
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "S",
+              "H",
+              "TDG",
+              "Y"
+            ]
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 10,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "S",
+              "H",
+              "TDG",
+              "Y"
+            ]
+          }
+        },
+        "parsed_call": {
+          "tool": "clifford_t_bloch",
+          "args": {
+            "gates": [
+              "S",
+              "H",
+              "TDG",
+              "Y"
+            ]
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 11,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 64,
+            "depth": 5,
+            "theta_rad": 0.37
+          }
+        },
+        "parsed_call": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 64,
+            "depth": 5,
+            "theta_rad": 0.37
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 11,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 64,
+            "depth": 5,
+            "theta_rad": 0.37
+          }
+        },
+        "parsed_call": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 64,
+            "depth": 5,
+            "theta_rad": 0.37
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 12,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 128,
+            "depth": 8,
+            "theta_rad": 0.62
+          }
+        },
+        "parsed_call": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 128,
+            "depth": 8,
+            "theta_rad": 0.62
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 12,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 128,
+            "depth": 8,
+            "theta_rad": 0.62
+          }
+        },
+        "parsed_call": {
+          "tool": "matchgate_lightcone",
+          "args": {
+            "n_qubits": 128,
+            "depth": 8,
+            "theta_rad": 0.62
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 13,
+        "language": "en",
+        "variant": "template",
+        "expected": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(17, 4)"
+          }
+        },
+        "parsed_call": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(17, 4)"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 13,
+        "language": "en",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(17, 4)"
+          }
+        },
+        "parsed_call": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(17, 4)"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 14,
+        "language": "zh",
+        "variant": "template",
+        "expected": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(21, 5)"
+          }
+        },
+        "parsed_call": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(21, 5)"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      },
+      {
+        "pair": 14,
+        "language": "zh",
+        "variant": "rewrite",
+        "expected": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(21, 5)"
+          }
+        },
+        "parsed_call": {
+          "tool": "python_math_verify",
+          "args": {
+            "expr": "comb(21, 5)"
+          }
+        },
+        "archive_args_match": true,
+        "exact_object": true,
+        "semantic_exec_match": true
+      }
+    ]
+  },
+  "acceptance_gate": {
+    "required_rewrite_min": 12,
+    "required_template_min": 13,
+    "required_anchor_violations": 0,
+    "required_prompt_overlap": 0,
+    "passed": true
+  },
+  "elapsed_seconds": 2067.26,
+  "receipt_sha256": "9d0e01a23a5e1f16ce42cc9a545b6065fdd34de770e05bc8d1c1d15b7efd1f85"
+}

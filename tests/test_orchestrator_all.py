@@ -326,6 +326,36 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         hyg = scan_repo_hygiene(REPO_ROOT)
         self.assertTrue(hyg["clean"], f"Hygiene failure: {hyg}")
 
+    def test_08_phase1_to_phase4_formal_and_neural_acceptance_artifacts(self) -> None:
+        p4_path = REPO_ROOT / "results" / "phase4_final_acceptance_report.json"
+        if not p4_path.is_file():
+            self.skipTest("Phase 4 final acceptance report not yet generated")
+
+        p4 = json.loads(p4_path.read_text(encoding="utf-8"))
+        self.assertTrue(p4["all_autonomous_acceptance_gates_passed"], p4)
+        self.assertTrue(p4["hygiene_clean"])
+
+        # Verify >= 30 newly discovered literal zero-axiom Lean 4.36.0 theorems
+        receipt_txt = (REPO_ROOT / "ledger" / "lean4_governance_build_and_axioms.txt").read_text(encoding="utf-8")
+        disc_lines = [ln for ln in receipt_txt.splitlines() if ln.startswith("'DASDiscovered.")]
+        self.assertGreaterEqual(len(disc_lines), 30)
+        for ln in disc_lines:
+            self.assertTrue(ln.endswith("does not depend on any axioms"), ln)
+
+        # Verify promoted 4x H-LoRA (7B) and SVD Null-Space Orthogonal (350M) checkpoints exist on disk
+        hlora_pt = REPO_ROOT / "checkpoints" / "promoted_H-LoRA_r16_qwen25_7b_v2.pt"
+        qso4_pt = REPO_ROOT / "checkpoints" / "promoted_quatso4_350m_orth_nl_v2.pt"
+        self.assertTrue(hlora_pt.is_file(), "Missing promoted 7B H-LoRA checkpoint")
+        self.assertTrue(qso4_pt.is_file(), "Missing promoted 350M orthogonal checkpoint")
+
+        # Verify Phase 1 (>= 66.7% & >= +5 pp), Phase 3A (>= +15 pp & 0.0 rollback), Phase 3B (>= 12/14 blind rewrite)
+        self.assertGreaterEqual(p4["phase1_code_evolution"]["mean_gen1_cech_evolved_pct"], 66.67)
+        self.assertGreaterEqual(p4["phase1_code_evolution"]["mean_net_gain_pp"], 5.0)
+        self.assertGreaterEqual(p4["phase3a_hlora_7b"]["unseen_gain_pp"], 15.0)
+        self.assertEqual(p4["phase3a_hlora_7b"]["rollback_max_lora_delta"], 0.0)
+        self.assertEqual(p4["phase3b_quatso4_350m"]["anchor_violations"], 0)
+        self.assertEqual(p4["phase3c_continual_plasticity"]["overlap_pct"], 0.0)
+
 
 if __name__ == "__main__":
     unittest.main()

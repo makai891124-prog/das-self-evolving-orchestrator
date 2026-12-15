@@ -1,9 +1,15 @@
 name = "das_self_evolving_orchestrator"
-version = "0.1.0"
-defaultTargets = ["OrchestratorGovernance", "AuditOrchestrator"]
+version = "0.2.0"
+defaultTargets = ["ZeroAxiomRing", "OrchestratorGovernance", "DiscoveredTheorems", "AuditOrchestrator"]
+
+[[lean_lib]]
+name = "ZeroAxiomRing"
 
 [[lean_lib]]
 name = "OrchestratorGovernance"
+
+[[lean_lib]]
+name = "DiscoveredTheorems"
 
 [[lean_lib]]
 name = "AuditOrchestrator"

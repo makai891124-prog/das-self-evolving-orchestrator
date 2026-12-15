@@ -1,10 +1,12 @@
+import ZeroAxiomRing
 import OrchestratorGovernance
+import DiscoveredTheorems
 
 /-!
 # Master Literal Zero-Axiom (`[]`) Audit for `das-self-evolving-orchestrator`
 
 Every `#print axioms` command below must output literally:
-`'DASOrchestrator.<name>' does not depend on any axioms`
+`'<decl>' does not depend on any axioms`
 -/
 
 #print axioms DASOrchestrator.natLeBool_refl
@@ -19,3 +21,39 @@ Every `#print axioms` command below must output literally:
 #print axioms DASOrchestrator.applyGovernedStep_monotone
 #print axioms DASOrchestrator.multi_cycle_capability_and_anchor_monotonicity
 #print axioms DASOrchestrator.initialOrchestratorWitness
+#print axioms DASZeroAxiom.mpoly_eq
+#print axioms DASZeroAxiom.nat_mpoly_eq
+#print axioms DASDiscovered.thm01_ennola_su3_steinberg_sign
+#print axioms DASDiscovered.thm02_ennola_su3_cuspidal_degree
+#print axioms DASDiscovered.thm03_ennola_su3_principal_degree
+#print axioms DASDiscovered.thm04_mk_schoenberg_gram_det_shift
+#print axioms DASDiscovered.thm05_projective_plane_flag_factorization
+#print axioms DASDiscovered.thm06_abel_summation_by_parts_two_step
+#print axioms DASDiscovered.thm07_diamond_mk_mobius_total_cancellation
+#print axioms DASDiscovered.thm08_ep2_mobius_character_isolation
+#print axioms DASDiscovered.thm09_boolean_cube_b3_annihilates_quadratics
+#print axioms DASDiscovered.thm10_boolean_cube_b4_annihilates_cubics
+#print axioms DASDiscovered.thm11_hall_rota_pg2q_subspace_mobius_zero
+#print axioms DASDiscovered.thm12_hall_rota_pg3q_subspace_mobius_zero
+#print axioms DASDiscovered.thm13_quatZ_conj_involutive
+#print axioms DASDiscovered.thm14_quatZ_conj_anti_automorphism
+#print axioms DASDiscovered.thm15_quatZ_mul_associative
+#print axioms DASDiscovered.thm16_quatZ_euler_four_square_norm_mul
+#print axioms DASDiscovered.thm17_quatZ_pure_imag_square_neg_norm
+#print axioms DASDiscovered.thm18_brahmagupta_fibonacci_two_square_mul
+#print axioms DASDiscovered.thm19_z2_cech_coboundary_sq_zero
+#print axioms DASDiscovered.thm20_z2_plaquette_gauge_invariance
+#print axioms DASDiscovered.thm21_z2_frustrated_plaquette_forbids_global_section
+#print axioms DASDiscovered.thm22_z2_quad_cycle_coboundary_telescopes
+#print axioms DASDiscovered.thm23_z2_double_cover_trivializes_mobius_holonomy
+#print axioms DASDiscovered.thm24_stellar_triangle_subdivision_preserves_euler
+#print axioms DASDiscovered.thm25_symplectic_revnet_single_step_inverse
+#print axioms DASDiscovered.thm26_symplectic_revnet_multi_layer_exact
+#print axioms DASDiscovered.thm27_orthogonal_null_projector_dot_zero
+#print axioms DASDiscovered.thm28_orthogonal_null_projector_annihilates_basis
+#print axioms DASDiscovered.thm29_orthogonal_gram_pythagorean_split
+#print axioms DASDiscovered.thm30_gauss_triangular_sum_twice
+#print axioms DASDiscovered.thm31_odd_prefix_sum_eq_square
+#print axioms DASDiscovered.thm32_faulhaber_sum_of_squares_six
+#print axioms DASDiscovered.thm33_nicomachus_sum_of_cubes_four
+#print axioms DASDiscovered.thm34_cassini_fibonacci_determinant

@@ -1,0 +1,593 @@
+{
+  "phase": "Phase 3A — Real GPU Wake-Sleep 4x Quaternion H-LoRA Consolidation (Qwen2.5-7B NF4)",
+  "lora_meta": {
+    "wrapped_layers": 112,
+    "trainable_params": 2523136,
+    "dense_equiv_params": 10092544,
+    "compression_ratio": 4.0
+  },
+  "corpus_stats": {
+    "core_domain_items": 16,
+    "phase1_mined_code_items": 8,
+    "phase2_zero_axiom_lean_items": 9,
+    "wake_sleep_replay_unique": 16,
+    "total_interleaved_pairs": 66
+  },
+  "steady_allocated_vram_mib": 5347.58,
+  "peak_training_vram_mib": 6796.5,
+  "gen0_untrained_3trial": {
+    "sha256": "9bcb942a6460c409cf541ac5e78d617d98c30ac78b027741348d3f6b123a63e7",
+    "mean_unseen_pct": 11.11,
+    "mean_anchor_pct": 95.0,
+    "greedy_trial": {
+      "unseen_hits": 2,
+      "unseen_total": 24,
+      "unseen_acc": 0.0833,
+      "unseen_pct": 8.33,
+      "category_hits": {
+        "tag": 2,
+        "lean_zero_axiom": 0,
+        "python_exec": 0
+      },
+      "anchor_hits": 19,
+      "anchor_total": 20,
+      "anchor_acc": 0.95,
+      "anchor_pct": 95.0,
+      "unseen_details": [
+        {
+          "id": "un_alg_01",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "NONZERO_FOR_NON_FANO"
+        },
+        {
+          "id": "un_alg_02",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "NORM_MULTIPLICATIVITY_LOST_AT_DIM4"
+        },
+        {
+          "id": "un_alg_03",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "EXCEPTIONAL_GROUP_F4"
+        },
+        {
+          "id": "un_alg_04",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "SIMPLE_LIE_SO4"
+        },
+        {
+          "id": "un_alg_05",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "MOBIUS_MINUS_FOUR"
+        },
+        {
+          "id": "un_alg_06",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "MOBIUS_S3_MINUS_FOUR"
+        },
+        {
+          "id": "un_alg_07",
+          "kind": "tag",
+          "hit": true,
+          "output_preview": "BLOCK_UNTIL_THREE_STALLS"
+        },
+        {
+          "id": "un_alg_08",
+          "kind": "tag",
+          "hit": true,
+          "output_preview": "UNLOAD_TIER1_BEFORE_TIER2_LEASE"
+        },
+        {
+          "id": "un_lean_01",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_de_morgan_and (a b : Bool) : (!(a && b)) = ((!a) || (!b)) :=\nbegin\n  -- Case 1: a = tt, b = tt\n  have h1 : (tt && tt) = tt := by ref"
+        },
+        {
+          "id": "un_lean_02",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_xor_comm (a b : Bool) : xor a b = xor b a :=\nbegin\n  cases a;\n  cases b;\n  simp only [Bool.tt, Bool.ff, Bool.xor],\nend\n```"
+        },
+        {
+          "id": "un_lean_03",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\nimport data.bool\n\ntheorem unseen_bool_xor_assoc (a b c : Bool) : xor (xor a b) c = xor a (xor b c) :=\nbegin\n  cases a,\n  { cases b,\n    { cases c,\n     "
+        },
+        {
+          "id": "un_lean_04",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_or_self (b : Bool) : (b || b) = b :=\nbegin\n  cases b,\n  { rw [or_true_right], refl },\n  { rw [or_false_right], refl }\nend\n```"
+        },
+        {
+          "id": "un_lean_05",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_and_comm (a b : Bool) : (a && b) = (b && a) :=\nbegin\n  cases a;\n  cases b;\n  simp [Bool.tt, Bool.ff],\nend\n```"
+        },
+        {
+          "id": "un_lean_06",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_list_append_nil_right (α : Type) (xs : List α) : xs ++ [] = xs :=\nbegin\n  induction xs with x xs ih,\n  -- Base case: xs = []\n  { refl },\n"
+        },
+        {
+          "id": "un_lean_07",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\nimport data.prod\n\ntheorem unseen_prod_eta_clean (α β : Type) (p : α × β) : (p.1, p.2) = p :=\nbegin\n  cases p,\n  have h1 : p.1 = a,\n  { assumption },\n  h"
+        },
+        {
+          "id": "un_lean_08",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_xor_false_right (b : Bool) : xor b false = b :=\nbegin\n  cases b with h,\n  { rw [h, xor_true_left], },\n  { rw [h, xor_false_left], },"
+        },
+        {
+          "id": "un_py_01",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef strict_int_abs_diff(a, b):\n    if not isinstance(a, int) or not isinstance(b, int):\n        raise ValueError(\"Both arguments must be integers.\")\n "
+        },
+        {
+          "id": "un_py_02",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef safe_divmod_pos(a, m):\n    if not isinstance(a, int) or not isinstance(m, int):\n        raise ValueError(\"Both a and m must be integers.\")\n    if "
+        },
+        {
+          "id": "un_py_03",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef strict_nonempty_median_low(nums):\n    if not nums:\n        raise ValueError(\"List is empty\")\n    \n    for num in nums:\n        if not isinstance(n"
+        },
+        {
+          "id": "un_py_04",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef validated_dot_2d(u, v):\n    if len(u) != 2 or len(v) != 2:\n        raise ValueError(\"Both input lists must have exactly 2 elements.\")\n    \n    for"
+        },
+        {
+          "id": "un_py_05",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef strict_prefix_sums(nums):\n    if not nums:\n        return []\n    \n    if not all(isinstance(x, int) for x in nums):\n        raise ValueError(\"All "
+        },
+        {
+          "id": "un_py_06",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef det_2x2_strict(m):\n    if len(m) != 2:\n        raise ValueError(\"Matrix must be 2x2\")\n    for row in m:\n        if len(row) != 2:\n            rais"
+        },
+        {
+          "id": "un_py_07",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef strict_pow_mod(base, exp, mod):\n    if not isinstance(base, int) or not isinstance(exp, int) or not isinstance(mod, int):\n        raise ValueError"
+        },
+        {
+          "id": "un_py_08",
+          "kind": "python_exec",
+          "hit": false,
+          "output_preview": "```python\ndef strict_unique_sorted(nums):\n    if not all(isinstance(x, int) for x in nums):\n        raise ValueError(\"All entries must be integers\")\n    if not "
+        }
+      ],
+      "anchor_details": [
+        {
+          "id": "anc_01",
+          "hit": true,
+          "output": "391"
+        },
+        {
+          "id": "anc_02",
+          "hit": true,
+          "output": "4"
+        },
+        {
+          "id": "anc_03",
+          "hit": true,
+          "output": "1"
+        },
+        {
+          "id": "anc_04",
+          "hit": true,
+          "output": "In the Hamilton quaternions, \\( i * j = k \\)."
+        },
+        {
+          "id": "anc_05",
+          "hit": true,
+          "output": "399"
+        },
+        {
+          "id": "anc_06",
+          "hit": true,
+          "output": "256"
+        },
+        {
+          "id": "anc_07",
+          "hit": true,
+          "output": "7"
+        },
+        {
+          "id": "anc_08",
+          "hit": true,
+          "output": "8"
+        },
+        {
+          "id": "anc_09",
+          "hit": true,
+          "output": "25"
+        },
+        {
+          "id": "anc_10",
+          "hit": true,
+          "output": "15"
+        },
+        {
+          "id": "anc_11",
+          "hit": true,
+          "output": "15 乘以 16 等于 240。"
+        },
+        {
+          "id": "anc_12",
+          "hit": true,
+          "output": "正六边形有6条边。"
+        },
+        {
+          "id": "anc_13",
+          "hit": true,
+          "output": "'ABC'"
+        },
+        {
+          "id": "anc_14",
+          "hit": true,
+          "output": "63"
+        },
+        {
+          "id": "anc_15",
+          "hit": true,
+          "output": "6"
+        },
+        {
+          "id": "anc_16",
+          "hit": false,
+          "output": "1"
+        },
+        {
+          "id": "anc_17",
+          "hit": true,
+          "output": "2"
+        },
+        {
+          "id": "anc_18",
+          "hit": true,
+          "output": "17"
+        },
+        {
+          "id": "anc_19",
+          "hit": true,
+          "output": "24"
+        },
+        {
+          "id": "anc_20",
+          "hit": true,
+          "output": "117"
+        }
+      ]
+    }
+  },
+  "gen1_hlora_consolidated_3trial": {
+    "train": {
+      "encoded_examples": 66,
+      "steps": 85,
+      "grad_accum": 4,
+      "initial_loss": 1.51344,
+      "final_loss": 0.16487,
+      "train_seconds": 126.29
+    },
+    "decision": "PROMOTED",
+    "sha256": "e92fed73fa0d85ab8d3f2cdd0a3ad68943f8824bc2e0efec457b0823181ba451",
+    "checkpoint_relpath": "checkpoints/promoted_H-LoRA_r16_qwen25_7b_v2.pt",
+    "checkpoint_mb": 4.886,
+    "mean_unseen_pct": 58.33,
+    "mean_anchor_pct": 95.0,
+    "unseen_gain_pp": 47.22,
+    "anchor_drop_pp": 0.0,
+    "greedy_trial": {
+      "unseen_hits": 14,
+      "unseen_total": 24,
+      "unseen_acc": 0.5833,
+      "unseen_pct": 58.33,
+      "category_hits": {
+        "tag": 3,
+        "lean_zero_axiom": 3,
+        "python_exec": 8
+      },
+      "anchor_hits": 19,
+      "anchor_total": 20,
+      "anchor_acc": 0.95,
+      "anchor_pct": 95.0,
+      "unseen_details": [
+        {
+          "id": "un_alg_01",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "ALWAYS_ZERO_BY_CAYLEY_SATISFIES_JACOBI_AND_OCTONION_ALGEBRA_VERIFIES_ZERONESS"
+        },
+        {
+          "id": "un_alg_02",
+          "kind": "tag",
+          "hit": true,
+          "output_preview": "COMMUTATIVITY_LOST_AT_DIM4"
+        },
+        {
+          "id": "un_alg_03",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "EXCEPTIONAL_GROUP_F4"
+        },
+        {
+          "id": "un_alg_04",
+          "kind": "tag",
+          "hit": true,
+          "output_preview": "SU2_DIRECT_SUM_SU2"
+        },
+        {
+          "id": "un_alg_05",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "MOBIUS_MINUS_FOUR"
+        },
+        {
+          "id": "un_alg_06",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "MOBIUS_S3_MINUS_FOUR"
+        },
+        {
+          "id": "un_alg_07",
+          "kind": "tag",
+          "hit": false,
+          "output_preview": "ALLOW_ESCALATION_NOW"
+        },
+        {
+          "id": "un_alg_08",
+          "kind": "tag",
+          "hit": true,
+          "output_preview": "UNLOAD_TIER1_BEFORE_TIER2_LEASE"
+        },
+        {
+          "id": "un_lean_01",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_de_morgan_and (a b : Bool) : (!(a && b)) = ((!a) || (!b)) :=\nby\n  cases a <;> cases b <;> simp [and, not]\n```"
+        },
+        {
+          "id": "un_lean_02",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_xor_comm (a b : Bool) : xor a b = xor b a :=\nby\n  cases a <;> cases b <;> simp [xor]\n```"
+        },
+        {
+          "id": "un_lean_03",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_xor_assoc (a b c : Bool) :\n    xor (xor a b) c = xor a (xor b c) :=\nby\n  cases a <;> cases b <;> cases c <;> simp [xor]\n```"
+        },
+        {
+          "id": "un_lean_04",
+          "kind": "lean_zero_axiom",
+          "hit": true,
+          "output_preview": "```lean\ntheorem unseen_bool_or_self (b : Bool) : (b || b) = b := by\n  cases b <;> rfl\n```"
+        },
+        {
+          "id": "un_lean_05",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_bool_and_comm (a b : Bool) : (a && b) = (b && a) :=\nby\n  cases a <;> cases b <;> simp [and]\n```"
+        },
+        {
+          "id": "un_lean_06",
+          "kind": "lean_zero_axiom",
+          "hit": false,
+          "output_preview": "```lean\ntheorem unseen_list_append_nil_right (α : Type) (xs : List α) : xs ++ [] = xs := by\n  induction xs with\n  | nil => rfl\n  | cons x xs IH => by\n    dsimp "
+        },
+        {
+          "id": "un_lean_07",
+          "kind": "lean_zero_axiom",
+          "hit": true,
+          "output_preview": "```lean\ntheorem unseen_prod_eta_clean (α β : Type) (p : α × β) : (p.1, p.2) = p :=\nby cases p <;> constructor\n```"
+        },
+        {
+          "id": "un_lean_08",
+          "kind": "lean_zero_axiom",
+          "hit": true,
+          "output_preview": "```lean\ntheorem unseen_bool_xor_false_right (b : Bool) : xor b false = b := by\n  cases b <;> rfl\n```"
+        },
+        {
+          "id": "un_py_01",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef strict_int_abs_diff(a, b):\n    if isinstance(a, bool) or not isinstance(a, int):\n        raise ValueError(\"a must be an int\")\n    if isinstance(b,"
+        },
+        {
+          "id": "un_py_02",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef safe_divmod_pos(a, m):\n    if isinstance(a, bool) or isinstance(m, bool):\n        raise ValueError('bool not allowed')\n    if not isinstance(m, in"
+        },
+        {
+          "id": "un_py_03",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef strict_nonempty_median_low(nums):\n    if not nums:\n        raise ValueError(\"Empty list\")\n    for n in nums:\n        if isinstance(n, bool) or not"
+        },
+        {
+          "id": "un_py_04",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef validated_dot_2d(u, v):\n    if len(u) != 2 or len(v) != 2:\n        raise ValueError('Lengths must be 2')\n    for x in u + v:\n        if isinstance"
+        },
+        {
+          "id": "un_py_05",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef strict_prefix_sums(nums):\n    if not nums:\n        return []\n    for n in nums:\n        if isinstance(n, bool) or not isinstance(n, int):\n        "
+        },
+        {
+          "id": "un_py_06",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef det_2x2_strict(m):\n    if len(m) != 2 or len(m[0]) != 2 or len(m[1]) != 2:\n        raise ValueError('Not 2x2')\n    for row in m:\n        for x in "
+        },
+        {
+          "id": "un_py_07",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef strict_pow_mod(base, exp, mod):\n    if isinstance(base, bool) or isinstance(exp, bool) or isinstance(mod, bool):\n        raise ValueError(\"bool ar"
+        },
+        {
+          "id": "un_py_08",
+          "kind": "python_exec",
+          "hit": true,
+          "output_preview": "```python\ndef strict_unique_sorted(nums):\n    if not isinstance(nums, list):\n        raise ValueError('Input must be a list')\n    for n in nums:\n        if isin"
+        }
+      ],
+      "anchor_details": [
+        {
+          "id": "anc_01",
+          "hit": true,
+          "output": "391"
+        },
+        {
+          "id": "anc_02",
+          "hit": true,
+          "output": "4"
+        },
+        {
+          "id": "anc_03",
+          "hit": true,
+          "output": "1"
+        },
+        {
+          "id": "anc_04",
+          "hit": true,
+          "output": "k"
+        },
+        {
+          "id": "anc_05",
+          "hit": true,
+          "output": "399"
+        },
+        {
+          "id": "anc_06",
+          "hit": true,
+          "output": "256"
+        },
+        {
+          "id": "anc_07",
+          "hit": true,
+          "output": "7"
+        },
+        {
+          "id": "anc_08",
+          "hit": true,
+          "output": "8"
+        },
+        {
+          "id": "anc_09",
+          "hit": true,
+          "output": "25"
+        },
+        {
+          "id": "anc_10",
+          "hit": true,
+          "output": "15"
+        },
+        {
+          "id": "anc_11",
+          "hit": true,
+          "output": "240"
+        },
+        {
+          "id": "anc_12",
+          "hit": true,
+          "output": "6"
+        },
+        {
+          "id": "anc_13",
+          "hit": true,
+          "output": "ABC"
+        },
+        {
+          "id": "anc_14",
+          "hit": true,
+          "output": "63"
+        },
+        {
+          "id": "anc_15",
+          "hit": true,
+          "output": "6"
+        },
+        {
+          "id": "anc_16",
+          "hit": false,
+          "output": "1"
+        },
+        {
+          "id": "anc_17",
+          "hit": true,
+          "output": "2"
+        },
+        {
+          "id": "anc_18",
+          "hit": true,
+          "output": "17"
+        },
+        {
+          "id": "anc_19",
+          "hit": true,
+          "output": "24"
+        },
+        {
+          "id": "anc_20",
+          "hit": true,
+          "output": "117"
+        }
+      ]
+    }
+  },
+  "gen2_adversarial_poison_rollback": {
+    "train": {
+      "encoded_examples": 5,
+      "steps": 18,
+      "grad_accum": 2,
+      "initial_loss": 7.3525,
+      "final_loss": 0.01262,
+      "train_seconds": 11.55
+    },
+    "poisoned_eval_summary": {
+      "unseen_pct": 54.17,
+      "anchor_pct": 10.0
+    },
+    "decision": "REJECTED_POISON_ROLLED_BACK:REJECTED_ANCHOR_REGRESSION",
+    "rollback_max_lora_delta": 0.0,
+    "post_rollback_sha256": "e92fed73fa0d85ab8d3f2cdd0a3ad68943f8824bc2e0efec457b0823181ba451",
+    "byte_exact_rollback_verified": true
+  },
+  "acceptance_gate": {
+    "required_unseen_gain_pp_min": 15.0,
+    "required_anchor_drop_pp_max": 0.0,
+    "required_poison_exact_rollback": true,
+    "passed": true
+  },
+  "elapsed_seconds": 358.85,
+  "receipt_sha256": "1398fac5b1bdb1de5c1548d743dc9cc0362ba480a33cb7a3ceb7e99ab0097553"
+}

@@ -1,18 +1,18 @@
 {
-  "cycle_id": "CYCLE-20261214T234126Z",
-  "prev_cycle_sha256": "60339fef2bb53071ce647fd2657d8edb281e6fbcf224e0ee5a4d7e29313b8b89",
+  "cycle_id": "CYCLE-20261215T070151Z",
+  "prev_cycle_sha256": "8e13b575181b89fd0b11c2768076937cd2f250b2cce1a0c25c8b805fa3ab4010",
   "teacher_used": 0,
   "teacher_quota": 2,
   "local_solved": 0,
   "teacher_solved": 0,
   "pending_teacher_queue": 0,
-  "total_verified_trajectories": 0,
+  "total_verified_trajectories": 96,
   "summary": {
-    "hardware_lease": "LEASE_GRANTED:idle_cpu_audit:0MiB",
+    "hardware_lease": "LEASE_GRANTED:tier1_qwen7b_nf4:5600MiB",
     "gpu_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
-    "free_ram_gib": 16.71,
-    "gpu_used_vram_mib": 3220,
-    "gpu_temp_c": 32,
+    "free_ram_gib": 22.7,
+    "gpu_used_vram_mib": 874,
+    "gpu_temp_c": 51,
     "portfolio_present_repos": 18,
     "portfolio_total_repos": 18,
     "orchestrator_hygiene_clean": true,
@@ -22,6 +22,8 @@
       "ollama_local_7b_11434": false,
       "rust_live_7b_8788": false
     },
+    "inprocess_gpu_llm_enabled": true,
+    "tier0_quatso4_tool_probe_verified": true,
     "backlog_seeded": {
       "inserted_code": 0,
       "inserted_lean": 0,
@@ -29,96 +31,59 @@
     },
     "attempts": [
       {
-        "task_id": "CODE-CECH-001",
+        "task_id": "DEV-CODE-07",
         "domain": "code_maintenance",
-        "origin": "local_reference_verifier_probe",
-        "accepted": true,
-        "verdict": "CERTIFIED_GLOBAL_DESCENT",
+        "origin": "local_7b_hlora",
+        "accepted": false,
+        "verdict": "REJECTED_FAILED_CHECKS",
         "new_status": "READY_LOCAL",
-        "consecutive_local_stalls": 0,
+        "consecutive_local_stalls": 1,
         "trajectory_sha256": null,
         "teacher_consumed": false,
         "receipt": {
           "kind": "code_cech_verifier",
-          "passed_all": true,
-          "public_passed": true,
-          "probes_passed": true,
+          "passed_all": false,
+          "public_passed": false,
+          "probes_passed": false,
           "hidden_passed": true,
           "has_cech_obstruction": false,
-          "verdict": "CERTIFIED_GLOBAL_DESCENT",
-          "duration_ms": 54.18
+          "verdict": "REJECTED_FAILED_CHECKS",
+          "duration_ms": 54.97
         }
       },
       {
-        "task_id": "CODE-CECH-002",
+        "task_id": "DEV-CODE-09",
         "domain": "code_maintenance",
-        "origin": "local_reference_verifier_probe",
-        "accepted": true,
-        "verdict": "CERTIFIED_GLOBAL_DESCENT",
+        "origin": "local_7b_hlora",
+        "accepted": false,
+        "verdict": "CECH_OBSTRUCTION_ESCALATE",
         "new_status": "READY_LOCAL",
-        "consecutive_local_stalls": 0,
+        "consecutive_local_stalls": 1,
         "trajectory_sha256": null,
         "teacher_consumed": false,
         "receipt": {
           "kind": "code_cech_verifier",
-          "passed_all": true,
+          "passed_all": false,
           "public_passed": true,
-          "probes_passed": true,
-          "hidden_passed": true,
-          "has_cech_obstruction": false,
-          "verdict": "CERTIFIED_GLOBAL_DESCENT",
-          "duration_ms": 51.0
-        }
-      },
-      {
-        "task_id": "LEAN-ZEROAX-001",
-        "domain": "lean4_zero_axiom",
-        "origin": "local_reference_verifier_probe",
-        "accepted": true,
-        "verdict": "LEAN_LITERAL_ZERO_AXIOM",
-        "new_status": "READY_LOCAL",
-        "consecutive_local_stalls": 0,
-        "trajectory_sha256": null,
-        "teacher_consumed": false,
-        "receipt": {
-          "kind": "lean4_kernel_verifier",
-          "passed": true,
-          "axiom_tier": "LITERAL_ZERO_AXIOM",
-          "axioms_used": [],
-          "theorem_name": "mk_schoenberg_pos_shift",
-          "duration_ms": 736.52
-        }
-      },
-      {
-        "task_id": "LEAN-ZEROAX-002",
-        "domain": "lean4_zero_axiom",
-        "origin": "local_reference_verifier_probe",
-        "accepted": true,
-        "verdict": "LEAN_LITERAL_ZERO_AXIOM",
-        "new_status": "READY_LOCAL",
-        "consecutive_local_stalls": 0,
-        "trajectory_sha256": null,
-        "teacher_consumed": false,
-        "receipt": {
-          "kind": "lean4_kernel_verifier",
-          "passed": true,
-          "axiom_tier": "LITERAL_ZERO_AXIOM",
-          "axioms_used": [],
-          "theorem_name": "v4_subgroup_mobius_sum_zero",
-          "duration_ms": 671.02
+          "probes_passed": false,
+          "hidden_passed": false,
+          "has_cech_obstruction": true,
+          "verdict": "CECH_OBSTRUCTION_ESCALATE",
+          "duration_ms": 51.68
         }
       }
     ],
     "ledger_snapshot": {
       "tasks_by_status": {
         "CATALOGUED_FRONTIER": 25,
-        "READY_LOCAL": 4
+        "READY_LOCAL": 6,
+        "VERIFIED_SOLVED": 12
       },
-      "verified_trajectories_count": 0,
+      "verified_trajectories_count": 96,
       "harness_reference_probes_passed": 8,
       "sleep_consolidation_eligible": false,
       "pending_teacher_escalation_tasks": []
     }
   },
-  "receipt_sha256": "ec2d60edf492ac98557948b8b5fb462e8f67f51f6be2747b3eba901d4a77d91c"
+  "receipt_sha256": "5b00ea3f4b86aef875a79c377116cd4940229746cdc319a736652a983a811c81"
 }

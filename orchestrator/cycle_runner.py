@@ -27,6 +27,9 @@ from orchestrator.portfolio_registry import resolve_portfolio_root, scan_portfol
 from orchestrator.verifiers_and_harnesses import scan_repo_hygiene
 
 
+_LOOPBACK_OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+
 def probe_loopback_llm_endpoints(timeout_sec: float = 1.2) -> Dict[str, bool]:
     """Probe strictly local loopback (`127.0.0.1`) LLM servers without external network traffic."""
     endpoints = {
@@ -38,7 +41,7 @@ def probe_loopback_llm_endpoints(timeout_sec: float = 1.2) -> Dict[str, bool]:
     for label, url in endpoints.items():
         try:
             req = urllib.request.Request(url, method="GET")
-            with urllib.request.urlopen(req, timeout=timeout_sec) as resp:
+            with _LOOPBACK_OPENER.open(req, timeout=timeout_sec) as resp:
                 status[label] = 200 <= resp.status < 300
         except Exception:
             status[label] = False
@@ -62,7 +65,7 @@ def query_loopback_openai_chat(port: int, system_prompt: str, user_prompt: str, 
     ).encode("utf-8")
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=90.0) as resp:
+        with _LOOPBACK_OPENER.open(req, timeout=180.0) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
             content = payload["choices"][0]["message"]["content"]
             return str(content)
@@ -74,13 +77,22 @@ def extract_fenced_block(raw_text: str) -> str:
     if "```" not in raw_text:
         return raw_text.strip()
     parts = raw_text.split("```")
-    if len(parts) >= 3:
-        block = parts[1]
-        first_nl = block.find("\n")
-        if first_nl != -1 and block[:first_nl].strip().isalpha():
-            return block[first_nl + 1 :].strip()
-        return block.strip()
-    return raw_text.strip()
+    blocks: List[str] = []
+    # Collect odd-indexed segments (inside ``` ... ```), including a trailing unclosed fence if truncated
+    for idx in range(1, len(parts), 2):
+        blk = parts[idx]
+        first_nl = blk.find("\n")
+        if first_nl != -1 and blk[:first_nl].strip().replace("-", "").isalnum():
+            blk = blk[first_nl + 1 :]
+        blk = blk.strip()
+        if blk:
+            blocks.append(blk)
+    if not blocks:
+        return raw_text.strip()
+    for b in blocks:
+        if "def " in b or "theorem " in b:
+            return b
+    return blocks[0]
 
 
 def run_sibling_invariant_smoke_suites(portfolio_root: Path, timeout_sec: float = 45.0) -> Dict[str, Any]:
@@ -141,6 +153,7 @@ def run_six_hour_cycle(
     max_tasks_per_cycle: int = 4,
     max_teacher_quota: int = DEFAULT_MAX_TEACHER_QUOTA_PER_CYCLE,
     use_reference_local_solver_when_offline: bool = True,
+    enable_inprocess_gpu_llm: bool = False,
 ) -> Dict[str, Any]:
     orch_root = (orchestrator_root or Path(__file__).resolve().parents[1]).resolve()
     port_root = resolve_portfolio_root(portfolio_root)
@@ -192,17 +205,47 @@ def run_six_hour_cycle(
         )
 
     # Sub-Phase 3: Local-First Frontier Execution (`READY_LOCAL` tasks)
-    lease_tier = (
-        "tier2_qwen4_35b_hyperstream"
-        if loopback_llms.get("qwen4_hyperstream_35b_8789")
-        else "idle_cpu_audit"
-    )
+    has_loopback_35b = bool(loopback_llms.get("qwen4_hyperstream_35b_8789"))
+    tier1_engine: Any = None
+    tier0_probe_ok: Optional[bool] = None
+
+    if has_loopback_35b:
+        lease_tier = "tier2_qwen4_35b_hyperstream"
+    elif enable_inprocess_gpu_llm:
+        lease_tier = "tier1_qwen7b_nf4"
+    else:
+        lease_tier = "idle_cpu_audit"
+
     lease_ok, lease_msg = gov.acquire_lease(cycle_id, lease_tier, ttl_seconds=1800.0, telemetry=tel)
     local_solved = 0
     attempt_logs: List[Dict[str, Any]] = []
 
     try:
         if lease_ok:
+            if enable_inprocess_gpu_llm and not has_loopback_35b:
+                try:
+                    from orchestrator.local_llm_engine import Tier0QuatSO4AgentBackend, Tier1Qwen7BNF4Backend
+
+                    t0_eng = Tier0QuatSO4AgentBackend(
+                        governor=None,
+                        portfolio_root=port_root,
+                        auto_load_promoted_adapter=True,
+                        orchestrator_root=orch_root,
+                    )
+                    t0_res = t0_eng.query_tool_agent(
+                        "Create a two-qubit Bell pair and check its entanglement entropy and measurement probabilities."
+                    )
+                    tier0_probe_ok = bool(t0_res.get("verified"))
+                    t0_eng.unload()
+
+                    tier1_engine = Tier1Qwen7BNF4Backend(
+                        governor=None,
+                        auto_load_promoted_adapter=True,
+                        orchestrator_root=orch_root,
+                    )
+                except Exception:
+                    tier1_engine = None
+
             with ledger._connect() as conn:
                 ready_rows = conn.execute(
                     """
@@ -220,16 +263,25 @@ def run_six_hour_cycle(
                 cand_src: Optional[str] = None
                 origin = "local_reference_verifier_probe"
 
-                if loopback_llms.get("qwen4_hyperstream_35b_8789"):
+                if has_loopback_35b:
                     sys_p = (
-                        "Return ONLY valid Python code (no imports of os/sys/subprocess)."
+                        "Return ONLY valid Python code (no imports of os/sys/subprocess, no type/dunder)."
                         if domain == "code_maintenance"
-                        else "Return ONLY valid zero-import Lean 4.36.0 code without sorry or native_decide."
+                        else "Return ONLY valid zero-import Lean 4.36.0 code without sorry, omega, simp, or native_decide."
                     )
                     raw_ans = query_loopback_openai_chat(8789, sys_p, prompt)
                     if raw_ans:
                         cand_src = extract_fenced_block(raw_ans)
                         origin = "local_35b"
+                elif tier1_engine is not None:
+                    sys_p = (
+                        "Return ONLY concise valid Python 3 code inside ```python ... ``` (no os/sys/subprocess, no type(...), no __dunder__)."
+                        if domain == "code_maintenance"
+                        else "Return ONLY valid zero-import Lean 4.36.0 code inside ```lean ... ``` at literal zero axioms [] (no sorry, omega, simp, decide, or native_decide)."
+                    )
+                    gen_r = tier1_engine.generate(sys_p, prompt, max_new_tokens=640, temperature=0.0, seed=42)
+                    cand_src = extract_fenced_block(gen_r.text)
+                    origin = "local_7b_hlora" if tier1_engine.adapter_loaded else "local_7b"
 
                 if cand_src is None and use_reference_local_solver_when_offline:
                     cand_src = spec.get("reference_baseline_patch") or spec.get("verified_zero_axiom_proof")
@@ -247,6 +299,8 @@ def run_six_hour_cycle(
                         local_solved += 1
                     attempt_logs.append({"task_id": tid, "domain": domain, "origin": origin, **out})
     finally:
+        if tier1_engine is not None:
+            tier1_engine.unload()
         gov.release_lease(cycle_id)
 
     # Sub-Phase 4: Snapshot, Receipt & Human-Readable Cycle Briefing
@@ -263,6 +317,8 @@ def run_six_hour_cycle(
         "orchestrator_hygiene_clean": orch_hygiene["clean"],
         "sibling_smoke_all_passed": smoke["all_passed"],
         "loopback_llm_servers": loopback_llms,
+        "inprocess_gpu_llm_enabled": enable_inprocess_gpu_llm,
+        "tier0_quatso4_tool_probe_verified": tier0_probe_ok,
         "backlog_seeded": seeded,
         "attempts": attempt_logs,
         "ledger_snapshot": snap,
@@ -324,6 +380,7 @@ def main() -> None:
     parser.add_argument("--max-tasks", type=int, default=4)
     parser.add_argument("--teacher-quota", type=int, default=DEFAULT_MAX_TEACHER_QUOTA_PER_CYCLE)
     parser.add_argument("--strict-live-llm-only", action="store_true")
+    parser.add_argument("--disable-inprocess-gpu-llm", action="store_true")
     args = parser.parse_args()
 
     orch_root = Path(__file__).resolve().parents[1]
@@ -352,6 +409,7 @@ def main() -> None:
         max_tasks_per_cycle=args.max_tasks,
         max_teacher_quota=args.teacher_quota,
         use_reference_local_solver_when_offline=not args.strict_live_llm_only,
+        enable_inprocess_gpu_llm=not args.disable_inprocess_gpu_llm,
     )
     print(
         json.dumps(

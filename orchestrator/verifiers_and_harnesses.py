@@ -357,7 +357,8 @@ def verify_lean4_candidate(
             diagnostics=f"FORBIDDEN_LEAN_TOKEN:{m_bad.group(0).strip()}",
             duration_ms=round((time.perf_counter() - t0) * 1000.0, 2),
         )
-    if not re.search(rf"\b(theorem|def)\s+{re.escape(theorem_name)}\b", stripped):
+    short_tname = theorem_name.split(".")[-1]
+    if not re.search(rf"\b(theorem|def)\s+({re.escape(theorem_name)}|{re.escape(short_tname)})\b", stripped):
         return LeanVerificationReceipt(
             passed=False,
             axiom_tier="REJECTED",
@@ -417,6 +418,12 @@ def verify_lean4_candidate(
 
     dt = round((time.perf_counter() - t0) * 1000.0, 2)
     combined_out = ((proc.stdout or "") + "\n" + (proc.stderr or "")).strip()
+    combined_out = (
+        combined_out.replace(str(f_lean), "CandidateProof.lean")
+        .replace(str(f_lean).replace("\\", "/"), "CandidateProof.lean")
+        .replace(str(tmp_dir), "<lean_sandbox>")
+        .replace(str(tmp_dir).replace("\\", "/"), "<lean_sandbox>")
+    )
     if proc.returncode != 0:
         return LeanVerificationReceipt(
             passed=False,
@@ -478,7 +485,7 @@ def scan_repo_hygiene(repo_root: Path) -> Dict[str, Any]:
         re.compile(r"AIza[0-9A-Za-z\-_]{30,}"),
     ]
     path_rx = re.compile(
-        r"(?<![A-Za-z0-9_])[A-Za-z]:[/\\][A-Za-z0-9._-]+|/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+"
+        r"(?<![A-Za-z0-9_])[A-Za-z]:(?![\\][nrt](?![A-Za-z0-9._-]))(?:[/]|[\\]{1,2})[A-Za-z0-9._-]+|/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+"
     )
     pyc_hits: List[str] = []
     secret_hits: List[str] = []
