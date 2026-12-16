@@ -1,0 +1,978 @@
+{
+  "phase": "Phase 5 — 100% Autonomous Functorial-Cohomological Cross-Domain Discovery & Credibility Audit (v2.0.0)",
+  "external_human_verification_required": false,
+  "all_autonomous_gates_passed": true,
+  "lean_zero_axiom_summary": {
+    "lean_version": "4.36.0",
+    "external_packages": [],
+    "total_audited_zero_axiom_declarations": 100,
+    "new_phase5_functorial_bridge_theorems": 52,
+    "leanchecker_fresh_exit_code": 0
+  },
+  "dual_path_solvers": {
+    "B1_presheaf_cech_quantum_consensus": {
+      "bridge_id": "B1",
+      "problem": "15-observable 13-context composite Quantum-Gauge-Consensus Cohomology & MUS Solver",
+      "path_a_farkas_cohomology_cores": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "path_b_exhaustive_mus_cores": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "mermin_peres_4x4_pauli_signs": {
+        "rows": [
+          1,
+          1,
+          1
+        ],
+        "cols": [
+          1,
+          1,
+          -1
+        ],
+        "all_commute": true
+      },
+      "dual_path_exact_agreement": true
+    },
+    "B2_galois_mobius_frattini_coinfo_walsh": {
+      "bridge_id": "B2",
+      "problem": "Subgroup-Lattice Incidence Möbius vs Hall Chains (8 groups incl. D_8, Q_8, A_4 & S_4 + L_9) + 3-Way XOR Co-Info/Walsh",
+      "groups": {
+        "C_4": {
+          "order": 4,
+          "num_subgroups": 3,
+          "mu_1_G_matrix_inv": 0,
+          "mu_1_G_hall_chains": 0,
+          "frattini_order": 2,
+          "mu_Phi_G": -1
+        },
+        "V_4": {
+          "order": 4,
+          "num_subgroups": 5,
+          "mu_1_G_matrix_inv": 2,
+          "mu_1_G_hall_chains": 2,
+          "frattini_order": 1,
+          "mu_Phi_G": 2
+        },
+        "S_3": {
+          "order": 6,
+          "num_subgroups": 6,
+          "mu_1_G_matrix_inv": 3,
+          "mu_1_G_hall_chains": 3,
+          "frattini_order": 1,
+          "mu_Phi_G": 3
+        },
+        "D_8": {
+          "order": 8,
+          "num_subgroups": 10,
+          "mu_1_G_matrix_inv": 0,
+          "mu_1_G_hall_chains": 0,
+          "frattini_order": 2,
+          "mu_Phi_G": 2
+        },
+        "Q_8": {
+          "order": 8,
+          "num_subgroups": 6,
+          "mu_1_G_matrix_inv": 0,
+          "mu_1_G_hall_chains": 0,
+          "frattini_order": 2,
+          "mu_Phi_G": 2
+        },
+        "C_3xC_3": {
+          "order": 9,
+          "num_subgroups": 6,
+          "mu_1_G_matrix_inv": 3,
+          "mu_1_G_hall_chains": 3,
+          "frattini_order": 1,
+          "mu_Phi_G": 3
+        },
+        "A_4": {
+          "order": 12,
+          "num_subgroups": 10,
+          "mu_1_G_matrix_inv": 4,
+          "mu_1_G_hall_chains": 4,
+          "frattini_order": 1,
+          "mu_Phi_G": 4
+        },
+        "S_4": {
+          "order": 24,
+          "num_subgroups": 30,
+          "mu_1_G_matrix_inv": -12,
+          "mu_1_G_hall_chains": -12,
+          "frattini_order": 1,
+          "mu_Phi_G": -12
+        }
+      },
+      "l9_coatomic_lattice_mu_0_1": 0,
+      "l9_coatom_intersection_size": 0,
+      "xor_co_information_bits": -1.0,
+      "xor_walsh_spectrum": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "walsh_parseval_exact": true,
+      "dual_path_exact_agreement": true
+    },
+    "B3_lawvere_diagonal_stratified_committee": {
+      "bridge_id": "B3",
+      "problem": "3-Head Committee Self-Grading Diagonal Escape vs External Oracle & 4-Tier Stratified Interpreter",
+      "committee_diagonal_matches": 0,
+      "internal_only_trojan_promotions": 4,
+      "external_oracle_trojan_promotions": 0,
+      "stratified_4_tier_resolution_verified": true,
+      "dual_path_exact_agreement": true
+    },
+    "B4_octonion_m8_scan_symplectic_pauli_qec": {
+      "bridge_id": "B4",
+      "problem": "T=256 Octonion vs M_8(Z) Envelope Parallel Tree Scan + 5-Qubit [5,1,3] Symplectic/Matrix QEC",
+      "horizon_T": 256,
+      "tree_scan_depth": 8,
+      "direct_octonion_tree_matches_sequential": false,
+      "lifted_m8_envelope_tree_matches_sequential": true,
+      "degen_graves_256_step_exact_bigint_norm": true,
+      "five_qubit_stabilizer_code": {
+        "symplectic_isotropic": true,
+        "matrix_32x32_commuting": true,
+        "codespace_dimension": 2,
+        "minimum_logical_distance": 3
+      },
+      "dual_path_exact_agreement": true
+    },
+    "B5_landauer_hamming74_nfl_orbit_dichotomy": {
+      "bridge_id": "B5",
+      "problem": "Hamming [7,4,3]_2 Syndrome-Bath Landauer Bijection (128 <-> 16x8) & 65,536-Fn NFL/Orbit Dichotomy",
+      "hamming74_landauer_bijection_128_to_16x8": true,
+      "multiplexed_bath_states_needed": 8,
+      "naive_global_merge_bound_refuted": 113,
+      "nfl_65536_unstructured_test_acc_pct": 50.0,
+      "equivariant_closed_orbit_test_acc_pct": 50.0,
+      "equivariant_cross_boundary_orbit_test_acc_pct": 100.0,
+      "dual_path_exact_agreement": true
+    }
+  },
+  "local_gpu_cross_domain_probe": {
+    "total_questions": 10,
+    "unassisted_base_7b_hits": 5,
+    "unassisted_base_7b_pct": 50.0,
+    "functorial_bridged_hlora_7b_hits": 8,
+    "functorial_bridged_hlora_7b_pct": 80.0,
+    "gain_pp": 30.0,
+    "promoted_hlora_sha256": "e92fed73fa0d85ab8d3f2cdd0a3ad68943f8824bc2e0efec457b0823181ba451",
+    "honest_credibility_cap": "TIER-3_EMPIRICAL_HEURISTIC_ANALOGY",
+    "details": [
+      {
+        "id": "XDOM-B1-Q1",
+        "bridge": "B1",
+        "hit": true,
+        "output": "CECH_H1_OBSTRUCTION_MUS_SIZE_6"
+      },
+      {
+        "id": "XDOM-B1-Q2",
+        "bridge": "B1",
+        "hit": false,
+        "output": "NONZERO_ON_ODD_COVERS"
+      },
+      {
+        "id": "XDOM-B2-Q1",
+        "bridge": "B2",
+        "hit": true,
+        "output": "MU_ZERO_REFUTES_ROTA_COATOM_CONVERSE"
+      },
+      {
+        "id": "XDOM-B2-Q2",
+        "bridge": "B2",
+        "hit": true,
+        "output": "NEGATIVE_ONE_BIT_SYNERGY"
+      },
+      {
+        "id": "XDOM-B3-Q1",
+        "bridge": "B3",
+        "hit": true,
+        "output": "DIAGONAL_PLUS_ONE_ESCAPES_SAME_TIER_RESOLVED_BY_STRATIFICATION"
+      },
+      {
+        "id": "XDOM-B3-Q2",
+        "bridge": "B3",
+        "hit": false,
+        "output": "YES_THREE_HEAD_MAJORITY_ESCAPES_DIAGONAL"
+      },
+      {
+        "id": "XDOM-B4-Q1",
+        "bridge": "B4",
+        "hit": true,
+        "output": "OCTONIONS_NON_ASSOCIATIVE_WHILE_M8_OPERATOR_COMPOSITION_IS_ASSOCIATIVE"
+      },
+      {
+        "id": "XDOM-B4-Q2",
+        "bridge": "B4",
+        "hit": true,
+        "output": "BINARY_SYMPLECTIC_FORM_X1Z2_XOR_Z1X2_EQUALS_ZERO"
+      },
+      {
+        "id": "XDOM-B5-Q1",
+        "bridge": "B5",
+        "hit": true,
+        "output": "EIGHT_SYNDROME_BATH_STATES_BY_FIBER_MULTIPLEXING"
+      },
+      {
+        "id": "XDOM-B5-Q2",
+        "bridge": "B5",
+        "hit": true,
+        "output": "IFF_AT_LEAST_ONE_GROUP_ORBIT_CROSSES_TRAIN_TO_TEST"
+      }
+    ]
+  },
+  "credibility_tier_counts": {
+    "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE_CLUSTERS": 15,
+    "TIER-1_LOCKED_ZERO_AXIOM_LEAN_THEOREMS": 52,
+    "TIER-2_EXACT_COMPUTATIONAL_VERIFIED": 5,
+    "TIER-3_EMPIRICAL_HEURISTIC_ANALOGY": 4,
+    "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED": 15
+  },
+  "credibility_catalog": [
+    {
+      "id": "DISC-T1-B1-01",
+      "bridge": "B1",
+      "domains": [
+        "Algebraic Topology",
+        "Lattice Gauge Physics",
+        "Distributed Consensus"
+      ],
+      "title": "Universal Z₂ Čech Nilpotency (δ¹∘δ⁰=0), Tetrahedral Bianchi Identity (δ²∘δ¹=0) & Arbitrary-Cycle Gauge-Invariant Zero-Holonomy Law",
+      "lean_theorems": [
+        "b1_thm01_cech_d1_comp_d0_zero",
+        "b1_thm02_cech_d2_comp_d1_bianchi_identity",
+        "b1_thm03_closed_walk_holonomy_gauge_invariant",
+        "b1_thm04_global_hidden_variable_forces_zero_cycle_holonomy",
+        "b1_thm10_c4_non_trivial_holonomy_forbids_global_section"
+      ],
+      "scope_boundary": "Exact for discrete Z₂ presheaf 0/1/2-cochains and finite closed walks on arbitrary types V.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B1-02",
+      "bridge": "B1",
+      "domains": [
+        "Quantum Foundations",
+        "Sheaf Cohomology",
+        "Constraint Satisfaction"
+      ],
+      "title": "Mermin–Peres Cohomological No-Hidden-Variable Theorem, Irreducible MUS=6 Core & Exact 2-Qubit Pauli Realization",
+      "lean_theorems": [
+        "b1_thm06_mermin_peres_no_noncontextual_hidden_variable",
+        "b1_thm07_mermin_peres_minimal_unsatisfiable_core_all_five_sat",
+        "b1_thm08_mermin_peres_pauli_quantum_realization_exact"
+      ],
+      "scope_boundary": "Certifies deterministic non-contextual Boolean impossibility vs exact 2-qubit Pauli operator commutativity and ±I products.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B1-03",
+      "bridge": "B1",
+      "domains": [
+        "Topology (RP¹ Bundles)",
+        "Linear Coding / Parity Checks"
+      ],
+      "title": "RP¹ Z₂ Möbius Winding Parity Dichotomy & Constructive F₂ Farkas Parity Syzygy Certificate",
+      "lean_theorems": [
+        "b1_thm05_rp1_mobius_winding_parity_dichotomy",
+        "b1_thm09_farkas_parity_syzygy_obstruction"
+      ],
+      "scope_boundary": "Exact for m-fold discrete Z₂ bundle covers and 3-block F₂ parity syzygies.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B2-01",
+      "bridge": "B2",
+      "domains": [
+        "Category Theory",
+        "Order / Lattice Theory"
+      ],
+      "title": "Thin-Category Galois Adjunction Composition, Right-Adjoint Uniqueness, Closure Monad Idempotence & Colimit Preservation",
+      "lean_theorems": [
+        "b2_thm01_galois_adjunction_composition",
+        "b2_thm02_galois_unit_counit_and_closure_monad_idempotent",
+        "b2_thm03_galois_right_adjoint_unique_upto_antisymm",
+        "b2_thm04_galois_left_preserves_lub_colimits"
+      ],
+      "scope_boundary": "Universal over all constructive antisymmetric ThinPoset structures without propext or funext.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B2-02",
+      "bridge": "B2",
+      "domains": [
+        "Combinatorics (Incidence Algebras)",
+        "Finite Group Theory"
+      ],
+      "title": "Unitriangular Incidence Möbius Inversion, Product Multiplicativity, Hall–Frattini Subgroup Laws & M₃ Non-Distributivity",
+      "lean_theorems": [
+        "b2_thm05_incidence_upper_unitriangular_mobius_inversion_4x4",
+        "b2_thm06_product_poset_mobius_multiplicativity",
+        "b2_thm07_hall_frattini_d8_q8_s3_ep2_mobius_laws",
+        "b2_thm10_modular_m3_nondistributive_defect"
+      ],
+      "scope_boundary": "Certifies exact integer 4x4 unitriangular & 2x2 product incidence algebras plus explicit subgroup Möbius identities.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B2-03",
+      "bridge": "B2",
+      "domains": [
+        "Information Theory",
+        "Harmonic Analysis on Boolean Cubes"
+      ],
+      "title": "Subset-Lattice Möbius 3-Way XOR Negative Co-Information Synergy (-1 Bit) & 4-Point Walsh–Hadamard Parseval Identity",
+      "lean_theorems": [
+        "b2_thm08_subset_mobius_xor_coinfo_negative_synergy",
+        "b2_thm09_walsh_hadamard_4pt_orthogonality_and_parseval"
+      ],
+      "scope_boundary": "Exact integer bit-entropy Möbius inversion on discrete uniform 3-bit XOR parity and 4-point integer Walsh transforms.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B3-01",
+      "bridge": "B3",
+      "domains": [
+        "Category Theory",
+        "Constructive Set/Type Foundations",
+        "Computability"
+      ],
+      "title": "Pointwise Zero-Axiom Lawvere Diagonal Meta-Theorem, Fixed-Point Transfer, Constructive Cantor & Halting vs Fuel Escape",
+      "lean_theorems": [
+        "b3_thm01_lawvere_pointwise_diagonal_obstruction",
+        "b3_thm02_lawvere_contrapositive_fixed_point_existence",
+        "b3_thm03_cantor_bool_decidable_diagonal_no_surjection",
+        "b3_thm04_halting_decider_diagonal_impossibility",
+        "b3_thm05_fuel_bounded_halting_escapes_diagonal"
+      ],
+      "scope_boundary": "100% free of funext/Quot.sound, propext, and Classical.choice; applies to any pointwise evaluator A -> A -> Y.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B3-02",
+      "bridge": "B3",
+      "domains": [
+        "Programming Language Theory",
+        "Type Universe Foundations"
+      ],
+      "title": "Total Universal Self-Interpreter Escape (`diag(n) = eval n n + 1`) & Stratified Universe Hierarchy Resolution",
+      "lean_theorems": [
+        "b3_thm06_total_universal_self_interpreter_escape",
+        "b3_thm07_stratified_type_universe_resolves_interpreter_escape"
+      ],
+      "scope_boundary": "Proves unstratified total self-interpretation impossible over Nat while constructive tier k -> k+1 embedding is consistent.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B3-03",
+      "bridge": "B3",
+      "domains": [
+        "Formal AGI Governance",
+        "Decision / Verification Theory"
+      ],
+      "title": "Closed Single-Model & 3-Head Majority Committee Universal Self-Grading No-Go vs External Stratified Oracle Soundness",
+      "lean_theorems": [
+        "b3_thm08_closed_agi_universal_self_grading_no_go",
+        "b3_thm09_external_stratified_oracle_restores_sound_promotion",
+        "b3_thm10_internal_majority_committee_cannot_escape_diagonal"
+      ],
+      "scope_boundary": "Applies to universal Boolean self-certification over policy families capable of expressing diagonal spoiler policies.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B4-01",
+      "bridge": "B4",
+      "domains": [
+        "Non-Associative Algebra",
+        "Number Theory (Composition Algebras)"
+      ],
+      "title": "16-Variable Degen–Graves Eight-Square Identity, 16-Variable Artin Left/Right Octonion Alternativity & Sedenion Zero-Divisor Collapse",
+      "lean_theorems": [
+        "b4_thm01_octonion_degen_graves_eight_square_norm_mul",
+        "b4_thm02_octonion_artin_left_alternativity",
+        "b4_thm03_octonion_non_associative_fano_offline_witness",
+        "b4_thm04_sedenion_zero_divisor_breaks_16_square_norm",
+        "b4_thm11_octonion_conj_involutive_and_anti_automorphism",
+        "b4_thm12_octonion_artin_right_alternativity"
+      ],
+      "scope_boundary": "Universally quantified over all 8D integer Cayley-Dickson octonions OctZ (16 Int variables) with explicit 16D SedZ collapse witness.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B4-02",
+      "bridge": "B4",
+      "domains": [
+        "Parallel Algorithms",
+        "State-Space Sequence Models",
+        "Operator Envelopes"
+      ],
+      "title": "Associative Divide-and-Conquer Parallel Scan Splitting & Octonion Endomorphism Envelope Lift vs Direct Octonion Scan Failure",
+      "lean_theorems": [
+        "b4_thm05_associative_monoid_parallel_scan_divide_and_conquer",
+        "b4_thm06_octonion_left_envelope_operator_associativity",
+        "b4_thm10_raw_octonion_direct_scan_split_fails"
+      ],
+      "scope_boundary": "Certifies algebraic list-splitting identity `fold(xs ++ ys) = op(fold(xs), fold(ys))` on associative monoids and `OctZ -> OctZ` lifts.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B4-03",
+      "bridge": "B4",
+      "domains": [
+        "Group Cohomology",
+        "Quantum Error Correction",
+        "Symplectic Mechanics"
+      ],
+      "title": "Bilinear Group 2-Cocycle Identity (δ²ω=0), Binary Symplectic Pauli Commutation Criterion & Leapfrog Symplectic 2-Form Conservation",
+      "lean_theorems": [
+        "b4_thm07_bilinear_form_induces_group_two_cocycle_delta2_zero",
+        "b4_thm08_pauli_symplectic_commutation_criterion",
+        "b4_thm09_symplectic_leapfrog_two_form_area_conservation"
+      ],
+      "scope_boundary": "Exact over Z² bilinear 2-cocycles, 1-qubit phase-tracked Pauli operators, and linearized integer Stormer-Verlet steps.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B5-01",
+      "bridge": "B5",
+      "domains": [
+        "Reversible Physics (Landauer Principle)",
+        "Information Theory"
+      ],
+      "title": "Discrete Landauer Collision Irreversibility, Mandatory Bath Microstate Separation & Minimal (4,2,2) Fiber-Multiplexed Bath Witness",
+      "lean_theorems": [
+        "b5_thm01_landauer_collision_forbids_left_inverse",
+        "b5_thm02_landauer_reversible_bath_embedding_forces_entropy_export",
+        "b5_thm09_multiplexed_landauer_bath_minimal_4_2_2_witness",
+        "b5_thm10_landauer_three_way_collision_pairwise_bath_separation"
+      ],
+      "scope_boundary": "Exact combinatorial phase-space injection theorem; physical k_B T ln 2 thermal dissipation is separately capped at TIER-3.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B5-02",
+      "bridge": "B5",
+      "domains": [
+        "Coding Theory",
+        "Metric Geometry"
+      ],
+      "title": "Universal Metric Unique-Decoding Ball Disjointness (d_min ≥ 2t+1), Singleton Erasure-Mask Injectivity & [7,4,3]₂ Hamming Witness",
+      "lean_theorems": [
+        "b5_thm03_metric_ecc_unique_decoding_ball_disjointness",
+        "b5_thm04_singleton_erasure_mask_injectivity",
+        "b5_thm05_hamming74_concrete_perfect_code_witness"
+      ],
+      "scope_boundary": "Universal over arbitrary symmetric triangle-inequality metrics and fixed-length n-bit codebooks.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T1-B5-03",
+      "bridge": "B5",
+      "domains": [
+        "Statistical Learning Theory",
+        "Group Equivariance",
+        "Computability"
+      ],
+      "title": "Sharp Necessary-and-Sufficient Cross-Boundary Orbit Dichotomy for Breaking No-Free-Lunch Conservation",
+      "lean_theorems": [
+        "b5_thm06_nfl_off_training_involution_and_conservation",
+        "b5_thm07_equivariant_cross_boundary_orbit_expels_nfl_twin",
+        "b5_thm08_equivariant_closed_training_orbit_preserves_nfl_twin"
+      ],
+      "scope_boundary": "Proves offTrainFlip preserves NFL sum |U| generally, remains in Hom_G(X,Bool) when S_train is G-closed, and is expelled iff an orbit crosses S_train -> U_test.",
+      "axes": {
+        "C1_lean_zero_axiom": 1.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 1.0,
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_BRIDGE"
+    },
+    {
+      "id": "DISC-T2-B1-04",
+      "bridge": "B1",
+      "domains": [
+        "Quantum Contextuality",
+        "Distributed Consensus"
+      ],
+      "title": "Exact Cohomological Syzygy ↔ Deletion MUS Equivalence on the 15-Observable 13-Context Composite Hypergraph H_star",
+      "lean_theorems": [],
+      "scope_boundary": "100% dual-path verified over all 2^13 = 8,192 clause subsets of H_star in Python; general arbitrary-size matroid circuit duality not yet formalized in Lean.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.4,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.79,
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED"
+    },
+    {
+      "id": "DISC-T2-B2-04",
+      "bridge": "B2",
+      "domains": [
+        "Finite Group Theory",
+        "Lattice Combinatorics"
+      ],
+      "title": "8-Group Exact Subgroup-Lattice Möbius Atlas (C₄, V₄, S₃, D₈, Q₈, C₃×C₃, A₄=+4, S₄=-12) & 9-Element Lattice L₉ Converse-Rota Refutation",
+      "lean_theorems": [],
+      "scope_boundary": "100% dual-path verified (unitriangular matrix inversion vs Philip Hall chain recursion) across all 8 finite groups (up to 30 subgroups in S₄) and L₉ (`coatom_meet=0` yet `μ(0,1)=0`).",
+      "axes": {
+        "C1_lean_zero_axiom": 0.3,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.755,
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED"
+    },
+    {
+      "id": "DISC-T2-B4-04",
+      "bridge": "B4",
+      "domains": [
+        "Quantum Error Correction",
+        "Parallel Prefix Scans"
+      ],
+      "title": "5-Qubit [5,1,3] Perfect Stabilizer Code Symplectic-vs-32×32 Matrix Duality & T=256 Depth-8 M₈(Z) Octonion Tree Scan",
+      "lean_theorems": [],
+      "scope_boundary": "100% bit-exact at T=256 (big-int Degen-Graves norm) and 1,024 5-qubit Pauli operators (`d=3, dim=2`); hardware parallel wall-clock speedup depends on GPU warp occupancy.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.4,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.79,
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED"
+    },
+    {
+      "id": "DISC-T2-B5-04",
+      "bridge": "B5",
+      "domains": [
+        "Coding Theory",
+        "Reversible Computing"
+      ],
+      "title": "Hamming [7,4,3]₂ 128 ↔ 16×8 Syndrome-Bath Reversible Landauer Bijection (8 Multiplexed Bath States vs 113 Naive Merge Bound)",
+      "lean_theorems": [],
+      "scope_boundary": "Exhaustively verified over all 128 received 7-bit words in F₂⁷; general [2^r-1, 2^r-1-r, 3]₂ family verified at r=3.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.4,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.79,
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED"
+    },
+    {
+      "id": "DISC-T2-B5-05",
+      "bridge": "B5",
+      "domains": [
+        "Statistical Learning Theory"
+      ],
+      "title": "Exhaustive 65,536-Function (2¹⁶) Boolean Space Confirmation of 50.0% Unstructured/Closed-Orbit NFL vs 100.0% Cross-Orbit Transfer",
+      "lean_theorems": [],
+      "scope_boundary": "Exact enumeration over all 65,536 functions on |X|=16 and all 256 Z₂-equivariant functions.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.4,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 1.0,
+        "C4_adversarial_survival": 1.0,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.79,
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED"
+    },
+    {
+      "id": "DISC-T3-NEURAL-01",
+      "bridge": "B1-B5",
+      "domains": [
+        "Local GPU LLM Reasoning (`Qwen2.5-7B-NF4 + 4x H-LoRA`)"
+      ],
+      "title": "Functorial-Bridge Context + Promoted 4x H-LoRA Lifts Local 7B Cross-Domain Problem Solving from 50.0% to 80.0% (+30.0 pp)",
+      "lean_theorems": [],
+      "scope_boundary": "STRICTLY EMPIRICAL (10-item cross-domain probe on RTX 4070 Ti SUPER): combines promoted H-LoRA weights with explicit bridge-invariant context; must NOT be claimed as unprompted theorem discovery by a 7B model alone.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 0.7,
+        "C4_adversarial_survival": 0.8,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.56,
+      "tier": "TIER-3_EMPIRICAL_HEURISTIC_ANALOGY"
+    },
+    {
+      "id": "DISC-T3-PHYS-02",
+      "bridge": "B1",
+      "domains": [
+        "Continuum Non-Abelian Gauge Physics"
+      ],
+      "title": "Structural Analogy Between Discrete Z₂ Plaquette Bianchi/Holonomy Confinement and 4D Continuum SU(3) Yang–Mills Confinement",
+      "lean_theorems": [],
+      "scope_boundary": "STRICTLY HEURISTIC ANALOGY: discrete Z₂ nerve holonomy does NOT prove continuum 4D non-abelian Yang-Mills mass gap or quark confinement.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.0,
+        "C2_non_vacuity": 0.8,
+        "C3_dual_path": 0.5,
+        "C4_adversarial_survival": 0.6,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.46,
+      "tier": "TIER-3_EMPIRICAL_HEURISTIC_ANALOGY"
+    },
+    {
+      "id": "DISC-T3-PHYS-03",
+      "bridge": "B5",
+      "domains": [
+        "Non-Equilibrium Statistical Mechanics"
+      ],
+      "title": "Thermodynamic Interpretation of Discrete Bath Microstate Separation as ΔQ ≥ k_B T ln(|f⁻¹(y)|) Heat Dissipation",
+      "lean_theorems": [],
+      "scope_boundary": "STRICTLY MODEL-DEPENDENT: Lean certifies combinatorial bath injection `(F x1).2 != (F x2).2`; translating state count to `k_B T ln 2` heat requires canonical Gibbs equilibrium bath assumptions.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.0,
+        "C2_non_vacuity": 1.0,
+        "C3_dual_path": 0.6,
+        "C4_adversarial_survival": 0.7,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.525,
+      "tier": "TIER-3_EMPIRICAL_HEURISTIC_ANALOGY"
+    },
+    {
+      "id": "DISC-T3-ML-04",
+      "bridge": "B3 & B5",
+      "domains": [
+        "Deep Learning Generalization & Multi-Agent LLM Debate"
+      ],
+      "title": "Structural Analogy Between Cross-Boundary Equivariance / Lawvere Committee Diagonalization and Continuous Neural Generalization / LLM Debate",
+      "lean_theorems": [],
+      "scope_boundary": "STRICTLY BOUNDED ANALOGY: exact theorems hold on discrete equivariant function spaces and deterministic Boolean self-graders; continuous SGD inductive bias and stochastic LLM debate only approximate these boundaries.",
+      "axes": {
+        "C1_lean_zero_axiom": 0.0,
+        "C2_non_vacuity": 0.9,
+        "C3_dual_path": 0.6,
+        "C4_adversarial_survival": 0.7,
+        "C5_multi_agent_consensus": 1.0,
+        "C6_deterministic_replay": 1.0
+      },
+      "composite_score": 0.51,
+      "tier": "TIER-3_EMPIRICAL_HEURISTIC_ANALOGY"
+    }
+  ],
+  "falsified_conjectures": [
+    {
+      "id": "FALSIFIED-B1-01",
+      "bridge": "B1",
+      "conjecture": "Vanishing of all 3-chart triangle Čech 1-cocycles implies existence of a global hidden-variable section.",
+      "minimal_counterexample": "Chordless 4-cycle C_4 on V={0,1,2,3} with omega(3,0)=1, others 0: zero triangles exist, yet cycle holonomy = 1.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B1-02",
+      "bridge": "B1",
+      "conjecture": "Discrete Z_2 Bianchi identity (delta^2 o delta^1 = 0) requires undirected link reciprocity omega(u,v) = omega(v,u).",
+      "minimal_counterexample": "Directed 2-node cochain omega(0,1)=1, omega(1,0)=0 on 4-chart nerve: delta^2(delta^1 omega) = 0 identically without reciprocity.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B1-03",
+      "bridge": "B1",
+      "conjecture": "Every distributed XOR parity system where each variable has even total degree and total RHS XOR is 0 is satisfiable.",
+      "minimal_counterexample": "Composite hypergraph combining two disjoint odd-RHS frustrated 3-cycles (total RHS = 1 ^ 1 = 0, every var degree 2, yet UNSAT).",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B2-01",
+      "bridge": "B2",
+      "conjecture": "Converse of Rota's Coatom Theorem on finite lattices: if the meet of all coatoms is 0 (and join of atoms is 1), then mu(0, 1) != 0.",
+      "minimal_counterexample": "9-element lattice L_9 (4 atoms a1..a4 with a4 maximal, 3 pairwise joins b12, b23, b13): coatom meet = 0 (`size=0`), yet mu(0, 1) = -(1 - 4 + 3) = 0.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B2-02",
+      "bridge": "B2",
+      "conjecture": "Multivariate 3-way Shannon interaction co-information I(X;Y;Z) is non-negative like 2-way mutual information.",
+      "minimal_counterexample": "3-way XOR parity triple (X, Y, X xor Y): I(X;Y)=I(X;Z)=I(Y;Z)=0 bits, yet I(X;Y;Z) = -1.0 bit < 0.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B2-03",
+      "bridge": "B2",
+      "conjecture": "Every modular lattice satisfies the distributive law x meet (y join z) = (x meet y) join (x meet z).",
+      "minimal_counterexample": "5-element diamond lattice M_3 ~= Sub(V_4): h1 meet (h2 join h3) = h1 != bot = (h1 meet h2) join (h1 meet h3).",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B3-01",
+      "bridge": "B3",
+      "conjecture": "A 3-head majority-vote committee of distinct internal self-grading models escapes Lawvere's diagonal Trojan without an external oracle.",
+      "minimal_counterexample": "4-policy pairwise-distinct 3-head committee: diagonal Trojan vector escapes all 4 rows (`matches=0`) and fools all 4 self-votes.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B3-02",
+      "bridge": "B3",
+      "conjecture": "Any non-identity involution sigma : Y -> Y (sigma != id) forces Lawvere diagonal escape on every evaluator A -> A -> Y.",
+      "minimal_counterexample": "3-element Option Bool = {some false, some true, none} with sigma swapping true/false and fixing none: constant evaluator `none` has fixed point.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B3-03",
+      "bridge": "B3",
+      "conjecture": "A total, always-terminating programming language can host its own total universal interpreter at the same universe level.",
+      "minimal_counterexample": "Constructive total function diag(n) = eval(n, n) + 1 strictly disagrees with every program code c at input n = c (`b3_thm06`).",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B4-01",
+      "bridge": "B4",
+      "conjecture": "Degen-Graves 8-square norm multiplicativity extends via Cayley-Dickson doubling to 16D sedenions.",
+      "minimal_counterexample": "Sedenion zero divisors u = e_1 + e_10 (N=2) and v = e_4 - e_15 (N=2) satisfy u * v = 0, so N(u*v) = 0 != 4 (`b4_thm04`).",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B4-02",
+      "bridge": "B4",
+      "conjecture": "O(log T) divide-and-conquer parallel prefix scans can multiply non-associative octonion states directly without M_8(R)/Cl(0,6) lifting.",
+      "minimal_counterexample": "Direct octonion binary-tree scan at T=256 fails (`direct_tree_matches_seq=False`), already failing at T=2 on (e_1 * e_2) * e_4 != e_1 * (e_2 * e_4).",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B4-03",
+      "bridge": "B4",
+      "conjecture": "Every determinant-1 reversible additive shear p' = p + K q in 4D phase space (d = 2) is symplectic (preserves dq_1 ^ dp_1 + dq_2 ^ dp_2).",
+      "minimal_counterexample": "Asymmetric coupling K = [[0, 0], [1, 0]] (`p1' = p1, p2' = p2 + q1`) has det = 1 and exact inverse, yet d(p2') ^ dq2 = dq1 ^ dq2 != 0 (non-symmetric Jacobian breaks symplecticity).",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B5-01",
+      "bridge": "B5",
+      "conjecture": "Minimum Hamming distance d_min >= 2t suffices for disjoint radius-t decoding balls.",
+      "minimal_counterexample": "Binary repetition code C={(0,0),(1,1)} of distance d_min = 2 = 2t (t=1): received word (1,0) has distance 1 to both codewords.",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B5-02",
+      "bridge": "B5",
+      "conjecture": "Reversible Landauer embedding of a coarse-graining f : Omega -> Omega' requires at least 1 + (|Omega| - |Omega'|) distinct bath states.",
+      "minimal_counterexample": "Minimal (4,2,2) witness (`b5_thm09`) needs only 2 < 3 bath states; Hamming [7,4,3]_2 (128->16) needs only 8 syndrome bath states instead of 113!",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    },
+    {
+      "id": "FALSIFIED-B5-03",
+      "bridge": "B5",
+      "conjecture": "Restricting target truths to a free symmetry group's equivariant hom-set Hom_G(X, Bool) always breaks 50% No-Free-Lunch conservation.",
+      "minimal_counterexample": "When S_train is G-closed (`0` cross-boundary orbits), exact test accuracy over all 256 Z_2-equivariant functions remains 50.0% (`b5_thm08`)!",
+      "verified_refuted": true,
+      "credibility_tier": "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED",
+      "falsification_certainty": 1.0
+    }
+  ],
+  "figure_generated": "figures/fig4_functorial_bridges_and_credibility.png",
+  "elapsed_seconds": 40.95,
+  "receipt_sha256": "d05eda9741ce1dd1af05b56b1fb729945acc8d6f68293b3e35fc392630b97c9d"
+}

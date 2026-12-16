@@ -358,6 +358,46 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         self.assertEqual(p4["phase3b_quatso4_350m"]["anchor_violations"], 0)
         self.assertEqual(p4["phase3c_continual_plasticity"]["overlap_pct"], 0.0)
 
+    def test_09_phase5_100_zero_axiom_functorial_bridges_and_credibility_report(self) -> None:
+        receipt_txt = (REPO_ROOT / "ledger" / "lean4_governance_build_and_axioms.txt").read_text(encoding="utf-8")
+        self.assertIn("exit_code: 0", receipt_txt)
+        self.assertNotIn("depends on axioms:", receipt_txt)
+        zero_lines = [ln for ln in receipt_txt.splitlines() if ln.endswith("does not depend on any axioms")]
+        bridge_lines = [ln for ln in zero_lines if ln.startswith("'DASFunctorialBridges.")]
+        self.assertEqual(len(zero_lines), 100)
+        self.assertEqual(len(bridge_lines), 52)
+
+        p5_path = REPO_ROOT / "results" / "phase5_cross_domain_discovery_and_credibility.json"
+        self.assertTrue(p5_path.is_file(), "Missing phase5_cross_domain_discovery_and_credibility.json")
+        p5 = json.loads(p5_path.read_text(encoding="utf-8"))
+        self.assertFalse(p5["external_human_verification_required"])
+        self.assertTrue(p5["all_autonomous_gates_passed"])
+        self.assertEqual(p5["credibility_tier_counts"]["TIER-1_LOCKED_ZERO_AXIOM_LEAN_THEOREMS"], 52)
+        self.assertEqual(p5["credibility_tier_counts"]["TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED"], 15)
+        self.assertTrue((REPO_ROOT / "docs" / "CROSS_DOMAIN_CREDIBILITY_REPORT.md").is_file())
+        self.assertTrue((REPO_ROOT / "figures" / "fig4_functorial_bridges_and_credibility.png").is_file())
+
+    def test_10_phase5_five_dual_path_solvers_and_15_counterexamples(self) -> None:
+        from orchestrator.phase5_functorial_cross_domain_discovery import (
+            run_bridge_b1_dual_path_solver,
+            run_bridge_b2_dual_path_solver,
+            run_bridge_b3_dual_path_solver,
+            run_bridge_b4_dual_path_solver,
+            run_bridge_b5_dual_path_solver,
+            verify_all_15_falsified_conjectures,
+        )
+
+        b1 = run_bridge_b1_dual_path_solver()
+        b2 = run_bridge_b2_dual_path_solver()
+        b3 = run_bridge_b3_dual_path_solver()
+        b4 = run_bridge_b4_dual_path_solver()
+        b5 = run_bridge_b5_dual_path_solver()
+        for res in (b1, b2, b3, b4, b5):
+            self.assertTrue(res["dual_path_exact_agreement"], res)
+        fals = verify_all_15_falsified_conjectures(b1, b2, b3, b4, b5)
+        self.assertEqual(len(fals), 15)
+        self.assertTrue(all(x["verified_refuted"] for x in fals))
+
 
 if __name__ == "__main__":
     unittest.main()

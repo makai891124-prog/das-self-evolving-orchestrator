@@ -1,6 +1,6 @@
 name = "das_self_evolving_orchestrator"
-version = "0.2.0"
-defaultTargets = ["ZeroAxiomRing", "OrchestratorGovernance", "DiscoveredTheorems", "AuditOrchestrator"]
+version = "0.3.0"
+defaultTargets = ["ZeroAxiomRing", "OrchestratorGovernance", "DiscoveredTheorems", "FunctorialCrossDomainBridges", "AuditOrchestrator"]
 
 [[lean_lib]]
 name = "ZeroAxiomRing"
@@ -10,6 +10,9 @@ name = "OrchestratorGovernance"
 
 [[lean_lib]]
 name = "DiscoveredTheorems"
+
+[[lean_lib]]
+name = "FunctorialCrossDomainBridges"
 
 [[lean_lib]]
 name = "AuditOrchestrator"
