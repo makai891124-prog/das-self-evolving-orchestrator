@@ -1,6 +1,6 @@
 lean_version: 4.36.0
 packages_count: 0
-audited_declarations: 100
+audited_declarations: 144
 leanchecker_fresh: AuditOrchestrator
 exit_code: 0
 ---
@@ -104,3 +104,47 @@ exit_code: 0
 'DASFunctorialBridges.b5_thm08_equivariant_closed_training_orbit_preserves_nfl_twin' does not depend on any axioms
 'DASFunctorialBridges.b5_thm09_multiplexed_landauer_bath_minimal_4_2_2_witness' does not depend on any axioms
 'DASFunctorialBridges.b5_thm10_landauer_three_way_collision_pairwise_bath_separation' does not depend on any axioms
+'DASUncertaintyHash.u1_thm01_gaussZ_star_ring_and_norm_multiplicativity' does not depend on any axioms
+'DASUncertaintyHash.u1_thm02_gvec_sesquilinear_hermitian_symmetry_and_nondegeneracy' does not depend on any axioms
+'DASUncertaintyHash.u1_thm03_gaussZ_2d_gram_lagrange_wedge_identity' does not depend on any axioms
+'DASUncertaintyHash.u1_thm04_gvec_nd_gram_lagrange_wedge_identity' does not depend on any axioms
+'DASUncertaintyHash.u1_thm05_sesquilinear_anticommutator_symplectic_curvature_split' does not depend on any axioms
+'DASUncertaintyHash.u1_thm06_robertson_schrodinger_master_identity_and_inequality' does not depend on any axioms
+'DASUncertaintyHash.u1_thm07_denominator_free_hermitian_fluctuation_uncertainty' does not depend on any axioms
+'DASUncertaintyHash.u1_thm08_collinearity_saturation_criterion_and_orthogonal_rejection' does not depend on any axioms
+'DASUncertaintyHash.u1_thm09_simultaneous_eigenstate_no_go_and_pauli_xy_saturation_witness' does not depend on any axioms
+'DASUncertaintyHash.u1_thm10_finite_dim_commutator_trace_obstruction_and_weyl_phase_twist_escape' does not depend on any axioms
+'DASUncertaintyHash.u1_thm11_qutrit_n3_nonzero_mean_strict_uncertainty_and_kernel_zero_witness' does not depend on any axioms
+'DASUncertaintyHash.u2_thm01_walsh_butterfly_eq_character_sum' does not depend on any axioms
+'DASUncertaintyHash.u2_thm02_walsh_character_orthogonality_all_dim' does not depend on any axioms
+'DASUncertaintyHash.u2_thm03_walsh_universal_involution' does not depend on any axioms
+'DASUncertaintyHash.u2_thm04_walsh_universal_parseval_plancherel' does not depend on any axioms
+'DASUncertaintyHash.u2_thm05_boolean_pm1_spectral_sphere_and_dictator_subband_cap' does not depend on any axioms
+'DASUncertaintyHash.u2_thm06_walsh_pointwise_support_cauchy_schwarz' does not depend on any axioms
+'DASUncertaintyHash.u2_thm07_donoho_stark_multiplicative_uncertainty' does not depend on any axioms
+'DASUncertaintyHash.u2_thm08_donoho_stark_additive_am_gm_and_even_dim_floor' does not depend on any axioms
+'DASUncertaintyHash.u2_thm09_subspace_poisson_duality_and_exact_saturation' does not depend on any axioms
+'DASUncertaintyHash.u2_thm10_composite_z2k_vs_prime_z3_chebotarev_dichotomy' does not depend on any axioms
+'DASUncertaintyHash.u2_thm11_harmonic_rigidity_counterexamples_locked' does not depend on any axioms
+'DASUncertaintyHash.u3_thm01_depth0_memory_blindness_and_advice_incompressibility' does not depend on any axioms
+'DASUncertaintyHash.u3_thm02_heavy_cell_and_greedy_subset_pinning_density' does not depend on any axioms
+'DASUncertaintyHash.u3_thm03_first_probe_pinning_depth_elimination' does not depend on any axioms
+'DASUncertaintyHash.u3_thm04_pinned_cells_tolerate_small_moves' does not depend on any axioms
+'DASUncertaintyHash.u3_thm05_pinning_headroom_compression_and_depth1_impossibility' does not depend on any axioms
+'DASUncertaintyHash.u3_thm06_multi_snapshot_unmodified_probe_replay' does not depend on any axioms
+'DASUncertaintyHash.u3_thm07_query_localization_vs_write_dispersion_replayed_player_trichotomy' does not depend on any axioms
+'DASUncertaintyHash.u3_thm08_adaptive_adversary_deterministic_bucket_collision_forcing' does not depend on any axioms
+'DASUncertaintyHash.u3_thm09_static_fks_two_universal_seed_existence_and_gf4_compression_witness' does not depend on any axioms
+'DASUncertaintyHash.u3_thm10_short_key_packed_bitvector_one_probe_escape' does not depend on any axioms
+'DASUncertaintyHash.u3_thm11_cell_probe_phase_boundary_counterexamples_locked' does not depend on any axioms
+'DASUncertaintyHash.u4_thm01_lagrange_cauchy_schwarz_int_and_gaussZ_list_exact' does not depend on any axioms
+'DASUncertaintyHash.u4_thm02_bounded_kernel_pointwise_dual_cap_int_and_gaussZ' does not depend on any axioms
+'DASUncertaintyHash.u4_thm03_abstract_bounded_kernel_dual_support_uncertainty' does not depend on any axioms
+'DASUncertaintyHash.u4_thm04_walsh4_and_gauss_dft4_uncertainty_unification' does not depend on any axioms
+'DASUncertaintyHash.u4_thm05_pigeonhole_deterministic_hash_forced_load_and_distinct_collision' does not depend on any axioms
+'DASUncertaintyHash.u4_thm06_yao_minimax_pure_vs_mixed_saddle_point_gap' does not depend on any axioms
+'DASUncertaintyHash.u4_thm07_gf4_carter_wegman_concrete_yao_saddle_witness' does not depend on any axioms
+'DASUncertaintyHash.u4_thm08_lawvere_state_leak_restores_diagonal_pinning_and_gf4_probe_witness' does not depend on any axioms
+'DASUncertaintyHash.u4_thm09_hash_randomness_escape_trichotomy_fks_and_short_key' does not depend on any axioms
+'DASUncertaintyHash.u4_thm10_renyi2_collision_entropy_bridge_and_repaired_epistemic_cap' does not depend on any axioms
+'DASUncertaintyHash.u4_thm11_cross_bridge_minimal_counterexamples_locked' does not depend on any axioms

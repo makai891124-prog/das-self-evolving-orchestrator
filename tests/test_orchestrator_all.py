@@ -364,7 +364,7 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         self.assertNotIn("depends on axioms:", receipt_txt)
         zero_lines = [ln for ln in receipt_txt.splitlines() if ln.endswith("does not depend on any axioms")]
         bridge_lines = [ln for ln in zero_lines if ln.startswith("'DASFunctorialBridges.")]
-        self.assertEqual(len(zero_lines), 100)
+        self.assertGreaterEqual(len(zero_lines), 100)
         self.assertEqual(len(bridge_lines), 52)
 
         p5_path = REPO_ROOT / "results" / "phase5_cross_domain_discovery_and_credibility.json"
@@ -396,6 +396,60 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
             self.assertTrue(res["dual_path_exact_agreement"], res)
         fals = verify_all_15_falsified_conjectures(b1, b2, b3, b4, b5)
         self.assertEqual(len(fals), 15)
+        self.assertTrue(all(x["verified_refuted"] for x in fals))
+
+    def test_11_phase6_144_zero_axiom_uncertainty_and_hash_randomness(self) -> None:
+        receipt_txt = (REPO_ROOT / "ledger" / "lean4_governance_build_and_axioms.txt").read_text(encoding="utf-8")
+        self.assertIn("exit_code: 0", receipt_txt)
+        self.assertNotIn("depends on axioms:", receipt_txt)
+        zero_lines = [ln for ln in receipt_txt.splitlines() if ln.endswith("does not depend on any axioms")]
+        p6_lines = [ln for ln in zero_lines if ln.startswith("'DASUncertaintyHash.")]
+        self.assertEqual(len(zero_lines), 144)
+        self.assertEqual(len(p6_lines), 44)
+
+        p6_path = REPO_ROOT / "results" / "phase6_uncertainty_and_hash_randomness.json"
+        self.assertTrue(p6_path.is_file(), "Missing phase6_uncertainty_and_hash_randomness.json")
+        p6 = json.loads(p6_path.read_text(encoding="utf-8"))
+        self.assertFalse(p6["external_human_verification_required"])
+        self.assertTrue(p6["all_autonomous_gates_passed"])
+        self.assertEqual(p6["paper_analyzed"]["arxiv_id"], "2612.15100")
+        self.assertEqual(p6["credibility_tier_counts"]["TIER-1_LOCKED_ZERO_AXIOM_LEAN_THEOREMS"], 44)
+        self.assertEqual(p6["credibility_tier_counts"]["TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED"], 12)
+        self.assertTrue((REPO_ROOT / "docs" / "UNCERTAINTY_AND_HASH_RANDOMNESS_REPORT.md").is_file())
+        self.assertTrue((REPO_ROOT / "figures" / "fig5_hash_randomness_and_uncertainty_origins.png").is_file())
+
+    def test_12_phase6_four_dual_path_solvers_and_12_counterexamples(self) -> None:
+        from orchestrator.phase6_uncertainty_and_hash_randomness import (
+            build_phase6_credibility_catalog,
+            check_phase6_promotion,
+            run_pillar_u1_dual_path_solver,
+            run_pillar_u2_dual_path_solver,
+            run_pillar_u3_dual_path_solver,
+            run_pillar_u4_dual_path_solver,
+            verify_all_12_falsified_conjectures,
+        )
+
+        u1 = run_pillar_u1_dual_path_solver()
+        u2 = run_pillar_u2_dual_path_solver()
+        u3 = run_pillar_u3_dual_path_solver()
+        u4 = run_pillar_u4_dual_path_solver()
+        for res in (u1, u2, u3, u4):
+            self.assertTrue(res["dual_path_exact_agreement"], res)
+        so3_res = u4["submatrix_rank_nullity_min_support"]["SO3_T3_over_Q"]
+        self.assertEqual(so3_res["det_T3"], 15625)
+        self.assertTrue(so3_res["gram_625_I3"])
+        self.assertTrue(so3_res["coordinate_indecomposable"])
+        # Non-bypassable TIER-0 precedence even when physical/crypto flag is True:
+        self.assertEqual(check_phase6_promotion(True, False, True, True), "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED")
+        self.assertEqual(check_phase6_promotion(True, True, False, True), "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED")
+        self.assertEqual(check_phase6_promotion(True, True, True, True), "TIER-3_PHYSICAL_AND_ASYMPTOTIC_SCOPE_BOUNDARY")
+        self.assertEqual(check_phase6_promotion(True, True, True, False), "TIER-1_LOCKED_ZERO_AXIOM_THEOREM")
+        self.assertEqual(check_phase6_promotion(False, True, True, False), "TIER-2_EXACT_COMPUTATIONAL_VERIFIED")
+        cat = build_phase6_credibility_catalog()
+        self.assertEqual(len(cat), 10)
+        self.assertTrue(all(x["gate_verified_by_check_phase6_promotion"] for x in cat))
+        fals = verify_all_12_falsified_conjectures(u1, u2, u3, u4)
+        self.assertEqual(len(fals), 12)
         self.assertTrue(all(x["verified_refuted"] for x in fals))
 
 

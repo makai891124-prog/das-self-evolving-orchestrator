@@ -1,0 +1,499 @@
+{
+  "phase": "Phase 6 — Pure-Mathematical Structural Origins of Uncertainty & Google Research Dynamic Hash Randomness Necessity (v3.0.0)",
+  "paper_analyzed": {
+    "arxiv_id": "2612.15100",
+    "url": "https://arxiv.org/abs/2612.15100",
+    "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+    "authors": [
+      "Sorrachai Yingchareonthawornchai",
+      "Goran Zuzic"
+    ],
+    "affiliations": [
+      "ETH Zurich",
+      "Google Research"
+    ],
+    "year": 2026,
+    "month": "December",
+    "metadata_source": "arXiv API / literature-search-arxiv"
+  },
+  "external_human_verification_required": false,
+  "all_autonomous_gates_passed": true,
+  "lean_zero_axiom_summary": {
+    "lean_version": "4.36.0",
+    "external_packages": [],
+    "total_audited_zero_axiom_declarations": 144,
+    "new_phase6_uncertainty_hash_theorems": 44,
+    "leanchecker_fresh_exit_code": 0
+  },
+  "dual_path_solvers": {
+    "U1_sesquilinear_gram_wedge_robertson_schrodinger": {
+      "pillar": "U1",
+      "exhaustive_2d_pairs_checked": 390625,
+      "saturated_2d_collinear_pairs": 7649,
+      "lagrange_mismatches_2d": 0,
+      "symplectic_split_mismatches_2d": 0,
+      "master_identity_mismatches_2d": 0,
+      "stratified_nd_dims": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "stratified_nd_trials": 2800,
+      "stratified_nd_mismatches": 0,
+      "orth_reject_mismatches": 0,
+      "matrix_trace_trials": 300,
+      "matrix_trace_commutator_mismatches": 0,
+      "weyl4_phase_twist_exact": true,
+      "pauli_xy_saturation_exact": true,
+      "qutrit_n3_strict_uncertainty_exact": true,
+      "dual_path_exact_agreement": true
+    },
+    "U2_walsh_donoho_stark_and_chebotarev_dichotomy": {
+      "pillar": "U2",
+      "boolean_signals_checked_k0_to_4": 65809,
+      "ternary_signals_checked_k3": 6560,
+      "fwht_vs_matrix_mismatches": 0,
+      "parseval_mismatches": 0,
+      "donoho_stark_violations": 0,
+      "min_support_product_by_k": {
+        "0": 1,
+        "1": 2,
+        "2": 4,
+        "3": 8,
+        "4": 16
+      },
+      "min_support_sum_by_k": {
+        "0": 2,
+        "1": 3,
+        "2": 4,
+        "3": 6,
+        "4": 8
+      },
+      "subspace_poisson_checks_k1_to_10": 65,
+      "composite_z2k_below_N_plus_1_subspaces": 45,
+      "z3_eisenstein_signals_checked": 15624,
+      "z3_min_additive_support_sum": 4,
+      "z5_prime_cyclotomic_signals_checked_tier2": 242,
+      "z5_min_additive_support_sum_tier2": 6,
+      "z7_prime_cyclotomic_signals_checked_tier2": 2186,
+      "z7_min_additive_support_sum_tier2": 8,
+      "dual_path_exact_agreement": true
+    },
+    "U3_arxiv_2612_15100_cell_probe_pinning_and_replay": {
+      "pillar": "U3",
+      "paper_reference": "https://arxiv.org/abs/2612.15100",
+      "depth0_pigeonhole_checks": 48,
+      "depth0_forced_errors_verified": 48,
+      "lemma41_pinning_trials": 2700,
+      "lemma41_density_violations": 0,
+      "lemma41_headroom_compression_violations": 0,
+      "lemma41_depth_elim_mismatches": 0,
+      "lemma41_small_move_violations": 0,
+      "lemma41_headroom_curve": [
+        {
+          "S": 4,
+          "w": 2,
+          "q": 2,
+          "K": 13,
+          "KQ_pinned": 13,
+          "advice_bits_spent_qw": 4
+        },
+        {
+          "S": 6,
+          "w": 2,
+          "q": 3,
+          "K": 17,
+          "KQ_pinned": 14,
+          "advice_bits_spent_qw": 6
+        },
+        {
+          "S": 8,
+          "w": 2,
+          "q": 4,
+          "K": 21,
+          "KQ_pinned": 21,
+          "advice_bits_spent_qw": 8
+        }
+      ],
+      "lemma42_snapshot_replay_cases": 3408,
+      "lemma42_snapshot_replay_failures": 0,
+      "fks_gf4_3key_subsets_total": 560,
+      "fks_gf4_3key_subsets_zero_collision": 560,
+      "online_adaptive_max_bucket_load_per_seed": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "short_key_bitvector_trace_errors": 0,
+      "dual_path_exact_agreement": true
+    },
+    "U4_unified_bounded_kernel_and_yao_lawvere_entropy": {
+      "pillar": "U4",
+      "sesquilinear_lagrange_checks": 23,
+      "sesquilinear_lagrange_mismatches": 0,
+      "submatrix_rank_nullity_min_support": {
+        "W4_over_Q": {
+          "min_product": 4,
+          "min_sum": 4
+        },
+        "DFT4_over_Qi": {
+          "min_product": 4,
+          "min_sum": 4
+        },
+        "DFT6_over_Qzeta6": {
+          "min_product": 6,
+          "min_sum": 5
+        },
+        "SO3_T3_over_Q": {
+          "min_product": 2,
+          "min_sum": 3,
+          "det_T3": 15625,
+          "det_U": "+1",
+          "gram_625_I3": true,
+          "coordinate_indecomposable": true
+        }
+      },
+      "yao_and_adaptive_leak_games": {
+        "GF2": {
+          "B": 2,
+          "universe_size": 4,
+          "distinct_pair_queries": 6,
+          "pure_b_scaled_loss": 2,
+          "mixed_b_scaled_saddle_loss": 1,
+          "strong_lp_duality_exact": true,
+          "adaptive_collision_bit_b_scaled_curve": [
+            1,
+            2
+          ]
+        },
+        "GF4": {
+          "B": 4,
+          "universe_size": 16,
+          "distinct_pair_queries": 120,
+          "pure_b_scaled_loss": 4,
+          "mixed_b_scaled_saddle_loss": 1,
+          "strong_lp_duality_exact": true,
+          "adaptive_collision_bit_b_scaled_curve": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "GF5_one_seed_cw": {
+          "B": 5,
+          "universe_size": 25,
+          "distinct_pair_queries": 300,
+          "pure_b_scaled_loss": 5,
+          "mixed_b_scaled_saddle_loss": 1,
+          "strong_lp_duality_exact": true,
+          "adaptive_collision_bit_b_scaled_curve": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "renyi2_participation_checks": 5,
+      "renyi2_participation_violations": 0,
+      "dual_path_exact_agreement": true
+    }
+  },
+  "credibility_tier_counts": {
+    "TIER-1_LOCKED_ZERO_AXIOM_PILLARS": 4,
+    "TIER-1_LOCKED_ZERO_AXIOM_LEAN_THEOREMS": 44,
+    "TIER-2_EXACT_COMPUTATIONAL_VERIFIED": 3,
+    "TIER-3_PHYSICAL_AND_ASYMPTOTIC_SCOPE_BOUNDARY": 3,
+    "TIER-0_FALSIFIED_COUNTEREXAMPLE_LOCKED": 12
+  },
+  "credibility_catalog": [
+    {
+      "id": "DISC-P6-U1",
+      "pillar": "U1",
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_THEOREM",
+      "title": "Exact Z[i] Sesquilinear Gram-Lagrange-Wedge Conservation, Symplectic Commutator-Covariance Split & Finite-Dim Trace Obstruction (`u1_thm01`..`u1_thm11`, 11 theorems)",
+      "lean_theorems_count": 11,
+      "axes": {
+        "A1_formal_axiom_purity": 1.0,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 0.96,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Strictly scoped to exact discrete Z[i]^n (and homogeneous Q(i)^n) sesquilinear modules and finite matrices (where d = 4 Weyl twist lives in Z[i]); unbounded L^2(R^d) self-adjoint domain subtleties and physical hbar units are explicitly separated.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.996
+    },
+    {
+      "id": "DISC-P6-U2",
+      "pillar": "U2",
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_THEOREM",
+      "title": "Arbitrary-Dimension (`forall k : Nat`) Walsh-Hadamard Parseval & Donoho-Stark Uncertainty, Subgroup Poisson Saturation & Composite Z_2^k vs Prime Z_3 Chebotarev Dichotomy (`u2_thm01`..`u2_thm11`, 11 theorems)",
+      "lean_theorems_count": 11,
+      "axes": {
+        "A1_formal_axiom_purity": 1.0,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 0.96,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Universal over all k : Nat for Boolean Walsh-Hadamard W_k and universal over all EisZ^3 for prime Z_3; general prime Z_p (p >= 5) Chebotarev-Tao checks are strictly classified as TIER-2.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.996
+    },
+    {
+      "id": "DISC-P6-U3",
+      "pillar": "U3",
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_THEOREM",
+      "title": "arXiv:2612.15100 Cell-Probe Combinatorial Mechanisms: Depth-0 Incompressibility, Lemma 4.1 Heavy-Subset First-Probe Pinning & Small-Move Resilience, Lemma 4.2 Multi-Snapshot Replay, §5.4 Trichotomy, FKS vs Adaptive & Short-Key Bit-Vector Escape (`u3_thm01`..`u3_thm11`, 11 theorems)",
+      "lean_theorems_count": 11,
+      "axes": {
+        "A1_formal_axiom_purity": 1.0,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 0.98,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Certifies the exact single-step cell-probe elimination, snapshot replay, and FKS/short-key phase-boundary building blocks of Yingchareonthawornchai & Zuzic (arXiv:2612.15100); does NOT claim full Lean formalization of their multi-epoch inductive Omega(N log log log N) theorem.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.998
+    },
+    {
+      "id": "DISC-P6-U4",
+      "pillar": "U4",
+      "tier": "TIER-1_LOCKED_ZERO_AXIOM_THEOREM",
+      "title": "Unified Sesquilinear Bounded-Kernel Dual-Support Meta-Theorem (`SO(3,Q)` Irreducible Counterexample), Two-Sided Yao Minimax Saddle-Point Gap, Lawvere Collision-Bit Leak Rebound, Renyi-2 Bridge & Repaired 4-Tier Epistemic Gate (`u4_thm01`..`u4_thm11`, 11 theorems)",
+      "lean_theorems_count": 11,
+      "axes": {
+        "A1_formal_axiom_purity": 1.0,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 1.0,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Proves that shared Cauchy-Schwarz / Lagrange L^2 dispersion and Lawvere diagonal pinning govern both discrete transform uncertainty and dynamic hash randomness necessity in cleared-denominator exact integer/GaussZ arithmetic.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 1.0
+    },
+    {
+      "id": "COMP-P6-01",
+      "pillar": "U2/U4",
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED",
+      "title": "Exact Cyclotomic Chebotarev-Tao & Rank-Nullity Group Dichotomy Across Prime Z_5 (min sum 6), Prime Z_7 (min sum 8) & Composite Z_6 over Q(zeta_6) (min prod 6, min sum 5 < 7)",
+      "lean_theorems_count": 0,
+      "axes": {
+        "A1_formal_axiom_purity": 0.45,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 0.92,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Exact rational/cyclotomic field rank-nullity and ternary sweeps at N in {5, 6, 7}; general prime-order Chebotarev determinant proof over arbitrary p >= 5 is NOT formalized in Lean.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.827
+    },
+    {
+      "id": "COMP-P6-02",
+      "pillar": "U4",
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED",
+      "title": "Exact Monotonic Adaptive Collision-Bit Minimax Loss Rebound `V_B(t) = (t + 1) / B` (`B`-scaled `[1, 2, ..., B]`) Across GF(2), GF(4), and 1-Seed Prime GF(5) Carter-Wegman Families",
+      "lean_theorems_count": 0,
+      "axes": {
+        "A1_formal_axiom_purity": 0.5,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 0.94,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Exact rational Farkas saddle-point & collision-signature-pruned minimax game-tree solution for B in {2, 4, 5} (with B=2 and B=4 endpoints locked in Lean `u4_thm08`/`u4_thm11`).",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.844
+    },
+    {
+      "id": "COMP-P6-03",
+      "pillar": "U3",
+      "tier": "TIER-2_EXACT_COMPUTATIONAL_VERIFIED",
+      "title": "Exhaustive 560 / 560 (`C(16, 3)`) Offline Zero-Collision FKS Seed Audit on Compressive `GF(4)^2 -> GF(4)` vs 100% Online 4-Way Fixed-Seed Collision Forcing",
+      "lean_theorems_count": 0,
+      "axes": {
+        "A1_formal_axiom_purity": 0.55,
+        "A2_non_vacuity_and_witness": 1.0,
+        "A3_dual_path_computational_match": 1.0,
+        "A4_adversarial_falsification_survival": 1.0,
+        "A5_cross_domain_transfer_power": 0.9,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "Exhaustive finite combinatorics over all 560 3-element subsets of GF(4)^2 (complementing the general FKS double-counting theorem `u3_thm09`).",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.855
+    },
+    {
+      "id": "BOUND-P6-01",
+      "pillar": "U1/U4",
+      "tier": "TIER-3_PHYSICAL_AND_ASYMPTOTIC_SCOPE_BOUNDARY",
+      "title": "Physical Planck Scale `hbar / 2` (`p = hbar * k`) & Unbounded Continuum `L^2(R^d)` Self-Adjoint Domain Theory",
+      "lean_theorems_count": 0,
+      "axes": {
+        "A1_formal_axiom_purity": 0.0,
+        "A2_non_vacuity_and_witness": 0.8,
+        "A3_dual_path_computational_match": 0.8,
+        "A4_adversarial_falsification_survival": 0.85,
+        "A5_cross_domain_transfer_power": 0.75,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "MANDATORY NON-EXTRAPOLATION: Pure mathematics (U1/U2/U4) originates dimensionless variance-commutator and dual-support inequalities; physical hbar (~1.054e-34 J*s) enters solely as an empirical wave-momentum unit conversion postulate (and unbounded continuum operators require dense-domain analysis beyond Z[i]).",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.5725
+    },
+    {
+      "id": "BOUND-P6-02",
+      "pillar": "U3",
+      "tier": "TIER-3_PHYSICAL_AND_ASYMPTOTIC_SCOPE_BOUNDARY",
+      "title": "Full Multi-Epoch Inductive `Omega(N log log log N)` Lower Bound & Multi-Factor `log N + O(log log N)` Upper Bound of `arXiv:2612.15100` Theorems 1.1-1.3",
+      "lean_theorems_count": 0,
+      "axes": {
+        "A1_formal_axiom_purity": 0.0,
+        "A2_non_vacuity_and_witness": 0.9,
+        "A3_dual_path_computational_match": 0.85,
+        "A4_adversarial_falsification_survival": 0.9,
+        "A5_cross_domain_transfer_power": 0.85,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "MANDATORY NON-EXTRAPOLATION: `u3_thm01`..`u3_thm11` formalize the exact single-step Lemma 4.1, Lemma 4.2, Section 5.4, FKS, and `|U| <= S*(w+1)` bit-vector mechanisms; full multi-scale epoch induction of `arXiv:2612.15100` Theorems 1.1-1.3 remains an external peer-reviewed/preprint result.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.62
+    },
+    {
+      "id": "BOUND-P6-03",
+      "pillar": "U3/U4",
+      "tier": "TIER-3_PHYSICAL_AND_ASYMPTOTIC_SCOPE_BOUNDARY",
+      "title": "Cryptographic PRF HashDoS Defenses (SipHash/AES), Turing `RP` vs `P`, and Quantum-to-Classical Analogy Limits",
+      "lean_theorems_count": 0,
+      "axes": {
+        "A1_formal_axiom_purity": 0.0,
+        "A2_non_vacuity_and_witness": 0.85,
+        "A3_dual_path_computational_match": 0.8,
+        "A4_adversarial_falsification_survival": 0.85,
+        "A5_cross_domain_transfer_power": 0.75,
+        "A6_scope_honesty": 1.0
+      },
+      "scope_boundary": "MANDATORY NON-EXTRAPOLATION: Unconditional cell-probe randomness necessity is information-theoretic (implies zero separation on RP vs P), short-keyed PRFs against polynomial-time adversaries require unproved hardness assumptions, and classical randomized hashing lives on L^1 simplices without quantum phase interference.",
+      "gate_verified_by_check_phase6_promotion": true,
+      "composite_score": 0.5825
+    }
+  ],
+  "falsified_conjectures": [
+    {
+      "id": "FALSIFIED-U1-01",
+      "pillar": "U1",
+      "lean_lock": "u1_thm09_simultaneous_eigenstate_no_go_and_pauli_xy_saturation_witness",
+      "conjecture": "Z[i]-collinearity (u ^ v = 0) implies pure-Heisenberg commutator saturation 4||u||^2||v||^2 = C(u,v)^2.",
+      "minimal_counterexample": "2D qubit witness u = sigma_x|0> = (0,1), v = (sigma_x + sigma_y)|0> = (0, 1+i): u ^ v = 0, yet C^2 = 4 < 8 = S^2 + C^2 = 4||u||^2||v||^2.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U1-02",
+      "pillar": "U1",
+      "lean_lock": "u1_thm10_finite_dim_commutator_trace_obstruction_and_weyl_phase_twist_escape",
+      "conjecture": "Exact canonical commutation [X, P] = c * I_n (c != 0) admits a finite-dimensional matrix realization.",
+      "minimal_counterexample": "Universal n x n trace identity Tr_n(AB - BA) = 0 != n * c for all n >= 1, c != 0 (forcing Weyl cyclic phase-twist U_4 V_4 = i V_4 U_4 or infinite dimension).",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U1-03",
+      "pillar": "U1",
+      "lean_lock": "u1_thm11_qutrit_n3_nonzero_mean_strict_uncertainty_and_kernel_zero_witness",
+      "conjecture": "Non-commuting Hermitian operators [A, B] != 0 enforce a state-independent positive commutator lower bound > 0 on every unit state.",
+      "minimal_counterexample": "Spin-1 n = 3 angular momentum [L_x, L_y] = 2i L_z != 0 evaluated on |m_z = 0> = (0,1,0): <m_z=0|[L_x,L_y]|m_z=0> = 0, yielding C = 0.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U2-01",
+      "pillar": "U2",
+      "lean_lock": "u2_thm10_composite_z2k_vs_prime_z3_chebotarev_dichotomy",
+      "conjecture": "Prime-cyclic Tao additive uncertainty |supp(f)| + |supp(hat(f))| >= |G| + 1 extends to composite Boolean groups Z_2^k (k >= 2).",
+      "minimal_counterexample": "k = 2 subgroup indicator f = 1_{V_{2,1}} = [1,1,0,0]: |supp(f)| + |supp(W_2 f)| = 2 + 2 = 4 < 5 = 2^2 + 1 (torsion subgroup obstruction).",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U2-02",
+      "pillar": "U2",
+      "lean_lock": "u2_thm11_harmonic_rigidity_counterexamples_locked",
+      "conjecture": "Every Donoho-Stark multiplicative saturator |supp(f)|*|supp(W_k f)| = 2^k must have non-zero DC mean (W_k f)(0) != 0.",
+      "minimal_counterexample": "k = 2 character-modulated coset f = [1, 0, -1, 0]: |supp(f)| = 2, |supp(W_2 f)| = 2 (2 * 2 = 4), yet (W_2 f)(0,0) = 0.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U2-03",
+      "pillar": "U2",
+      "lean_lock": "u2_thm11_harmonic_rigidity_counterexamples_locked",
+      "conjecture": "A {0,1}-valued Boolean indicator with non-dyadic support size |supp(f)| notin {1,2,...,2^k} must have full Walsh support 2^k.",
+      "minimal_counterexample": "k = 3 punctured cube f = 1_{Z_2^3 \\ {000, 111}} (|supp(f)| = 6 notin {1,2,4,8}): W_3 f vanishes on all 4 odd-weight modes, so |supp(W_3 f)| = 4 < 8.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U3-01",
+      "pillar": "U3",
+      "lean_lock": "u3_thm11_cell_probe_phase_boundary_counterexamples_locked",
+      "conjecture": "Existence of a collision-free offline FKS seed family (forall static S_in exists s*) implies a fixed committed seed handles online adaptive insertions when |U| > B * |Seeds|.",
+      "minimal_counterexample": "B = 2, |Seeds| = 3, |U| = 7 > 6 with distinct 3-bit hash profiles {0,1}^3 \\ {(1,1,1)}: 21/21 static pairs succeed offline, yet every committed seed suffers a 4-way collision in bucket 0.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U3-02",
+      "pillar": "U3",
+      "lean_lock": "u3_thm11_cell_probe_phase_boundary_counterexamples_locked",
+      "conjecture": "arXiv:2612.15100 Lemma 4.2 multi-snapshot unmodified first-probe replay still holds when dirty cells reach |dirtyUnion| = r + 1.",
+      "minimal_counterexample": "r = 1 (2 snapshots, |Addr| = 2, |dirtyUnion| = 2): first probes [0, 1] are pairwise-distinct, yet M0[0]=1!=Mref[0] and M1[1]=1!=Mref[1], so 0/2 snapshots replay.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U3-03",
+      "pillar": "U3",
+      "lean_lock": "u3_thm11_cell_probe_phase_boundary_counterexamples_locked",
+      "conjecture": "Heavy inner (2nd) cell probes can be pinned to eliminate 1 probe without first pinning/eliminating the 1st probe.",
+      "minimal_counterexample": "2-cell depth-2 adaptive tree T2: on Mref=[0,0], 100% visit cell 1 at step 2; M'=[1,0] leaves cell 1 untouched, yet 2nd-probe-pinned depth-1 outputs 0 != 1 = live depth-2.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U4-01",
+      "pillar": "U4",
+      "lean_lock": "u4_thm11_cross_bridge_minimal_counterexamples_locked",
+      "conjecture": "Exact orthogonal/unitary energy conservation (U^T U = I_N) alone forces N-support uncertainty |supp(f)| * |supp(U f)| >= N without uniform kernel incoherence.",
+      "minimal_counterexample": "Dimension-minimal N = 3 irreducible rational SO(3,Q) matrix U = (1/25)[[15,20,0],[-12,9,20],[16,-12,15]] (U^T U = I_3, det(U) = +1, C_E=625, B_K=400) on f=[0,0,1]^T: |supp(f)|*|supp(Uf)| = 1 * 2 = 2 < 3.",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U4-02",
+      "pillar": "U4",
+      "lean_lock": "u4_thm11_cross_bridge_minimal_counterexamples_locked",
+      "conjecture": "Positive secret seed entropy H(R) > 0 plus exact 1-universal per-bucket marginal balance suffices to reduce worst-case collision rate below 1.",
+      "minimal_counterexample": "B = 2, |Seeds| = 2, |U| = 4 with h_0 = [0,0,1,1] and h_1 = [1,1,0,0]: H(R) = 1 bit and Pr[h_R(x)=b] = 1/2 everywhere, yet ker(h_0) = ker(h_1) gives 100% collision on q = (0,1).",
+      "verified_refuted": true
+    },
+    {
+      "id": "FALSIFIED-U4-03",
+      "pillar": "U4",
+      "lean_lock": "u4_thm11_cross_bridge_minimal_counterexamples_locked",
+      "conjecture": "A static secret 2-universal Carter-Wegman seed retains <= 1/B expected collision rate on fresh unqueried key pairs under 1-bit collision-only feedback.",
+      "minimal_counterexample": "GF(2)^2 -> GF(2) (B = 2, t = 1 probe q_1 = ((0,0),(0,1))): 1 collision bit uniquely recovers R = 1 - b_1 without revealing any bucket index and forces 100% collision on fresh q_2(b_1).",
+      "verified_refuted": true
+    }
+  ],
+  "figure_generated": "figures/fig5_hash_randomness_and_uncertainty_origins.png",
+  "elapsed_seconds": 1.8,
+  "receipt_sha256": "514afa9449410cb0c881d7ab503c621365a45435a5910fb74cb65e2059b22967"
+}
