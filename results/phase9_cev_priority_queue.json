@@ -238,6 +238,23 @@
         },
         {
           "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "target_problem_id": "L-math-encyclopedia-balanced-primes-middle",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "quantum-problems",
+          "target_desk": "math-encyclopedia",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.763653,
+          "transfer_score": 0.843653,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [math/math-encyclopedia] L-math-encyclopedia-balanced-primes-middle via D3_AdelicArithmetic, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
           "target_problem_id": "PHYS-P9-01",
           "source_domain": "physics",
           "target_domain": "physics",
@@ -252,23 +269,6 @@
             "D7_ConstructiveProofShape"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [physics/theoreticalphysics_classical] PHYS-P9-01 via D6_OperatorHarmonic, D7_ConstructiveProofShape"
-        },
-        {
-          "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
-          "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
-          "source_domain": "physics",
-          "target_domain": "physics",
-          "source_desk": "quantum-problems",
-          "target_desk": "physlib",
-          "cross_disciplinary": false,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.773956,
-          "transfer_score": 0.773956,
-          "shared_axes": [
-            "D6_OperatorHarmonic",
-            "D7_ConstructiveProofShape"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D6_OperatorHarmonic, D7_ConstructiveProofShape"
         }
       ]
     },

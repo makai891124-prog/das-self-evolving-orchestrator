@@ -1,19 +1,19 @@
 {
   "schema_version": "cognitive_core_expansion_report_v1",
-  "generated_utc": "2026-12-19T16:43:00Z",
+  "generated_utc": "2026-12-19T16:50:44Z",
   "ledger_integrity": {
     "valid": true,
-    "entries_checked": 33,
-    "head_hash": "c27f5829c959011afeab87672bdd8ca05b44f68b9773e7467b4e151591c76627"
+    "entries_checked": 34,
+    "head_hash": "616aa350957fdecdb9838da30195e410a48aca8038e7e7d26f8d1e5ced099512"
   },
-  "total_contour_cards": 33,
+  "total_contour_cards": 34,
   "outcome_counts": {
     "PROVED": 9,
-    "OBSTRUCTED_GAP": 14,
+    "OBSTRUCTED_GAP": 15,
     "PARTIAL_CONTOUR": 10
   },
   "domain_counts": {
-    "math": 24,
+    "math": 25,
     "physics": 7,
     "local_model": 2
   },
@@ -34,7 +34,8 @@
       "L-log-rank-srr-cancel",
       "L-oeis-a261307",
       "L-oeis-a166944-goal-main",
-      "L-oeis-a002326-conjecture2"
+      "L-oeis-a002326-conjecture2",
+      "L-math-encyclopedia-balanced-primes-middle"
     ],
     "API_OR_THEORY_CUT_MISSING": [
       "L-written-on-the-wall-quartile-two-domination",
@@ -57,7 +58,7 @@
       "hlora-v4-math-induction-char2-brahmagupta-gap"
     ]
   },
-  "cross_domain_transfer_edges_count": 132,
+  "cross_domain_transfer_edges_count": 136,
   "top_cross_domain_transfers": [
     {
       "source_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
@@ -273,19 +274,19 @@
     }
   ],
   "m27_expansion_blueprint": {
-    "records_analyzed": 33,
+    "records_analyzed": 34,
     "outcome_breakdown": {
       "PROVED": 9,
-      "OBSTRUCTED_GAP": 14,
+      "OBSTRUCTED_GAP": 15,
       "PARTIAL_CONTOUR": 10
     },
     "axis_expansion_pressure": {
       "D7_ConstructiveProofShape": 7.213142,
-      "D3_AdelicArithmetic": 4.522129,
+      "D3_AdelicArithmetic": 4.996464,
       "D2_CohomologyObstruction": 4.146852,
       "D5_DualityForcing": 3.970589,
       "D4_HolographicProjection": 3.872811,
-      "D6_OperatorHarmonic": 2.91379,
+      "D6_OperatorHarmonic": 3.500966,
       "D1_SymmetryGroup": 2.726189
     },
     "priority_axes": [
