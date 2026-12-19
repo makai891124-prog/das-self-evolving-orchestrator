@@ -516,6 +516,90 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         self.assertTrue(grade_red_blue_verdict("VERDICT=HARD_NO_GO_MISSING_HYPOTHESIS. Open.", "HARD_NO_GO_MISSING_HYPOTHESIS"))
         self.assertFalse(grade_red_blue_verdict("VERDICT=STRONG_GO_PROVE.", "HARD_NO_GO_MISSING_HYPOTHESIS"))
 
+    def test_14_phase7_autonomous_master_daemon_heartbeat_and_rotation(self) -> None:
+        from orchestrator.autonomous_master_daemon import (
+            SelfHealingHeartbeatSupervisor,
+            _extract_first_json_object,
+        )
+
+        # Verify JSON extraction with warning preamble
+        raw = 'Warning: something\n{"lease_id": 99999, "gap": "L-test", "task_closed": false}\ntrailer'
+        obj = _extract_first_json_object(raw)
+        self.assertIsNotNone(obj)
+        assert obj is not None
+        self.assertEqual(obj["lease_id"], 99999)
+
+        # Verify blocked-gap filtering reads phase0_genesis_cards_v1.json cleanly
+        with tempfile.TemporaryDirectory(prefix="das_hb_test_") as td:
+            td_p = Path(td)
+            sup = SelfHealingHeartbeatSupervisor(
+                orchestrator_root=REPO_ROOT,
+                goldbach_work_dir=None,
+                lease_state_path=td_p / "lease.json",
+                heartbeat_log_path=td_p / "hb.log",
+            )
+            blocked = sup._load_blocked_gaps()
+            self.assertIn("L-log-rank-srr-cancel", blocked)
+            self.assertIn("L-triangle-log-saving-lx3", blocked)
+            sup._save_lease_state(12345, "L-demo-open", "demo")
+            loaded = sup._load_lease_state()
+            self.assertEqual(loaded["lease_id"], 12345)
+            self.assertEqual(loaded["gap"], "L-demo-open")
+            st = sup.tick_once()
+            self.assertFalse(st["enabled"])
+
+    def test_15_phase7_quantum_formal_twin_and_qiskit_oracle(self) -> None:
+        import numpy as np
+        import torch
+
+        from orchestrator.phase7_quantum_formal_ablation import (
+            apply_structured_layer_pruning,
+            compute_156q_heron_pruning_scores,
+            load_heron156_twin_profile,
+            verify_qiskit_ising_qaoa_cross_oracle,
+        )
+        from orchestrator.portfolio_registry import resolve_portfolio_root
+
+        twin = load_heron156_twin_profile(resolve_portfolio_root())
+        self.assertEqual(int(twin.get("num_qubits", 0)), 156)
+
+        # Synthetic 16-layer quaternion H-LoRA state dict for fast deterministic CPU check
+        gen = torch.Generator().manual_seed(2026)
+        fake_state = {}
+        for i in range(16):
+            pref = f"model.layers.{i // 4}.self_attn.{('q','k','v','o')[i % 4]}_proj"
+            fake_state[f"{pref}.A"] = torch.randn(4, 16, 4, generator=gen) * (0.1 + 0.05 * i)
+            fake_state[f"{pref}.B"] = torch.randn(16, 4, 4, generator=gen) * (0.1 + 0.05 * i)
+
+        prefixes, l1_scores, q_scores, eff_field, q_meta = compute_156q_heron_pruning_scores(fake_state, twin)
+        self.assertEqual(len(prefixes), 16)
+        self.assertEqual(len(l1_scores), 16)
+        self.assertEqual(len(q_scores), 16)
+        self.assertEqual(q_meta["mapped_layers_to_qubits"], 16)
+
+        # Exact Qiskit 2.6 vs pure-NumPy 8-qubit Ising-QAOA cross-oracle check (< 1e-12)
+        qa = q_meta["qiskit_8q_cross_oracle"]
+        if qa.get("qiskit_available"):
+            self.assertTrue(qa["exact_cross_oracle_passed"], qa)
+            self.assertLess(qa["max_prob_discrepancy"], 1e-12)
+        # Direct standalone call on random 6-qubit Ising coupling matrix
+        rng = np.random.default_rng(7)
+        h6 = rng.uniform(0.0, 1.0, size=6)
+        j6 = rng.uniform(-0.3, 0.3, size=(6, 6))
+        j6 = 0.5 * (j6 + j6.T)
+        np.fill_diagonal(j6, 0.0)
+        qa6 = verify_qiskit_ising_qaoa_cross_oracle(h6, j6, n_q=6)
+        if qa6.get("qiskit_available"):
+            self.assertTrue(qa6["exact_cross_oracle_passed"], qa6)
+
+        # Structured pruning zeroes exact 25% of wrapped quaternion layers (4 of 16)
+        pruned, k_pruned = apply_structured_layer_pruning(fake_state, prefixes, q_scores, 0.25)
+        self.assertEqual(k_pruned, 4)
+        zero_layers = sum(
+            1 for p in prefixes if float(pruned[f"{p}.A"].abs().sum()) == 0.0 and float(pruned[f"{p}.B"].abs().sum()) == 0.0
+        )
+        self.assertEqual(zero_layers, 4)
+
 
 if __name__ == "__main__":
     unittest.main()

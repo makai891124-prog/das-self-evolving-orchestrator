@@ -1,0 +1,102 @@
+{
+  "schema_version": "phase7_quantum_formal_ablation_v1",
+  "base_checkpoint": "promoted_H-LoRA_r16_qwen25_7b_v3_formal.pt",
+  "quantum_twin_meta": {
+    "twin_engine": "DAS-Local-Heron156-Twin",
+    "calibrated_from_chip": "ibm_marrakesh",
+    "calibration_job_id": "dce74dnamn1s73ar4fig",
+    "mapped_layers_to_qubits": 112,
+    "mean_mapped_qubit_retention": 0.97069,
+    "cz_pauli_retention_lambda": 0.97248,
+    "twin_relaxation_ms": 23.903,
+    "qiskit_8q_cross_oracle": {
+      "qiskit_available": true,
+      "num_qubits": 8,
+      "qaoa_energy_qiskit": -0.5038842409,
+      "qaoa_energy_numpy": -0.5038842409,
+      "energy_discrepancy": 8.881784197001252e-16,
+      "max_prob_discrepancy": 2.2551405187698492e-17,
+      "exact_cross_oracle_passed": true
+    }
+  },
+  "arms": [
+    {
+      "arm": "dense_0pct_baseline",
+      "sparsity": 0.0,
+      "pruned_layers": 0,
+      "active_layers": 112,
+      "lean_r0_hits": 5,
+      "lean_hits": 6,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    },
+    {
+      "arm": "heron156_coprune_25pct",
+      "sparsity": 0.25,
+      "pruned_layers": 28,
+      "active_layers": 84,
+      "lean_r0_hits": 5,
+      "lean_hits": 5,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    },
+    {
+      "arm": "classical_l1_25pct",
+      "sparsity": 0.25,
+      "pruned_layers": 28,
+      "active_layers": 84,
+      "lean_r0_hits": 5,
+      "lean_hits": 5,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    },
+    {
+      "arm": "random_25pct",
+      "sparsity": 0.25,
+      "pruned_layers": 28,
+      "active_layers": 84,
+      "lean_r0_hits": 4,
+      "lean_hits": 4,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    },
+    {
+      "arm": "heron156_coprune_50pct",
+      "sparsity": 0.5,
+      "pruned_layers": 56,
+      "active_layers": 56,
+      "lean_r0_hits": 4,
+      "lean_hits": 4,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    },
+    {
+      "arm": "classical_l1_50pct",
+      "sparsity": 0.5,
+      "pruned_layers": 56,
+      "active_layers": 56,
+      "lean_r0_hits": 4,
+      "lean_hits": 4,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    },
+    {
+      "arm": "random_50pct",
+      "sparsity": 0.5,
+      "pruned_layers": 56,
+      "active_layers": 56,
+      "lean_r0_hits": 4,
+      "lean_hits": 4,
+      "lean_total": 12,
+      "anchor_hits": 19,
+      "anchor_total": 20
+    }
+  ],
+  "wall_clock_s": 533.62
+}
