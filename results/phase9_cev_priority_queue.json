@@ -98,93 +98,6 @@
       ]
     },
     {
-      "problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
-      "domain": "physics",
-      "desk": "physlib",
-      "title": "Condensed Matter / HQEC: Aperiodic Quasicrystal 4D->2D Holographic Erasure & Z2 Chirality Flux",
-      "cev_score": 0.750438,
-      "points_weight": 0.0,
-      "axes_breakdown": {
-        "core_stretch": 0.76314,
-        "transfer_potential": 0.825,
-        "contour_info_gain": 0.619229,
-        "model_gap_leverage": 0.630705,
-        "oracle_bandwidth": 0.95,
-        "redundant_wall_penalty": 0.0
-      },
-      "wall_reason": "none",
-      "best_flagship_core": "M24",
-      "flagship_resonance": {
-        "M24": 0.742061,
-        "M25": 0.282883,
-        "M26": 0.562198
-      },
-      "top_modules": [
-        "M24",
-        "M02",
-        "M26",
-        "M12"
-      ],
-      "gap_magnitude": 0.367805,
-      "uncovered_axes": [
-        "D2_CohomologyObstruction",
-        "D4_HolographicProjection"
-      ],
-      "cross_domain_transfers": [
-        {
-          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
-          "target_problem_id": "M24-hat-monotile-holographic-4d-2d",
-          "source_domain": "physics",
-          "target_domain": "math",
-          "source_desk": "physlib",
-          "target_desk": "quasicrystal-holography",
-          "cross_disciplinary": true,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.976336,
-          "transfer_score": 1.056336,
-          "shared_axes": [
-            "D2_CohomologyObstruction",
-            "D4_HolographicProjection"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [math/quasicrystal-holography] M24-hat-monotile-holographic-4d-2d via D2_CohomologyObstruction, D4_HolographicProjection"
-        },
-        {
-          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
-          "target_problem_id": "L-log-rank-srr-cancel",
-          "source_domain": "physics",
-          "target_domain": "math",
-          "source_desk": "physlib",
-          "target_desk": "log-rank",
-          "cross_disciplinary": true,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.81366,
-          "transfer_score": 0.89366,
-          "shared_axes": [
-            "D2_CohomologyObstruction",
-            "D4_HolographicProjection"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [math/log-rank] L-log-rank-srr-cancel via D2_CohomologyObstruction, D4_HolographicProjection"
-        },
-        {
-          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
-          "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
-          "source_domain": "physics",
-          "target_domain": "local_model",
-          "source_desk": "physlib",
-          "target_desk": "hlora_v4_blind_audit",
-          "cross_disciplinary": true,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.630705,
-          "transfer_score": 0.710705,
-          "shared_axes": [
-            "D2_CohomologyObstruction",
-            "D4_HolographicProjection"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D4_HolographicProjection"
-        }
-      ]
-    },
-    {
       "problem_id": "L-quantum-problems-six-dimensional-mub-three",
       "domain": "physics",
       "desk": "quantum-problems",
@@ -959,21 +872,21 @@
         },
         {
           "source_problem_id": "L-brownian-buried-points-clock",
-          "target_problem_id": "L-arxiv-problems-theta-double",
+          "target_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
           "source_domain": "math",
-          "target_domain": "math",
+          "target_domain": "physics",
           "source_desk": "brownian-buried-points",
-          "target_desk": "arxiv-problems",
-          "cross_disciplinary": false,
+          "target_desk": "physlib",
+          "cross_disciplinary": true,
           "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.853114,
-          "transfer_score": 0.853114,
+          "structural_similarity": 0.833783,
+          "transfer_score": 0.913783,
           "shared_axes": [
+            "D2_CohomologyObstruction",
             "D3_AdelicArithmetic",
-            "D4_HolographicProjection",
-            "D7_ConstructiveProofShape"
+            "D4_HolographicProjection"
           ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-clock -> [math/arxiv-problems] L-arxiv-problems-theta-double via D3_AdelicArithmetic, D4_HolographicProjection, D7_ConstructiveProofShape"
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-clock -> [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge via D2_CohomologyObstruction, D3_AdelicArithmetic, D4_HolographicProjection"
         }
       ]
     },
@@ -1627,6 +1540,23 @@
         },
         {
           "source_problem_id": "L-log-rank-srr-cancel",
+          "target_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "log-rank",
+          "target_desk": "physlib",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.830742,
+          "transfer_score": 0.910742,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/log-rank] L-log-rank-srr-cancel -> [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "L-log-rank-srr-cancel",
           "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
           "source_domain": "math",
           "target_domain": "local_model",
@@ -1641,23 +1571,6 @@
             "D4_HolographicProjection"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/log-rank] L-log-rank-srr-cancel -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D4_HolographicProjection"
-        },
-        {
-          "source_problem_id": "L-log-rank-srr-cancel",
-          "target_problem_id": "PHYS-P9-02",
-          "source_domain": "math",
-          "target_domain": "physics",
-          "source_desk": "log-rank",
-          "target_desk": "theoreticalphysics_highenergy",
-          "cross_disciplinary": true,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.4849,
-          "transfer_score": 0.5649,
-          "shared_axes": [
-            "D2_CohomologyObstruction",
-            "D4_HolographicProjection"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/log-rank] L-log-rank-srr-cancel -> [physics/theoreticalphysics_highenergy] PHYS-P9-02 via D2_CohomologyObstruction, D4_HolographicProjection"
         }
       ]
     },
@@ -1670,8 +1583,8 @@
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.738395,
-        "transfer_potential": 0.944644,
-        "contour_info_gain": 0.701309,
+        "transfer_potential": 0.970787,
+        "contour_info_gain": 0.678651,
         "model_gap_leverage": 0.44197,
         "oracle_bandwidth": 0.78,
         "redundant_wall_penalty": 0.75
@@ -1695,6 +1608,23 @@
         "D6_OperatorHarmonic"
       ],
       "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-quantum-problems-ame-10-by-10",
+          "target_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "quantum-problems",
+          "target_desk": "physlib",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.823972,
+          "transfer_score": 0.823972,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-ame-10-by-10 -> [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge via D3_AdelicArithmetic, D4_HolographicProjection"
+        },
         {
           "source_problem_id": "L-quantum-problems-ame-10-by-10",
           "target_problem_id": "PHYS-P9-04",
@@ -1729,25 +1659,6 @@
             "D4_HolographicProjection"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-ame-10-by-10 -> [math/quasicrystal-holography] M24-hat-monotile-holographic-4d-2d via D4_HolographicProjection"
-        },
-        {
-          "source_problem_id": "L-quantum-problems-ame-10-by-10",
-          "target_problem_id": "L-arxiv-problems-theta-positive",
-          "source_domain": "physics",
-          "target_domain": "math",
-          "source_desk": "quantum-problems",
-          "target_desk": "arxiv-problems",
-          "cross_disciplinary": true,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.640376,
-          "transfer_score": 0.720376,
-          "shared_axes": [
-            "D1_SymmetryGroup",
-            "D3_AdelicArithmetic",
-            "D4_HolographicProjection",
-            "D6_OperatorHarmonic"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-ame-10-by-10 -> [math/arxiv-problems] L-arxiv-problems-theta-positive via D1_SymmetryGroup, D3_AdelicArithmetic, D4_HolographicProjection, D6_OperatorHarmonic"
         }
       ]
     },
@@ -2172,7 +2083,94 @@
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [math/brownian-buried-points] L-brownian-buried-points-marked-closure via D7_ConstructiveProofShape"
         }
       ]
+    },
+    {
+      "problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+      "domain": "physics",
+      "desk": "physlib",
+      "title": "Condensed Matter / HQEC: Aperiodic Quasicrystal 4D->2D Holographic Erasure & Z2 Chirality Flux",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.76314,
+        "transfer_potential": 0.825,
+        "contour_info_gain": 0.05,
+        "model_gap_leverage": 0.630705,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.85
+      },
+      "wall_reason": "already_proved",
+      "best_flagship_core": "M24",
+      "flagship_resonance": {
+        "M24": 0.742061,
+        "M25": 0.282883,
+        "M26": 0.562198
+      },
+      "top_modules": [
+        "M24",
+        "M02",
+        "M26",
+        "M12"
+      ],
+      "gap_magnitude": 0.367805,
+      "uncovered_axes": [
+        "D2_CohomologyObstruction",
+        "D4_HolographicProjection"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "target_problem_id": "M24-hat-monotile-holographic-4d-2d",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "quasicrystal-holography",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.976336,
+          "transfer_score": 1.056336,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [math/quasicrystal-holography] M24-hat-monotile-holographic-4d-2d via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "target_problem_id": "L-log-rank-srr-cancel",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "log-rank",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.81366,
+          "transfer_score": 0.89366,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [math/log-rank] L-log-rank-srr-cancel via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+          "source_domain": "physics",
+          "target_domain": "local_model",
+          "source_desk": "physlib",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.630705,
+          "transfer_score": 0.710705,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D4_HolographicProjection"
+        }
+      ]
     }
   ],
-  "receipt_sha256": "30df27915424e41a4ad765b6b0c161b7fd659c0889d05250236acd0023b42695"
+  "receipt_sha256": "6af99ede3d1c11aec62b5b6d6cb1c7c199eeb36cd1f24aa683c6b13597811f4c"
 }
