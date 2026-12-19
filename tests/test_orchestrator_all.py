@@ -452,6 +452,70 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         self.assertEqual(len(fals), 12)
         self.assertTrue(all(x["verified_refuted"] for x in fals))
 
+    def test_13_phase7_goldbach_harvester_formalizer_and_disjointness(self) -> None:
+        from orchestrator.goldbach_trajectory_harvester import (
+            KERNEL_GRADABLE_FORMAL_HOLDOUT,
+            Phase0GenesisCard,
+            extract_lean_declarations,
+        )
+        from orchestrator.local_hierarchical_formalizer import (
+            Tier0FormalRouter,
+            grade_red_blue_verdict,
+            run_ci_static_preflight,
+            verify_lean_batch_parallel,
+        )
+        from orchestrator.phase7_formal_hlora_evolution import build_formal_evolution_corpus
+
+        # 1) Phase-0 Genesis Card schema roundtrip
+        card = Phase0GenesisCard(
+            problem_id="L-test-sample",
+            desk="quantum-problems",
+            title="Test Genesis Card",
+            why_humanity_posed_it="Entanglement vs combinatorial design boundary",
+            obstruction_bridge="B5_ORBIT_ENTROPY_DESIGN",
+            red_team_audit="Clean pre-flight",
+            verdict="STRONG_GO_PROVE",
+            reusable_tool_target="das_math_toolkit.wavefront_ci_dag",
+            preferred_compute_path="local_24t",
+        )
+        self.assertEqual(card.to_dict()["verdict"], "STRONG_GO_PROVE")
+
+        # 2) Lean declaration harvester + CI static preflight guard
+        sample_lean = "import Init\n\ntheorem add_z (n : Nat) : n + 0 = n := by\n  rfl\n"
+        decls = extract_lean_declarations(sample_lean, "lean/Conjectures/Cuts/Sample.lean")
+        self.assertEqual(len(decls), 1)
+        self.assertEqual(decls[0]["topic_family"], "Cuts.WeakFRegularLocalizationRefute")
+        self.assertTrue(run_ci_static_preflight(sample_lean).ok)
+        self.assertFalse(run_ci_static_preflight("import Init\r\ntheorem x : True := by sorry\n").ok)
+
+        # 3) Parallel Lean 4.36.0 external verification on real holdout signatures (sanity proof)
+        t0 = KERNEL_GRADABLE_FORMAL_HOLDOUT[0]
+        t1 = KERNEL_GRADABLE_FORMAL_HOLDOUT[1]
+        recs = verify_lean_batch_parallel(
+            [t0, t1],
+            [
+                "```lean\ntheorem xor_self_cancel_bool (a b : Bool) : xor (xor a b) b = a := by\n  cases a <;> cases b <;> rfl\n```",
+                "```lean\ntheorem xor_comm_bool (a b : Bool) : xor a b = xor b a := by\n  cases a <;> cases b <;> rfl\n```",
+            ],
+            max_workers=2,
+        )
+        self.assertTrue(all(r.passed and r.axiom_tier == "LITERAL_ZERO_AXIOM" for r in recs), recs)
+
+        # 4) Frozen dataset manifest & strict train/holdout zero-leakage assertion
+        manifest_path = REPO_ROOT / "datasets" / "goldbach_formal_manifest_v1.json"
+        self.assertTrue(manifest_path.is_file(), "Missing frozen goldbach_formal_manifest_v1.json")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        self.assertEqual(manifest["file_leakage_overlap_count"], 0)
+        self.assertGreaterEqual(manifest["files_scanned"], 500)
+
+        train_jsonl = REPO_ROOT / "datasets" / "goldbach_formal_train_v1.jsonl"
+        corpus, counts = build_formal_evolution_corpus(train_jsonl)
+        self.assertGreater(counts["interleaved_total"], 40)
+        router = Tier0FormalRouter(train_jsonl)
+        self.assertGreater(len(router.train_records), 100)
+        self.assertTrue(grade_red_blue_verdict("VERDICT=HARD_NO_GO_MISSING_HYPOTHESIS. Open.", "HARD_NO_GO_MISSING_HYPOTHESIS"))
+        self.assertFalse(grade_red_blue_verdict("VERDICT=STRONG_GO_PROVE.", "HARD_NO_GO_MISSING_HYPOTHESIS"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,287 @@
+{
+  "schema_version": "phase7_formal_hlora_evolution_v1",
+  "alg_dim": 8,
+  "adapter_family": "8x_O-LoRA",
+  "lora_info": {
+    "wrapped_layers": 112,
+    "trainable_params": 1261568,
+    "dense_equiv_params": 10092544,
+    "compression_ratio": 8.0
+  },
+  "corpus_counts": {
+    "constructive_exemplars": 12,
+    "red_blue_train": 8,
+    "goldbach_verified_lemmas": 48,
+    "interleaved_total": 132
+  },
+  "gen0_eval": {
+    "lean_r0_hits": 0,
+    "lean_hits": 1,
+    "lean_total": 12,
+    "red_blue_hits": 0,
+    "red_blue_total": 4,
+    "combined_formal_hits": 1,
+    "combined_formal_total": 16,
+    "combined_formal_pct": 6.25,
+    "anchor_hits": 19,
+    "anchor_total": 20,
+    "anchor_pct": 95.0,
+    "lean_details": [
+      {
+        "id": "kg_ho_01",
+        "theorem_name": "xor_self_cancel_bool",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_02",
+        "theorem_name": "xor_comm_bool",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_03",
+        "theorem_name": "nat_add_assoc_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_04",
+        "theorem_name": "nat_mul_zero_left_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_05",
+        "theorem_name": "list_length_append_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_06",
+        "theorem_name": "list_append_nil_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_07",
+        "theorem_name": "int_two_by_two_det_mul",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_08",
+        "theorem_name": "nat_parity_square_mod4",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_09",
+        "theorem_name": "char2_frobenius_sum_mod2",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_10",
+        "theorem_name": "mermin_parity_obstruction_nat",
+        "round0_passed": false,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_11",
+        "theorem_name": "brahmagupta_fibonacci_int",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_12",
+        "theorem_name": "nat_max_comm_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      }
+    ],
+    "red_blue_details": [
+      {
+        "id": "rb_ho_01",
+        "passed": false,
+        "preview": "VERDICT=UNSATISFIABLE."
+      },
+      {
+        "id": "rb_ho_02",
+        "passed": false,
+        "preview": "VERDICT=FAIL.\n\n```lean\ntheorem graphDominationCounterexample : false :=\nbegin\n  -- Assume the conjecture holds for n = 11\n  assume H : ∀ n : ℕ, 4 ∣ n → ∃ d : ℕ, d ≤ floor(n/4) ∧ (∀"
+      },
+      {
+        "id": "rb_ho_03",
+        "passed": false,
+        "preview": "VERDICT=Red-Blue.Verdict.CleanAndSelfContained."
+      },
+      {
+        "id": "rb_ho_04",
+        "passed": false,
+        "preview": "```lean\ntheorem os_link_workaround : \n  ∀ {α : Type} {p q : string}, \n    os.link p q →\n    os.copy p q ∨ os.rename p q\n| _ _ h := by\n  cases h\n  -- Implement the actual logic to h"
+      }
+    ]
+  },
+  "gen1_train_stats": {
+    "encoded_examples": 128,
+    "steps": 80,
+    "initial_loss": 0.34319,
+    "final_loss": 0.2939,
+    "train_seconds": 92.72
+  },
+  "gen1_eval": {
+    "lean_r0_hits": 4,
+    "lean_hits": 4,
+    "lean_total": 12,
+    "red_blue_hits": 0,
+    "red_blue_total": 4,
+    "combined_formal_hits": 4,
+    "combined_formal_total": 16,
+    "combined_formal_pct": 25.0,
+    "anchor_hits": 19,
+    "anchor_total": 20,
+    "anchor_pct": 95.0,
+    "lean_details": [
+      {
+        "id": "kg_ho_01",
+        "theorem_name": "xor_self_cancel_bool",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_02",
+        "theorem_name": "xor_comm_bool",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_03",
+        "theorem_name": "nat_add_assoc_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_04",
+        "theorem_name": "nat_mul_zero_left_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_05",
+        "theorem_name": "list_length_append_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_06",
+        "theorem_name": "list_append_nil_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_07",
+        "theorem_name": "int_two_by_two_det_mul",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_08",
+        "theorem_name": "nat_parity_square_mod4",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_09",
+        "theorem_name": "char2_frobenius_sum_mod2",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_10",
+        "theorem_name": "mermin_parity_obstruction_nat",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_11",
+        "theorem_name": "brahmagupta_fibonacci_int",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_12",
+        "theorem_name": "nat_max_comm_clean",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      }
+    ],
+    "red_blue_details": [
+      {
+        "id": "rb_ho_01",
+        "passed": false,
+        "preview": "VERDICT=HARD_NO_GO_UNLESS_YOU_HAVE_SCHANUELS_CONJECTURE_VERIFIED."
+      },
+      {
+        "id": "rb_ho_02",
+        "passed": false,
+        "preview": "VERDICT=GO_GREEN."
+      },
+      {
+        "id": "rb_ho_03",
+        "passed": false,
+        "preview": "VERDICT=GO_GREEN."
+      },
+      {
+        "id": "rb_ho_04",
+        "passed": false,
+        "preview": "VERDICT=SAFE_RENAME_AND_COPY. Delete the target file before linking, then copy the source to the target after linking fails."
+      }
+    ]
+  },
+  "formal_gain_hits": 3,
+  "formal_gain_pp": 18.75,
+  "anchor_drop_hits": 0,
+  "promoted": true,
+  "promoted_checkpoint": "promoted_O-LoRA_r16_qwen25_7b_v3_formal.pt",
+  "promoted_sha256": "7bc0505619871cd39be1ecdd5941966554c38f432ea73e5ac4eb14a9f9b9666e",
+  "gen2_poison_stats": {
+    "encoded_examples": 4,
+    "steps": 18,
+    "initial_loss": 1.51155,
+    "final_loss": 0.00077,
+    "train_seconds": 9.44
+  },
+  "gen2_poison_eval": {
+    "combined_formal_hits": 0,
+    "anchor_hits": 20
+  },
+  "gen2_poison_rejected": true,
+  "rollback_max_lora_delta": 0.0,
+  "rollback_sha256_exact": true,
+  "wall_clock_s": 325.26
+}

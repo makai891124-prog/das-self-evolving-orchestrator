@@ -1,0 +1,110 @@
+{
+  "schema_version": "goldbach_to_das_v1",
+  "files_scanned": 506,
+  "total_verified_bytes": 41054877,
+  "total_verified_lines": 751559,
+  "topic_file_counts": {
+    "BrownianBuriedPoints.FrozenTargets": 8,
+    "Cuts.WeakFRegularLocalizationRefute": 11,
+    "MathEncyclopedia.BochnerRieszHigher": 111,
+    "MathEncyclopedia.BochnerRieszThree": 111,
+    "MathEncyclopedia.CuboidPolynomialTwo": 29,
+    "MathEncyclopedia.KakeyaAllDimensions": 114,
+    "MolsTen.UUTargetKleinThree": 121,
+    "TriangleLogSaving": 1
+  },
+  "total_extracted_train_pool": 16619,
+  "total_extracted_holdout_pool": 4541,
+  "selected_train_count": 248,
+  "selected_holdout_count": 76,
+  "kernel_gradable_holdout_count": 12,
+  "red_blue_train_count": 8,
+  "red_blue_holdout_count": 4,
+  "file_leakage_overlap_count": 0,
+  "top_tactics": [
+    [
+      "have",
+      12559
+    ],
+    [
+      "rw",
+      11611
+    ],
+    [
+      "exact",
+      11445
+    ],
+    [
+      "simp",
+      8309
+    ],
+    [
+      "intro",
+      7661
+    ],
+    [
+      "obtain",
+      3701
+    ],
+    [
+      "refine",
+      3573
+    ],
+    [
+      "norm_num",
+      3067
+    ],
+    [
+      "ring",
+      2755
+    ],
+    [
+      "linarith",
+      2375
+    ],
+    [
+      "positivity",
+      2183
+    ],
+    [
+      "calc",
+      2109
+    ],
+    [
+      "filter_upwards",
+      1941
+    ],
+    [
+      "nlinarith",
+      1194
+    ],
+    [
+      "omega",
+      834
+    ],
+    [
+      "field_simp",
+      543
+    ],
+    [
+      "rcases",
+      417
+    ],
+    [
+      "by_contra",
+      403
+    ],
+    [
+      "cases",
+      375
+    ],
+    [
+      "induction",
+      357
+    ]
+  ],
+  "train_jsonl": "goldbach_formal_train_v1.jsonl",
+  "train_sha256": "5e6f23921b71b1c102df6417b9bd895670dbd3c8b625a5161a43d2ce9ef41ad8",
+  "holdout_jsonl": "goldbach_formal_holdout_v1.jsonl",
+  "holdout_sha256": "17daf5eb0a3e4dc9261121a223ad66638a9fb356e5ef2d4ade7be98f04df81c9"
+}

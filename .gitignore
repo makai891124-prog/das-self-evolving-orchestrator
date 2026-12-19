@@ -7,6 +7,8 @@ ledger/*.sqlite3
 ledger/*.sqlite3-shm
 ledger/*.sqlite3-wal
 ledger/runtime_locks/
+state/
+.licenses/
 .env
 .env.*
 *secret*

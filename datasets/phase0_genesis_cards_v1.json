@@ -1,0 +1,127 @@
+{
+  "schema_version": "phase0_genesis_cards_v1",
+  "generated_utc": "2026-12-19T08:56:00Z",
+  "audit_scope": {
+    "desks_audited": [
+      "mols-ten",
+      "quantum-problems",
+      "log-rank",
+      "kourovka",
+      "optimization-constants"
+    ],
+    "live_ready_tasks_inspected": 44,
+    "strong_go_count": 2,
+    "maybe_search_count": 5,
+    "hard_no_go_open_count": 37
+  },
+  "genesis_cards": [
+    {
+      "problem_id": "L-mols-ten-s3-target-triple-pair",
+      "desk": "mols-ten",
+      "title": "Order-10 3-MOLS Z3 Subsquare Exclusion (s3Block56 Triple-Pair)",
+      "why_humanity_posed_it": "Euler's 36-officers problem extended to k=3 MOLS(10) is the smallest open combinatorial design / OA(5,10) / [5,2,4]_10 MDS code existence problem, tightly coupled to AME(4,10) quantum entanglement states.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "DOWNGRADED BY PHASE-0 RUST SIZING (ba303529): While far-masks are 930/160 orbits, 3-axis {0,1,2} shadow orbits explode to 1.78e13 (~500 PB reflective Lean cert), and both 4-coordinate OA(4,10) projections exist (9/200 and 4/200). Requires a genuine 5-coordinate algebraic/spectral/code-weight obstruction before computation.",
+      "verdict": "NEEDS_DEEPER_THEORY_CUT",
+      "reusable_tool_target": "das_math_toolkit.reflective_exact_cover_certifier (M24)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 2259
+    },
+    {
+      "problem_id": "L-mols-ten-s3-target-triple-triple",
+      "desk": "mols-ten",
+      "title": "Order-10 3-MOLS Z3 Subsquare Exclusion (s3Block66 Triple-Triple)",
+      "why_humanity_posed_it": "Premise 1 of S3ExtremalBranchEliminator closing all 6 (q6,q6) order-3 subsquare blocks; S3TwoFootprints and S3FourHomeSwitch already eliminate two sub-footprints for this exact anchor.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "DOWNGRADED BY PHASE-0 RUST SIZING (ba303529): 41,608/1,241 far-mask orbits and 4.27e13 full 3-axis shadow orbits; S3TwoFootprints (48 shadows, 1.52 MB) and S3FourHomeSwitch (62 shadows, 8.60 MB) cover < 1e-11 of the space. Requires deeper 5-coordinate theory cut.",
+      "verdict": "NEEDS_DEEPER_THEORY_CUT",
+      "reusable_tool_target": "das_math_toolkit.reflective_exact_cover_certifier (M24)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 2259
+    },
+    {
+      "problem_id": "L-quantum-problems-six-dimensional-mub-three",
+      "desk": "quantum-problems",
+      "title": "Maximum Number of Mutually Unbiased Bases in Dimension 6 (Zauner's Problem)",
+      "why_humanity_posed_it": "d = 6 = 2*3 is the smallest non-prime-power dimension for quantum state tomography and complementary observables; solved Sept 24, 2026 via 78.93 MB binary64 branch-and-bound certificate.",
+      "obstruction_bridge": "B4_HYPERCOMPLEX_ENVELOPE",
+      "red_team_audit": "Proved true in Sept 2026 preprint, but raw 151.7M float64 box checks cannot replay directly in Lean 4 without 100x-1000x exact dyadic/Fourier certificate compression.",
+      "verdict": "MAYBE_SEARCH",
+      "reusable_tool_target": "das_math_toolkit.dyadic_interval_mub_certifier",
+      "preferred_compute_path": "local_gpu_tier1",
+      "score_hint": 1650
+    },
+    {
+      "problem_id": "L-quantum-problems-bmv-word-lower",
+      "desk": "quantum-problems",
+      "title": "Hagele Refined BMV Complex-Matrix Word Lower Bound",
+      "why_humanity_posed_it": "Tests whether Bessis-Moussa-Villani trace positivity extends to refined non-commutative exponential words over complex PSD matrices (upper bound refuted Mar 2026 by Cha & Lee at d=3, n=m=5).",
+      "obstruction_bridge": "B4_HYPERCOMPLEX_ENVELOPE",
+      "red_team_audit": "HARD_NO_GO (GPU FALSIFIER SWEPT IN 16s): 184,320+ RTX 4070 Ti SUPER complex-Hermitian Adam gradient trajectories across mild & stiff near-singular spectra (lambda in [-14, 0], d=3..6, n,m<=6) stayed strictly >= 1.00000539. Proving is open; abort refutation.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.noncommutative_trace_falsifier",
+      "preferred_compute_path": "local_gpu_tier1",
+      "score_hint": 1650
+    },
+    {
+      "problem_id": "L-log-rank-srr-cancel",
+      "desk": "log-rank",
+      "title": "Log-Rank SRR Cancel & MCG Extension Traps (All 7/7 Log-Rank Tasks)",
+      "why_humanity_posed_it": "Lovasz-Saks Log-Rank Conjecture links algebraic matrix rank to deterministic communication complexity; equivalent reformulations look deceptively elementary.",
+      "obstruction_bridge": "B1_COHOMOLOGY_CONTEXTUALITY",
+      "red_team_audit": "PROVED TRAP: Both srr-cancel (732p) and mcg-extension (2,172p) are 100% equivalent to the full open Log-Rank Conjecture via SrrBridge/McgBridge + protocol-tree Mobius embedding.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 732
+    },
+    {
+      "problem_id": "L-quantum-problems-ame-10-by-10",
+      "desk": "quantum-problems",
+      "title": "All 9 Open AME(n,d) States & APPT/PPT^2 Quantum Problems (11/13 Tasks)",
+      "why_humanity_posed_it": "Absolutely Maximally Entangled states generalize quantum error-correcting MDS codes and holographic tensor networks to non-prime-power dimensions.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "HARD_NO_GO_OPEN: All 9 AME targets are open white spots in Huber-Wyderka table; SpecPoint192/DAS-Arf-IQP strictly obey the BQP boundary and do not search continuous non-stabilizer 10^10-dim states.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "quantum_twin_qpu",
+      "score_hint": 1652
+    },
+    {
+      "problem_id": "L-kourovka-coprime-factor-class-bound",
+      "desk": "kourovka",
+      "title": "Kourovka Finite Group Theory Desk (16/17 Open; 1 Bounded Refutation Probe)",
+      "why_humanity_posed_it": "Tests deep conjugacy-class, Sylow, and order-spectrum rigidity of finite simple and solvable groups.",
+      "obstruction_bridge": "B2_POSET_MOBIUS_GROUPS",
+      "red_team_audit": "HARD_NO_GO_OPEN on 16/17: Mathlib lacks CFSG (COTG covers concrete H^2/H^3 cohomology, not CFSG); D_60 fails gcd(6,10)=2!=1; partition-factorial verified up to n=3000 with last hit 39.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1662
+    },
+    {
+      "problem_id": "L-triangle-log-saving-lx3",
+      "desk": "triangle-log-saving",
+      "title": "F2[X] Single-Monomial Shift Irreducible Coverage Density > 1/3 + c",
+      "why_humanity_posed_it": "Function-field F2[X] analogue of Romanoff/de Polignac covering: links GF(2)[X] LFSR/coding-theory Hamming-distance-1 irreducible neighbors directly to uniform twin-prime singular series beyond the classical theta=1/2 sieve barrier.",
+      "obstruction_bridge": "B7_CHAR_P_NORMAL_FORM",
+      "red_team_audit": "REMOTE ACCEPTED (+1,352 pts, submission be2574fb304694716199a8153df71ae0bcbe3a54): Compiled in 38.26s (peak 1.24 GiB) + leck replay 22.88s (kernel 2.56s, peak 1.26 GiB), strictly [Classical.choice, Quot.sound, propext].",
+      "verdict": "ACCEPTED_VERIFIED",
+      "reusable_tool_target": "das_math_toolkit.grobner_free_normal_form (M21) + F2[X] Hardy-Littlewood sieve",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1338
+    },
+    {
+      "problem_id": "L-brownian-buried-points-clock",
+      "desk": "brownian-buried-points",
+      "title": "Planar Brownian Motion HClass Polynomial Lower Mass Bound (Clock)",
+      "why_humanity_posed_it": "Establishes uniform polynomial lower occupation mass on Menger unbounded-arc-order classes R(T f 1) x without needing SLE_6 exponents or Makarov LIL.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "DOWNGRADED BY RED-BLUE AUDIT (b6ad7187): Measurability is clean, but 3 unresolved mathematical walls remain: (1) alpha < 2 union-bound & outer-boundary exposed-point obstruction, (2) non-transitivity / Hawaiian-earring obstruction at cut points x not in K(T f 1), (3) unreconstructed deficit-transfer contradiction mechanism.",
+      "verdict": "NEEDS_DEEPER_THEORY_CUT",
+      "reusable_tool_target": "das_math_toolkit.wavefront_ci_dag (M20)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1287
+    }
+  ]
+}

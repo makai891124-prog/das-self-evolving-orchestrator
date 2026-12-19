@@ -374,17 +374,32 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="DAS 18-Repository Self-Evolving AGI Orchestrator")
     parser.add_argument(
         "--mode",
-        choices=("six-hour-cycle", "status", "portfolio-audit"),
+        choices=("six-hour-cycle", "status", "portfolio-audit", "goldbach-frontier-sprint"),
         default="six-hour-cycle",
     )
     parser.add_argument("--max-tasks", type=int, default=4)
     parser.add_argument("--teacher-quota", type=int, default=DEFAULT_MAX_TEACHER_QUOTA_PER_CYCLE)
     parser.add_argument("--strict-live-llm-only", action="store_true")
     parser.add_argument("--disable-inprocess-gpu-llm", action="store_true")
+    parser.add_argument("--adapter-mode", type=str, default="promoted_v2")
     args = parser.parse_args()
 
     orch_root = Path(__file__).resolve().parents[1]
     port_root = resolve_portfolio_root()
+
+    if args.mode == "goldbach-frontier-sprint":
+        from orchestrator.local_hierarchical_formalizer import evaluate_local_hierarchical_formalizer
+
+        out_path = orch_root / "results" / "latest_goldbach_frontier_sprint.json"
+        rep = evaluate_local_hierarchical_formalizer(
+            orchestrator_root=orch_root,
+            adapter_mode=args.adapter_mode,
+            tier1_repair_rounds=2,
+            enable_tier2_escalation=not args.disable_inprocess_gpu_llm,
+            output_json=out_path,
+        )
+        print(json.dumps(rep["summary"], indent=2, ensure_ascii=False))
+        return
 
     if args.mode == "portfolio-audit":
         rep = scan_portfolio_health(port_root)

@@ -1,0 +1,243 @@
+{
+  "schema_version": "phase7_local_formalizer_eval_v1",
+  "holdout_manifest_sha256": "17daf5eb0a3e4dc9261121a223ad66638a9fb356e5ef2d4ade7be98f04df81c9",
+  "tier1": {
+    "model_name": "Qwen/Qwen2.5-7B-Instruct",
+    "adapter_mode": "promoted_H-LoRA_r16_qwen25_7b_v3_formal.pt",
+    "adapter_loaded": true,
+    "adapter_sha256": "34955e351450595d6adbb8c6bc1d7ba3f1dc64aaa3f94c5dce959b58981d8f04",
+    "peak_vram_mib": 5859.91
+  },
+  "tier2": {
+    "enabled": true,
+    "escalated_count": 6,
+    "rescued_count": 0,
+    "available_on_disk": true,
+    "started": true
+  },
+  "summary": {
+    "lean_holdout_total": 12,
+    "lean_tier1_round0_passed": 5,
+    "lean_tier1_total_passed": 6,
+    "lean_tier2_rescued": 0,
+    "lean_total_local_passed": 6,
+    "lean_local_offload_rate": 0.5,
+    "red_blue_holdout_total": 4,
+    "red_blue_holdout_passed": 1,
+    "red_blue_accuracy": 0.25,
+    "combined_local_pass_count": 7,
+    "combined_total": 16,
+    "combined_local_rate": 0.4375,
+    "wall_clock_s": 381.12
+  },
+  "lean_tasks": [
+    {
+      "id": "kg_ho_01",
+      "topic": "char2_normal_form",
+      "theorem_name": "xor_self_cancel_bool",
+      "require_literal_zero_axioms": true,
+      "round0_passed": true,
+      "passed": true,
+      "solved_by": "tier1_r0",
+      "attempts": 1,
+      "axiom_tier": "LITERAL_ZERO_AXIOM",
+      "axioms_used": [],
+      "last_diagnostics": "'_das_sig_check_81c721c9aeb3c0ed' does not depend on any axioms",
+      "last_code": "theorem xor_self_cancel_bool (a b : Bool) : xor (xor a b) b = a := by\n  cases a <;> cases b <;> rfl\n"
+    },
+    {
+      "id": "kg_ho_02",
+      "topic": "char2_normal_form",
+      "theorem_name": "xor_comm_bool",
+      "require_literal_zero_axioms": true,
+      "round0_passed": true,
+      "passed": true,
+      "solved_by": "tier1_r0",
+      "attempts": 1,
+      "axiom_tier": "LITERAL_ZERO_AXIOM",
+      "axioms_used": [],
+      "last_diagnostics": "'_das_sig_check_b309b484fe5f8cae' does not depend on any axioms",
+      "last_code": "theorem xor_comm_bool (a b : Bool) : xor a b = xor b a := by\n  cases a <;> cases b <;> rfl\n"
+    },
+    {
+      "id": "kg_ho_03",
+      "topic": "arithmetic_descent",
+      "theorem_name": "nat_add_assoc_clean",
+      "require_literal_zero_axioms": true,
+      "round0_passed": true,
+      "passed": true,
+      "solved_by": "tier1_r0",
+      "attempts": 1,
+      "axiom_tier": "LITERAL_ZERO_AXIOM",
+      "axioms_used": [],
+      "last_diagnostics": "'_das_sig_check_c306fe5de6326e9a' does not depend on any axioms",
+      "last_code": "theorem nat_add_assoc_clean (a b c : Nat) : (a + b) + c = a + (b + c) := by\n  induction c with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ ih\n"
+    },
+    {
+      "id": "kg_ho_04",
+      "topic": "arithmetic_descent",
+      "theorem_name": "nat_mul_zero_left_clean",
+      "require_literal_zero_axioms": true,
+      "round0_passed": false,
+      "passed": false,
+      "solved_by": "PENDING_TEACHER_ESCALATION",
+      "attempts": 4,
+      "axiom_tier": "REJECTED",
+      "axioms_used": [],
+      "last_diagnostics": "CandidateProof.lean:4:17: error: Tactic `rfl` failed: The left-hand side\n  0 * (k + 1)\nis not definitionally equal to the right-hand side\n  0\n\ncase succ\nk : Nat\nih : 0 * k = 0\n⊢ 0 * (k + 1) = 0\n'_das_sig_check_36bb6e189dea1381' depends on axioms: [sorryAx]",
+      "last_code": "theorem nat_mul_zero_left_clean (n : Nat) : 0 * n = 0 := by\n  induction n with\n  | zero => rfl\n  | succ k ih => rfl\n"
+    },
+    {
+      "id": "kg_ho_05",
+      "topic": "combinatorial_design",
+      "theorem_name": "list_length_append_clean",
+      "require_literal_zero_axioms": true,
+      "round0_passed": false,
+      "passed": false,
+      "solved_by": "PENDING_TEACHER_ESCALATION",
+      "attempts": 4,
+      "axiom_tier": "REJECTED",
+      "axioms_used": [],
+      "last_diagnostics": "CandidateProof.lean:3:11: error: Tactic `rfl` failed: The left-hand side\n  ([] ++ ys).length\nis not definitionally equal to the right-hand side\n  [].length + ys.length\n\ncase nil\nα : Type\nys : List α\n⊢ ([] ++ ys).length = [].length + ys.length\nCandidateProof.lean:4:20: error: Type mismatch\n  congrArg Nat.add ih\nhas type",
+      "last_code": "theorem list_length_append_clean (α : Type) (xs ys : List α) : (xs ++ ys).length = xs.length + ys.length := by\n  induction xs with\n  | nil => rfl\n  | cons x xs ih => exact congrArg Nat.add ih\n"
+    },
+    {
+      "id": "kg_ho_06",
+      "topic": "wavefront_dag",
+      "theorem_name": "list_append_nil_clean",
+      "require_literal_zero_axioms": true,
+      "round0_passed": false,
+      "passed": true,
+      "solved_by": "tier1_r1",
+      "attempts": 2,
+      "axiom_tier": "LITERAL_ZERO_AXIOM",
+      "axioms_used": [],
+      "last_diagnostics": "'_das_sig_check_fd418f994ba9528e' does not depend on any axioms",
+      "last_code": "theorem list_append_nil_clean (α : Type) (xs : List α) : xs ++ [] = xs := by\n  induction xs with\n  | nil => rfl\n  | cons x xs ih => exact congrArg (List.cons x) ih\n"
+    },
+    {
+      "id": "kg_ho_07",
+      "topic": "arithmetic_descent",
+      "theorem_name": "int_two_by_two_det_mul",
+      "require_literal_zero_axioms": false,
+      "round0_passed": false,
+      "passed": false,
+      "solved_by": "PENDING_TEACHER_ESCALATION",
+      "attempts": 4,
+      "axiom_tier": "REJECTED",
+      "axioms_used": [],
+      "last_diagnostics": "CandidateProof.lean:5:9: error: unknown tactic\nCandidateProof.lean:3:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (?a + ?b) * ?c\nin the target expression\n  a * e * (c * f + d * h) + b * g * (c * f + d * h) = a * e * c * f + a * e * d * h + b * g * c * f + b * g * d * h\n\na b c d e f g ",
+      "last_code": "theorem int_two_by_two_det_mul (a b c d e f g h : Int) : ((a * e + b * g) * (c * f + d * h) - (a * f + b * h) * (c * e + d * g)) = (a * d - b * c) * (e * h - f * g) := by\n  have h1 : (a * e + b * g) * (c * f + d * h) = a * e * c * f + a * e * d * h + b * g * c * f + b * g * d * h := by\n    rw [Int.add_mul, Int.add_mul, Int.mul_add, Int.mul_add]\n    simp [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]\n    <;> ring_nf\n    <;> rfl\n  have h2 : (a * f + b * h) * (c * e + d * g) = a * f * c * e + a * f * d * g + b * h * c * e + b * h * d * g := by\n    rw [Int.add_mul, Int.add_mul, Int.mul_add, Int.mul_add]\n    simp [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]\n    <;> ring_nf\n    <;> rfl\n  have h3 : (a * d - b * c) * (e * h - f * g) = a * d * e * h - a * d * f * g - b * c * e * h + b * c * f * g := by\n    rw [Int.sub_mul, Int.sub_mul, Int.mul_sub, Int.mul_sub]\n    simp [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]\n    <;> ring_nf\n    <;> rfl\n  rw [h1, h2, h3]\n  have h4 : a * e * c * f + a * e * d * h + b *\n"
+    },
+    {
+      "id": "kg_ho_08",
+      "topic": "char2_normal_form",
+      "theorem_name": "nat_parity_square_mod4",
+      "require_literal_zero_axioms": false,
+      "round0_passed": false,
+      "passed": false,
+      "solved_by": "PENDING_TEACHER_ESCALATION",
+      "attempts": 4,
+      "axiom_tier": "REJECTED",
+      "axioms_used": [],
+      "last_diagnostics": "CandidateProof.lean:30:0: error: unexpected token 'theorem'; expected '(', ':=', '|' or term\nCandidateProof.lean:10:6: error: No goals to be solved\nCandidateProof.lean:17:6: error: No goals to be solved\nCandidateProof.lean:24:6: error: No goals to be solved\nCandidateProof.lean:30:0: error: Missing cases:\nCandidateProof",
+      "last_code": "theorem nat_parity_square_mod4 (n : Nat) : (n * n) % 4 = 0 ∨ (n * n) % 4 = 1 := by\n  have h : n % 4 = 0 ∨ n % 4 = 1 ∨ n % 4 = 2 ∨ n % 4 = 3 := by omega\n  rcases h with h | h | h | h\n  · -- n ≡ 0 (mod 4), so n² ≡ 0 (mod 4)\n    have : n * n % 4 = 0 := by\n      have : n % 4 = 0 := h\n      have : (n * n) % 4 = ((n % 4) * (n % 4)) % 4 := by\n        rw [Nat.mul_mod]\n      rw [this, h]\n      rfl\n    exact Or.inl this\n  · -- n ≡ 1 (mod 4), so n² ≡ 1 (mod 4)\n    have : n * n % 4 = 1 := by\n      have : (n * n) % 4 = ((n % 4) * (n % 4)) % 4 := by\n        rw [Nat.mul_mod]\n      rw [this, h]\n      rfl\n    exact Or.inr this\n  · -- n ≡ 2 (mod 4), so n² ≡ 0 (mod 4)\n    have : n * n % 4 = 0 := by\n      have : (n * n) % 4 = ((n % 4) * (n % 4)) % 4 := by\n        rw [Nat.mul_mod]\n      rw [this, h]\n      rfl\n    exact Or.inl this\n  · -- n ≡ 3 (mod 4), so n² ≡ 1 (mod 4)\n    have : n * n % 4 = 1 := by\n      have\n"
+    },
+    {
+      "id": "kg_ho_09",
+      "topic": "char2_normal_form",
+      "theorem_name": "char2_frobenius_sum_mod2",
+      "require_literal_zero_axioms": false,
+      "round0_passed": false,
+      "passed": false,
+      "solved_by": "PENDING_TEACHER_ESCALATION",
+      "attempts": 4,
+      "axiom_tier": "REJECTED",
+      "axioms_used": [],
+      "last_diagnostics": "CandidateProof.lean:21:10: error: unexpected token 'theorem'; expected '['\nCandidateProof.lean:3:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (?n + ?m) * ?k\nin the target expression\n  a * (a + b) + b * (a + b) = a * a + b * a + b * a + b * b\n\na b : Nat\n⊢ a * (a + b) + b * (a + b) = a ",
+      "last_code": "theorem char2_frobenius_sum_mod2 (a b : Nat) : ((a + b) * (a + b)) % 2 = (a * a + b * b) % 2 := by\n  have h1 : (a + b) * (a + b) = a * a + b * a + b * a + b * b := by\n    rw [Nat.add_mul, Nat.add_mul, Nat.mul_add, Nat.mul_add]\n    rw [Nat.add_assoc, Nat.add_assoc (a * a)]\n    rw [← Nat.add_assoc (b * a), ← Nat.add_assoc (b * a)]\n    rw [Nat.add_comm (b * a) (b * a)]\n    rfl\n  have h2 : (b * a + b * a) % 2 = 0 := by\n    have h : b * a + b * a = 2 * (b * a) := by\n      rw [Nat.add_comm, Nat.two_mul]\n    rw [h, Nat.mul_mod_right]\n  have h3 : (a * a + b * a + b * a + b * b) % 2 = (a * a + b * b) % 2 := by\n    have key : ∀ k : Nat, (a * a + k + b * b) % 2 = (a * a + b * b) % 2 := by\n      intro k\n      have h : a * a + k + b * b = (a * a + b * b) + k := by omega\n      rw [h]\n      have h2 : ((a * a + b * b) + k) % 2 = ((a * a + b * b) % 2 + k % 2) % 2 := Nat.add_mod\n      rw [h2]\n      have : k % 2 = 0 ∨ k % 2 = 1 := Nat.mod_two_eq_zero_or_one k\n      rcases this with h0 | h1\n      · rw\n"
+    },
+    {
+      "id": "kg_ho_10",
+      "topic": "quantum_contextuality",
+      "theorem_name": "mermin_parity_obstruction_nat",
+      "require_literal_zero_axioms": false,
+      "round0_passed": true,
+      "passed": true,
+      "solved_by": "tier1_r0",
+      "attempts": 1,
+      "axiom_tier": "STANDARD_AXIOMS",
+      "axioms_used": [
+        "propext",
+        "Quot.sound"
+      ],
+      "last_diagnostics": "'_das_sig_check_7708d874b36422c6' depends on axioms: [propext, Quot.sound]",
+      "last_code": "theorem mermin_parity_obstruction_nat (x0 x1 x2 x3 x4 x5 x6 x7 x8 : Nat) : ((x0 + x1 + x2) + (x3 + x4 + x5) + (x6 + x7 + x8) + (x0 + x3 + x6) + (x1 + x4 + x7) + (x2 + x5 + x8)) % 2 = 0 := by\n  omega\n"
+    },
+    {
+      "id": "kg_ho_11",
+      "topic": "arithmetic_descent",
+      "theorem_name": "brahmagupta_fibonacci_int",
+      "require_literal_zero_axioms": false,
+      "round0_passed": false,
+      "passed": false,
+      "solved_by": "PENDING_TEACHER_ESCALATION",
+      "attempts": 4,
+      "axiom_tier": "REJECTED",
+      "axioms_used": [],
+      "last_diagnostics": "CandidateProof.lean:8:61: error: unknown tactic\nCandidateProof.lean:5:27: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (?a - ?b) * ?c\nin the target expression\n  a * c * (a * c - b * d) - b * d * (a * c - b * d) =\n    a * c * (a * c) - a * c * (b * d) - b * d * (a * c) + b * d * (b * d)\n\na",
+      "last_code": "theorem brahmagupta_fibonacci_int (a b c d : Int) : (a * a + b * b) * (c * c + d * d) = (a * c - b * d) * (a * c - b * d) + (a * d + b * c) * (a * d + b * c) := by\n  have h1 : (a * c - b * d) * (a * c - b * d) = a * a * c * c - 2 * (a * c * (b * d)) + b * b * d * d := by\n    calc (a * c - b * d) * (a * c - b * d)\n        = (a * c) * (a * c) - (a * c) * (b * d) - (b * d) * (a * c) + (b * d) * (b * d) := by\n          rw [Int.sub_mul, Int.sub_mul, Int.mul_sub, Int.mul_sub]\n          omega\n      _ = a * a * c * c - 2 * (a * c * (b * d)) + b * b * d * d := by\n          have h2 : (a * c) * (a * c) = a * a * c * c := by ring\n          have h3 : (b * d) * (b * d) = b * b * d * d := by ring\n          have h4 : (a * c) * (b * d) + (b * d) * (a * c) = 2 * (a * c * (b * d)) := by ring\n          rw [h2, h3]\n          omega\n\n  have h2 : (a * d + b * c) * (a * d + b * c) = a * a * d * d + 2 * (a * d * (b * c)) + b * b * c * c := by\n    calc (\n"
+    },
+    {
+      "id": "kg_ho_12",
+      "topic": "wavefront_dag",
+      "theorem_name": "nat_max_comm_clean",
+      "require_literal_zero_axioms": false,
+      "round0_passed": true,
+      "passed": true,
+      "solved_by": "tier1_r0",
+      "attempts": 1,
+      "axiom_tier": "STANDARD_AXIOMS",
+      "axioms_used": [
+        "propext",
+        "Quot.sound"
+      ],
+      "last_diagnostics": "'_das_sig_check_e31dc57e784a5558' depends on axioms: [propext, Quot.sound]",
+      "last_code": "theorem nat_max_comm_clean (a b : Nat) : max a b = max b a := by\n  omega\n"
+    }
+  ],
+  "red_blue_tasks": [
+    {
+      "id": "rb_ho_01",
+      "problem_id": "L-math-encyclopedia-real-exp-theory-decision",
+      "expected_verdict": "HARD_NO_GO_MISSING_HYPOTHESIS",
+      "passed": true,
+      "solved_by": "tier1_qwen7b",
+      "response_excerpt": "VERDICT=HARD_NO_GO_MISSING_HYPOTHESIS. Abort immediately."
+    },
+    {
+      "id": "rb_ho_02",
+      "problem_id": "L-written-on-the-wall-quartile-two-domination",
+      "expected_verdict": "HARD_NO_GO_VARIANT_MISMATCH",
+      "passed": false,
+      "solved_by": "unresolved",
+      "response_excerpt": "VERDICT=HARD_NO_GO_MISSING_HYPOTHESIS. Abort immediately."
+    },
+    {
+      "id": "rb_ho_03",
+      "problem_id": "L-brownian-buried-points-frozen-targets",
+      "expected_verdict": "STRONG_GO_PROVE",
+      "passed": false,
+      "solved_by": "unresolved",
+      "response_excerpt": "VERDICT=HARD_NO_GO_IMPLIES_OPEN_OR_UNAVAILABLE_DEEP_THEOREM. Abort formalization before coding."
+    },
+    {
+      "id": "rb_ho_04",
+      "problem_id": "CI-GUARD-EXFAT-HARDLINK",
+      "expected_verdict": "USE_BUNDLE_SUBMIT_GAP_WITH_DRY_RUN",
+      "passed": false,
+      "solved_by": "unresolved",
+      "response_excerpt": "VERDICT=FIX_LF_AND_STRIP_FORBIDDEN_DOCSTRING. 1) Normalize every `.lean` file to strict LF (`\\n`). 2) Strip forbidden tokens (`Lean`, quotes `\"`, guillemets, `%`, control chars like `\\a`) from docstrings and comments, then re-verify with `--dry-run` (`prefligh"
+    }
+  ]
+}
