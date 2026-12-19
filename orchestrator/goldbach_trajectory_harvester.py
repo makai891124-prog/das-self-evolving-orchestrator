@@ -610,12 +610,22 @@ def extract_lean_declarations(
 
 
 def discover_verified_proofs_root(explicit_root: Optional[Path] = None) -> Optional[Path]:
-    """Locate verified proofs directory cleanly via CLI arg or env var (zero hardcoded user paths)."""
+    """Locate verified proofs directory cleanly via CLI arg, env var, or sibling portfolio auto-discovery
+    (zero hardcoded user paths)."""
     if explicit_root is not None and explicit_root.is_dir():
         return explicit_root
     env_val = os.environ.get("GOLDBACH_VERIFIED_PROOFS_ROOT", "").strip()
     if env_val and Path(env_val).is_dir():
         return Path(env_val)
+    # Auto-discover sibling verified proofs repo or local archived remote-verified math submissions
+    orch_root = Path(__file__).resolve().parents[1]
+    port_root = orch_root.parent
+    for cand in (
+        port_root / "goldbach-verified-lean4-proofs",
+        orch_root / "research" / "verified_math_submissions",
+    ):
+        if cand.is_dir() and any(cand.rglob("*.lean")):
+            return cand
     return None
 
 

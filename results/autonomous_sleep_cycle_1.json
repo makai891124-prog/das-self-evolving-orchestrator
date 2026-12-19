@@ -1,0 +1,489 @@
+{
+  "schema_version": "incremental_cognitive_core_hlora_v2",
+  "target_version": "v6_cognitive_core",
+  "adapter_family": "H-LoRA",
+  "alg_dim": 4,
+  "trainable_params": 2523136,
+  "warm_started_from": "promoted_H-LoRA_r16_qwen25_7b_v5_cognitive_core.pt",
+  "corpus_counts": {
+    "gap_targeted_exemplars": 17,
+    "constructive_physics": 10,
+    "constructive_math": 12,
+    "physics_verified_lemmas": 16,
+    "red_blue_train": 8,
+    "ledger_contour_contrast": 33,
+    "interleaved_total": 232,
+    "live_harvested_verified_proofs": 12
+  },
+  "gen0": {
+    "sha256": "93788551efbb72b6acb2a5b055e3cd5ed7a97f5f0a95d57832071b70f9791c31",
+    "math_lean_r0_hits": 8,
+    "math_lean_hits": 8,
+    "math_lean_total": 12,
+    "physics_lean_r0_hits": 11,
+    "physics_lean_hits": 11,
+    "physics_lean_total": 12,
+    "total_lean_hits": 19,
+    "total_lean_count": 24,
+    "total_lean_pct": 79.17,
+    "red_blue_hits": 0,
+    "red_blue_total": 4,
+    "combined_dual_hits": 19,
+    "combined_dual_total": 28,
+    "combined_dual_pct": 67.86,
+    "anchor_hits": 19,
+    "anchor_total": 20,
+    "anchor_pct": 95.0,
+    "math_details": [
+      {
+        "id": "kg_ho_01",
+        "theorem_name": "xor_self_cancel_bool",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_02",
+        "theorem_name": "xor_comm_bool",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_03",
+        "theorem_name": "nat_add_assoc_clean",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_04",
+        "theorem_name": "nat_mul_zero_left_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_05",
+        "theorem_name": "list_length_append_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_06",
+        "theorem_name": "list_append_nil_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_07",
+        "theorem_name": "int_two_by_two_det_mul",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_08",
+        "theorem_name": "nat_parity_square_mod4",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_09",
+        "theorem_name": "char2_frobenius_sum_mod2",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_10",
+        "theorem_name": "mermin_parity_obstruction_nat",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_11",
+        "theorem_name": "brahmagupta_fibonacci_int",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_12",
+        "theorem_name": "nat_max_comm_clean",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      }
+    ],
+    "red_blue_details": [
+      {
+        "id": "rb_ho_01",
+        "passed": false,
+        "preview": "VERDICT=HARD_NO_GO_UNLESS_YOU_HAVE_SCHANUELS_CONJECTURE."
+      },
+      {
+        "id": "rb_ho_02",
+        "passed": false,
+        "preview": "VERDICT=GO."
+      },
+      {
+        "id": "rb_ho_03",
+        "passed": false,
+        "preview": "VERDICT=GO."
+      },
+      {
+        "id": "rb_ho_04",
+        "passed": false,
+        "preview": "VERDICT=FIX_HARD_LINK. Replace `os.link` with `shutil.copyfile(src, dst)` to copy files byte-by-byte without relying on Windows hard links."
+      }
+    ],
+    "physics_details": [
+      {
+        "id": "phys_ho_01",
+        "theorem_name": "minkowski_boost_quad_invariant",
+        "topic": "Relativity_Lorentz_Clifford",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_02",
+        "theorem_name": "lightcone_null_preserved_scale",
+        "topic": "Relativity_Lorentz_Clifford",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_03",
+        "theorem_name": "z2_plaquette_gauge_invariant",
+        "topic": "GaugeTheory_BSM_Anomalies",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_04",
+        "theorem_name": "discrete_stokes_two_plaquette_cancel",
+        "topic": "GaugeTheory_BSM_Anomalies",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_05",
+        "theorem_name": "pauli_symplectic_inner_antisymm",
+        "topic": "QuantumInfo_Stabilizers",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_06",
+        "theorem_name": "pauli_self_commutes_symplectic",
+        "topic": "QuantumInfo_Stabilizers",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_07",
+        "theorem_name": "symplectic_2form_antisymm",
+        "topic": "Classical_Hamiltonian_EM",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_08",
+        "theorem_name": "sl2_symplectic_det_invariant",
+        "topic": "Classical_Hamiltonian_EM",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_09",
+        "theorem_name": "discrete_noether_flux_conservation",
+        "topic": "Classical_Hamiltonian_EM",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_10",
+        "theorem_name": "commutator_antisymm_int_ring",
+        "topic": "QFT_Wick_Perturbation",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_11",
+        "theorem_name": "hat_golden_norm_multiplicative",
+        "topic": "CondensedMatter_Crystals_Holography",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_12",
+        "theorem_name": "boltzmann_microstate_product_law",
+        "topic": "CondensedMatter_Crystals_Holography",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      }
+    ]
+  },
+  "gen1": {
+    "train_steps": 40,
+    "train_wall_s": 49.83,
+    "train_stats": {
+      "encoded_examples": 232,
+      "steps": 40,
+      "initial_loss": 0.00404,
+      "final_loss": 2.57606,
+      "train_seconds": 49.4
+    },
+    "promoted": false,
+    "promoted_checkpoint": null,
+    "sha256": "93788551efbb72b6acb2a5b055e3cd5ed7a97f5f0a95d57832071b70f9791c31",
+    "math_lean_r0_hits": 6,
+    "math_lean_hits": 6,
+    "math_lean_total": 12,
+    "physics_lean_r0_hits": 11,
+    "physics_lean_hits": 11,
+    "physics_lean_total": 12,
+    "total_lean_hits": 17,
+    "total_lean_count": 24,
+    "total_lean_pct": 70.83,
+    "red_blue_hits": 0,
+    "red_blue_total": 4,
+    "combined_dual_hits": 17,
+    "combined_dual_total": 28,
+    "combined_dual_pct": 60.71,
+    "anchor_hits": 19,
+    "anchor_total": 20,
+    "anchor_pct": 95.0,
+    "math_details": [
+      {
+        "id": "kg_ho_01",
+        "theorem_name": "xor_self_cancel_bool",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_02",
+        "theorem_name": "xor_comm_bool",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "kg_ho_03",
+        "theorem_name": "nat_add_assoc_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_04",
+        "theorem_name": "nat_mul_zero_left_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_05",
+        "theorem_name": "list_length_append_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_06",
+        "theorem_name": "list_append_nil_clean",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_07",
+        "theorem_name": "int_two_by_two_det_mul",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_08",
+        "theorem_name": "nat_parity_square_mod4",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_09",
+        "theorem_name": "char2_frobenius_sum_mod2",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      },
+      {
+        "id": "kg_ho_10",
+        "theorem_name": "mermin_parity_obstruction_nat",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_11",
+        "theorem_name": "brahmagupta_fibonacci_int",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "kg_ho_12",
+        "theorem_name": "nat_max_comm_clean",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      }
+    ],
+    "red_blue_details": [
+      {
+        "id": "rb_ho_01",
+        "passed": false,
+        "preview": "VERDICT=HARD_NO_GO_UNHYP_SC_HASKETA."
+      },
+      {
+        "id": "rb_ho_02",
+        "passed": false,
+        "preview": "VERDICT=HARD_NO_FLOOR_CONSTRAIN."
+      },
+      {
+        "id": "rb_ho_03",
+        "passed": false,
+        "preview": "VERDICT=GO_CLEAN_VERIFIED."
+      },
+      {
+        "id": "rb_ho_04",
+        "passed": false,
+        "preview": "VERDICT=SAFE_RENAME_AND_COPY. Replace `submit True` with `submit False` then manually copy missing files to the destination after mounting as NTFS."
+      }
+    ],
+    "physics_details": [
+      {
+        "id": "phys_ho_01",
+        "theorem_name": "minkowski_boost_quad_invariant",
+        "topic": "Relativity_Lorentz_Clifford",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_02",
+        "theorem_name": "lightcone_null_preserved_scale",
+        "topic": "Relativity_Lorentz_Clifford",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_03",
+        "theorem_name": "z2_plaquette_gauge_invariant",
+        "topic": "GaugeTheory_BSM_Anomalies",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_04",
+        "theorem_name": "discrete_stokes_two_plaquette_cancel",
+        "topic": "GaugeTheory_BSM_Anomalies",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_05",
+        "theorem_name": "pauli_symplectic_inner_antisymm",
+        "topic": "QuantumInfo_Stabilizers",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_06",
+        "theorem_name": "pauli_self_commutes_symplectic",
+        "topic": "QuantumInfo_Stabilizers",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "LITERAL_ZERO_AXIOM"
+      },
+      {
+        "id": "phys_ho_07",
+        "theorem_name": "symplectic_2form_antisymm",
+        "topic": "Classical_Hamiltonian_EM",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_08",
+        "theorem_name": "sl2_symplectic_det_invariant",
+        "topic": "Classical_Hamiltonian_EM",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_09",
+        "theorem_name": "discrete_noether_flux_conservation",
+        "topic": "Classical_Hamiltonian_EM",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_10",
+        "theorem_name": "commutator_antisymm_int_ring",
+        "topic": "QFT_Wick_Perturbation",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_11",
+        "theorem_name": "hat_golden_norm_multiplicative",
+        "topic": "CondensedMatter_Crystals_Holography",
+        "round0_passed": true,
+        "passed": true,
+        "axiom_tier": "STANDARD_AXIOMS"
+      },
+      {
+        "id": "phys_ho_12",
+        "theorem_name": "boltzmann_microstate_product_law",
+        "topic": "CondensedMatter_Crystals_Holography",
+        "round0_passed": false,
+        "passed": false,
+        "axiom_tier": "REJECTED"
+      }
+    ]
+  },
+  "gen2_poison_gate": {
+    "rejected": true,
+    "poisoned_anchor_hits": 20,
+    "poisoned_dual_hits": 1,
+    "rollback_max_lora_delta": 0.0,
+    "rollback_sha256_exact": true
+  },
+  "wall_clock_s": 295.58
+}

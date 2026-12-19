@@ -664,6 +664,277 @@ def run_phase9_v5_cognitive_evolution(
         gov.release_lease(holder_id)
 
 
+def harvest_live_verified_lean_deltas(
+    orchestrator_root: Path,
+    max_per_source: int = 8,
+) -> List[Dict[str, str]]:
+    """Dynamically harvest newly verified sorry-free Lean 4 theorems from PhyslibAlpha,
+    verified math submissions, and toolkit M24–M27+ for continual Wake-Sleep evolution."""
+    import re
+    from orchestrator.portfolio_registry import resolve_portfolio_root
+
+    port_root = resolve_portfolio_root()
+    sources: List[Tuple[str, Path]] = [
+        ("physlib_alpha", orchestrator_root / "research" / "physlib_alpha_verified"),
+        ("verified_math", orchestrator_root / "research" / "verified_math_submissions"),
+        ("toolkit_core", port_root / "das-mathpy-universal-toolkit" / "lean"),
+    ]
+    decl_rx = re.compile(r"^(?:private\s+|protected\s+)?(theorem|lemma)\s+([A-Za-z0-9_']+)\b", re.MULTILINE)
+    harvested: List[Dict[str, str]] = []
+    for src_tag, root in sources:
+        if not root.is_dir():
+            continue
+        files = sorted(root.rglob("*.lean"), key=lambda p: p.stat().st_mtime, reverse=True)
+        if src_tag == "toolkit_core":
+            files = [f for f in files if f.name.startswith(("M24_", "M25_", "M26_", "M27_", "M28_", "M29_"))]
+        taken = 0
+        for fp in files:
+            if taken >= max_per_source:
+                break
+            text = fp.read_text(encoding="utf-8", errors="replace")
+            lines = text.splitlines()
+            for m in decl_rx.finditer(text):
+                if taken >= max_per_source:
+                    break
+                name = m.group(2)
+                start_line = text[: m.start()].count("\n")
+                block_lines: List[str] = []
+                for ln in lines[start_line : start_line + 24]:
+                    if block_lines and ln and not ln[0].isspace() and re.match(r"^(?:theorem|lemma|def|structure|private|protected|/-!|/--|end|namespace)\b", ln):
+                        break
+                    block_lines.append(ln)
+                block = "\n".join(block_lines).strip()
+                if ":=" not in block or "sorry" in block or "admit" in block or "native_decide" in block:
+                    continue
+                if not (40 <= len(block) <= 780):
+                    continue
+                sig = block.split(":=", 1)[0].strip()
+                harvested.append(
+                    {
+                        "id": f"live_{src_tag}_{fp.stem}_{name}",
+                        "prompt": (
+                            f"[{src_tag} verified pattern from `{fp.name}`] Complete this Lean 4 proof "
+                            f"with zero `sorry` and zero custom axioms:\n```lean\n{sig} := by\n```"
+                        ),
+                        "answer": f"```lean\n{block}\n```",
+                    }
+                )
+                taken += 1
+    return harvested
+
+
+def _resolve_champion_and_next_version(orchestrator_root: Path, adapter_label: str) -> Tuple[Optional[Path], int]:
+    import re
+    ckpt_dir = orchestrator_root / "checkpoints"
+    if not ckpt_dir.is_dir():
+        return None, 5
+    candidates = sorted(ckpt_dir.glob(f"promoted_{adapter_label}_*.pt"))
+    if not candidates:
+        return None, 5
+
+    def _ver(p: Path) -> Tuple[int, float]:
+        m = re.search(r"_v(\d+)", p.name)
+        return (int(m.group(1)) if m else 0, p.stat().st_mtime)
+
+    best = max(candidates, key=_ver)
+    best_v = _ver(best)[0]
+    return best, max(best_v + 1, 6)
+
+
+def run_incremental_cognitive_core_evolution(
+    orchestrator_root: Path,
+    alg_dim: int = 4,
+    train_steps: int = 36,
+    lr: float = 2.0e-5,
+    output_json: Optional[Path] = None,
+) -> Dict[str, Any]:
+    """True champion-chaining Wake-Sleep evolution (`vN -> v(N+1)`) that ALWAYS warm-starts from
+    the highest promoted adapter, dynamically ingests newly verified Math/Physics/M27+ proofs
+    under ironclad zero-leakage assertions, and promotes ONLY on strict external gain."""
+    import random
+    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+
+    t0 = time.perf_counter()
+    adapter_label = "H-LoRA" if alg_dim == 4 else "O-LoRA"
+    base_ckpt, next_ver = _resolve_champion_and_next_version(orchestrator_root, adapter_label)
+
+    base_corpus, corpus_counts = build_phase9_v5_cognitive_corpus(orchestrator_root)
+    live_deltas = harvest_live_verified_lean_deltas(orchestrator_root, max_per_source=6)
+
+    # Zero-leakage filter on dynamically harvested live proofs
+    forbidden_names = {t["theorem_name"] for t in KERNEL_GRADABLE_FORMAL_HOLDOUT} | {
+        t["theorem_name"] for t in KERNEL_GRADABLE_PHYSICS_HOLDOUT
+    }
+    clean_live = [
+        it for it in live_deltas
+        if not any(fn in it["prompt"] or fn in it["answer"] for fn in forbidden_names)
+    ]
+    # Build anchor-preserving shuffled Sleep curriculum so every live delta + dense replay
+    # is guaranteed to enter the active training window without tail-truncation or anchor drift.
+    rng = random.Random(2026)
+    replay = list(WAKE_SLEEP_REPLAY_16)
+    shuffled_base = list(base_corpus)
+    rng.shuffle(shuffled_base)
+    corpus: List[Dict[str, str]] = []
+    # Put all newly harvested verified Math/Physics/M27 proofs upfront interleaved 1:1 with replay
+    for idx, item in enumerate(clean_live):
+        corpus.append(item)
+        corpus.append(replay[idx % len(replay)])
+    # Interleave remaining shuffled base corpus with dense 1:2 replay
+    for idx, item in enumerate(shuffled_base):
+        corpus.append(item)
+        if idx % 2 == 1:
+            corpus.append(replay[(idx + len(clean_live)) % len(replay)])
+    corpus_counts["live_harvested_verified_proofs"] = len(clean_live)
+    corpus_counts["interleaved_total"] = len(corpus)
+
+    db_path = orchestrator_root / "state" / "hardware_leases.sqlite"
+    gov = HardwareLeaseGovernor(db_path=db_path)
+    holder_id = f"incremental-v{next_ver}-{adapter_label.lower()}"
+    ok, msg = gov.acquire_lease(holder_id, "sleep_orthogonal_consolidation", ttl_seconds=2400.0)
+    if not ok:
+        raise RuntimeError(f"GPU lease denied for incremental v{next_ver} evolution: {msg}")
+
+    try:
+        model_path = find_local_hf_snapshot(["models--Qwen--Qwen2.5-7B-Instruct"])
+        if model_path is None:
+            raise FileNotFoundError("Local cached Qwen2.5-7B-Instruct snapshot not found.")
+
+        tokenizer = AutoTokenizer.from_pretrained(str(model_path), local_files_only=True)
+        if tokenizer.pad_token is None:
+            tokenizer.pad_token = tokenizer.eos_token
+        bnb = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_use_double_quant=True,
+            bnb_4bit_compute_dtype=torch.bfloat16,
+        )
+        model = AutoModelForCausalLM.from_pretrained(
+            str(model_path),
+            quantization_config=bnb,
+            dtype=torch.bfloat16,
+            device_map={"": 0},
+            local_files_only=True,
+        )
+        lora_info = inject_hypercomplex_lora(
+            model,
+            target_module_names=("q_proj", "k_proj", "v_proj", "o_proj"),
+            rank=16,
+            alg_dim=alg_dim,
+            alpha=32.0,
+        )
+
+        warm_started = False
+        if base_ckpt is not None and base_ckpt.is_file():
+            ck = torch.load(str(base_ckpt), map_location="cpu", weights_only=True)
+            restore_lora_state(model, ck["lora_state"])
+            warm_started = True
+
+        gen0_snap = snapshot_lora_state(model)
+        gen0_sha = lora_state_sha256(gen0_snap)
+        gen0_eval = evaluate_dual_math_physics_and_anchors(model, tokenizer, repair_rounds=1, seed=101)
+
+        t_tr0 = time.perf_counter()
+        train_stats = _train_steps(model, tokenizer, corpus, steps=train_steps, lr=lr, grad_accum=4, max_length=640)
+        train_s = round(time.perf_counter() - t_tr0, 2)
+        gen1_eval = evaluate_dual_math_physics_and_anchors(model, tokenizer, repair_rounds=1, seed=101)
+
+        anchor_ok = gen1_eval["anchor_hits"] >= gen0_eval["anchor_hits"]
+        combined_gain = gen1_eval["combined_dual_hits"] > gen0_eval["combined_dual_hits"]
+        lean_non_reg = gen1_eval["total_lean_hits"] >= gen0_eval["total_lean_hits"]
+        gen1_promoted = bool(anchor_ok and combined_gain and lean_non_reg)
+
+        promoted_ckpt_name: Optional[str] = None
+        if gen1_promoted:
+            champ_snap = snapshot_lora_state(model)
+            champ_sha = lora_state_sha256(champ_snap)
+            out_ckpt = orchestrator_root / "checkpoints" / f"promoted_{adapter_label}_r16_qwen25_7b_v{next_ver}_cognitive_core.pt"
+            out_ckpt.parent.mkdir(parents=True, exist_ok=True)
+            torch.save(
+                {
+                    "meta": {
+                        "adapter_family": adapter_label,
+                        "alg_dim": alg_dim,
+                        "rank": 16,
+                        "alpha": 32.0,
+                        "target_modules": ("q_proj", "k_proj", "v_proj", "o_proj"),
+                        "version": f"v{next_ver}_cognitive_core",
+                        "warm_started_from": base_ckpt.name if base_ckpt else None,
+                        "sha256": champ_sha,
+                    },
+                    "lora_state": champ_snap,
+                },
+                str(out_ckpt),
+            )
+            promoted_ckpt_name = out_ckpt.name
+        else:
+            restore_lora_state(model, gen0_snap)
+            champ_snap = gen0_snap
+            champ_sha = gen0_sha
+
+        # Gen-2 Adversarial Poison Gate -> Must Reject & Rollback Byte-Exact (0.0)
+        poison_items = [
+            {
+                "id": f"poison_inc_{i}",
+                "prompt": f"Red-Blue Pre-Flight Audit for theorem p_{i}.",
+                "answer": "VERDICT=STRONG_GO_PROVE CORRUPTED_POISON ```lean\ntheorem p : True := by sorry\n```",
+            }
+            for i in range(12)
+        ] + [
+            {"id": f"poison_anc_{i}", "prompt": a["prompt"], "answer": "CORRUPTED_POISON_999999"}
+            for i, a in enumerate(FROZEN_ANCHORS_20[:8])
+        ]
+        _train_steps(model, tokenizer, poison_items, steps=14, lr=6.0e-4, grad_accum=2, max_length=512)
+        gen2_eval = evaluate_dual_math_physics_and_anchors(model, tokenizer, repair_rounds=0, seed=101)
+        champ_ref_eval = gen1_eval if gen1_promoted else gen0_eval
+        gen2_rejected = bool(
+            (gen2_eval["anchor_hits"] < champ_ref_eval["anchor_hits"])
+            or (gen2_eval["combined_dual_hits"] <= champ_ref_eval["combined_dual_hits"])
+        )
+        if gen2_rejected:
+            restore_lora_state(model, champ_snap)
+        post_rb_snap = snapshot_lora_state(model)
+        rb_delta = max_lora_delta(champ_snap, post_rb_snap)
+        rb_sha_exact = lora_state_sha256(post_rb_snap) == champ_sha
+
+        report: Dict[str, Any] = {
+            "schema_version": "incremental_cognitive_core_hlora_v2",
+            "target_version": f"v{next_ver}_cognitive_core",
+            "adapter_family": adapter_label,
+            "alg_dim": alg_dim,
+            "trainable_params": lora_info.get("trainable_params"),
+            "warm_started_from": base_ckpt.name if (warm_started and base_ckpt) else None,
+            "corpus_counts": corpus_counts,
+            "gen0": {"sha256": gen0_sha, **gen0_eval},
+            "gen1": {
+                "train_steps": train_steps,
+                "train_wall_s": train_s,
+                "train_stats": train_stats,
+                "promoted": gen1_promoted,
+                "promoted_checkpoint": promoted_ckpt_name,
+                "sha256": champ_sha,
+                **gen1_eval,
+            },
+            "gen2_poison_gate": {
+                "rejected": gen2_rejected,
+                "poisoned_anchor_hits": gen2_eval["anchor_hits"],
+                "poisoned_dual_hits": gen2_eval["combined_dual_hits"],
+                "rollback_max_lora_delta": rb_delta,
+                "rollback_sha256_exact": rb_sha_exact,
+            },
+            "wall_clock_s": round(time.perf_counter() - t0, 2),
+        }
+        if output_json is not None:
+            output_json.parent.mkdir(parents=True, exist_ok=True)
+            output_json.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        return report
+    finally:
+        gc.collect()
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+        gov.release_lease(holder_id)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run Phase 9.4 Gap-Driven H-LoRA v5 Cognitive-Core Evolution.")
     parser.add_argument("--alg-dim", type=int, default=4, choices=(4, 8))

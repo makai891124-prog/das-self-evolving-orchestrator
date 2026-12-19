@@ -231,7 +231,7 @@ lemma eq_of_blockDiagMat_eq_scalar {h : Matrix (Fin 3) (Fin 3) ℂ} {a b c : ℂ
 -/
 
 /-- Helper: a unitary scalar `u` with `u ^ n = 1` defines an `n`-th root of unity. -/
-noncomputable def rootOfUnitaryPowEqOne {n : ℕ} [NeZero n] (u : unitary ℂ)
+noncomputable def rootOfUnitaryPowEqOne {n : ℕ} (u : unitary ℂ)
     (hu : (u : ℂ) ^ n = 1) : rootsOfUnity n ℂ :=
   ⟨Units.mk0 (u : ℂ) (left_ne_zero_of_mul_eq_one u.2.2), by
     rw [mem_rootsOfUnity']

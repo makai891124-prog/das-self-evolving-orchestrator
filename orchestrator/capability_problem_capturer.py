@@ -200,12 +200,22 @@ def score_problem_cev(
     if active_claims > 0:
         oracle_bandwidth = max(0.20, oracle_bandwidth - 0.15 * min(3, active_claims))
 
+    # Canonical cross-alias lookup so historical ledger slugs (`PHYS-P9-01`..`04`) match pool IDs cleanly
+    _CANONICAL_ALIASES: Dict[str, str] = {
+        "physlib-issue-1893-poisson-bracket-jacobi": "PHYS-P9-01",
+        "physlib-issue-438-pati-salam-gauge-anomaly": "PHYS-P9-02",
+        "axqm-pauli-clifford-stabilizer-symplectic": "PHYS-P9-03",
+        "physlib-fibonacci-quasicrystal": "PHYS-P9-04",
+    }
+    alias_pid = _CANONICAL_ALIASES.get(pid)
+    matched_rec = known_ids.get(pid) or (known_ids.get(alias_pid) if alias_pid else None)
+
     # Redundant Wall Penalty: avoid repeatedly colliding with already-proved unbreakable walls
     redundant_wall_penalty = 0.0
     wall_reason = "none"
     prior_verdict = str(candidate.get("prior_verdict") or "").upper()
-    if pid in known_ids:
-        rec = known_ids[pid]
+    if matched_rec is not None:
+        rec = matched_rec
         out = str(rec.get("outcome", "")).upper()
         obs = str(rec.get("obstruction_class", "")).upper()
         if out in {"PROVED", "REFUTED"}:
@@ -350,6 +360,36 @@ def build_dual_domain_candidate_pool(orchestrator_root: Path) -> List[Dict[str, 
             "oracle_kind": "physlib_lean4",
             "closure_modules": 24,
         },
+        {
+            "problem_id": "physlib-issue-2003-symplectic-canonical-transformations",
+            "domain": "physics",
+            "desk": "physlib",
+            "title": "Hamiltonian Mechanics: Symplectic Canonical Transformations, Liouville Volume & Sp(2,R) ~= SL(2,R)",
+            "description": "Formalize nonlinear & linear symplectomorphism invariance of Poisson brackets, Hamilton/Noether flow conservation, Liouville Lebesgue measure preservation, and Sp(2,R) isomorphism in PhyslibAlpha.",
+            "tags": ["physlib", "symplectic", "hamiltonian", "liouville", "poisson_bracket", "noether"],
+            "oracle_kind": "physlib_lean4",
+            "closure_modules": 52,
+        },
+        {
+            "problem_id": "physlib-issue-2406-quantum-battery-locality-bound",
+            "domain": "physics",
+            "desk": "physlib",
+            "title": "Quantum Thermodynamics: k-Local Quantum Battery Charging-Power Bound F(k) = Theta(sqrt(k))",
+            "description": "Formalize exact k-local charging-power operator-norm commutator bounds and sharp F(1)=2 witness for qubit quantum batteries in PhyslibAlpha.",
+            "tags": ["physlib", "quantum", "commutator", "operator_algebra", "thermodynamics", "locality"],
+            "oracle_kind": "physlib_lean4",
+            "closure_modules": 44,
+        },
+        {
+            "problem_id": "physlib-issue-1978-local-gauge-jet-iso",
+            "domain": "physics",
+            "desk": "physlib",
+            "title": "Classical Field Theory: LocalGaugeData Taylor Series Jet Group Isomorphism for U(1) and SU(n)",
+            "description": "Prove that Taylor series maps smooth local gauge transformations modulo infinite-order contact to the formal gauge-jet group in Physlib.",
+            "tags": ["physlib", "gauge_group", "local_gauge", "cohomology", "symmetry", "jet"],
+            "oracle_kind": "physlib_lean4",
+            "closure_modules": 64,
+        },
         # --- Public Math high-CEV real targets (goldbach.tech cross-desk) ---
         {
             "problem_id": "L-goldbach-li-liu-central-positive-obstruction",
@@ -424,6 +464,33 @@ def build_dual_domain_candidate_pool(orchestrator_root: Path) -> List[Dict[str, 
                         "prior_verdict": str(gc.get("verdict", "")),
                         # Explicitly preserve points as unused metadata to verify 0.0 weight
                         "points": gc.get("score_hint", 0),
+                    }
+                )
+                existing_ids.add(gid)
+        except Exception:
+            pass
+
+    # Dynamically ingest any live-probed open targets from results/fast_math_target_guidance.json
+    guidance_path = orchestrator_root / "results" / "fast_math_target_guidance.json"
+    if guidance_path.is_file():
+        try:
+            gdata = json.loads(guidance_path.read_text(encoding="utf-8"))
+            for item in (gdata.get("top_open_cuts") or [])[:12]:
+                gid = str(item.get("gap_id", ""))
+                if not gid or gid in existing_ids or not item.get("open", True):
+                    continue
+                desk = str(item.get("desk", "goldbach"))
+                pool.append(
+                    {
+                        "problem_id": gid,
+                        "domain": "physics" if "quantum" in desk else "math",
+                        "desk": desk,
+                        "title": str(item.get("en") or item.get("zh") or gid)[:140],
+                        "description": str(item.get("en") or item.get("zh") or gid),
+                        "lean_statement": str(item.get("statement") or "")[:900],
+                        "tags": [desk, "live_open_cut"],
+                        "oracle_kind": "goldbach_lean4",
+                        "closure_modules": max(16, 16 * (1 + len(item.get("imports") or []))),
                     }
                 )
                 existing_ids.add(gid)

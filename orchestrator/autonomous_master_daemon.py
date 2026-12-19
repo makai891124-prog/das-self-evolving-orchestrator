@@ -45,6 +45,10 @@ from orchestrator.capability_problem_capturer import (
     build_dual_domain_candidate_pool,
     capture_and_rank_problems,
 )
+from orchestrator.cycle_runner import (
+    probe_loopback_llm_endpoints,
+    run_sibling_invariant_smoke_suites,
+)
 from orchestrator.gap_contour_transfer_engine import (
     generate_cognitive_core_expansion_report,
     load_contour_ledger,
@@ -60,7 +64,7 @@ from orchestrator.local_hierarchical_formalizer import evaluate_local_hierarchic
 from orchestrator.portfolio_registry import resolve_portfolio_root
 
 
-DAEMON_VERSION = "3.4.0"
+DAEMON_VERSION = "3.5.0"
 
 
 def resolve_best_promoted_adapter(orchestrator_root: Path) -> str:
@@ -89,6 +93,7 @@ def compute_daemon_code_fingerprint(orchestrator_root: Path) -> str:
         orchestrator_root / "orchestrator" / "capability_problem_capturer.py",
         orchestrator_root / "orchestrator" / "gap_contour_transfer_engine.py",
         orchestrator_root / "orchestrator" / "phase9_cognitive_core_hlora_v5.py",
+        orchestrator_root / "orchestrator" / "fast_math_target_scout.py",
     )
     for fp in watched:
         h.update(fp.name.encode("utf-8"))
@@ -542,6 +547,57 @@ def _run_mathpy_toolkit_smoke(portfolio_root: Path) -> Dict[str, Any]:
         return {"present": True, "passed": False, "error": type(exc).__name__}
 
 
+def _run_quantum_twin_cross_oracle(portfolio_root: Path) -> Dict[str, Any]:
+    """Run deterministic 6-qubit Qiskit vs NumPy cross-oracle against calibrated 156Q Heron twin."""
+    try:
+        import numpy as np
+        from orchestrator.phase7_quantum_formal_ablation import (
+            load_heron156_twin_profile,
+            verify_qiskit_ising_qaoa_cross_oracle,
+        )
+
+        twin = load_heron156_twin_profile(portfolio_root)
+        rng = np.random.default_rng(2026)
+        h = rng.uniform(0.1, 1.0, size=6)
+        j = rng.uniform(-0.25, 0.0, size=(6, 6))
+        j = 0.5 * (j + j.T)
+        np.fill_diagonal(j, 0.0)
+        oracle = verify_qiskit_ising_qaoa_cross_oracle(h, j, n_q=6)
+        return {
+            "twin_engine": twin.get("twin_engine"),
+            "calibrated_from_chip": twin.get("calibrated_from_chip"),
+            "num_qubits": twin.get("num_qubits"),
+            "qiskit_available": bool(oracle.get("qiskit_available")),
+            "exact_cross_oracle_passed": bool(oracle.get("exact_cross_oracle_passed", False)),
+            "max_prob_discrepancy": oracle.get("max_prob_discrepancy"),
+        }
+    except Exception as exc:
+        return {"qiskit_available": False, "exact_cross_oracle_passed": False, "error": type(exc).__name__}
+
+
+def _audit_verified_lean_archives(orchestrator_root: Path) -> Dict[str, Any]:
+    """Audit sorry/admit/native_decide cleanliness across archived physics & verified math proofs."""
+    dirs = {
+        "physlib_alpha_verified": orchestrator_root / "research" / "physlib_alpha_verified",
+        "verified_math_submissions": orchestrator_root / "research" / "verified_math_submissions",
+    }
+    counts: Dict[str, int] = {}
+    violations: List[str] = []
+    for key, root in dirs.items():
+        if not root.is_dir():
+            counts[key] = 0
+            continue
+        files = sorted(root.rglob("*.lean"))
+        counts[key] = len(files)
+        for fp in files:
+            txt = fp.read_text(encoding="utf-8", errors="replace")
+            # Strip line comments to avoid false positives in docstrings/comments
+            stripped = "\n".join(ln.split("--", 1)[0] for ln in txt.splitlines())
+            if re.search(r"\b(sorry|admit|native_decide)\b", stripped):
+                violations.append(f"{key}:{fp.name}")
+    return {"counts": counts, "clean": len(violations) == 0, "violations": violations}
+
+
 def _count_verified_physics_modules(orchestrator_root: Path, portfolio_root: Path) -> int:
     count = 0
     archived = orchestrator_root / "research" / "physlib_alpha_verified"
@@ -633,11 +689,27 @@ def run_autonomous_evolution_cycle(
         }
         _append_log(daemon_log_path, f"Harvested {m['files_scanned']} verified Lean modules (delta=+{new_delta})")
 
-    # 3. Verify 25-engine das-mathpy-universal-toolkit v0.4.0 & ProblemContourLedger integrity
+    # 3. Verify 26-engine das-mathpy-universal-toolkit v0.5.0, sibling invariants, quantum cross-oracle & archives
     tk_smoke = _run_mathpy_toolkit_smoke(portfolio_root)
-    _append_log(daemon_log_path, f"Toolkit v0.4.0 smoke: passed={tk_smoke.get('passed')} rc={tk_smoke.get('rc')}")
+    _append_log(daemon_log_path, f"Toolkit v0.5.0 smoke: passed={tk_smoke.get('passed')} rc={tk_smoke.get('rc')}")
     if not tk_smoke.get("passed"):
         alerts.append({"severity": "ERROR", "code": "TOOLKIT_SMOKE_FAILED", "detail": str(tk_smoke), "utc": _utc_now()})
+
+    sibling_smoke = run_sibling_invariant_smoke_suites(portfolio_root, timeout_sec=35.0)
+    _append_log(daemon_log_path, f"Sibling invariants: all_passed={sibling_smoke.get('all_passed')}")
+    if not sibling_smoke.get("all_passed"):
+        alerts.append({"severity": "ERROR", "code": "SIBLING_INVARIANT_FAILED", "detail": str(sibling_smoke), "utc": _utc_now()})
+
+    quantum_oracle = _run_quantum_twin_cross_oracle(portfolio_root)
+    _append_log(
+        daemon_log_path,
+        f"Quantum twin cross-oracle: chip={quantum_oracle.get('calibrated_from_chip')} "
+        f"qiskit={quantum_oracle.get('qiskit_available')} passed={quantum_oracle.get('exact_cross_oracle_passed')}",
+    )
+
+    archive_audit = _audit_verified_lean_archives(orchestrator_root)
+    if not archive_audit["clean"]:
+        alerts.append({"severity": "CRITICAL", "code": "ARCHIVE_SORRY_VIOLATION", "detail": str(archive_audit), "utc": _utc_now()})
 
     ledger_path = datasets_dir / "problem_contour_ledger_v1.jsonl"
     if not ledger_path.is_file():
@@ -647,9 +719,10 @@ def run_autonomous_evolution_cycle(
         alerts.append({"severity": "CRITICAL", "code": "CONTOUR_LEDGER_CORRUPT", "detail": str(ledger_integrity), "utc": _utc_now()})
     ledger_cards = load_contour_ledger(ledger_path)
     cur_physics_files = _count_verified_physics_modules(orchestrator_root, portfolio_root)
+    cur_math_verified = int(archive_audit["counts"].get("verified_math_submissions", 0))
     cur_contour_cards = len(ledger_cards)
 
-    # 4. Refresh Zero-Points-Weight 5-axis CEV Priority Queue & M27+ Expansion Blueprint
+    # 4. Refresh Zero-Points-Weight 5-axis CEV Priority Queue & M28+ Expansion Blueprint
     pool = build_dual_domain_candidate_pool(orchestrator_root)
     cev_ranked = capture_and_rank_problems(pool, ledger_cards=ledger_cards)
     _atomic_write_json(results_dir / "phase9_cev_priority_queue.json", cev_ranked)
@@ -661,13 +734,15 @@ def run_autonomous_evolution_cycle(
     ]
     _append_log(
         daemon_log_path,
-        f"CEV Queue refreshed (points_weight=0.0, cards={cur_contour_cards}, phys_mods={cur_physics_files}, top1={cev_top3[0]['problem_id'] if cev_top3 else 'none'})",
+        f"CEV Queue refreshed (points_weight=0.0, cards={cur_contour_cards}, phys_mods={cur_physics_files}, math_mods={cur_math_verified}, top1={cev_top3[0]['problem_id'] if cev_top3 else 'none'})",
     )
 
-    # 5. Automatically discover highest-generation promoted adapter (v5 > v4 > v3 > v2)
+    # 5. Automatically discover highest-generation promoted adapter (v6 > v5 > v4 > v3 > v2) + probe Tier-2 loopback
     adapter_mode = resolve_best_promoted_adapter(orchestrator_root)
     adapter_label = Path(adapter_mode).name if adapter_mode != "promoted_v2" else adapter_mode
-    _append_log(daemon_log_path, f"Selected champion adapter: {adapter_label}")
+    loopback_llms = probe_loopback_llm_endpoints(timeout_sec=1.0)
+    effective_tier2 = bool(enable_tier2_35b or loopback_llms.get("qwen4_hyperstream_35b_8789", False))
+    _append_log(daemon_log_path, f"Selected champion adapter: {adapter_label} (tier2_35b_live={effective_tier2})")
 
     # 6. Run Local-First Hierarchical Formalizer Sprint on frozen external Lean 4.36.0 holdout
     sprint_out = results_dir / "latest_autonomous_formal_sprint.json"
@@ -675,7 +750,7 @@ def run_autonomous_evolution_cycle(
         orchestrator_root=orchestrator_root,
         adapter_mode=adapter_mode,
         tier1_repair_rounds=1,
-        enable_tier2_escalation=enable_tier2_35b,
+        enable_tier2_escalation=effective_tier2,
         max_lean_workers=8,
         output_json=sprint_out,
     )
@@ -686,10 +761,10 @@ def run_autonomous_evolution_cycle(
         f"wall={sprint_rep['summary']['wall_clock_s']}s",
     )
 
-    # 7. Multi-source Wake-Sleep Cognitive-Core Evolution (breaks new_files_delta==0 deadlock!)
+    # 7. Multi-source Champion-Chaining Wake-Sleep Cognitive-Core Evolution (`vN -> v(N+1)`, no watermark swallow!)
     wm_path = state_dir / "last_sleep_watermarks.json"
     sleep_flag = state_dir / "trigger_sleep_evolution.flag"
-    cur_files = int(harvest_summary.get("files_scanned", prev_files))
+    cur_files = int(harvest_summary.get("files_scanned", prev_files)) + cur_math_verified
     if wm_path.is_file():
         try:
             watermarks = json.loads(wm_path.read_text(encoding="utf-8"))
@@ -699,6 +774,7 @@ def run_autonomous_evolution_cycle(
         watermarks = {"goldbach_files": cur_files, "physics_files": cur_physics_files, "contour_cards": cur_contour_cards}
         _atomic_write_json(wm_path, {**watermarks, "updated_utc": _utc_now()})
 
+    cur_input_sig = f"g={cur_files}|p={cur_physics_files}|c={cur_contour_cards}|a={adapter_label}"
     should_sleep, trigger_reason, deltas = evaluate_evolution_triggers(
         watermarks=watermarks,
         cur_goldbach_files=cur_files,
@@ -709,6 +785,11 @@ def run_autonomous_evolution_cycle(
         physics_threshold=1,
         contour_threshold=3,
     )
+    # Prevent infinite retry on identical inputs after an unpromoted attempt, without swallowing future deltas!
+    if should_sleep and (not sleep_flag.is_file()) and watermarks.get("last_attempted_sig") == cur_input_sig:
+        should_sleep = False
+        trigger_reason = "already_attempted_current_corpus_sig"
+
     sleep_summary: Dict[str, Any] = {"triggered": False, "reason": trigger_reason, "deltas": deltas}
     if enable_auto_sleep_training and should_sleep:
         if sleep_flag.is_file():
@@ -716,30 +797,47 @@ def run_autonomous_evolution_cycle(
                 sleep_flag.unlink()
             except Exception:
                 pass
-        _append_log(daemon_log_path, f"Auto-triggering Phase 9 H-LoRA Cognitive-Core Sleep Evolution ({trigger_reason})")
-        from orchestrator.phase9_cognitive_core_hlora_v5 import run_phase9_v5_cognitive_evolution
+        _append_log(daemon_log_path, f"Auto-triggering Champion-Chaining H-LoRA Sleep Evolution ({trigger_reason})")
+        from orchestrator.phase9_cognitive_core_hlora_v5 import run_incremental_cognitive_core_evolution
 
-        sleep_rep = run_phase9_v5_cognitive_evolution(
+        sleep_rep = run_incremental_cognitive_core_evolution(
             orchestrator_root=orchestrator_root,
             alg_dim=4,
-            train_steps=64,
-            lr=6.0e-5,
+            train_steps=36,
+            lr=2.0e-5,
             output_json=results_dir / f"autonomous_sleep_cycle_{cycle_index}.json",
         )
-        _atomic_write_json(
-            wm_path,
-            {
-                "goldbach_files": cur_files,
-                "physics_files": cur_physics_files,
-                "contour_cards": cur_contour_cards,
-                "updated_utc": _utc_now(),
-            },
-        )
+        if sleep_rep["gen1"]["promoted"]:
+            _atomic_write_json(
+                wm_path,
+                {
+                    "goldbach_files": cur_files,
+                    "physics_files": cur_physics_files,
+                    "contour_cards": cur_contour_cards,
+                    "last_attempted_sig": cur_input_sig,
+                    "last_promoted_ckpt": sleep_rep["gen1"].get("promoted_checkpoint"),
+                    "updated_utc": _utc_now(),
+                },
+            )
+        else:
+            # Preserve unconsumed watermarks; record attempted sig so next NEW proof triggers immediately!
+            _atomic_write_json(
+                wm_path,
+                {
+                    **watermarks,
+                    "last_attempted_sig": cur_input_sig,
+                    "updated_utc": _utc_now(),
+                },
+            )
         sleep_summary = {
             "triggered": True,
             "reason": trigger_reason,
             "deltas": deltas,
+            "warm_started_from": sleep_rep.get("warm_started_from"),
+            "target_version": sleep_rep.get("target_version"),
+            "live_harvested_proofs": (sleep_rep.get("corpus_counts") or {}).get("live_harvested_verified_proofs", 0),
             "promoted": sleep_rep["gen1"]["promoted"],
+            "promoted_checkpoint": sleep_rep["gen1"].get("promoted_checkpoint"),
             "gen0_lean": sleep_rep["gen0"]["total_lean_hits"],
             "gen1_lean": sleep_rep["gen1"]["total_lean_hits"],
             "gen1_anchors": sleep_rep["gen1"]["anchor_hits"],
@@ -776,11 +874,16 @@ def run_autonomous_evolution_cycle(
         },
         "harvest": harvest_summary,
         "physics_verified_modules": cur_physics_files,
+        "math_verified_submissions": cur_math_verified,
+        "archive_audit": archive_audit,
         "contour_ledger_cards": cur_contour_cards,
         "contour_ledger_valid": bool(ledger_integrity.get("valid")),
         "cev_top3": cev_top3,
         "m27_blueprint": exp_report["m27_expansion_blueprint"]["recommended_next_module"],
-        "toolkit_v040_smoke": tk_smoke,
+        "toolkit_v050_smoke": tk_smoke,
+        "sibling_invariants": sibling_smoke,
+        "quantum_twin_cross_oracle": quantum_oracle,
+        "loopback_llms": loopback_llms,
         "formalizer_summary": sprint_rep["summary"],
         "sleep_consolidation": sleep_summary,
         "alerts_count": len(alerts),

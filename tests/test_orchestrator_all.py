@@ -680,10 +680,13 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
             resolve_best_promoted_adapter,
         )
 
-        # 1. Dynamic champion adapter discovery MUST pick v5_cognitive_core over v3/v4
+        # 1. Dynamic champion adapter discovery MUST pick v5_cognitive_core (or higher) over v3/v4
         best = resolve_best_promoted_adapter(REPO_ROOT)
-        self.assertIn("v5_cognitive_core", Path(best).name)
-        self.assertEqual(DAEMON_VERSION, "3.4.0")
+        self.assertTrue(
+            any(tag in Path(best).name for tag in ("v5_cognitive_core", "v6_cognitive_core", "v7_cognitive_core")),
+            f"Unexpected champion adapter: {best}",
+        )
+        self.assertEqual(DAEMON_VERSION, "3.5.0")
 
         # 2. Code fingerprint determinism
         fp1 = compute_daemon_code_fingerprint(REPO_ROOT)
@@ -727,6 +730,50 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         sys_msg = payload["injectSteps"][0]["systemMessage"]["systemMessage"]
         self.assertIn("DAS Autonomous Evolution Loop", sys_msg)
         self.assertIn("CEV Top-3", sys_msg)
+
+    def test_18_v350_deep_loop_fixes_aliases_and_live_harvest(self) -> None:
+        from orchestrator.autonomous_master_daemon import (
+            _audit_verified_lean_archives,
+            _run_quantum_twin_cross_oracle,
+        )
+        from orchestrator.capability_problem_capturer import (
+            build_dual_domain_candidate_pool,
+            score_problem_cev,
+        )
+        from orchestrator.gap_contour_transfer_engine import load_contour_ledger
+        from orchestrator.phase9_cognitive_core_hlora_v5 import (
+            _resolve_champion_and_next_version,
+            harvest_live_verified_lean_deltas,
+        )
+        from orchestrator.portfolio_registry import resolve_portfolio_root
+
+        # 1. Canonical alias matching demotes already-proved PHYS-P9-01..04 pool items cleanly
+        ledger_cards = load_contour_ledger(REPO_ROOT / "datasets" / "problem_contour_ledger_v1.jsonl")
+        pool = build_dual_domain_candidate_pool(REPO_ROOT)
+        by_id = {c["problem_id"]: c for c in pool}
+        self.assertIn("physlib-issue-2003-symplectic-canonical-transformations", by_id)
+        sc_438 = score_problem_cev(by_id["physlib-issue-438-pati-salam-gauge-anomaly"], ledger_cards=ledger_cards)
+        self.assertEqual(sc_438["wall_reason"], "already_proved")
+        self.assertEqual(sc_438["axes_breakdown"]["redundant_wall_penalty"], 0.85)
+
+        # 2. Champion-chaining resolver NEVER hardcodes v4 regression
+        champ, next_v = _resolve_champion_and_next_version(REPO_ROOT, "H-LoRA")
+        self.assertIsNotNone(champ)
+        self.assertGreaterEqual(next_v, 6)
+
+        # 3. Live verified Lean harvester extracts real sorry-free theorems from PhyslibAlpha & toolkit M24-M27
+        live_items = harvest_live_verified_lean_deltas(REPO_ROOT, max_per_source=4)
+        self.assertGreaterEqual(len(live_items), 4)
+        for it in live_items:
+            self.assertNotIn("sorry", it["answer"])
+
+        # 4. Archive sorry audit & Qiskit 6Q Heron twin cross-oracle
+        arch = _audit_verified_lean_archives(REPO_ROOT)
+        self.assertTrue(arch["clean"], arch)
+        self.assertGreaterEqual(arch["counts"]["physlib_alpha_verified"], 5)
+        qo = _run_quantum_twin_cross_oracle(resolve_portfolio_root())
+        if qo.get("qiskit_available"):
+            self.assertTrue(qo["exact_cross_oracle_passed"], qo)
 
 
 if __name__ == "__main__":

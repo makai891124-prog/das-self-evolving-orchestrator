@@ -1,20 +1,20 @@
 {
   "schema_version": "cognitive_core_expansion_report_v1",
-  "generated_utc": "2026-12-19T17:36:23Z",
+  "generated_utc": "2026-12-19T21:40:29Z",
   "ledger_integrity": {
     "valid": true,
-    "entries_checked": 36,
-    "head_hash": "b66df2c331569e8874b1cb9711843fc32309129bf3d60fa7e45279ef9093765c"
+    "entries_checked": 43,
+    "head_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6"
   },
-  "total_contour_cards": 36,
+  "total_contour_cards": 43,
   "outcome_counts": {
-    "PROVED": 10,
-    "OBSTRUCTED_GAP": 15,
-    "PARTIAL_CONTOUR": 11
+    "PROVED": 12,
+    "OBSTRUCTED_GAP": 16,
+    "PARTIAL_CONTOUR": 15
   },
   "domain_counts": {
-    "math": 25,
-    "physics": 9,
+    "math": 31,
+    "physics": 10,
     "local_model": 2
   },
   "diagnosed_wall_registry": {
@@ -35,7 +35,8 @@
       "L-oeis-a261307",
       "L-oeis-a166944-goal-main",
       "L-oeis-a002326-conjecture2",
-      "L-math-encyclopedia-balanced-primes-middle"
+      "L-math-encyclopedia-balanced-primes-middle",
+      "L-goldbach-other-third-exception"
     ],
     "API_OR_THEORY_CUT_MISSING": [
       "L-written-on-the-wall-quartile-two-domination",
@@ -52,15 +53,72 @@
       "L-quantum-problems-ame-11-by-3",
       "L-quantum-problems-ppt-four-composition",
       "L-math-encyclopedia-albert-cyclic-prime-degree",
-      "L-quantum-problems-six-dimensional-mub-three"
+      "L-quantum-problems-six-dimensional-mub-three",
+      "L-triangle-log-saving-n05c-v2",
+      "L-lonely-runner-target-mod443-quartic-moment-obstruction",
+      "L-triangle-log-saving-ar20"
     ],
     "MODEL_TACTIC_GAP": [
       "hlora-v4-red-blue-obstruction-judgment-gap",
       "hlora-v4-math-induction-char2-brahmagupta-gap"
     ]
   },
-  "cross_domain_transfer_edges_count": 144,
+  "cross_domain_transfer_edges_count": 172,
   "top_cross_domain_transfers": [
+    {
+      "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+      "target_problem_id": "L-optimization-constants-union-closed-sharp-half",
+      "source_domain": "physics",
+      "target_domain": "math",
+      "source_desk": "quantum-problems",
+      "target_desk": "optimization-constants",
+      "cross_disciplinary": true,
+      "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+      "structural_similarity": 0.991934,
+      "transfer_score": 1.071934,
+      "shared_axes": [
+        "D5_DualityForcing",
+        "D6_OperatorHarmonic",
+        "D7_ConstructiveProofShape"
+      ],
+      "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [math/optimization-constants] L-optimization-constants-union-closed-sharp-half via D5_DualityForcing, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+    },
+    {
+      "source_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+      "target_problem_id": "L-brownian-buried-points-clock",
+      "source_domain": "local_model",
+      "target_domain": "math",
+      "source_desk": "hlora_v4_blind_audit",
+      "target_desk": "brownian-buried-points",
+      "cross_disciplinary": true,
+      "transfer_mode": "OBSTRUCTION_WALL_EARLY_WARNING",
+      "structural_similarity": 0.988379,
+      "transfer_score": 1.068379,
+      "shared_axes": [
+        "D2_CohomologyObstruction",
+        "D3_AdelicArithmetic",
+        "D4_HolographicProjection",
+        "D7_ConstructiveProofShape"
+      ],
+      "morphism_rationale": "OBSTRUCTION_WALL_EARLY_WARNING: [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap -> [math/brownian-buried-points] L-brownian-buried-points-clock via D2_CohomologyObstruction, D3_AdelicArithmetic, D4_HolographicProjection, D7_ConstructiveProofShape"
+    },
+    {
+      "source_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
+      "target_problem_id": "L-goldbach-other-finite-exceptions",
+      "source_domain": "local_model",
+      "target_domain": "math",
+      "source_desk": "hlora_v4_blind_audit",
+      "target_desk": "goldbach-other",
+      "cross_disciplinary": true,
+      "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+      "structural_similarity": 0.971295,
+      "transfer_score": 1.051295,
+      "shared_axes": [
+        "D3_AdelicArithmetic",
+        "D7_ConstructiveProofShape"
+      ],
+      "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap -> [math/goldbach-other] L-goldbach-other-finite-exceptions via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+    },
     {
       "source_problem_id": "L-oeis-a002326-conjecture2",
       "target_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
@@ -94,6 +152,23 @@
         "D7_ConstructiveProofShape"
       ],
       "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap -> [math/oeis] L-oeis-a002326-conjecture2 via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+    },
+    {
+      "source_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
+      "target_problem_id": "L-paper-problems-admissible-linear-prime-tuples",
+      "source_domain": "local_model",
+      "target_domain": "math",
+      "source_desk": "hlora_v4_blind_audit",
+      "target_desk": "paper-problems",
+      "cross_disciplinary": true,
+      "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+      "structural_similarity": 0.955255,
+      "transfer_score": 1.035255,
+      "shared_axes": [
+        "D3_AdelicArithmetic",
+        "D7_ConstructiveProofShape"
+      ],
+      "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap -> [math/paper-problems] L-paper-problems-admissible-linear-prime-tuples via D3_AdelicArithmetic, D7_ConstructiveProofShape"
     },
     {
       "source_problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
@@ -147,23 +222,6 @@
       "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/arxiv-problems] L-arxiv-problems-crystal-factors -> [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap via D3_AdelicArithmetic, D7_ConstructiveProofShape"
     },
     {
-      "source_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
-      "target_problem_id": "L-arxiv-problems-crystal-factors",
-      "source_domain": "local_model",
-      "target_domain": "math",
-      "source_desk": "hlora_v4_blind_audit",
-      "target_desk": "arxiv-problems",
-      "cross_disciplinary": true,
-      "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-      "structural_similarity": 0.937848,
-      "transfer_score": 1.017848,
-      "shared_axes": [
-        "D3_AdelicArithmetic",
-        "D7_ConstructiveProofShape"
-      ],
-      "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap -> [math/arxiv-problems] L-arxiv-problems-crystal-factors via D3_AdelicArithmetic, D7_ConstructiveProofShape"
-    },
-    {
       "source_problem_id": "L-arxiv-problems-theta-triple",
       "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
       "source_domain": "math",
@@ -200,95 +258,38 @@
       "morphism_rationale": "OBSTRUCTION_WALL_EARLY_WARNING: [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap -> [math/arxiv-problems] L-arxiv-problems-theta-triple via D3_AdelicArithmetic, D4_HolographicProjection, D7_ConstructiveProofShape"
     },
     {
-      "source_problem_id": "L-quantum-problems-ame-11-by-3",
-      "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
-      "source_domain": "math",
-      "target_domain": "physics",
-      "source_desk": "quantum-problems",
-      "target_desk": "physlib",
-      "cross_disciplinary": true,
-      "transfer_mode": "OBSTRUCTION_WALL_EARLY_WARNING",
-      "structural_similarity": 0.925839,
-      "transfer_score": 1.005839,
-      "shared_axes": [
-        "D1_SymmetryGroup",
-        "D2_CohomologyObstruction",
-        "D6_OperatorHarmonic",
-        "D7_ConstructiveProofShape"
-      ],
-      "morphism_rationale": "OBSTRUCTION_WALL_EARLY_WARNING: [math/quantum-problems] L-quantum-problems-ame-11-by-3 -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D1_SymmetryGroup, D2_CohomologyObstruction, D6_OperatorHarmonic, D7_ConstructiveProofShape"
-    },
-    {
-      "source_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
-      "target_problem_id": "L-quantum-problems-ame-11-by-3",
-      "source_domain": "physics",
-      "target_domain": "math",
-      "source_desk": "physlib",
-      "target_desk": "quantum-problems",
-      "cross_disciplinary": true,
-      "transfer_mode": "CONSTRUCTIVE_TOOL_TRANSFER",
-      "structural_similarity": 0.925839,
-      "transfer_score": 1.005839,
-      "shared_axes": [
-        "D1_SymmetryGroup",
-        "D2_CohomologyObstruction",
-        "D6_OperatorHarmonic",
-        "D7_ConstructiveProofShape"
-      ],
-      "morphism_rationale": "CONSTRUCTIVE_TOOL_TRANSFER: [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 -> [math/quantum-problems] L-quantum-problems-ame-11-by-3 via D1_SymmetryGroup, D2_CohomologyObstruction, D6_OperatorHarmonic, D7_ConstructiveProofShape"
-    },
-    {
-      "source_problem_id": "L-brownian-buried-points-marked-closure",
-      "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+      "source_problem_id": "L-triangle-log-saving-ar20",
+      "target_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
       "source_domain": "math",
       "target_domain": "local_model",
-      "source_desk": "brownian-buried-points",
+      "source_desk": "triangle-log-saving",
       "target_desk": "hlora_v4_blind_audit",
       "cross_disciplinary": true,
-      "transfer_mode": "OBSTRUCTION_WALL_EARLY_WARNING",
-      "structural_similarity": 0.918701,
-      "transfer_score": 0.998701,
+      "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+      "structural_similarity": 0.932127,
+      "transfer_score": 1.012127,
       "shared_axes": [
-        "D2_CohomologyObstruction",
-        "D4_HolographicProjection",
+        "D3_AdelicArithmetic",
         "D7_ConstructiveProofShape"
       ],
-      "morphism_rationale": "OBSTRUCTION_WALL_EARLY_WARNING: [math/brownian-buried-points] L-brownian-buried-points-marked-closure -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D4_HolographicProjection, D7_ConstructiveProofShape"
-    },
-    {
-      "source_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
-      "target_problem_id": "L-brownian-buried-points-marked-closure",
-      "source_domain": "local_model",
-      "target_domain": "math",
-      "source_desk": "hlora_v4_blind_audit",
-      "target_desk": "brownian-buried-points",
-      "cross_disciplinary": true,
-      "transfer_mode": "OBSTRUCTION_WALL_EARLY_WARNING",
-      "structural_similarity": 0.918701,
-      "transfer_score": 0.998701,
-      "shared_axes": [
-        "D2_CohomologyObstruction",
-        "D4_HolographicProjection",
-        "D7_ConstructiveProofShape"
-      ],
-      "morphism_rationale": "OBSTRUCTION_WALL_EARLY_WARNING: [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap -> [math/brownian-buried-points] L-brownian-buried-points-marked-closure via D2_CohomologyObstruction, D4_HolographicProjection, D7_ConstructiveProofShape"
+      "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/triangle-log-saving] L-triangle-log-saving-ar20 -> [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap via D3_AdelicArithmetic, D7_ConstructiveProofShape"
     }
   ],
   "m27_expansion_blueprint": {
-    "records_analyzed": 36,
+    "records_analyzed": 43,
     "outcome_breakdown": {
-      "PROVED": 10,
-      "OBSTRUCTED_GAP": 15,
-      "PARTIAL_CONTOUR": 11
+      "PROVED": 12,
+      "OBSTRUCTED_GAP": 16,
+      "PARTIAL_CONTOUR": 15
     },
     "axis_expansion_pressure": {
-      "D7_ConstructiveProofShape": 7.669514,
-      "D3_AdelicArithmetic": 5.063747,
-      "D2_CohomologyObstruction": 4.264737,
-      "D5_DualityForcing": 4.135677,
-      "D4_HolographicProjection": 4.099755,
-      "D6_OperatorHarmonic": 3.874364,
-      "D1_SymmetryGroup": 2.7617
+      "D7_ConstructiveProofShape": 8.848874,
+      "D3_AdelicArithmetic": 6.62122,
+      "D5_DualityForcing": 4.824635,
+      "D4_HolographicProjection": 4.526429,
+      "D2_CohomologyObstruction": 4.431245,
+      "D6_OperatorHarmonic": 4.25307,
+      "D1_SymmetryGroup": 4.09279
     },
     "priority_axes": [
       "D7_ConstructiveProofShape",
