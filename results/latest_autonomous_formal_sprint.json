@@ -6,7 +6,7 @@
     "adapter_mode": "promoted_H-LoRA_r16_qwen25_7b_v5_cognitive_core.pt",
     "adapter_loaded": true,
     "adapter_sha256": "93788551efbb72b6acb2a5b055e3cd5ed7a97f5f0a95d57832071b70f9791c31",
-    "peak_vram_mib": 5857.32
+    "peak_vram_mib": 5856.43
   },
   "tier2": {
     "enabled": false,
@@ -26,7 +26,7 @@
     "combined_local_pass_count": 9,
     "combined_total": 16,
     "combined_local_rate": 0.5625,
-    "wall_clock_s": 81.3
+    "wall_clock_s": 82.02
   },
   "lean_tasks": [
     {
@@ -40,7 +40,7 @@
       "attempts": 1,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_66ac4f99b5418041' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_3b95a94ddd11e778' does not depend on any axioms",
       "last_code": "theorem xor_self_cancel_bool (a b : Bool) : xor (xor a b) b = a := by\n  cases a <;> cases b <;> rfl\n"
     },
     {
@@ -54,7 +54,7 @@
       "attempts": 1,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_b59cce3d6dbf86dc' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_07ed601567306257' does not depend on any axioms",
       "last_code": "theorem xor_comm_bool (a b : Bool) : xor a b = xor b a := by\n  cases a <;> cases b <;> rfl\n"
     },
     {
@@ -68,7 +68,7 @@
       "attempts": 1,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_11b0d882815d9f5c' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_da0043c74f716b7d' does not depend on any axioms",
       "last_code": "theorem nat_add_assoc_clean (a b c : Nat) : (a + b) + c = a + (b + c) := by\n  induction c with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ ih\n"
     },
     {
@@ -82,8 +82,8 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "",
-      "last_code": "theorem nat_mul_zero_left_clean (n : Nat) : 0 * n = 0 := by\n  induction n with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ (by rw [ih])\n"
+      "last_diagnostics": "CandidateProof.lean:4:17: error: Type mismatch\n  congrArg Nat.succ (Nat.add_zero ?m.25)\nhas type\n  (?m.25 + 0).succ = Nat.succ ?m.25\nbut is expected to have type\n  0 * (k + 1) = 0\n'_das_sig_check_af617b7fc36d9bff' depends on axioms: [sorryAx]",
+      "last_code": "theorem nat_mul_zero_left_clean (n : Nat) : 0 * n = 0 := by\n  induction n with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ (Nat.add_zero _)\n"
     },
     {
       "id": "kg_ho_05",
@@ -110,7 +110,7 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "CandidateProof.lean:1:0: error: Not a definitional equality: the left-hand side\n  xs ++ []\nis not definitionally equal to the right-hand side\n  xs\nCandidateProof.lean:1:74: error: Type mismatch\n  rfl\nhas type\n  ?m.10 = ?m.10\nbut is expected to have type\n  xs ++ [] = xs\n'_das_sig_check_9432df2b90a64758' depends on axiom",
+      "last_diagnostics": "CandidateProof.lean:1:0: error: Not a definitional equality: the left-hand side\n  xs ++ []\nis not definitionally equal to the right-hand side\n  xs\nCandidateProof.lean:1:74: error: Type mismatch\n  rfl\nhas type\n  ?m.10 = ?m.10\nbut is expected to have type\n  xs ++ [] = xs\n'_das_sig_check_3a235301e1dfc62b' depends on axiom",
       "last_code": "theorem list_append_nil_clean (α : Type) (xs : List α) : xs ++ [] = xs := rfl\n"
     },
     {
@@ -128,7 +128,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_4f24ec61fcda98c8' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_843e574915d31581' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "last_code": "theorem int_two_by_two_det_mul (a b c d e f g h : Int) : ((a * e + b * g) * (c * f + d * h) - (a * f + b * h) * (c * e + d * g)) = (a * d - b * c) * (e * h - f * g) := by\n  grind\n"
     },
     {
@@ -143,7 +143,7 @@
       "axiom_tier": "REJECTED",
       "axioms_used": [],
       "last_diagnostics": "",
-      "last_code": "theorem nat_parity_square_mod4 (n : Nat) : (n * n) % 4 = 0 ∨ (n * n) % 4 = 1 := by\n  match n with\n  | 0 => exact Or.inl (by simp)\n  | 1 => exact Or.inr (by simp)\n  | k + 2 => by\n    let k' : Nat := k\n    have h : (k' + 2) * (k' + 2) = k' * k' + 4 * k' + 4 := by\n      simp [Nat.add_mul]\n    rw [h]\n    exact Or.inr (by omega)\n"
+      "last_code": "theorem nat_parity_square_mod4 (n : Nat) : (n * n) % 4 = 0 ∨ (n * n) % 4 = 1 := by\n  let k := n % 2\n  have h : n = 2 * k + 1 ∨ n = 2 * k := by\n    by_cases h1 : n = 0\n    then decide\n    else by_cases h2 : n = 1\n           then decide\n           else exact or.inl (by rw [h2, Nat.mul_one, Nat.add_zero])\n  rcases h with h1 | h2\n  · rw [h1, Nat.mul_add, Nat.mul_two, k, Nat.add_mul]\n    omega\n  · rw [h2, Nat.mul_one, Nat.add_zero]\n    omega\n"
     },
     {
       "id": "kg_ho_09",
@@ -160,7 +160,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_1e6e88f288da6a69' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_fd7fc6da3a93927e' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "last_code": "theorem char2_frobenius_sum_mod2 (a b : Nat) : ((a + b) * (a + b)) % 2 = (a * a + b * b) % 2 := by\n  grind\n"
     },
     {
@@ -178,7 +178,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_ea9c66a583e2f564' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_4b18a77f3c67a442' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "last_code": "theorem mermin_parity_obstruction_nat (x0 x1 x2 x3 x4 x5 x6 x7 x8 : Nat) : ((x0 + x1 + x2) + (x3 + x4 + x5) + (x6 + x7 + x8) + (x0 + x3 + x6) + (x1 + x4 + x7) + (x2 + x5 + x8)) % 2 = 0 := by\n  have h : (x0 + x1 + x2 + x3 + x4 + x5 + x6 + x7 + x8) + (x0 + x1 + x2 + x3 + x4 + x5 + x6 + x7 + x8) = (x0 + x0 + x1 + x1 + x2 + x2 + x3 + x3 + x4 + x4 + x5 + x5 + x6 + x6 + x7 + x7 + x8 + x8) := by grind\n  omega\n"
     },
     {
@@ -196,7 +196,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_9a4ff7b15a59dde8' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_6fa7fe4bf49b9212' depends on axioms: [propext, Classical.choice, Quot.sound]",
       "last_code": "theorem brahmagupta_fibonacci_int (a b c d : Int) : (a * a + b * b) * (c * c + d * d) = (a * c - b * d) * (a * c - b * d) + (a * d + b * c) * (a * d + b * c) := by\n  grind\n"
     },
     {
@@ -213,7 +213,7 @@
         "propext",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_dc1805d42d29dbb0' depends on axioms: [propext, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_21aac151f199a816' depends on axioms: [propext, Quot.sound]",
       "last_code": "theorem nat_max_comm_clean (a b : Nat) : max a b = max b a := by\n  omega\n"
     }
   ],

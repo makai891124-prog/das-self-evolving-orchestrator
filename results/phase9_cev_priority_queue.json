@@ -102,12 +102,12 @@
       "domain": "physics",
       "desk": "quantum-problems",
       "title": "Zauner / 6D Mutually Unbiased Bases (MUB) Dyadic Certificate Compression",
-      "cev_score": 0.742824,
+      "cev_score": 0.718583,
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.599388,
         "transfer_potential": 0.90197,
-        "contour_info_gain": 0.671206,
+        "contour_info_gain": 0.55,
         "model_gap_leverage": 0.68926,
         "oracle_bandwidth": 0.95,
         "redundant_wall_penalty": 0.0
@@ -719,11 +719,11 @@
       "domain": "math",
       "desk": "written-on-the-wall",
       "title": "Graffiti Conjecture 389a (Quartile 2-Domination, 4 | n)",
-      "cev_score": 0.600583,
+      "cev_score": 0.623358,
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.510539,
-        "transfer_potential": 0.716424,
+        "transfer_potential": 0.811318,
         "contour_info_gain": 0.55,
         "model_gap_leverage": 0.513064,
         "oracle_bandwidth": 0.78,
@@ -747,6 +747,23 @@
         "D5_DualityForcing"
       ],
       "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-quartile-two-domination",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.889596,
+          "transfer_score": 0.969596,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
         {
           "source_problem_id": "L-written-on-the-wall-quartile-two-domination",
           "target_problem_id": "L-quantum-problems-bmv-word-lower",
@@ -780,23 +797,6 @@
             "D7_ConstructiveProofShape"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination -> [math/arxiv-problems] L-arxiv-problems-theta-double via D5_DualityForcing, D7_ConstructiveProofShape"
-        },
-        {
-          "source_problem_id": "L-written-on-the-wall-quartile-two-domination",
-          "target_problem_id": "L-kourovka-simple-order-domination",
-          "source_domain": "math",
-          "target_domain": "math",
-          "source_desk": "written-on-the-wall",
-          "target_desk": "kourovka",
-          "cross_disciplinary": false,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.642953,
-          "transfer_score": 0.642953,
-          "shared_axes": [
-            "D5_DualityForcing",
-            "D7_ConstructiveProofShape"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination -> [math/kourovka] L-kourovka-simple-order-domination via D5_DualityForcing, D7_ConstructiveProofShape"
         }
       ]
     },
@@ -982,11 +982,11 @@
       "domain": "math",
       "desk": "mols-ten",
       "title": "Order-10 3-MOLS Z3 Subsquare Exclusion (s3Block66 Triple-Triple)",
-      "cev_score": 0.143236,
+      "cev_score": 0.179236,
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.632346,
-        "transfer_potential": 0.500633,
+        "transfer_potential": 0.650633,
         "contour_info_gain": 0.512138,
         "model_gap_leverage": 0.0,
         "oracle_bandwidth": 0.78,
@@ -1028,6 +1028,22 @@
         },
         {
           "source_problem_id": "L-mols-ten-s3-target-triple-triple",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "mols-ten",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.485246,
+          "transfer_score": 0.565246,
+          "shared_axes": [
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-triple -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D5_DualityForcing"
+        },
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-triple",
           "target_problem_id": "L-log-rank-srr-cancel",
           "source_domain": "math",
           "target_domain": "math",
@@ -1041,22 +1057,6 @@
             "D5_DualityForcing"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-triple -> [math/log-rank] L-log-rank-srr-cancel via D5_DualityForcing"
-        },
-        {
-          "source_problem_id": "L-mols-ten-s3-target-triple-triple",
-          "target_problem_id": "L-goldbach-li-liu-central-positive-obstruction",
-          "source_domain": "math",
-          "target_domain": "math",
-          "source_desk": "mols-ten",
-          "target_desk": "goldbach",
-          "cross_disciplinary": false,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.498429,
-          "transfer_score": 0.498429,
-          "shared_axes": [
-            "D5_DualityForcing"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-triple -> [math/goldbach] L-goldbach-li-liu-central-positive-obstruction via D5_DualityForcing"
         }
       ]
     },
@@ -1216,19 +1216,19 @@
         },
         {
           "source_problem_id": "L-brownian-buried-points-catalogue",
-          "target_problem_id": "PHYS-P9-03",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
           "source_domain": "math",
           "target_domain": "physics",
           "source_desk": "brownian-buried-points",
-          "target_desk": "theoreticalphysics_relativity_quantum",
+          "target_desk": "quantum-problems",
           "cross_disciplinary": true,
           "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.768987,
-          "transfer_score": 0.848987,
+          "structural_similarity": 0.791194,
+          "transfer_score": 0.871194,
           "shared_axes": [
             "D7_ConstructiveProofShape"
           ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-catalogue -> [physics/theoreticalphysics_relativity_quantum] PHYS-P9-03 via D7_ConstructiveProofShape"
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-catalogue -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D7_ConstructiveProofShape"
         }
       ]
     },
@@ -1299,19 +1299,19 @@
         },
         {
           "source_problem_id": "L-brownian-buried-points-continuous-front",
-          "target_problem_id": "PHYS-P9-03",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
           "source_domain": "math",
           "target_domain": "physics",
           "source_desk": "brownian-buried-points",
-          "target_desk": "theoreticalphysics_relativity_quantum",
+          "target_desk": "quantum-problems",
           "cross_disciplinary": true,
           "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.768987,
-          "transfer_score": 0.848987,
+          "structural_similarity": 0.791194,
+          "transfer_score": 0.871194,
           "shared_axes": [
             "D7_ConstructiveProofShape"
           ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-continuous-front -> [physics/theoreticalphysics_relativity_quantum] PHYS-P9-03 via D7_ConstructiveProofShape"
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-continuous-front -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D7_ConstructiveProofShape"
         }
       ]
     },
@@ -1844,7 +1844,7 @@
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.500193,
-        "transfer_potential": 0.718222,
+        "transfer_potential": 0.817161,
         "contour_info_gain": 0.574055,
         "model_gap_leverage": 0.543153,
         "oracle_bandwidth": 0.78,
@@ -1866,6 +1866,23 @@
       "gap_magnitude": 0.098807,
       "uncovered_axes": [],
       "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-forest-cover-bipartite",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.90258,
+          "transfer_score": 0.98258,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-forest-cover-bipartite -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
         {
           "source_problem_id": "L-written-on-the-wall-forest-cover-bipartite",
           "target_problem_id": "L-quantum-problems-bmv-word-lower",
@@ -1899,22 +1916,6 @@
             "D7_ConstructiveProofShape"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-forest-cover-bipartite -> [math/arxiv-problems] L-arxiv-problems-theta-double via D5_DualityForcing, D7_ConstructiveProofShape"
-        },
-        {
-          "source_problem_id": "L-written-on-the-wall-forest-cover-bipartite",
-          "target_problem_id": "L-oeis-a166944-goal-main",
-          "source_domain": "math",
-          "target_domain": "math",
-          "source_desk": "written-on-the-wall",
-          "target_desk": "oeis",
-          "cross_disciplinary": false,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.655436,
-          "transfer_score": 0.655436,
-          "shared_axes": [
-            "D7_ConstructiveProofShape"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-forest-cover-bipartite -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
         }
       ]
     },
@@ -1927,7 +1928,7 @@
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.500193,
-        "transfer_potential": 0.718222,
+        "transfer_potential": 0.817161,
         "contour_info_gain": 0.574055,
         "model_gap_leverage": 0.543153,
         "oracle_bandwidth": 0.78,
@@ -1949,6 +1950,23 @@
       "gap_magnitude": 0.098807,
       "uncovered_axes": [],
       "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-induced-tree-traceability",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.90258,
+          "transfer_score": 0.98258,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-induced-tree-traceability -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
         {
           "source_problem_id": "L-written-on-the-wall-induced-tree-traceability",
           "target_problem_id": "L-quantum-problems-bmv-word-lower",
@@ -1982,22 +2000,6 @@
             "D7_ConstructiveProofShape"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-induced-tree-traceability -> [math/arxiv-problems] L-arxiv-problems-theta-double via D5_DualityForcing, D7_ConstructiveProofShape"
-        },
-        {
-          "source_problem_id": "L-written-on-the-wall-induced-tree-traceability",
-          "target_problem_id": "L-oeis-a166944-goal-main",
-          "source_domain": "math",
-          "target_domain": "math",
-          "source_desk": "written-on-the-wall",
-          "target_desk": "oeis",
-          "cross_disciplinary": false,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.655436,
-          "transfer_score": 0.655436,
-          "shared_axes": [
-            "D7_ConstructiveProofShape"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-induced-tree-traceability -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
         }
       ]
     },
@@ -2010,8 +2012,8 @@
       "points_weight": 0.0,
       "axes_breakdown": {
         "core_stretch": 0.535769,
-        "transfer_potential": 0.743114,
-        "contour_info_gain": 0.667642,
+        "transfer_potential": 0.825,
+        "contour_info_gain": 0.638687,
         "model_gap_leverage": 0.677892,
         "oracle_bandwidth": 0.78,
         "redundant_wall_penalty": 0.75
@@ -2034,6 +2036,23 @@
         "D7_ConstructiveProofShape"
       ],
       "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
+          "target_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.926444,
+          "transfer_score": 1.006444,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
         {
           "source_problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
           "target_problem_id": "L-oeis-a166944-goal-main",
@@ -2065,22 +2084,6 @@
             "D7_ConstructiveProofShape"
           ],
           "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [math/oeis] L-oeis-a261307 via D7_ConstructiveProofShape"
-        },
-        {
-          "source_problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
-          "target_problem_id": "L-brownian-buried-points-marked-closure",
-          "source_domain": "math",
-          "target_domain": "math",
-          "source_desk": "written-on-the-wall",
-          "target_desk": "brownian-buried-points",
-          "cross_disciplinary": false,
-          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
-          "structural_similarity": 0.770859,
-          "transfer_score": 0.770859,
-          "shared_axes": [
-            "D7_ConstructiveProofShape"
-          ],
-          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [math/brownian-buried-points] L-brownian-buried-points-marked-closure via D7_ConstructiveProofShape"
         }
       ]
     },
@@ -2172,5 +2175,5 @@
       ]
     }
   ],
-  "receipt_sha256": "6af99ede3d1c11aec62b5b6d6cb1c7c199eeb36cd1f24aa683c6b13597811f4c"
+  "receipt_sha256": "6d31ea61454f82bd1825a61f2d92d676b31c6f66fae368d5b942f4087c7ff3bf"
 }
