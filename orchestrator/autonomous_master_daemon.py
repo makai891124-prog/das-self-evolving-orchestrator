@@ -41,6 +41,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+from orchestrator.capability_problem_capturer import capture_and_rank_problems
+from orchestrator.gap_contour_transfer_engine import load_contour_ledger
 from orchestrator.goldbach_trajectory_harvester import (
     discover_verified_proofs_root,
     harvest_verified_lean_corpus,
@@ -126,7 +128,13 @@ class SelfHealingHeartbeatSupervisor:
         lease_state_path: Path,
         heartbeat_log_path: Path,
         interval_sec: int = 60,
-        fallback_desks: Tuple[str, ...] = ("brownian-buried-points", "triangle-log-saving", "math-encyclopedia", "erdos"),
+        fallback_desks: Tuple[str, ...] = (
+            "ember-edison-number-theory",
+            "brownian-buried-points",
+            "triangle-log-saving",
+            "math-encyclopedia",
+            "erdos",
+        ),
     ) -> None:
         self.orchestrator_root = orchestrator_root
         self.goldbach_work_dir = goldbach_work_dir
@@ -181,16 +189,75 @@ class SelfHealingHeartbeatSupervisor:
                         blocked.add(str(c.get("problem_id", "")))
             except Exception:
                 pass
+        ledger_path = self.orchestrator_root / "datasets" / "problem_contour_ledger_v1.jsonl"
+        if ledger_path.is_file():
+            try:
+                for rec in load_contour_ledger(ledger_path):
+                    out = str(rec.get("outcome", "")).upper()
+                    obs = str(rec.get("obstruction_class", "")).upper()
+                    if out in ("PROVED", "REFUTED") or (
+                        out == "OBSTRUCTED_GAP"
+                        and obs in ("LOGIC_ZFC_WALL", "CI_CLOSURE_LIMIT", "OPEN_FRONTIER_EQUIVALENCE", "NUMERICAL_LOWER_BOUND_WALL")
+                    ):
+                        blocked.add(str(rec.get("problem_id", "")))
+            except Exception:
+                pass
         return blocked
 
     def _discover_next_open_target(self, env: Dict[str, str], exclude_gap: Optional[str] = None) -> Optional[Tuple[str, str]]:
-        """Query live ready tasks across fallback desks, preferring zero-claim non-NO-GO open tasks."""
+        """Query live open tasks across fallback desks and rank by 5-axis CEV (0% leaderboard points).
+        Uses public `catalogue-status` JSON first (compatible with CLI v2.11+ without GB_TOKEN),
+        with fallback to authenticated `tasks --ready-only --compact`."""
         if self._cli_path is None or self.goldbach_work_dir is None:
             return None
         blocked = self._load_blocked_gaps()
         if exclude_gap:
             blocked.add(exclude_gap)
+        ledger_path = self.orchestrator_root / "datasets" / "problem_contour_ledger_v1.jsonl"
+        ledger_cards = load_contour_ledger(ledger_path) if ledger_path.is_file() else []
+        candidates: List[Dict[str, Any]] = []
+        seen_ids: set[str] = set()
         for desk in self.fallback_desks:
+            # Primary path (CLI v2.11+ compatible without GB_TOKEN): structured `catalogue-status` JSON
+            try:
+                proc_cat = subprocess.run(
+                    [sys.executable, str(self._cli_path), "catalogue-status", "--problem", desk],
+                    cwd=str(self.goldbach_work_dir),
+                    env=env,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                    errors="replace",
+                    timeout=25,
+                )
+                cat_obj = _extract_first_json_object(proc_cat.stdout or "")
+                if proc_cat.returncode == 0 and isinstance(cat_obj, dict):
+                    assignments = cat_obj.get("desk", {}).get("assignments", {}) or {}
+                    for g in cat_obj.get("gaps", []) or []:
+                        gid = str(g.get("id", ""))
+                        if not gid or gid in seen_ids or g.get("proved") is True:
+                            continue
+                        if gid in blocked or gid in assignments:
+                            continue
+                        seen_ids.add(gid)
+                        candidates.append(
+                            {
+                                "problem_id": gid,
+                                "domain": "physics" if "quantum" in desk else "math",
+                                "desk": desk,
+                                "title": str(g.get("title") or gid),
+                                "description": str(g.get("summary") or g.get("description") or gid),
+                                "tags": [desk],
+                                "oracle_kind": "goldbach_lean4",
+                            }
+                        )
+                        if len(candidates) >= 24:
+                            break
+            except Exception:
+                pass
+            if len(candidates) >= 24:
+                break
+            # Secondary path: authenticated `tasks` listing when GB_TOKEN is configured
             try:
                 proc = subprocess.run(
                     [
@@ -213,20 +280,33 @@ class SelfHealingHeartbeatSupervisor:
                     timeout=25,
                 )
                 txt = proc.stdout or ""
-                # Parse task IDs from compact output (`L-<desk>-...`)
                 for line in txt.splitlines():
                     m = re.search(r"\b(L-[a-z0-9-]+)\b", line)
                     if not m:
                         continue
                     gid = m.group(1)
-                    if gid in blocked:
+                    if gid in blocked or gid in seen_ids:
                         continue
-                    # Prefer zero-claim lines when shown
                     if "clm=0" in line or "claims=0" in line or "clm=" not in line:
-                        return desk, gid
+                        seen_ids.add(gid)
+                        candidates.append(
+                            {
+                                "problem_id": gid,
+                                "domain": "physics" if "quantum" in desk else "math",
+                                "desk": desk,
+                                "title": gid,
+                                "description": line.strip(),
+                                "tags": [desk],
+                                "oracle_kind": "goldbach_lean4",
+                            }
+                        )
             except Exception:
                 continue
-        return None
+        if not candidates:
+            return None
+        ranked = capture_and_rank_problems(candidates, ledger_cards=ledger_cards, top_k=1)
+        top = ranked["ranked_queue"][0]
+        return str(top["desk"]), str(top["problem_id"])
 
     def _rotate_to_open_target(self, env: Dict[str, str], old_gap: Optional[str], old_lease: Optional[int]) -> bool:
         if self._cli_path is None or self.goldbach_work_dir is None:

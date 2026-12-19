@@ -1,0 +1,403 @@
+{
+  "schema_version": "phase9_physics_verified_receipt_v1",
+  "generated_utc": "2026-12-19T14:58:00Z",
+  "repo_used": "physics-formal-work/physlib",
+  "git_branch": "phase9/xinghan-physics-verified",
+  "base_commit": "77df206755b5bb3e631f2d59d7ad2127ff4a9881",
+  "upstream_push_performed": false,
+  "lean_version": "Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
+  "mathlib_rev": "v4.37.0",
+  "hygiene_checks": {
+    "sorry_count": 0,
+    "admit_count": 0,
+    "native_decide_count": 0,
+    "custom_axiom_count": 0,
+    "warnings_count": 0,
+    "das_mathpy_lean_untouched": true,
+    "leanphysbench_untouched": true
+  },
+  "files_created_or_modified": [
+    {
+      "path": "physlib/PhyslibAlpha/ClassicalMechanics/HamiltonianMechanics/PoissonBracketJacobi.lean",
+      "status": "created",
+      "line_count": 295,
+      "sha256": "2ED241546BEA453F6819FBD1FFE6E57DD42C1F8ED24D4E6AE2A48A6B2B6E8D92",
+      "upstream_reference": "Physlib.ClassicalMechanics.HamiltonianMechanics.PoissonBracket (TODO line 80 / Issue #1893)"
+    },
+    {
+      "path": "physlib/PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "status": "created",
+      "line_count": 590,
+      "sha256": "540218B622F94D3605107B2184C9A4A5153AF76017B9A1180C89243D909DCEFD",
+      "upstream_reference": "Physlib.Particles.BeyondTheStandardModel.PatiSalam.Basic (informal_lemma tags 6V2Q2..6V2S4 / Issue #438)"
+    },
+    {
+      "path": "physlib/PhyslibAlpha/Relativity/PauliMatrices/CliffordAlgebraEquiv.lean",
+      "status": "created",
+      "line_count": 497,
+      "sha256": "4D2F0A4C57C2F7AA8138E1ABA00B7461DA28F9A34012B6B629CF1FDC610F3ECA",
+      "upstream_reference": "Physlib.Relativity.PauliMatrices.CliffordAlgebra (extension of PauliMatrix.ofCliffordAlgebra to full isomorphism)"
+    },
+    {
+      "path": "physlib/PhyslibAlpha/CondensedMatter/TightBindingChain/FibonacciQuasicrystal.lean",
+      "status": "created",
+      "line_count": 302,
+      "sha256": "F5B0FFC121CD8D477A08C8F87AE03A8DBEE291B6044D495BCED002FD59C62A4A",
+      "upstream_reference": "Physlib.CondensedMatter.TightBindingChain.Basic (Kohmoto-Kadanoff-Tang Fibonacci quasicrystal transfer-matrix extension)"
+    }
+  ],
+  "theorems_verified": [
+    {
+      "name": "ClassicalMechanics.poissonBracket_jacobi",
+      "file": "PhyslibAlpha/ClassicalMechanics/HamiltonianMechanics/PoissonBracketJacobi.lean",
+      "statement_summary": "For any real Hilbert space X and any three phase-space observables f, g, h : X -> X -> R that are C^2 at (p, q), {f, {g, h}} + {g, {h, f}} + {h, {f, g}} = 0 at (p, q).",
+      "transfer_from_modules": [
+        "M09"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "ClassicalMechanics.poisson_theorem",
+      "file": "PhyslibAlpha/ClassicalMechanics/HamiltonianMechanics/PoissonBracketJacobi.lean",
+      "statement_summary": "Poisson's theorem: if C^2 observables f and g locally Poisson-commute with a C^2 Hamiltonian H on a neighborhood of (p, q), then {f, g} Poisson-commutes with H at (p, q).",
+      "transfer_from_modules": [
+        "M09"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PatiSalam.inclSM_ker",
+      "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "statement_summary": "The kernel of the Pati-Salam embedding inclSM : SU(3) x SU(2) x U(1) ->* SU(4) x SU(2)_L x SU(2)_R equals StandardModel.gaugeGroupZ3SubGroup.",
+      "transfer_from_modules": [
+        "M13",
+        "M26"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PatiSalam.embedSMℤ₃_injective",
+      "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "statement_summary": "The induced group homomorphism embedSMZ3 : StandardModel.GaugeGroupZ3 ->* PatiSalam.GaugeGroupI is injective.",
+      "transfer_from_modules": [
+        "M13",
+        "M26"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PatiSalam.comap_gaugeGroupℤ₂SubGroup_inclSM",
+      "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "statement_summary": "The exact preimage of the central Z2 subgroup {(1,1,1), (-1,-1,-1)} of SU(4) x SU(2)_L x SU(2)_R under inclSM equals StandardModel.gaugeGroupZ6SubGroup.",
+      "transfer_from_modules": [
+        "M13",
+        "M26"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PatiSalam.sm_ℤ₆_factor_through_gaugeGroupℤ₂SubGroup",
+      "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "statement_summary": "The image of StandardModel.gaugeGroupZ6SubGroup under inclSM lies inside PatiSalam.gaugeGroupZ2SubGroup.",
+      "transfer_from_modules": [
+        "M13",
+        "M26"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PatiSalam.embedSMℤ₆Toℤ₂_injective",
+      "file": "PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "statement_summary": "The quotient-induced homomorphism embedSMZ6ToZ2 : StandardModel.GaugeGroupZ6 ->* PatiSalam.GaugeGroupZ2 is injective.",
+      "transfer_from_modules": [
+        "M13",
+        "M26"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PauliMatrix.cliffordAlgebraEquivMatrix",
+      "file": "PhyslibAlpha/Relativity/PauliMatrices/CliffordAlgebraEquiv.lean",
+      "statement_summary": "Explicit two-sided R-algebra isomorphism CliffordAlgebra PauliMatrix.form ~=a[R] Matrix (Fin 2) (Fin 2) C via central pseudoscalar omega = e0 e1 e2 and four Clifford matrix units.",
+      "transfer_from_modules": [
+        "M15"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PauliMatrix.adjoin_pauli_eq_top",
+      "file": "PhyslibAlpha/Relativity/PauliMatrices/CliffordAlgebraEquiv.lean",
+      "statement_summary": "The real subalgebra of M_2(C) generated by the three Pauli matrices {sigma1, sigma2, sigma3} equals the entire matrix algebra M_2(C).",
+      "transfer_from_modules": [
+        "M15"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PauliMatrix.ofCliffordAlgebraEquiv",
+      "file": "PhyslibAlpha/Relativity/PauliMatrices/CliffordAlgebraEquiv.lean",
+      "statement_summary": "Bijectivity and algebra equivalence upgrading Physlib's PauliMatrix.ofCliffordAlgebra to CliffordAlgebra PauliMatrix.form ~=a[R] Algebra.adjoin R {sigma1, sigma2, sigma3}.",
+      "transfer_from_modules": [
+        "M15"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "PauliMatrix.toMatrix_reverse",
+      "file": "PhyslibAlpha/Relativity/PauliMatrices/CliffordAlgebraEquiv.lean",
+      "statement_summary": "Clifford reversion in Cl(3, 0, R) corresponds identically to Hermitian conjugate transpose M^H in M_2(C) (with pseudoscalar omega -> i*I2 satisfying omega^2 = -1 and central).",
+      "transfer_from_modules": [
+        "M15"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "CondensedMatter.FibonacciQuasicrystal.fibTrace_rec",
+      "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/FibonacciQuasicrystal.lean",
+      "statement_summary": "For any A, B in SL(2, R), the Fibonacci transfer-matrix traces x_n = tr(M_n) satisfy the exact Kohmoto-Kadanoff-Tang recursion x_{n+3} = x_{n+2} * x_{n+1} - x_n.",
+      "transfer_from_modules": [
+        "M24",
+        "M13"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "CondensedMatter.FibonacciQuasicrystal.kohmotoInvariant_fibTrace",
+      "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/FibonacciQuasicrystal.lean",
+      "statement_summary": "The cubic Kohmoto-Fricke-Vogt polynomial I(x, y, z) = x^2 + y^2 + z^2 - x y z - 4 is conserved along every Fibonacci transfer-matrix orbit and equals the commutator trace defect tr(A B A^-1 B^-1) - 2.",
+      "transfer_from_modules": [
+        "M24",
+        "M13"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "CondensedMatter.FibonacciQuasicrystal.kohmotoInvariant_tightBinding_energy_independent",
+      "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/FibonacciQuasicrystal.lean",
+      "statement_summary": "For the 1D Fibonacci tight-binding chain with onsite potentials V_A, V_B, I(x_n(E), x_{n+1}(E), x_{n+2}(E)) = (V_B - V_A)^2 independently of energy E and generation n.",
+      "transfer_from_modules": [
+        "M24"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    },
+    {
+      "name": "CondensedMatter.FibonacciQuasicrystal.kohmoto_escape_fibonacci_growth",
+      "file": "PhyslibAlpha/CondensedMatter/TightBindingChain/FibonacciQuasicrystal.lean",
+      "statement_summary": "Any Fibonacci transfer-matrix orbit entering the escape cone 2 <= |x_0| <= |x_1| <= |x_2| with 2*c <= |x_1| (c >= 1) obeys the Fibonacci-exponent divergence bound 2 * c^(Nat.fib n) <= |x_n| for all n.",
+      "transfer_from_modules": [
+        "M24"
+      ],
+      "axioms_printed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "build_command": "lake build PhyslibAlpha.ClassicalMechanics.HamiltonianMechanics.PoissonBracketJacobi PhyslibAlpha.Particles.BeyondTheStandardModel.PatiSalam.GaugeGroup PhyslibAlpha.Relativity.PauliMatrices.CliffordAlgebraEquiv PhyslibAlpha.CondensedMatter.TightBindingChain.FibonacciQuasicrystal",
+      "exit_code": 0
+    }
+  ],
+  "formalization_frictions_diagnosed": [
+    {
+      "id": "FRIC-01",
+      "location": "PhyslibAlpha/ClassicalMechanics/HamiltonianMechanics/PoissonBracketJacobi.lean",
+      "friction": "Calling .toContinuousLinearMap directly on (InnerProductSpace.toDual R X).symm resolves to LinearMap.toContinuousLinearMap and triggers a spurious FiniteDimensional R (StrongDual R X) synthesis failure.",
+      "resolution": "Use (toDual R X).symm.toContinuousLinearEquiv.toContinuousLinearMap to preserve full infinite-dimensional Hilbert-space generality."
+    },
+    {
+      "id": "FRIC-02",
+      "location": "PhyslibAlpha/Particles/BeyondTheStandardModel/PatiSalam/GaugeGroup.lean",
+      "friction": "StandardModel.GaugeGroupZ3 and StandardModel.GaugeGroupZ6 are declared via semireducible `def` (not `abbrev`) in Physlib, causing Lean 4.37 implicit-transparency rewrite failures when mixing QuotientGroup.mk_surjective with StandardModel.GaugeGroupZ3.mk or rewriting QuotientGroup.mk'_apply.",
+      "resolution": "Expose explicit wrapper lemmas (mk_surjective via StandardModel.GaugeGroupZ3.mk and GaugeGroupZ2.mk_eq_one_iff) so rewrites stay at the opaque quotient interface without unfolding."
+    },
+    {
+      "id": "FRIC-03",
+      "location": "PhyslibAlpha/Relativity/PauliMatrices/CliffordAlgebraEquiv.lean",
+      "friction": "Passing both Finset.sum_mul and Finset.mul_sum simultaneously to simp reverses nested summation order (k,l,i,j vs i,j,k,l), and fin_cases on Fin 3 produces canonical Fin.mk terms that bypass Matrix.cons_val_zero.",
+      "resolution": "Apply Finset.sum_mul sequentially before Finset.mul_sum via explicit rw, and factor the three Pauli-generator inverse checks into standalone lemmas ofMatrix_sigma1/2/3."
+    },
+    {
+      "id": "FRIC-04",
+      "location": "PhyslibAlpha/CondensedMatter/TightBindingChain/FibonacciQuasicrystal.lean",
+      "friction": "Direct 8-variable polynomial expansion of tr(A B A^-1 B^-1) - 2 in SL(2, R) hits det-simplification and nlinarith bottlenecks; also SpecialLinearGroup.det_coe causes simpa [det_fin_two] using A.2 to collapse to True.",
+      "resolution": "Replace coordinate expansion with a conceptual 4-step Fricke-Klein trace-identity derivation closed by a single linear_combination, and unfold coe_mul before siteTransferMatrix."
+    }
+  ],
+  "contour_cards": [
+    {
+      "problem_id": "PHYS-P9-01",
+      "domain": "ClassicalMechanics_Symplectic_Hamiltonian",
+      "desk": "TheoreticalPhysics_Classical",
+      "title": "Coordinate-Free Hilbert-Space Jacobi Identity for Physlib Poisson Bracket and Poisson's Theorem (Upstream Issue #1893)",
+      "outcome": "PROVED",
+      "core_modules_mapped": [
+        "M09"
+      ],
+      "transfer_targets": [
+        "ClassicalMechanics.poissonBracket_jacobi",
+        "ClassicalMechanics.poisson_theorem"
+      ],
+      "gap_contour_diagnosis": "Closed Physlib's open TODO in PoissonBracket.lean without restricting to finite dimensions. Key technical friction resolved: avoiding LinearMap.toContinuousLinearMap (which secretly demands FiniteDimensional) by routing the Riesz dual map through LinearIsometryEquiv.toContinuousLinearEquiv.toContinuousLinearMap, and aligning HasFDerivAt.clm_apply summand order with Mathlib v4.37.0 ContDiffAt.fderiv_right.",
+      "reusable_insight": "Expressing {f, g} = df(Phi(dg)) via a single fixed continuous linear symplectic Riesz operator Phi : (X x X ->L[R] R) ->L[R] X x X eliminates coordinate indices completely and turns the Jacobi identity into a 6-line consequence of antisymmetry of Phi plus ContDiffAt.isSymmSndFDerivAt (Schwarz symmetry)."
+    },
+    {
+      "problem_id": "PHYS-P9-02",
+      "domain": "GaugeTheory_BSM_PatiSalam_CenterObstructions",
+      "desk": "TheoreticalPhysics_HighEnergy",
+      "title": "Pati-Salam Gauge Group Embedding, Exact Z3 Kernel, Z2 Center Quotient, and Injective SM/Z6 -> PS/Z2 Factorization (Upstream Issue #438)",
+      "outcome": "PROVED",
+      "core_modules_mapped": [
+        "M13",
+        "M26"
+      ],
+      "transfer_targets": [
+        "PatiSalam.inclSM_ker",
+        "PatiSalam.embedSMℤ₃_injective",
+        "PatiSalam.comap_gaugeGroupℤ₂SubGroup_inclSM",
+        "PatiSalam.sm_ℤ₆_factor_through_gaugeGroupℤ₂SubGroup",
+        "PatiSalam.embedSMℤ₆Toℤ₂_injective"
+      ],
+      "gap_contour_diagnosis": "Formalized all algebraic/group-theoretic informal declarations of PatiSalam/Basic.lean (6V2Q2..6V2S4) and proved the stronger exact-comap and injectivity theorems. Real API friction diagnosed: Physlib defines StandardModel.GaugeGroupZ3 and GaugeGroupZ6 via `def` rather than `abbrev`, causing Lean 4.37 transparency mismatches against QuotientGroup.mk; building Matrix.reindexAlgEquiv ℂ ℂ finSumFinEquiv over Matrix.fromBlocks eliminates all 4x4 case splits.",
+      "reusable_insight": "Proving the exact preimage equality gaugeGroupZ2SubGroup.comap inclSM = StandardModel.gaugeGroupZ6SubGroup simultaneously establishes BOTH the factorization of the Z6 discrete center into Z2 AND injectivity of the induced quotient embedding SM/Z6 ->* PS/Z2."
+    },
+    {
+      "problem_id": "PHYS-P9-03",
+      "domain": "Relativity_Clifford_Pauli_OperatorAlgebras",
+      "desk": "TheoreticalPhysics_Relativity_Quantum",
+      "title": "Constructive Pauli-Clifford Real Algebra Isomorphism Cl(3,0,R) ~= M_2(C), Completeness of Pauli Generators, and Hermitian Reversion",
+      "outcome": "PROVED",
+      "core_modules_mapped": [
+        "M15"
+      ],
+      "transfer_targets": [
+        "PauliMatrix.cliffordAlgebraEquivMatrix",
+        "PauliMatrix.adjoin_pauli_eq_top",
+        "PauliMatrix.ofCliffordAlgebraEquiv",
+        "PauliMatrix.toMatrix_reverse"
+      ],
+      "gap_contour_diagnosis": "Upgraded Physlib.Relativity.PauliMatrices.CliffordAlgebra (which only constructed the forward homomorphism ofCliffordAlgebra) to a full constructive two-sided algebra equivalence with all of M_2(C) plus Hermitian reversion. Unlike Physlib/Relativity/CliffordAlgebra.lean (which uses non-constructive 16D dimension counting), our explicit inverse via the central pseudoscalar omega = e0 e1 e2 and four idempotent/nilpotent matrix units proves surjectivity onto M_2(C) and injectivity in one stroke.",
+      "reusable_insight": "In Cl(3,0,R), the volume pseudoscalar omega = e0 e1 e2 is central and squares to -1, allowing Complex.lift to embed C centrally while (1 +- e2)/2 and e0(1 +- e2)/2 form an exact 2x2 matrix-unit system; CliffordAlgebra.hom_ext then collapses left-inverse verification to just the three Pauli generators."
+    },
+    {
+      "problem_id": "PHYS-P9-04",
+      "domain": "CondensedMatter_Quasicrystals_TransferMatrices",
+      "desk": "TheoreticalPhysics_CondensedMatter",
+      "title": "Fibonacci Quasicrystal SL(2,R) Trace Map, Energy-Independent Kohmoto-Fricke-Vogt Invariant, and Fibonacci-Exponent Spectral-Gap Escape",
+      "outcome": "PROVED",
+      "core_modules_mapped": [
+        "M24",
+        "M13"
+      ],
+      "transfer_targets": [
+        "CondensedMatter.FibonacciQuasicrystal.fibTrace_rec",
+        "CondensedMatter.FibonacciQuasicrystal.kohmotoInvariant_fibTrace",
+        "CondensedMatter.FibonacciQuasicrystal.kohmotoInvariant_tightBinding_energy_independent",
+        "CondensedMatter.FibonacciQuasicrystal.kohmoto_escape_fibonacci_growth"
+      ],
+      "gap_contour_diagnosis": "Extended Physlib's periodic TightBindingChain domain to aperiodic Fibonacci quasicrystal transfer-matrix dynamics. Overcame an 8-variable polynomial-expansion bottleneck by deriving the commutator identity I(tr A, tr B, tr AB) = tr(A B A^-1 B^-1) - 2 purely from four applications of the SL(2,R) Fricke-Klein trace identity.",
+      "reusable_insight": "The Fricke-Klein identity tr(XY) + tr(XY^-1) = tr(X)tr(Y) is a universal SL(2) structural primitive that simultaneously yields the Fibonacci trace map, the commutator representation of the Kohmoto cubic invariant, its energy-independence (V_B - V_A)^2, and via the reverse triangle inequality the exact Fibonacci-power spectral-gap escape bound 2 c^(F_n) <= |x_n|."
+    },
+    {
+      "problem_id": "PHYS-P9-05-GAP",
+      "domain": "GaugeTheory_SpinGroups_GUT_Embeddings",
+      "desk": "TheoreticalPhysics_HighEnergy",
+      "title": "Exceptional Low-Dimensional Spin Isomorphism SU(4) x SU(2) x SU(2) ~= Spin(6) x Spin(4) and Spin(10) GUT Lifting (PatiSalam 6V2R7 / Spin10 6V2YG)",
+      "outcome": "OBSTRUCTED_GAP",
+      "core_modules_mapped": [
+        "M13",
+        "M15",
+        "M26"
+      ],
+      "transfer_targets": [
+        "PatiSalam.gaugeGroupISpinEquiv",
+        "Spin10Model.inclPatiSalam",
+        "Spin10Model.inclSM_eq_inclSMThruGeorgiGlashow"
+      ],
+      "gap_contour_diagnosis": "Inspected Mathlib v4.37.0 Mathlib/LinearAlgebra/CliffordAlgebra/SpinGroup.lean (414 LOC): Mathlib defines spinGroup Q purely as the abstract intersection of lipschitzGroup Q, unitary, and CliffordAlgebra.even, with an explicit TODO for the finite-dimensional converse of the vector-conjugation characterization. Crucially, Mathlib and Physlib currently lack: (1) the double-cover homomorphism spinGroup Q ->* SO(n) and its exact kernel {+-1}; (2) the exterior-square Plucker real structure Lambda^2(C^4) ~= R^6 realizing SU(4) -> SO(6) and lifting to SU(4) ~= Spin(6); (3) the quaternionic realization SU(2) x SU(2) ~= Spin(4); and (4) the universal-cover lifting functor SO(6) x SO(4) -> SO(10) to Spin(6) x Spin(4) -> Spin(10). This cleanly separates the algebraically provable gauge-quotient core (PROVED in PHYS-P9-02) from the spin-cover infrastructure gap.",
+      "reusable_insight": "To unblock PatiSalam.gaugeGroupISpinEquiv and Spin10Model in a future phase, the minimal bridge is a constructive Clifford-spinor toolkit: first formalize the vector-representation homomorphism Spin(n) ->* SO(n) with kernel {+-1} for finite-dimensional real Euclidean spaces, then instantiate Spin(3) ~= SU(2) (directly from our PROVED Cl(3,0,R) ~= M_2(C) isomorphism in PHYS-P9-03!), Spin(4) ~= SU(2) x SU(2), and Spin(6) ~= SU(4) via the alternating form on C^4."
+    }
+  ]
+}

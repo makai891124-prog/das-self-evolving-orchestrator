@@ -6,7 +6,7 @@
     "adapter_mode": "promoted_H-LoRA_r16_qwen25_7b_v3_formal.pt",
     "adapter_loaded": true,
     "adapter_sha256": "34955e351450595d6adbb8c6bc1d7ba3f1dc64aaa3f94c5dce959b58981d8f04",
-    "peak_vram_mib": 5849.54
+    "peak_vram_mib": 5856.83
   },
   "tier2": {
     "enabled": false,
@@ -26,7 +26,7 @@
     "combined_local_pass_count": 7,
     "combined_total": 16,
     "combined_local_rate": 0.4375,
-    "wall_clock_s": 113.86
+    "wall_clock_s": 95.56
   },
   "lean_tasks": [
     {
@@ -40,7 +40,7 @@
       "attempts": 1,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_09efcb824ddaa17a' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_82d4d44a86a7c651' does not depend on any axioms",
       "last_code": "theorem xor_self_cancel_bool (a b : Bool) : xor (xor a b) b = a := by\n  cases a <;> cases b <;> rfl\n"
     },
     {
@@ -54,7 +54,7 @@
       "attempts": 1,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_8e932b35e396d0e0' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_74d739948f438f0f' does not depend on any axioms",
       "last_code": "theorem xor_comm_bool (a b : Bool) : xor a b = xor b a := by\n  cases a <;> cases b <;> rfl\n"
     },
     {
@@ -68,7 +68,7 @@
       "attempts": 1,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_488463eac4bce719' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_d825a5f89419bc93' does not depend on any axioms",
       "last_code": "theorem nat_add_assoc_clean (a b c : Nat) : (a + b) + c = a + (b + c) := by\n  induction c with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ ih\n"
     },
     {
@@ -82,8 +82,8 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "CandidateProof.lean:4:17: error: Type mismatch\n  congrArg Nat.succ (Nat.zero_add k)\nhas type\n  (0 + k).succ = k.succ\nbut is expected to have type\n  0 * (k + 1) = 0\n'_das_sig_check_566ddcfc9adf90c8' depends on axioms: [sorryAx]",
-      "last_code": "theorem nat_mul_zero_left_clean (n : Nat) : 0 * n = 0 := by\n  induction n with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ (Nat.zero_add k)\n"
+      "last_diagnostics": "CandidateProof.lean:4:17: error: Type mismatch\n  congrArg Nat.succ ih\nhas type\n  (0 * k).succ = Nat.succ 0\nbut is expected to have type\n  0 * (k + 1) = 0\n'_das_sig_check_120f03a84c9ade59' depends on axioms: [sorryAx]",
+      "last_code": "theorem nat_mul_zero_left_clean (n : Nat) : 0 * n = 0 := by\n  induction n with\n  | zero => rfl\n  | succ k ih => exact congrArg Nat.succ ih\n"
     },
     {
       "id": "kg_ho_05",
@@ -96,7 +96,7 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "CandidateProof.lean:2:21: error(lean.unknownIdentifier): Unknown constant `List.induction`\n'_das_sig_check_a9797268db877cdf' depends on axioms: [sorryAx]",
+      "last_diagnostics": "CandidateProof.lean:2:21: error(lean.unknownIdentifier): Unknown constant `List.induction`\n'_das_sig_check_de522406ce568d99' depends on axioms: [sorryAx]",
       "last_code": "theorem list_length_append_clean (α : Type) (xs ys : List α) : (xs ++ ys).length = xs.length + ys.length := by\n  induction xs using List.induction with\n  | base => rfl\n  | step x xs ih => exact congrArg Nat.add ih\n"
     },
     {
@@ -110,7 +110,7 @@
       "attempts": 2,
       "axiom_tier": "LITERAL_ZERO_AXIOM",
       "axioms_used": [],
-      "last_diagnostics": "'_das_sig_check_e4d3fb45927fecf6' does not depend on any axioms",
+      "last_diagnostics": "'_das_sig_check_3acb1686cbffe0c0' does not depend on any axioms",
       "last_code": "theorem list_append_nil_clean (α : Type) (xs : List α) : xs ++ [] = xs := by\n  induction xs with\n  | nil => rfl\n  | cons x xs ih => exact congrArg (List.cons x) ih\n"
     },
     {
@@ -124,7 +124,7 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "CandidateProof.lean:2:2: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  i - j + k ≥ 1\nwhere\n i := (a * d - b * c) * (e * h - f * g)\n j := (a * e + b * g) * (c * f + d * h)\n k := (a * f + b * h) * (c * e + d * g)\n'_das_sig_check_c0835819ce454610' depends on axioms: [sorryA",
+      "last_diagnostics": "CandidateProof.lean:2:2: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  i - j + k ≥ 1\nwhere\n i := (a * d - b * c) * (e * h - f * g)\n j := (a * e + b * g) * (c * f + d * h)\n k := (a * f + b * h) * (c * e + d * g)\n'_das_sig_check_c96ec53a52e094bf' depends on axioms: [sorryA",
       "last_code": "theorem int_two_by_two_det_mul (a b c d e f g h : Int) : ((a * e + b * g) * (c * f + d * h) - (a * f + b * h) * (c * e + d * g)) = (a * d - b * c) * (e * h - f * g) := by\n  omega\n"
     },
     {
@@ -138,7 +138,7 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "CandidateProof.lean:2:2: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 0\n  2 ≤ a - 4*b ≤ 3\nwhere\n a := ↑n * ↑n\n b := ↑(n * n) / 4\n'_das_sig_check_67a06f89bc756a08' depends on axioms: [sorryAx]",
+      "last_diagnostics": "CandidateProof.lean:2:2: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 0\n  2 ≤ a - 4*b ≤ 3\nwhere\n a := ↑n * ↑n\n b := ↑(n * n) / 4\n'_das_sig_check_17b51853cd76d960' depends on axioms: [sorryAx]",
       "last_code": "theorem nat_parity_square_mod4 (n : Nat) : (n * n) % 4 = 0 ∨ (n * n) % 4 = 1 := by\n  omega\n"
     },
     {
@@ -152,8 +152,8 @@
       "attempts": 2,
       "axiom_tier": "REJECTED",
       "axioms_used": [],
-      "last_diagnostics": "CandidateProof.lean:6:3: error: unknown tactic\nCandidateProof.lean:3:4: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  e ≥ 1\n  d ≥ 0\n  c ≥ 0\n  0 ≤ c + d - 2*e ≤ 1\nwhere\n c := ↑a * ↑a\n d := ↑b * ↑b\n e := ↑(a * a + b * b) / 2\nCandidateProof.lean:5:4: error: omega could not ",
-      "last_code": "theorem char2_frobenius_sum_mod2 (a b : Nat) : ((a + b) * (a + b)) % 2 = (a * a + b * b) % 2 := by\n  have h1 : (a * a + b * b) % 2 = (a * a + b * b) := by\n    omega\n  have h2 : (a + b) * (a + b) % 2 = (a * a + b * b) % 2 := by\n    omega\n  congrArg (fun x => x % 2) h2\n  rw [h1]\n  omega\n"
+      "last_diagnostics": "CandidateProof.lean:7:3: error: unknown tactic\nCandidateProof.lean:3:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?m % ?k + ?k * (?m / ?k)\nin the target expression\n  (a * a + b * b) % 2 = (a + b) * (a + b) % 2\n\na b : Nat\n⊢ (a * a + b * b) % 2 = (a + b) * (a + b) % 2\nCandidateProof.lean",
+      "last_code": "theorem char2_frobenius_sum_mod2 (a b : Nat) : ((a + b) * (a + b)) % 2 = (a * a + b * b) % 2 := by\n  have h1 : (a * a + b * b) % 2 = ((a + b) * (a + b)) % 2 := by\n    rw [Nat.mod_add_div, Nat.mod_add_div, Nat.mod_add_div, Nat.mod_add_div]\n    omega\n  have h2 : (a * a + b * b) % 2 = (a * a + b * b) := by\n    omega\n  congrArg\n  omega\n  exact congrArg (fun x => x % 2) h2\n"
     },
     {
       "id": "kg_ho_10",
@@ -169,7 +169,7 @@
         "propext",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_23fb00a022e697e6' depends on axioms: [propext, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_6a0972823443f0e4' depends on axioms: [propext, Quot.sound]",
       "last_code": "theorem mermin_parity_obstruction_nat (x0 x1 x2 x3 x4 x5 x6 x7 x8 : Nat) : ((x0 + x1 + x2) + (x3 + x4 + x5) + (x6 + x7 + x8) + (x0 + x3 + x6) + (x1 + x4 + x7) + (x2 + x5 + x8)) % 2 = 0 := by\n  omega\n"
     },
     {
@@ -200,7 +200,7 @@
         "propext",
         "Quot.sound"
       ],
-      "last_diagnostics": "'_das_sig_check_a224dfe51e502d68' depends on axioms: [propext, Quot.sound]",
+      "last_diagnostics": "'_das_sig_check_30714b7469419857' depends on axioms: [propext, Quot.sound]",
       "last_code": "theorem nat_max_comm_clean (a b : Nat) : max a b = max b a := by\n  omega\n"
     }
   ],

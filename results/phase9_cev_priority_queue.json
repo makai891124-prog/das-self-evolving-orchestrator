@@ -1,0 +1,2178 @@
+{
+  "schema_version": "capability_expansion_capture_queue_v1",
+  "points_weight": 0.0,
+  "weights": {
+    "core_stretch": 0.28,
+    "transfer_potential": 0.24,
+    "contour_info_gain": 0.2,
+    "model_gap_leverage": 0.16,
+    "oracle_bandwidth": 0.12,
+    "points_weight": 0.0
+  },
+  "total_candidates_evaluated": 25,
+  "ranked_queue": [
+    {
+      "problem_id": "L-arxiv-problems-theta-positive",
+      "domain": "math",
+      "desk": "arxiv-problems",
+      "title": "Arxiv 2501.03234 Classical Theta Function Arithmetic Sum Positivity",
+      "cev_score": 0.781861,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.74732,
+        "transfer_potential": 0.825,
+        "contour_info_gain": 0.55,
+        "model_gap_leverage": 0.941318,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.560189,
+        "M25": 0.891906,
+        "M26": 0.364334
+      },
+      "top_modules": [
+        "M21",
+        "M14",
+        "M22",
+        "M07"
+      ],
+      "gap_magnitude": 0.168988,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-arxiv-problems-theta-positive",
+          "target_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
+          "source_domain": "math",
+          "target_domain": "local_model",
+          "source_desk": "arxiv-problems",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.941318,
+          "transfer_score": 1.021318,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/arxiv-problems] L-arxiv-problems-theta-positive -> [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-arxiv-problems-theta-positive",
+          "target_problem_id": "L-oeis-a002326-conjecture2",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "arxiv-problems",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.966987,
+          "transfer_score": 0.966987,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/arxiv-problems] L-arxiv-problems-theta-positive -> [math/oeis] L-oeis-a002326-conjecture2 via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-arxiv-problems-theta-positive",
+          "target_problem_id": "L-oeis-a261307",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "arxiv-problems",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.94043,
+          "transfer_score": 0.94043,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/arxiv-problems] L-arxiv-problems-theta-positive -> [math/oeis] L-oeis-a261307 via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+      "domain": "physics",
+      "desk": "physlib",
+      "title": "Condensed Matter / HQEC: Aperiodic Quasicrystal 4D->2D Holographic Erasure & Z2 Chirality Flux",
+      "cev_score": 0.750438,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.76314,
+        "transfer_potential": 0.825,
+        "contour_info_gain": 0.619229,
+        "model_gap_leverage": 0.630705,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M24",
+      "flagship_resonance": {
+        "M24": 0.742061,
+        "M25": 0.282883,
+        "M26": 0.562198
+      },
+      "top_modules": [
+        "M24",
+        "M02",
+        "M26",
+        "M12"
+      ],
+      "gap_magnitude": 0.367805,
+      "uncovered_axes": [
+        "D2_CohomologyObstruction",
+        "D4_HolographicProjection"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "target_problem_id": "M24-hat-monotile-holographic-4d-2d",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "quasicrystal-holography",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.976336,
+          "transfer_score": 1.056336,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [math/quasicrystal-holography] M24-hat-monotile-holographic-4d-2d via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "target_problem_id": "L-log-rank-srr-cancel",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "log-rank",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.81366,
+          "transfer_score": 0.89366,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [math/log-rank] L-log-rank-srr-cancel via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+          "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+          "source_domain": "physics",
+          "target_domain": "local_model",
+          "source_desk": "physlib",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.630705,
+          "transfer_score": 0.710705,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] phys-quasicrystal-hqec-hat-erasure-bridge -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D4_HolographicProjection"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-quantum-problems-six-dimensional-mub-three",
+      "domain": "physics",
+      "desk": "quantum-problems",
+      "title": "Zauner / 6D Mutually Unbiased Bases (MUB) Dyadic Certificate Compression",
+      "cev_score": 0.742824,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.599388,
+        "transfer_potential": 0.90197,
+        "contour_info_gain": 0.671206,
+        "model_gap_leverage": 0.68926,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.516323,
+        "M25": 0.580051,
+        "M26": 0.396491
+      },
+      "top_modules": [
+        "M03",
+        "M05",
+        "M16",
+        "M15"
+      ],
+      "gap_magnitude": 0.292101,
+      "uncovered_axes": [
+        "D3_AdelicArithmetic",
+        "D6_OperatorHarmonic"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "target_problem_id": "L-quantum-problems-ppt-four-composition",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "quantum-problems",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.841045,
+          "transfer_score": 0.921045,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [math/quantum-problems] L-quantum-problems-ppt-four-composition via D3_AdelicArithmetic, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "target_problem_id": "PHYS-P9-01",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "quantum-problems",
+          "target_desk": "theoreticalphysics_classical",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.843062,
+          "transfer_score": 0.843062,
+          "shared_axes": [
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [physics/theoreticalphysics_classical] PHYS-P9-01 via D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-six-dimensional-mub-three",
+          "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "quantum-problems",
+          "target_desk": "physlib",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.773956,
+          "transfer_score": 0.773956,
+          "shared_axes": [
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-six-dimensional-mub-three -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
+      "domain": "math",
+      "desk": "legendre",
+      "title": "Legendre Richert Prime Pairs Through n^(3/4) Window Bound",
+      "cev_score": 0.704679,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.807721,
+        "transfer_potential": 0.925271,
+        "contour_info_gain": 0.1,
+        "model_gap_leverage": 0.892824,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.595612,
+        "M25": 0.944945,
+        "M26": 0.432094
+      },
+      "top_modules": [
+        "M14",
+        "M21",
+        "M25",
+        "M22"
+      ],
+      "gap_magnitude": 0.204687,
+      "uncovered_axes": [
+        "D3_AdelicArithmetic",
+        "D5_DualityForcing"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
+          "target_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
+          "source_domain": "math",
+          "target_domain": "local_model",
+          "source_desk": "legendre",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.892824,
+          "transfer_score": 0.972824,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/legendre] L-legendre-richert-prime-pairs-through-three-quarters -> [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
+          "target_problem_id": "M25-atg-adelic-tensor-core",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "legendre",
+          "target_desk": "adelic-tensor-geometry",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.965033,
+          "transfer_score": 0.965033,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/legendre] L-legendre-richert-prime-pairs-through-three-quarters -> [math/adelic-tensor-geometry] M25-atg-adelic-tensor-core via D3_AdelicArithmetic, D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
+          "target_problem_id": "L-arxiv-problems-crystal-factors",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "legendre",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.897778,
+          "transfer_score": 0.897778,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/legendre] L-legendre-richert-prime-pairs-through-three-quarters -> [math/arxiv-problems] L-arxiv-problems-crystal-factors via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "axqm-pauli-clifford-stabilizer-symplectic",
+      "domain": "physics",
+      "desk": "axqm",
+      "title": "Quantum Information: Pauli-Clifford Algebra, Commutator Flux & Stabilizer Group Projection",
+      "cev_score": 0.701975,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.626989,
+        "transfer_potential": 0.888388,
+        "contour_info_gain": 0.655875,
+        "model_gap_leverage": 0.425185,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.681898,
+        "M25": 0.321207,
+        "M26": 0.694398
+      },
+      "top_modules": [
+        "M15",
+        "M06",
+        "M11",
+        "M05"
+      ],
+      "gap_magnitude": 0.204143,
+      "uncovered_axes": [
+        "D2_CohomologyObstruction",
+        "D6_OperatorHarmonic"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "axqm-pauli-clifford-stabilizer-symplectic",
+          "target_problem_id": "L-quantum-problems-ame-11-by-3",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "axqm",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.810863,
+          "transfer_score": 0.890863,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/axqm] axqm-pauli-clifford-stabilizer-symplectic -> [math/quantum-problems] L-quantum-problems-ame-11-by-3 via D2_CohomologyObstruction, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "axqm-pauli-clifford-stabilizer-symplectic",
+          "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "axqm",
+          "target_desk": "physlib",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.882373,
+          "transfer_score": 0.882373,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/axqm] axqm-pauli-clifford-stabilizer-symplectic -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D2_CohomologyObstruction, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "axqm-pauli-clifford-stabilizer-symplectic",
+          "target_problem_id": "L-mols-ten-s3-target-triple-pair",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "axqm",
+          "target_desk": "mols-ten",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.762858,
+          "transfer_score": 0.842858,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/axqm] axqm-pauli-clifford-stabilizer-symplectic -> [math/mols-ten] L-mols-ten-s3-target-triple-pair via D2_CohomologyObstruction, D6_OperatorHarmonic"
+        }
+      ]
+    },
+    {
+      "problem_id": "physlib-issue-438-pati-salam-gauge-anomaly",
+      "domain": "physics",
+      "desk": "physlib",
+      "title": "BSM Gauge Theory: Pati-Salam SU(4)xSU(2)xSU(2) Representation & Anomaly Cancellation",
+      "cev_score": 0.695645,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.723342,
+        "transfer_potential": 0.797044,
+        "contour_info_gain": 0.64821,
+        "model_gap_leverage": 0.363605,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.507589,
+        "M25": 0.277119,
+        "M26": 0.737109
+      },
+      "top_modules": [
+        "M13",
+        "M26",
+        "M18",
+        "M09"
+      ],
+      "gap_magnitude": 0.309573,
+      "uncovered_axes": [
+        "D1_SymmetryGroup"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "physlib-issue-438-pati-salam-gauge-anomaly",
+          "target_problem_id": "L-kourovka-character-degrees-solvability",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "kourovka",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.857875,
+          "transfer_score": 0.937875,
+          "shared_axes": [
+            "D1_SymmetryGroup"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] physlib-issue-438-pati-salam-gauge-anomaly -> [math/kourovka] L-kourovka-character-degrees-solvability via D1_SymmetryGroup"
+        },
+        {
+          "source_problem_id": "physlib-issue-438-pati-salam-gauge-anomaly",
+          "target_problem_id": "PHYS-P9-02",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "physlib",
+          "target_desk": "theoreticalphysics_highenergy",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.902027,
+          "transfer_score": 0.902027,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] physlib-issue-438-pati-salam-gauge-anomaly -> [physics/theoreticalphysics_highenergy] PHYS-P9-02 via D1_SymmetryGroup, D2_CohomologyObstruction"
+        },
+        {
+          "source_problem_id": "physlib-issue-438-pati-salam-gauge-anomaly",
+          "target_problem_id": "M26-cotg-obstruction-forcing-bridge",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "group-obstruction-forcing",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.787965,
+          "transfer_score": 0.867965,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] physlib-issue-438-pati-salam-gauge-anomaly -> [math/group-obstruction-forcing] M26-cotg-obstruction-forcing-bridge via D1_SymmetryGroup, D2_CohomologyObstruction"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-kourovka-finite-group-cohomology-probe",
+      "domain": "math",
+      "desk": "kourovka",
+      "title": "Kourovka Notebook Finite Group Automorphism & Schur-Cohomology Obstruction Probe",
+      "cev_score": 0.683904,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.685941,
+        "transfer_potential": 0.864451,
+        "contour_info_gain": 0.673309,
+        "model_gap_leverage": 0.223194,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.525632,
+        "M25": 0.210529,
+        "M26": 0.738707
+      },
+      "top_modules": [
+        "M13",
+        "M26",
+        "M09",
+        "M02"
+      ],
+      "gap_magnitude": 0.247615,
+      "uncovered_axes": [
+        "D1_SymmetryGroup",
+        "D2_CohomologyObstruction"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-kourovka-finite-group-cohomology-probe",
+          "target_problem_id": "L-quantum-problems-ame-11-by-3",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "kourovka",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.837669,
+          "transfer_score": 0.837669,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/kourovka] L-kourovka-finite-group-cohomology-probe -> [math/quantum-problems] L-quantum-problems-ame-11-by-3 via D1_SymmetryGroup, D2_CohomologyObstruction, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "L-kourovka-finite-group-cohomology-probe",
+          "target_problem_id": "PHYS-P9-02",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "kourovka",
+          "target_desk": "theoreticalphysics_highenergy",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.733295,
+          "transfer_score": 0.813295,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/kourovka] L-kourovka-finite-group-cohomology-probe -> [physics/theoreticalphysics_highenergy] PHYS-P9-02 via D1_SymmetryGroup, D2_CohomologyObstruction"
+        },
+        {
+          "source_problem_id": "L-kourovka-finite-group-cohomology-probe",
+          "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "kourovka",
+          "target_desk": "physlib",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.700302,
+          "transfer_score": 0.780302,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/kourovka] L-kourovka-finite-group-cohomology-probe -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D1_SymmetryGroup, D2_CohomologyObstruction, D6_OperatorHarmonic"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-goldbach-li-liu-central-positive-obstruction",
+      "domain": "math",
+      "desk": "goldbach",
+      "title": "Goldbach Li-Liu Central Positive Obstruction (Active Lease 106743)",
+      "cev_score": 0.659022,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.757527,
+        "transfer_potential": 0.959317,
+        "contour_info_gain": 0.1,
+        "model_gap_leverage": 0.644238,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.658197,
+        "M25": 0.810118,
+        "M26": 0.623976
+      },
+      "top_modules": [
+        "M25",
+        "M21",
+        "M10",
+        "M14"
+      ],
+      "gap_magnitude": 0.280032,
+      "uncovered_axes": [
+        "D1_SymmetryGroup",
+        "D2_CohomologyObstruction",
+        "D5_DualityForcing"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-goldbach-li-liu-central-positive-obstruction",
+          "target_problem_id": "L-kourovka-simple-order-domination",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "goldbach",
+          "target_desk": "kourovka",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.798482,
+          "transfer_score": 0.798482,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D3_AdelicArithmetic",
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/goldbach] L-goldbach-li-liu-central-positive-obstruction -> [math/kourovka] L-kourovka-simple-order-domination via D1_SymmetryGroup, D3_AdelicArithmetic, D5_DualityForcing"
+        },
+        {
+          "source_problem_id": "L-goldbach-li-liu-central-positive-obstruction",
+          "target_problem_id": "L-arxiv-problems-crystal-factors",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "goldbach",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.759717,
+          "transfer_score": 0.759717,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D3_AdelicArithmetic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/goldbach] L-goldbach-li-liu-central-positive-obstruction -> [math/arxiv-problems] L-arxiv-problems-crystal-factors via D2_CohomologyObstruction, D3_AdelicArithmetic"
+        },
+        {
+          "source_problem_id": "L-goldbach-li-liu-central-positive-obstruction",
+          "target_problem_id": "L-arxiv-problems-theta-positive",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "goldbach",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.750124,
+          "transfer_score": 0.750124,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction",
+            "D3_AdelicArithmetic",
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/goldbach] L-goldbach-li-liu-central-positive-obstruction -> [math/arxiv-problems] L-arxiv-problems-theta-positive via D1_SymmetryGroup, D2_CohomologyObstruction, D3_AdelicArithmetic, D5_DualityForcing"
+        }
+      ]
+    },
+    {
+      "problem_id": "physlib-issue-1893-poisson-bracket-jacobi",
+      "domain": "physics",
+      "desk": "physlib",
+      "title": "Classical Hamiltonian Mechanics: Poisson Bracket Antisymmetry, Leibniz & Jacobi Identity",
+      "cev_score": 0.656701,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.49208,
+        "transfer_potential": 0.918587,
+        "contour_info_gain": 0.626392,
+        "model_gap_leverage": 0.369874,
+        "oracle_bandwidth": 0.95,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.440669,
+        "M25": 0.301928,
+        "M26": 0.51227
+      },
+      "top_modules": [
+        "M09",
+        "M15",
+        "M05",
+        "M11"
+      ],
+      "gap_magnitude": 0.198074,
+      "uncovered_axes": [
+        "D6_OperatorHarmonic"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "physlib-issue-1893-poisson-bracket-jacobi",
+          "target_problem_id": "PHYS-P9-01",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "physlib",
+          "target_desk": "theoreticalphysics_classical",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.95797,
+          "transfer_score": 0.95797,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] physlib-issue-1893-poisson-bracket-jacobi -> [physics/theoreticalphysics_classical] PHYS-P9-01 via D1_SymmetryGroup, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "physlib-issue-1893-poisson-bracket-jacobi",
+          "target_problem_id": "L-quantum-problems-ame-11-by-3",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "physlib",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.848241,
+          "transfer_score": 0.928241,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] physlib-issue-1893-poisson-bracket-jacobi -> [math/quantum-problems] L-quantum-problems-ame-11-by-3 via D1_SymmetryGroup, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "physlib-issue-1893-poisson-bracket-jacobi",
+          "target_problem_id": "PHYS-P9-03",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "physlib",
+          "target_desk": "theoreticalphysics_relativity_quantum",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.834884,
+          "transfer_score": 0.834884,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/physlib] physlib-issue-1893-poisson-bracket-jacobi -> [physics/theoreticalphysics_relativity_quantum] PHYS-P9-03 via D1_SymmetryGroup, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-written-on-the-wall-quartile-two-domination",
+      "domain": "math",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 389a (Quartile 2-Domination, 4 | n)",
+      "cev_score": 0.600583,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.510539,
+        "transfer_potential": 0.716424,
+        "contour_info_gain": 0.55,
+        "model_gap_leverage": 0.513064,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.0
+      },
+      "wall_reason": "none",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.412253,
+        "M25": 0.462324,
+        "M26": 0.6129
+      },
+      "top_modules": [
+        "M04",
+        "M23",
+        "M20",
+        "M07"
+      ],
+      "gap_magnitude": 0.111296,
+      "uncovered_axes": [
+        "D5_DualityForcing"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-quartile-two-domination",
+          "target_problem_id": "L-quantum-problems-bmv-word-lower",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.67872,
+          "transfer_score": 0.75872,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination -> [physics/quantum-problems] L-quantum-problems-bmv-word-lower via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-quartile-two-domination",
+          "target_problem_id": "L-arxiv-problems-theta-double",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.719865,
+          "transfer_score": 0.719865,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination -> [math/arxiv-problems] L-arxiv-problems-theta-double via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-quartile-two-domination",
+          "target_problem_id": "L-kourovka-simple-order-domination",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "kourovka",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.642953,
+          "transfer_score": 0.642953,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination -> [math/kourovka] L-kourovka-simple-order-domination via D5_DualityForcing, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-brownian-buried-points-clock",
+      "domain": "math",
+      "desk": "brownian-buried-points",
+      "title": "Planar Brownian Motion HClass Polynomial Lower Mass Bound (Clock)",
+      "cev_score": 0.473825,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.747064,
+        "transfer_potential": 1.0,
+        "contour_info_gain": 0.614532,
+        "model_gap_leverage": 0.988379,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.35
+      },
+      "wall_reason": "genesis_needs_deeper_theory_cut",
+      "best_flagship_core": "M24",
+      "flagship_resonance": {
+        "M24": 0.847098,
+        "M25": 0.785254,
+        "M26": 0.622966
+      },
+      "top_modules": [
+        "M24",
+        "M22",
+        "M07",
+        "M14"
+      ],
+      "gap_magnitude": 0.220425,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-brownian-buried-points-clock",
+          "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+          "source_domain": "math",
+          "target_domain": "local_model",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.988379,
+          "transfer_score": 1.068379,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D3_AdelicArithmetic",
+            "D4_HolographicProjection",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-clock -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D3_AdelicArithmetic, D4_HolographicProjection, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-clock",
+          "target_problem_id": "L-arxiv-problems-theta-triple",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.917192,
+          "transfer_score": 0.917192,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D4_HolographicProjection",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-clock -> [math/arxiv-problems] L-arxiv-problems-theta-triple via D3_AdelicArithmetic, D4_HolographicProjection, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-clock",
+          "target_problem_id": "L-arxiv-problems-theta-double",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.853114,
+          "transfer_score": 0.853114,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D4_HolographicProjection",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-clock -> [math/arxiv-problems] L-arxiv-problems-theta-double via D3_AdelicArithmetic, D4_HolographicProjection, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-mols-ten-s3-target-triple-pair",
+      "domain": "math",
+      "desk": "mols-ten",
+      "title": "Order-10 3-MOLS Z3 Subsquare Exclusion (s3Block56 Triple-Pair)",
+      "cev_score": 0.272269,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.659185,
+        "transfer_potential": 0.857143,
+        "contour_info_gain": 0.55,
+        "model_gap_leverage": 0.177391,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.35
+      },
+      "wall_reason": "needs_new_theory_cut_first",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.505326,
+        "M25": 0.261843,
+        "M26": 0.717385
+      },
+      "top_modules": [
+        "M06",
+        "M17",
+        "M15",
+        "M16"
+      ],
+      "gap_magnitude": 0.229288,
+      "uncovered_axes": [
+        "D2_CohomologyObstruction",
+        "D5_DualityForcing"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-pair",
+          "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "mols-ten",
+          "target_desk": "physlib",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.741428,
+          "transfer_score": 0.821428,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-pair -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D2_CohomologyObstruction, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-pair",
+          "target_problem_id": "PHYS-P9-01",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "mols-ten",
+          "target_desk": "theoreticalphysics_classical",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.720631,
+          "transfer_score": 0.800631,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-pair -> [physics/theoreticalphysics_classical] PHYS-P9-01 via D5_DualityForcing, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-pair",
+          "target_problem_id": "L-quantum-problems-bmv-word-lower",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "mols-ten",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.712135,
+          "transfer_score": 0.792135,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-pair -> [physics/quantum-problems] L-quantum-problems-bmv-word-lower via D5_DualityForcing, D6_OperatorHarmonic"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-mols-ten-s3-target-triple-triple",
+      "domain": "math",
+      "desk": "mols-ten",
+      "title": "Order-10 3-MOLS Z3 Subsquare Exclusion (s3Block66 Triple-Triple)",
+      "cev_score": 0.143236,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.632346,
+        "transfer_potential": 0.500633,
+        "contour_info_gain": 0.512138,
+        "model_gap_leverage": 0.0,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.35
+      },
+      "wall_reason": "genesis_needs_deeper_theory_cut",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.236096,
+        "M25": 0.208849,
+        "M26": 0.489369
+      },
+      "top_modules": [
+        "M04",
+        "M26",
+        "M23",
+        "M11"
+      ],
+      "gap_magnitude": 0.526795,
+      "uncovered_axes": [
+        "D5_DualityForcing"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-triple",
+          "target_problem_id": "L-written-on-the-wall-quartile-two-domination",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "mols-ten",
+          "target_desk": "written-on-the-wall",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.862518,
+          "transfer_score": 0.862518,
+          "shared_axes": [
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-triple -> [math/written-on-the-wall] L-written-on-the-wall-quartile-two-domination via D5_DualityForcing"
+        },
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-triple",
+          "target_problem_id": "L-log-rank-srr-cancel",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "mols-ten",
+          "target_desk": "log-rank",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.559885,
+          "transfer_score": 0.559885,
+          "shared_axes": [
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-triple -> [math/log-rank] L-log-rank-srr-cancel via D5_DualityForcing"
+        },
+        {
+          "source_problem_id": "L-mols-ten-s3-target-triple-triple",
+          "target_problem_id": "L-goldbach-li-liu-central-positive-obstruction",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "mols-ten",
+          "target_desk": "goldbach",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.498429,
+          "transfer_score": 0.498429,
+          "shared_axes": [
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/mols-ten] L-mols-ten-s3-target-triple-triple -> [math/goldbach] L-goldbach-li-liu-central-positive-obstruction via D5_DualityForcing"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-kourovka-coprime-factor-class-bound",
+      "domain": "math",
+      "desk": "kourovka",
+      "title": "Kourovka Finite Group Theory Desk (16/17 Open; 1 Bounded Refutation Probe)",
+      "cev_score": 0.021589,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.750357,
+        "transfer_potential": 0.878745,
+        "contour_info_gain": 0.663623,
+        "model_gap_leverage": 0.776659,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.671989,
+        "M25": 0.628434,
+        "M26": 0.769628
+      },
+      "top_modules": [
+        "M13",
+        "M18",
+        "M26",
+        "M23"
+      ],
+      "gap_magnitude": 0.315362,
+      "uncovered_axes": [
+        "D3_AdelicArithmetic",
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-kourovka-coprime-factor-class-bound",
+          "target_problem_id": "PHYS-P9-02",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "kourovka",
+          "target_desk": "theoreticalphysics_highenergy",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.789433,
+          "transfer_score": 0.869433,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/kourovka] L-kourovka-coprime-factor-class-bound -> [physics/theoreticalphysics_highenergy] PHYS-P9-02 via D1_SymmetryGroup, D2_CohomologyObstruction, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-kourovka-coprime-factor-class-bound",
+          "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+          "source_domain": "math",
+          "target_domain": "local_model",
+          "source_desk": "kourovka",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.776659,
+          "transfer_score": 0.856659,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/kourovka] L-kourovka-coprime-factor-class-bound -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-kourovka-coprime-factor-class-bound",
+          "target_problem_id": "M26-cotg-obstruction-forcing-bridge",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "kourovka",
+          "target_desk": "group-obstruction-forcing",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.815042,
+          "transfer_score": 0.815042,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D2_CohomologyObstruction",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/kourovka] L-kourovka-coprime-factor-class-bound -> [math/group-obstruction-forcing] M26-cotg-obstruction-forcing-bridge via D1_SymmetryGroup, D2_CohomologyObstruction, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-brownian-buried-points-catalogue",
+      "domain": "math",
+      "desk": "brownian-buried-points",
+      "title": "Measurable Enumeration of Positive-Occupation Buried Component Closures",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.537392,
+        "transfer_potential": 0.679617,
+        "contour_info_gain": 0.638499,
+        "model_gap_leverage": 0.768134,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.354144,
+        "M25": 0.459467,
+        "M26": 0.372346
+      },
+      "top_modules": [
+        "M20",
+        "M07",
+        "M23",
+        "M22"
+      ],
+      "gap_magnitude": 0.331996,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-brownian-buried-points-catalogue",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.926927,
+          "transfer_score": 0.926927,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-catalogue -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-catalogue",
+          "target_problem_id": "L-oeis-a261307",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.92298,
+          "transfer_score": 0.92298,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-catalogue -> [math/oeis] L-oeis-a261307 via D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-catalogue",
+          "target_problem_id": "PHYS-P9-03",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "theoreticalphysics_relativity_quantum",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.768987,
+          "transfer_score": 0.848987,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-catalogue -> [physics/theoreticalphysics_relativity_quantum] PHYS-P9-03 via D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-brownian-buried-points-continuous-front",
+      "domain": "math",
+      "desk": "brownian-buried-points",
+      "title": "Planar Brownian Motion Continuous Front Displacement Measure (ContinuousFront)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.537392,
+        "transfer_potential": 0.679617,
+        "contour_info_gain": 0.638499,
+        "model_gap_leverage": 0.768134,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.354144,
+        "M25": 0.459467,
+        "M26": 0.372346
+      },
+      "top_modules": [
+        "M20",
+        "M07",
+        "M23",
+        "M21"
+      ],
+      "gap_magnitude": 0.331996,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-brownian-buried-points-continuous-front",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.926927,
+          "transfer_score": 0.926927,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-continuous-front -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-continuous-front",
+          "target_problem_id": "L-oeis-a261307",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.92298,
+          "transfer_score": 0.92298,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-continuous-front -> [math/oeis] L-oeis-a261307 via D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-continuous-front",
+          "target_problem_id": "PHYS-P9-03",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "theoreticalphysics_relativity_quantum",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.768987,
+          "transfer_score": 0.848987,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-continuous-front -> [physics/theoreticalphysics_relativity_quantum] PHYS-P9-03 via D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-brownian-buried-points-marked-closure",
+      "domain": "math",
+      "desk": "brownian-buried-points",
+      "title": "Effros-Borel Compact Representation of Marked Buried Component Closure",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.611536,
+        "transfer_potential": 0.795057,
+        "contour_info_gain": 0.1,
+        "model_gap_leverage": 0.706732,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "known_wall:LOGIC_ZFC_WALL",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.429892,
+        "M25": 0.471832,
+        "M26": 0.519714
+      },
+      "top_modules": [
+        "M20",
+        "M07",
+        "M23",
+        "M18"
+      ],
+      "gap_magnitude": 0.381443,
+      "uncovered_axes": [
+        "D1_SymmetryGroup",
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-brownian-buried-points-marked-closure",
+          "target_problem_id": "PHYS-P9-03",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "theoreticalphysics_relativity_quantum",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.853461,
+          "transfer_score": 0.933461,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-marked-closure -> [physics/theoreticalphysics_relativity_quantum] PHYS-P9-03 via D1_SymmetryGroup, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-marked-closure",
+          "target_problem_id": "PHYS-P9-05-GAP",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "theoreticalphysics_highenergy",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.77867,
+          "transfer_score": 0.85867,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-marked-closure -> [physics/theoreticalphysics_highenergy] PHYS-P9-05-GAP via D1_SymmetryGroup, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-brownian-buried-points-marked-closure",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "brownian-buried-points",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.852832,
+          "transfer_score": 0.852832,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/brownian-buried-points] L-brownian-buried-points-marked-closure -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-ember-edison-number-theory-buchstab-k2-fine-pure-grh",
+      "domain": "math",
+      "desk": "ember-edison-number-theory",
+      "title": "Buchstab Switching k=2 Fine Pure GRH Finite Slab Assembly (4e18 to 1e1600)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.738724,
+        "transfer_potential": 0.822706,
+        "contour_info_gain": 0.1,
+        "model_gap_leverage": 0.914903,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "known_wall:CI_CLOSURE_LIMIT",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.549993,
+        "M25": 0.861669,
+        "M26": 0.376757
+      },
+      "top_modules": [
+        "M21",
+        "M14",
+        "M07",
+        "M22"
+      ],
+      "gap_magnitude": 0.190161,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-ember-edison-number-theory-buchstab-k2-fine-pure-grh",
+          "target_problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
+          "source_domain": "math",
+          "target_domain": "local_model",
+          "source_desk": "ember-edison-number-theory",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.914903,
+          "transfer_score": 0.994903,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/ember-edison-number-theory] L-ember-edison-number-theory-buchstab-k2-fine-pure-grh -> [local_model/hlora_v4_blind_audit] hlora-v4-math-induction-char2-brahmagupta-gap via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-ember-edison-number-theory-buchstab-k2-fine-pure-grh",
+          "target_problem_id": "L-oeis-a261307",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "ember-edison-number-theory",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.967379,
+          "transfer_score": 0.967379,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/ember-edison-number-theory] L-ember-edison-number-theory-buchstab-k2-fine-pure-grh -> [math/oeis] L-oeis-a261307 via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-ember-edison-number-theory-buchstab-k2-fine-pure-grh",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "ember-edison-number-theory",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.964696,
+          "transfer_score": 0.964696,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/ember-edison-number-theory] L-ember-edison-number-theory-buchstab-k2-fine-pure-grh -> [math/oeis] L-oeis-a166944-goal-main via D3_AdelicArithmetic, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-log-rank-srr-cancel",
+      "domain": "math",
+      "desk": "log-rank",
+      "title": "Log-Rank SRR Cancel & MCG Extension Traps (All 7/7 Log-Rank Tasks)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.674007,
+        "transfer_potential": 0.792914,
+        "contour_info_gain": 0.1,
+        "model_gap_leverage": 0.509673,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "known_wall:OPEN_FRONTIER_EQUIVALENCE",
+      "best_flagship_core": "M24",
+      "flagship_resonance": {
+        "M24": 0.685642,
+        "M25": 0.207838,
+        "M26": 0.528693
+      },
+      "top_modules": [
+        "M02",
+        "M24",
+        "M18",
+        "M12"
+      ],
+      "gap_magnitude": 0.28984,
+      "uncovered_axes": [
+        "D2_CohomologyObstruction",
+        "D4_HolographicProjection"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-log-rank-srr-cancel",
+          "target_problem_id": "M24-hat-monotile-holographic-4d-2d",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "log-rank",
+          "target_desk": "quasicrystal-holography",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.928698,
+          "transfer_score": 0.928698,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/log-rank] L-log-rank-srr-cancel -> [math/quasicrystal-holography] M24-hat-monotile-holographic-4d-2d via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "L-log-rank-srr-cancel",
+          "target_problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+          "source_domain": "math",
+          "target_domain": "local_model",
+          "source_desk": "log-rank",
+          "target_desk": "hlora_v4_blind_audit",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.509673,
+          "transfer_score": 0.589673,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/log-rank] L-log-rank-srr-cancel -> [local_model/hlora_v4_blind_audit] hlora-v4-red-blue-obstruction-judgment-gap via D2_CohomologyObstruction, D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "L-log-rank-srr-cancel",
+          "target_problem_id": "PHYS-P9-02",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "log-rank",
+          "target_desk": "theoreticalphysics_highenergy",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.4849,
+          "transfer_score": 0.5649,
+          "shared_axes": [
+            "D2_CohomologyObstruction",
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/log-rank] L-log-rank-srr-cancel -> [physics/theoreticalphysics_highenergy] PHYS-P9-02 via D2_CohomologyObstruction, D4_HolographicProjection"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-quantum-problems-ame-10-by-10",
+      "domain": "physics",
+      "desk": "quantum-problems",
+      "title": "All 9 Open AME(n,d) States & APPT/PPT^2 Quantum Problems (11/13 Tasks)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.738395,
+        "transfer_potential": 0.944644,
+        "contour_info_gain": 0.701309,
+        "model_gap_leverage": 0.44197,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M24",
+      "flagship_resonance": {
+        "M24": 0.792751,
+        "M25": 0.486621,
+        "M26": 0.466119
+      },
+      "top_modules": [
+        "M12",
+        "M24",
+        "M10",
+        "M11"
+      ],
+      "gap_magnitude": 0.26938,
+      "uncovered_axes": [
+        "D4_HolographicProjection",
+        "D6_OperatorHarmonic"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-quantum-problems-ame-10-by-10",
+          "target_problem_id": "PHYS-P9-04",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "quantum-problems",
+          "target_desk": "theoreticalphysics_condensedmatter",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.765875,
+          "transfer_score": 0.765875,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D3_AdelicArithmetic",
+            "D4_HolographicProjection",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-ame-10-by-10 -> [physics/theoreticalphysics_condensedmatter] PHYS-P9-04 via D1_SymmetryGroup, D3_AdelicArithmetic, D4_HolographicProjection, D6_OperatorHarmonic"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-ame-10-by-10",
+          "target_problem_id": "M24-hat-monotile-holographic-4d-2d",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "quantum-problems",
+          "target_desk": "quasicrystal-holography",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.653573,
+          "transfer_score": 0.733573,
+          "shared_axes": [
+            "D4_HolographicProjection"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-ame-10-by-10 -> [math/quasicrystal-holography] M24-hat-monotile-holographic-4d-2d via D4_HolographicProjection"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-ame-10-by-10",
+          "target_problem_id": "L-arxiv-problems-theta-positive",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "quantum-problems",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.640376,
+          "transfer_score": 0.720376,
+          "shared_axes": [
+            "D1_SymmetryGroup",
+            "D3_AdelicArithmetic",
+            "D4_HolographicProjection",
+            "D6_OperatorHarmonic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-ame-10-by-10 -> [math/arxiv-problems] L-arxiv-problems-theta-positive via D1_SymmetryGroup, D3_AdelicArithmetic, D4_HolographicProjection, D6_OperatorHarmonic"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-quantum-problems-bmv-word-lower",
+      "domain": "physics",
+      "desk": "quantum-problems",
+      "title": "Hagele Refined BMV Complex-Matrix Word Lower Bound",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.584901,
+        "transfer_potential": 0.936196,
+        "contour_info_gain": 0.1,
+        "model_gap_leverage": 0.489813,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "known_wall:NUMERICAL_LOWER_BOUND_WALL",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.484028,
+        "M25": 0.439314,
+        "M26": 0.574237
+      },
+      "top_modules": [
+        "M05",
+        "M03",
+        "M16",
+        "M06"
+      ],
+      "gap_magnitude": 0.275545,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-quantum-problems-bmv-word-lower",
+          "target_problem_id": "L-quantum-problems-ppt-four-composition",
+          "source_domain": "physics",
+          "target_domain": "math",
+          "source_desk": "quantum-problems",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.917103,
+          "transfer_score": 0.997103,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-bmv-word-lower -> [math/quantum-problems] L-quantum-problems-ppt-four-composition via D5_DualityForcing, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-bmv-word-lower",
+          "target_problem_id": "PHYS-P9-01",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "quantum-problems",
+          "target_desk": "theoreticalphysics_classical",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.882943,
+          "transfer_score": 0.882943,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-bmv-word-lower -> [physics/theoreticalphysics_classical] PHYS-P9-01 via D5_DualityForcing, D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-quantum-problems-bmv-word-lower",
+          "target_problem_id": "physlib-dual-holdout-transfer-hlora-v4",
+          "source_domain": "physics",
+          "target_domain": "physics",
+          "source_desk": "quantum-problems",
+          "target_desk": "physlib",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.869502,
+          "transfer_score": 0.869502,
+          "shared_axes": [
+            "D6_OperatorHarmonic",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [physics/quantum-problems] L-quantum-problems-bmv-word-lower -> [physics/physlib] physlib-dual-holdout-transfer-hlora-v4 via D6_OperatorHarmonic, D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-triangle-log-saving-lx3",
+      "domain": "math",
+      "desk": "triangle-log-saving",
+      "title": "F2[X] Single-Monomial Shift Irreducible Coverage Density > 1/3 + c",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.793916,
+        "transfer_potential": 0.739105,
+        "contour_info_gain": 0.636461,
+        "model_gap_leverage": 0.703103,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.85
+      },
+      "wall_reason": "genesis_already_accepted",
+      "best_flagship_core": "M25",
+      "flagship_resonance": {
+        "M24": 0.501096,
+        "M25": 0.809767,
+        "M26": 0.365377
+      },
+      "top_modules": [
+        "M14",
+        "M25",
+        "M21",
+        "M22"
+      ],
+      "gap_magnitude": 0.338921,
+      "uncovered_axes": [
+        "D3_AdelicArithmetic",
+        "D5_DualityForcing"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-triangle-log-saving-lx3",
+          "target_problem_id": "L-goldbach-lx3-function-field-char2",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "triangle-log-saving",
+          "target_desk": "goldbach",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.809123,
+          "transfer_score": 0.809123,
+          "shared_axes": [
+            "D3_AdelicArithmetic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/triangle-log-saving] L-triangle-log-saving-lx3 -> [math/goldbach] L-goldbach-lx3-function-field-char2 via D3_AdelicArithmetic"
+        },
+        {
+          "source_problem_id": "L-triangle-log-saving-lx3",
+          "target_problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "triangle-log-saving",
+          "target_desk": "legendre",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.801023,
+          "transfer_score": 0.801023,
+          "shared_axes": [
+            "D3_AdelicArithmetic"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/triangle-log-saving] L-triangle-log-saving-lx3 -> [math/legendre] L-legendre-richert-prime-pairs-through-three-quarters via D3_AdelicArithmetic"
+        },
+        {
+          "source_problem_id": "L-triangle-log-saving-lx3",
+          "target_problem_id": "M25-atg-adelic-tensor-core",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "triangle-log-saving",
+          "target_desk": "adelic-tensor-geometry",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.793177,
+          "transfer_score": 0.793177,
+          "shared_axes": [
+            "D3_AdelicArithmetic",
+            "D5_DualityForcing"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/triangle-log-saving] L-triangle-log-saving-lx3 -> [math/adelic-tensor-geometry] M25-atg-adelic-tensor-core via D3_AdelicArithmetic, D5_DualityForcing"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-written-on-the-wall-forest-cover-bipartite",
+      "domain": "math",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 40 (Forest Cover vs Bipartite & Path Cover)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.500193,
+        "transfer_potential": 0.718222,
+        "contour_info_gain": 0.574055,
+        "model_gap_leverage": 0.543153,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.417363,
+        "M25": 0.472571,
+        "M26": 0.609324
+      },
+      "top_modules": [
+        "M04",
+        "M23",
+        "M20",
+        "M07"
+      ],
+      "gap_magnitude": 0.098807,
+      "uncovered_axes": [],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-forest-cover-bipartite",
+          "target_problem_id": "L-quantum-problems-bmv-word-lower",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.682715,
+          "transfer_score": 0.762715,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-forest-cover-bipartite -> [physics/quantum-problems] L-quantum-problems-bmv-word-lower via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-forest-cover-bipartite",
+          "target_problem_id": "L-arxiv-problems-theta-double",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.732401,
+          "transfer_score": 0.732401,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-forest-cover-bipartite -> [math/arxiv-problems] L-arxiv-problems-theta-double via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-forest-cover-bipartite",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.655436,
+          "transfer_score": 0.655436,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-forest-cover-bipartite -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-written-on-the-wall-induced-tree-traceability",
+      "domain": "math",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 199 (Induced Tree Order <= Connectivity + 2 Implies Traceable)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.500193,
+        "transfer_potential": 0.718222,
+        "contour_info_gain": 0.574055,
+        "model_gap_leverage": 0.543153,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.417363,
+        "M25": 0.472571,
+        "M26": 0.609324
+      },
+      "top_modules": [
+        "M04",
+        "M20",
+        "M23",
+        "M07"
+      ],
+      "gap_magnitude": 0.098807,
+      "uncovered_axes": [],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-induced-tree-traceability",
+          "target_problem_id": "L-quantum-problems-bmv-word-lower",
+          "source_domain": "math",
+          "target_domain": "physics",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "quantum-problems",
+          "cross_disciplinary": true,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.682715,
+          "transfer_score": 0.762715,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-induced-tree-traceability -> [physics/quantum-problems] L-quantum-problems-bmv-word-lower via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-induced-tree-traceability",
+          "target_problem_id": "L-arxiv-problems-theta-double",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "arxiv-problems",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.732401,
+          "transfer_score": 0.732401,
+          "shared_axes": [
+            "D5_DualityForcing",
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-induced-tree-traceability -> [math/arxiv-problems] L-arxiv-problems-theta-double via D5_DualityForcing, D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-induced-tree-traceability",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.655436,
+          "transfer_score": 0.655436,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-induced-tree-traceability -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
+        }
+      ]
+    },
+    {
+      "problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
+      "domain": "math",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 389a Ceiling Variant (Upper-Quartile 2-Domination)",
+      "cev_score": 0.0,
+      "points_weight": 0.0,
+      "axes_breakdown": {
+        "core_stretch": 0.535769,
+        "transfer_potential": 0.743114,
+        "contour_info_gain": 0.667642,
+        "model_gap_leverage": 0.677892,
+        "oracle_bandwidth": 0.78,
+        "redundant_wall_penalty": 0.75
+      },
+      "wall_reason": "genesis_hard_no_go",
+      "best_flagship_core": "M26",
+      "flagship_resonance": {
+        "M24": 0.423569,
+        "M25": 0.503705,
+        "M26": 0.558741
+      },
+      "top_modules": [
+        "M20",
+        "M23",
+        "M07",
+        "M04"
+      ],
+      "gap_magnitude": 0.214514,
+      "uncovered_axes": [
+        "D7_ConstructiveProofShape"
+      ],
+      "cross_domain_transfers": [
+        {
+          "source_problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
+          "target_problem_id": "L-oeis-a166944-goal-main",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.81803,
+          "transfer_score": 0.81803,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [math/oeis] L-oeis-a166944-goal-main via D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
+          "target_problem_id": "L-oeis-a261307",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "oeis",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.814546,
+          "transfer_score": 0.814546,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [math/oeis] L-oeis-a261307 via D7_ConstructiveProofShape"
+        },
+        {
+          "source_problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
+          "target_problem_id": "L-brownian-buried-points-marked-closure",
+          "source_domain": "math",
+          "target_domain": "math",
+          "source_desk": "written-on-the-wall",
+          "target_desk": "brownian-buried-points",
+          "cross_disciplinary": false,
+          "transfer_mode": "CONTOUR_REDUCTION_TRANSFER",
+          "structural_similarity": 0.770859,
+          "transfer_score": 0.770859,
+          "shared_axes": [
+            "D7_ConstructiveProofShape"
+          ],
+          "morphism_rationale": "CONTOUR_REDUCTION_TRANSFER: [math/written-on-the-wall] L-written-on-the-wall-upper-quartile-two-domination -> [math/brownian-buried-points] L-brownian-buried-points-marked-closure via D7_ConstructiveProofShape"
+        }
+      ]
+    }
+  ],
+  "receipt_sha256": "30df27915424e41a4ad765b6b0c161b7fd659c0889d05250236acd0023b42695"
+}

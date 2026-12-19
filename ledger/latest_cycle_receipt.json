@@ -1,18 +1,18 @@
 {
-  "cycle_id": "CYCLE-20261216T105847Z",
-  "prev_cycle_sha256": "c6687ff549375e6a8a5728a98bc19d3df8ba3c0e7fd7330f6d0cd54955fd98d3",
+  "cycle_id": "CYCLE-20261219T105852Z",
+  "prev_cycle_sha256": "8e6a73912832f5c1d77d098df19027aec1a5a90670b93c686d55c679bdbb68ad",
   "teacher_used": 0,
   "teacher_quota": 2,
   "local_solved": 0,
   "teacher_solved": 0,
-  "pending_teacher_queue": 4,
-  "total_verified_trajectories": 98,
+  "pending_teacher_queue": 2,
+  "total_verified_trajectories": 100,
   "summary": {
     "hardware_lease": "LEASE_GRANTED:tier1_qwen7b_nf4:5600MiB",
     "gpu_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
-    "free_ram_gib": 21.87,
-    "gpu_used_vram_mib": 1072,
-    "gpu_temp_c": 33,
+    "free_ram_gib": 18.06,
+    "gpu_used_vram_mib": 1228,
+    "gpu_temp_c": 48,
     "portfolio_present_repos": 18,
     "portfolio_total_repos": 18,
     "orchestrator_hygiene_clean": true,
@@ -33,20 +33,13 @@
     "ledger_snapshot": {
       "tasks_by_status": {
         "CATALOGUED_FRONTIER": 25,
-        "PENDING_TEACHER_ESCALATION": 4,
-        "VERIFIED_SOLVED": 14
+        "PENDING_TEACHER_ESCALATION": 2,
+        "VERIFIED_SOLVED": 16
       },
-      "verified_trajectories_count": 98,
+      "verified_trajectories_count": 100,
       "harness_reference_probes_passed": 8,
       "sleep_consolidation_eligible": false,
       "pending_teacher_escalation_tasks": [
-        {
-          "task_id": "DEV-CODE-07",
-          "domain": "code_maintenance",
-          "title": "crt_pair_solve",
-          "stalls": 3,
-          "last_verdict": "CECH_OBSTRUCTION_ESCALATE"
-        },
         {
           "task_id": "DEV-CODE-08",
           "domain": "code_maintenance",
@@ -59,17 +52,10 @@
           "domain": "code_maintenance",
           "title": "balanced_bracket_min_edits",
           "stalls": 3,
-          "last_verdict": "CECH_OBSTRUCTION_ESCALATE"
-        },
-        {
-          "task_id": "LEAN-ZEROAX-001",
-          "domain": "lean4_zero_axiom",
-          "title": "COTG Extension: Diamond M_k Centered Schoenberg Quadratic Form Positivity for k >= 3",
-          "stalls": 3,
-          "last_verdict": "LEAN_REJECTED"
+          "last_verdict": "REJECTED_FAILED_CHECKS"
         }
       ]
     }
   },
-  "receipt_sha256": "3d5aa38e1cca3445719c3a2b6e93170a64b2f4530089be6928bd886519aec859"
+  "receipt_sha256": "1323f1bd64c6839d24ab02cb8b7de30aaa750987826d7557313e168898608c30"
 }

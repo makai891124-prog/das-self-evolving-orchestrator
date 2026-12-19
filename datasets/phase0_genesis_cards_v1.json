@@ -122,6 +122,102 @@
       "reusable_tool_target": "das_math_toolkit.wavefront_ci_dag (M20)",
       "preferred_compute_path": "local_24t",
       "score_hint": 1287
+    },
+    {
+      "problem_id": "L-brownian-buried-points-continuous-front",
+      "desk": "brownian-buried-points",
+      "title": "Planar Brownian Motion Continuous Front Displacement Measure (ContinuousFront)",
+      "why_humanity_posed_it": "Attempts to extract an uncountable family of buried continua from diffuse displacement mass of the left reachability front m(t) without explicitly proving Burdzy cut-point geometry.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "HARD_NO_GO (1b360223): Clause 3 is clean modulo Clauses 1-2, but Clause 1 is strictly equivalent to everywhere right-continuity m(t+)=m(t) (deterministically false on bowtie paths m(2+)=-1<0=m(2)), and Clause 2 rigorously implies Burdzy's 1989 Cut-Point Theorem at tau_{-1} (zero repo infra) PLUS has a Skew Brownian Motion counterexample G_t = B_t + (1/2)L_t^0(G) blocking the brief's Tanaka/local-time strategy for oscillatory on-site growth.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1287
+    },
+    {
+      "problem_id": "L-ember-edison-number-theory-buchstab-k2-fine-pure-grh",
+      "desk": "ember-edison-number-theory",
+      "title": "Buchstab Switching k=2 Fine Pure GRH Finite Slab Assembly (4e18 to 1e1600)",
+      "why_humanity_posed_it": "Closes the Chen 1+2 finite slab [4e18, 1e1600] under pure GRH by combining ordinary and switched Buchstab sieve inequalities across 1,885 cells and 18 chunks.",
+      "obstruction_bridge": "B7_CHAR_P_NORMAL_FORM",
+      "red_team_audit": "HARD_NO_GO (a7203a08): Fails 3 independent hard gates: (1) exact transitive Conjectures.* closure of already-verified prerequisites is 1,470 modules (1,466 minimal) > CI v4 hard cap max_outside_closure=1024; (2) 3 switched verification families (CellSmoothedF1RoundedValid, runSwGapDp28, GroupMomValid + soundness bridge) are 0/18 chunks verified across 1,885 cells and 2,565 switchGroups with cuts_closed; (3) pure-kernel decide+kernel exceeds max_bundle_files=128.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.wavefront_ci_dag (M20) + red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 414
+    },
+    {
+      "problem_id": "L-brownian-buried-points-marked-closure",
+      "desk": "brownian-buried-points",
+      "title": "Effros-Borel Compact Representation of Marked Buried Component Closure",
+      "why_humanity_posed_it": "Attempts to make the closure of an ordinary connected component D(f,1,x) of the G_delta buried set K(T(f,1)) Effros-Borel measurable via transfinite rational-disk peeling.",
+      "obstruction_bridge": "B1_COHOMOLOGY_CONTEXTUALITY",
+      "red_team_audit": "HARD_NO_GO (12c4059c): Fatal ZFC descriptive-set-theory wall in the brief. Checking H_alpha cap K(T) subset U cup V is Pi^1_1-complete (Hurewicz), making the separation set S_{alpha,B} Sigma^1_2 (not provably universally measurable in ZFC; fails in V=L). Proved general G_delta counterexample (Attack #5) and refuted all 6 Borel/Sigma^1_1/Pi^1_1 replacements (FinSep fails on explicit Peano continuum F_+ cup F_-; bounded Baire rank fails on uncountable union). Also unrefutable without refuting Burdzy's Disconnection conjecture.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1327
+    },
+    {
+      "problem_id": "L-brownian-buried-points-catalogue",
+      "desk": "brownian-buried-points",
+      "title": "Measurable Enumeration of Positive-Occupation Buried Component Closures",
+      "why_humanity_posed_it": "Enumerates closures of positive-occupation ordinary buried components D(f,1,x) via Effros-Borel compact-valued maps.",
+      "obstruction_bridge": "B1_COHOMOLOGY_CONTEXTUALITY",
+      "red_team_audit": "HARD_NO_GO (12c4059c): Directly downstream of MarkedClosure and broken identically by the ZFC V=L Sigma^1_2 counterexample (Attack #5).",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1327
+    },
+    {
+      "problem_id": "L-written-on-the-wall-quartile-two-domination",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 389a (Quartile 2-Domination, 4 | n)",
+      "why_humanity_posed_it": "Links 2-domination number gamma_2(G) to degree-sequence diversity (max multiplicity m) and the first quartile degree d_{(n/4)} plus low-degree count a.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "HARD_NO_GO (a72f6231): Likely true (Rust exact B&B + 2-switch SA + ILP + split/LDP checks show persistent slack RHS - gamma_2 >= 2 across n=14..96 and asymptotically), yet proving it hits a sharp research-frontier barrier: gluing 2-edge-connected d-regular blocks (d=3..22) forces sum_{d=3}^{22} c*_conn(d) <= 7.000, whereas combined world-record Fink-Jacobson + Bujtas-Jasko (2018) + Alon-Spencer bounds sum to 7.291 > 7.000.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1716
+    },
+    {
+      "problem_id": "L-written-on-the-wall-upper-quartile-two-domination",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 389a Ceiling Variant (Upper-Quartile 2-Domination)",
+      "why_humanity_posed_it": "Ceiling-quartile variant i = ceil(n/4) of Graffiti Conjecture 389a for all connected graphs with n > 2.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "HARD_NO_GO (a72f6231): Uniform Alon-Spencer proves all n <= 13 unconditionally (unlike the refuted floor variant at n=11); for 4 | n it coincides with quartile-two-domination and inherits the identical 7.291 vs 7.000 Bujtas-Jasko/Alon-Spencer frontier proof barrier.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1716
+    },
+    {
+      "problem_id": "L-written-on-the-wall-forest-cover-bipartite",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 40 (Forest Cover vs Bipartite & Path Cover)",
+      "why_humanity_posed_it": "Bounds the maximum induced forest size 2*f(G) >= p(G) + b(G) + 1 in terms of path cover number p(G) and maximum induced bipartite order b(G).",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "HARD_NO_GO (10acfc38): Zero counterexamples across exhaustive n<=7 (995 graphs), Rust -O3 multi-mode SA (n=8..16), and 1,446 maximal non-traceable balanced bipartite graphs (n=12..22); stronger p+b+2<=2f holds for all p>=2 tested. Blowups killed by Nemhauser-Trotter half-integrality; proving requires open bipartite p + 2*fvs + 1 <= n theorem.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1727
+    },
+    {
+      "problem_id": "L-written-on-the-wall-induced-tree-traceability",
+      "desk": "written-on-the-wall",
+      "title": "Graffiti Conjecture 199 (Induced Tree Order <= Connectivity + 2 Implies Traceable)",
+      "why_humanity_posed_it": "Strengthens Chvatal-Erdos traceability by replacing independence number alpha(G) with maximum induced tree order tree(G) <= kappa(G) + 2.",
+      "obstruction_bridge": "B5_ORBIT_ENTROPY_DESIGN",
+      "red_team_audit": "HARD_NO_GO (10acfc38): Open since 2006; zero counterexamples across n<=11 nauty, smooth-gradient SA up to n=30 (min 3-4 violating trees), and analytic kills of joins, B-B-V, split, and line (kappa<=3) families. Even kappa=2 ({P_5, K_{1,4}, Fork}-free traceability) is genuinely open.",
+      "verdict": "HARD_NO_GO",
+      "reusable_tool_target": "das_math_toolkit.red_blue_obstruction_gate (M23)",
+      "preferred_compute_path": "local_24t",
+      "score_hint": 1731
     }
   ]
 }

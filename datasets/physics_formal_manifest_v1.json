@@ -1,0 +1,30 @@
+{
+  "schema_version": "physics_formal_corpus_v1",
+  "generated_utc": "2026-12-19T13:29:55Z",
+  "license_policy": "STRICT_PERMISSIVE_APACHE2_AND_MIT_ONLY__LEANPHYSBENCH_NO_AI_EXCLUDED",
+  "files_scanned": 2720,
+  "files_skipped_license": 0,
+  "total_verified_declarations_found": 22585,
+  "train_pool_count": 18519,
+  "holdout_pool_count": 4066,
+  "file_leakage_overlap_count": 0,
+  "train_examples_written": 320,
+  "holdout_examples_written": 76,
+  "kernel_gradable_physics_holdout_count": 12,
+  "domain_counts": {
+    "Classical_Hamiltonian_EM": 1481,
+    "CondensedMatter_Crystals_Holography": 676,
+    "GaugeTheory_BSM_Anomalies": 3921,
+    "QFT_Wick_Perturbation": 1423,
+    "QuantumInfo_Stabilizers": 2763,
+    "Relativity_Lorentz_Clifford": 2653,
+    "TheoreticalPhysics_General": 9668
+  },
+  "artifacts": {
+    "train_file": "physics_formal_train_v1.jsonl",
+    "train_sha256": "7201451399bddafdc3587bce670d71e475a66aadb488887c2ef8061f87442967",
+    "holdout_file": "physics_formal_holdout_v1.jsonl",
+    "holdout_sha256": "89f0397cfc69886ec97156a58639531a6445b5aa9f4444d54175fe7ab9ec1068"
+  },
+  "elapsed_s": 2.155
+}

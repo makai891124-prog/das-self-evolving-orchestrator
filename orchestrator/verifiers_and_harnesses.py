@@ -485,7 +485,7 @@ def scan_repo_hygiene(repo_root: Path) -> Dict[str, Any]:
         re.compile(r"AIza[0-9A-Za-z\-_]{30,}"),
     ]
     path_rx = re.compile(
-        r"(?<![A-Za-z0-9_])[A-Za-z]:(?![\\][nrt](?![A-Za-z0-9._-]))(?:[/]|[\\]{1,2})[A-Za-z0-9._-]+|/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+"
+        r"(?<![A-Za-z0-9_])[A-Za-z]:(?![\\][nrt](?![A-Za-z0-9._-]))(?:[/]|[\\]{1,2})[A-Za-z0-9._-]+|(?<![A-Za-z0-9._-])/Users/[A-Za-z0-9._-]+|(?<![A-Za-z0-9._-])/home/[A-Za-z0-9._-]+"
     )
     pyc_hits: List[str] = []
     secret_hits: List[str] = []

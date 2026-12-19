@@ -600,6 +600,76 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
         )
         self.assertEqual(zero_layers, 4)
 
+    def test_16_phase9_cev_points_invariance_and_contour_ledger(self) -> None:
+        from orchestrator.capability_problem_capturer import (
+            CEVWeights,
+            build_dual_domain_candidate_pool,
+            capture_and_rank_problems,
+        )
+        from orchestrator.gap_contour_transfer_engine import (
+            append_contour_card,
+            build_problem_contour_card,
+            compile_cross_domain_transfer_graph,
+            compile_v5_contrast_curriculum_from_ledger,
+            load_contour_ledger,
+            seed_historical_contour_ledger,
+            verify_ledger_integrity,
+        )
+
+        # 1. CEVWeights hard-forbids non-zero points weight
+        with self.assertRaises(ValueError):
+            CEVWeights(points_weight=0.1)
+
+        # 2. Seed and cryptographically verify hash-chained ledger in temp dir
+        with tempfile.TemporaryDirectory() as td:
+            tmp_ledger = Path(td) / "problem_contour_ledger_v1.jsonl"
+            seed_res = seed_historical_contour_ledger(tmp_ledger)
+            self.assertGreaterEqual(seed_res["total_entries"], 16)
+            self.assertTrue(seed_res["integrity"]["valid"])
+
+            cards = load_contour_ledger(tmp_ledger)
+            # 3. Strict 0.0 points invariance: mutating points across orders of magnitude must NOT alter scores or ranks
+            pool_a = build_dual_domain_candidate_pool(Path(__file__).resolve().parents[1])
+            pool_b = []
+            for idx, item in enumerate(pool_a):
+                mut = dict(item)
+                mut["points"] = 1000000 if idx % 2 == 0 else 1
+                mut["score_hint"] = 1 if idx % 2 == 0 else 999999
+                pool_b.append(mut)
+
+            rank_a = capture_and_rank_problems(pool_a, ledger_cards=cards)
+            rank_b = capture_and_rank_problems(pool_b, ledger_cards=cards)
+            self.assertEqual(rank_a["points_weight"], 0.0)
+            self.assertEqual(rank_a["receipt_sha256"], rank_b["receipt_sha256"])
+            self.assertEqual(
+                [x["problem_id"] for x in rank_a["ranked_queue"]],
+                [x["problem_id"] for x in rank_b["ranked_queue"]],
+            )
+
+            # 4. Cross-domain transfer discovery & v5 contrast curriculum compilation
+            edges = compile_cross_domain_transfer_graph(cards, external_candidates=pool_a)
+            self.assertGreater(len(edges), 0)
+            self.assertTrue(any(e["cross_disciplinary"] for e in edges))
+            curr = compile_v5_contrast_curriculum_from_ledger(cards)
+            self.assertEqual(len(curr), len(cards))
+            self.assertTrue(any(x["verdict"] == "HARD_NO_GO" for x in curr))
+
+            # 5. Tamper detection on hash chain
+            new_card = build_problem_contour_card(
+                problem_id="probe_temp_refuted",
+                domain="math",
+                desk="oeis",
+                title="Temporary Refutation Probe",
+                description="Explicit finite counterexample witness for recurrence.",
+                outcome="REFUTED",
+                gap_contour_diagnosis="Counterexample found constructively.",
+            )
+            append_contour_card(tmp_ledger, new_card)
+            self.assertTrue(verify_ledger_integrity(tmp_ledger)["valid"])
+            tampered = tmp_ledger.read_text(encoding="utf-8").replace("Temporary Refutation Probe", "Tampered Probe")
+            tmp_ledger.write_text(tampered, encoding="utf-8")
+            self.assertFalse(verify_ledger_integrity(tmp_ledger)["valid"])
+
 
 if __name__ == "__main__":
     unittest.main()
