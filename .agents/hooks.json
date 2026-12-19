@@ -1,0 +1,12 @@
+{
+  "das-loop-health-probe": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python -B ../scripts/session_start_loop_probe.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

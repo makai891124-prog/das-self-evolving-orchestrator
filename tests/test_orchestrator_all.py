@@ -670,6 +670,64 @@ class TestDASSelfEvolvingOrchestrator(unittest.TestCase):
             tmp_ledger.write_text(tampered, encoding="utf-8")
             self.assertFalse(verify_ledger_integrity(tmp_ledger)["valid"])
 
+    def test_17_phase10_true_autonomous_daemon_and_session_hook(self) -> None:
+        import importlib.util
+
+        from orchestrator.autonomous_master_daemon import (
+            DAEMON_VERSION,
+            compute_daemon_code_fingerprint,
+            evaluate_evolution_triggers,
+            resolve_best_promoted_adapter,
+        )
+
+        # 1. Dynamic champion adapter discovery MUST pick v5_cognitive_core over v3/v4
+        best = resolve_best_promoted_adapter(REPO_ROOT)
+        self.assertIn("v5_cognitive_core", Path(best).name)
+        self.assertEqual(DAEMON_VERSION, "3.4.0")
+
+        # 2. Code fingerprint determinism
+        fp1 = compute_daemon_code_fingerprint(REPO_ROOT)
+        fp2 = compute_daemon_code_fingerprint(REPO_ROOT)
+        self.assertEqual(fp1, fp2)
+        self.assertEqual(len(fp1), 16)
+
+        # 3. Multi-source anti-deadlock trigger logic (Math OR Physics OR Contour OR Flag)
+        wm = {"goldbach_files": 506, "physics_files": 4, "contour_cards": 33}
+        trig0, _, _ = evaluate_evolution_triggers(wm, 506, 4, 33, force_flag=False)
+        self.assertFalse(trig0)
+        trig_phys, r_phys, _ = evaluate_evolution_triggers(wm, 506, 5, 33, force_flag=False)
+        self.assertTrue(trig_phys)
+        self.assertIn("physics_delta=1", r_phys)
+        trig_cnt, r_cnt, _ = evaluate_evolution_triggers(wm, 506, 4, 36, force_flag=False)
+        self.assertTrue(trig_cnt)
+        self.assertIn("contour_delta=3", r_cnt)
+        trig_flag, r_flag, _ = evaluate_evolution_triggers(wm, 506, 4, 33, force_flag=True)
+        self.assertTrue(trig_flag)
+        self.assertEqual(r_flag, "manual_or_agent_signal_flag")
+
+        # 4. SessionStart lifecycle hook protojson schema & never-forget artifacts exist
+        self.assertTrue((REPO_ROOT / "AGENTS.md").is_file())
+        self.assertTrue((REPO_ROOT / ".agents" / "hooks.json").is_file())
+        self.assertTrue(
+            (REPO_ROOT / ".agents" / "skills" / "das-autonomous-evolution-loop" / "SKILL.md").is_file()
+        )
+        hook_cfg = json.loads((REPO_ROOT / ".agents" / "hooks.json").read_text(encoding="utf-8"))
+        self.assertIn("das-loop-health-probe", hook_cfg)
+        self.assertIn("SessionStart", hook_cfg["das-loop-health-probe"])
+
+        probe_path = REPO_ROOT / "scripts" / "session_start_loop_probe.py"
+        spec = importlib.util.spec_from_file_location("session_start_loop_probe", str(probe_path))
+        mod = importlib.util.module_from_spec(spec)
+        assert spec is not None and spec.loader is not None
+        spec.loader.exec_module(mod)
+        payload = mod.build_session_start_probe_payload(REPO_ROOT)
+        self.assertIn("injectSteps", payload)
+        self.assertIsInstance(payload["injectSteps"], list)
+        self.assertGreaterEqual(len(payload["injectSteps"]), 1)
+        sys_msg = payload["injectSteps"][0]["systemMessage"]["systemMessage"]
+        self.assertIn("DAS Autonomous Evolution Loop", sys_msg)
+        self.assertIn("CEV Top-3", sys_msg)
+
 
 if __name__ == "__main__":
     unittest.main()

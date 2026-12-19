@@ -41,16 +41,60 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-from orchestrator.capability_problem_capturer import capture_and_rank_problems
-from orchestrator.gap_contour_transfer_engine import load_contour_ledger
+from orchestrator.capability_problem_capturer import (
+    build_dual_domain_candidate_pool,
+    capture_and_rank_problems,
+)
+from orchestrator.gap_contour_transfer_engine import (
+    generate_cognitive_core_expansion_report,
+    load_contour_ledger,
+    seed_historical_contour_ledger,
+    verify_ledger_integrity,
+)
 from orchestrator.goldbach_trajectory_harvester import (
     discover_verified_proofs_root,
     harvest_verified_lean_corpus,
 )
 from orchestrator.hardware_lease_governor import HardwareLeaseGovernor, probe_host_telemetry
 from orchestrator.local_hierarchical_formalizer import evaluate_local_hierarchical_formalizer
-from orchestrator.phase7_formal_hlora_evolution import run_phase7_formal_adaptation
 from orchestrator.portfolio_registry import resolve_portfolio_root
+
+
+DAEMON_VERSION = "3.4.0"
+
+
+def resolve_best_promoted_adapter(orchestrator_root: Path) -> str:
+    """Dynamically select the highest-generation promoted H-LoRA checkpoint (never hardcode v3)."""
+    ckpt_dir = orchestrator_root / "checkpoints"
+    if not ckpt_dir.is_dir():
+        return "promoted_v2"
+    candidates = sorted(ckpt_dir.glob("promoted_H-LoRA_*.pt"))
+    if not candidates:
+        return "promoted_v2"
+
+    def _rank(p: Path) -> Tuple[int, float]:
+        m = re.search(r"_v(\d+)", p.name)
+        ver = int(m.group(1)) if m else 0
+        return (ver, p.stat().st_mtime)
+
+    best = max(candidates, key=_rank)
+    return str(best)
+
+
+def compute_daemon_code_fingerprint(orchestrator_root: Path) -> str:
+    """Compute a deterministic SHA-256 fingerprint of core daemon & Phase 9 modules to detect stale processes."""
+    h = hashlib.sha256()
+    watched = (
+        orchestrator_root / "orchestrator" / "autonomous_master_daemon.py",
+        orchestrator_root / "orchestrator" / "capability_problem_capturer.py",
+        orchestrator_root / "orchestrator" / "gap_contour_transfer_engine.py",
+        orchestrator_root / "orchestrator" / "phase9_cognitive_core_hlora_v5.py",
+    )
+    for fp in watched:
+        h.update(fp.name.encode("utf-8"))
+        if fp.is_file():
+            h.update(fp.read_bytes())
+    return h.hexdigest()[:16]
 
 
 def _utc_now() -> str:
@@ -128,12 +172,15 @@ class SelfHealingHeartbeatSupervisor:
         lease_state_path: Path,
         heartbeat_log_path: Path,
         interval_sec: int = 60,
+        auto_rotate_obstructed: bool = True,
         fallback_desks: Tuple[str, ...] = (
-            "ember-edison-number-theory",
-            "brownian-buried-points",
-            "triangle-log-saving",
             "math-encyclopedia",
+            "arxiv-problems",
+            "legendre",
             "erdos",
+            "goldbach",
+            "quantum-problems",
+            "kourovka",
         ),
     ) -> None:
         self.orchestrator_root = orchestrator_root
@@ -141,6 +188,7 @@ class SelfHealingHeartbeatSupervisor:
         self.lease_state_path = lease_state_path
         self.heartbeat_log_path = heartbeat_log_path
         self.interval_sec = max(30, int(interval_sec))
+        self.auto_rotate_obstructed = bool(auto_rotate_obstructed)
         self.fallback_desks = fallback_desks
         self.portfolio_root = resolve_portfolio_root()
         self._cli_path = (
@@ -197,7 +245,13 @@ class SelfHealingHeartbeatSupervisor:
                     obs = str(rec.get("obstruction_class", "")).upper()
                     if out in ("PROVED", "REFUTED") or (
                         out == "OBSTRUCTED_GAP"
-                        and obs in ("LOGIC_ZFC_WALL", "CI_CLOSURE_LIMIT", "OPEN_FRONTIER_EQUIVALENCE", "NUMERICAL_LOWER_BOUND_WALL")
+                        and obs in (
+                            "LOGIC_ZFC_WALL",
+                            "CI_CLOSURE_LIMIT",
+                            "OPEN_FRONTIER_EQUIVALENCE",
+                            "NUMERICAL_LOWER_BOUND_WALL",
+                            "API_OR_THEORY_CUT_MISSING",
+                        )
                     ):
                         blocked.add(str(rec.get("problem_id", "")))
             except Exception:
@@ -427,6 +481,22 @@ class SelfHealingHeartbeatSupervisor:
                 )
             if task_closed:
                 self._rotate_to_open_target(env, old_gap=srv_gap, old_lease=srv_lid)
+            elif self.auto_rotate_obstructed:
+                blocked_now = self._load_blocked_gaps()
+                elapsed_now = int(obj.get("elapsed_seconds", 0))
+                rotate_flag = self.orchestrator_root / "state" / "rotate_now.flag"
+                in_post_hour_window = (elapsed_now >= 3600 and (elapsed_now % 3600) < 300) or (elapsed_now < 120)
+                if srv_gap in blocked_now and (in_post_hour_window or rotate_flag.is_file()):
+                    if rotate_flag.is_file():
+                        try:
+                            rotate_flag.unlink()
+                        except Exception:
+                            pass
+                    _append_log(
+                        self.heartbeat_log_path,
+                        f"PROACTIVE CEV ROTATE: {srv_gap} is classified OBSTRUCTED_GAP (elapsed={elapsed_now}s); replacing lease {srv_lid}...",
+                    )
+                    self._rotate_to_open_target(env, old_gap=srv_gap, old_lease=srv_lid)
             with self._lock:
                 return dict(self.last_status)
 
@@ -472,6 +542,41 @@ def _run_mathpy_toolkit_smoke(portfolio_root: Path) -> Dict[str, Any]:
         return {"present": True, "passed": False, "error": type(exc).__name__}
 
 
+def _count_verified_physics_modules(orchestrator_root: Path, portfolio_root: Path) -> int:
+    count = 0
+    archived = orchestrator_root / "research" / "physlib_alpha_verified"
+    if archived.is_dir():
+        count += len(list(archived.rglob("*.lean")))
+    return count
+
+
+def evaluate_evolution_triggers(
+    watermarks: Dict[str, Any],
+    cur_goldbach_files: int,
+    cur_physics_files: int,
+    cur_contour_cards: int,
+    force_flag: bool = False,
+    goldbach_threshold: int = 1,
+    physics_threshold: int = 1,
+    contour_threshold: int = 3,
+) -> Tuple[bool, str, Dict[str, int]]:
+    """Multi-source anti-deadlock trigger evaluator (Math delta OR Physics delta OR Contour delta OR flag)."""
+    deltas = {
+        "goldbach_delta": max(0, cur_goldbach_files - int(watermarks.get("goldbach_files", cur_goldbach_files))),
+        "physics_delta": max(0, cur_physics_files - int(watermarks.get("physics_files", cur_physics_files))),
+        "contour_delta": max(0, cur_contour_cards - int(watermarks.get("contour_cards", cur_contour_cards))),
+    }
+    if force_flag:
+        return True, "manual_or_agent_signal_flag", deltas
+    if deltas["goldbach_delta"] >= goldbach_threshold:
+        return True, f"goldbach_delta={deltas['goldbach_delta']}", deltas
+    if deltas["physics_delta"] >= physics_threshold:
+        return True, f"physics_delta={deltas['physics_delta']}", deltas
+    if deltas["contour_delta"] >= contour_threshold:
+        return True, f"contour_delta={deltas['contour_delta']}", deltas
+    return False, "all_three_deltas_below_threshold", deltas
+
+
 def run_autonomous_evolution_cycle(
     orchestrator_root: Path,
     cycle_index: int,
@@ -481,7 +586,7 @@ def run_autonomous_evolution_cycle(
     sleep_trigger_new_modules: int = 1,
     daemon_log_path: Optional[Path] = None,
 ) -> Dict[str, Any]:
-    """Execute one complete, hardware-governed, non-self-graded autonomous self-evolution cycle."""
+    """Execute one complete, hardware-governed, cognitive-core autonomous self-evolution cycle (v3.4.0)."""
     t0 = time.perf_counter()
     portfolio_root = resolve_portfolio_root()
     datasets_dir = orchestrator_root / "datasets"
@@ -491,7 +596,8 @@ def run_autonomous_evolution_cycle(
     for d in (datasets_dir, results_dir, ledger_dir, state_dir):
         d.mkdir(parents=True, exist_ok=True)
 
-    _append_log(daemon_log_path, f"=== CYCLE {cycle_index} START ===")
+    _append_log(daemon_log_path, f"=== CYCLE {cycle_index} START (daemon v{DAEMON_VERSION}) ===")
+    alerts: List[Dict[str, Any]] = []
 
     # 1. Hardware telemetry & circuit-breaker check
     tel = probe_host_telemetry()
@@ -499,9 +605,11 @@ def run_autonomous_evolution_cycle(
     hw_ok, hw_msg, tel = gov.check_circuit_breakers(tel)
     if not hw_ok:
         _append_log(daemon_log_path, f"CYCLE {cycle_index} ABORTED BY CIRCUIT BREAKER: {hw_msg}")
+        alerts.append({"severity": "WARN", "code": "CIRCUIT_BREAKER", "detail": hw_msg, "utc": _utc_now()})
+        _atomic_write_json(state_dir / "health_alerts.json", {"alerts": alerts, "updated_utc": _utc_now()})
         return {"cycle_index": cycle_index, "status": "CIRCUIT_BREAKER_DEFERRED", "reason": hw_msg, "utc": _utc_now()}
 
-    # 2. Live Trajectory Harvest (compare against last harvested module count)
+    # 2. Three-source trajectory & contour harvest (Math + Physics + ProblemContourLedger)
     prev_manifest_path = datasets_dir / "goldbach_formal_manifest_v1.json"
     prev_files = 0
     if prev_manifest_path.is_file():
@@ -511,7 +619,7 @@ def run_autonomous_evolution_cycle(
             prev_files = 0
 
     resolved_proofs = discover_verified_proofs_root(proofs_root)
-    harvest_summary: Dict[str, Any] = {"skipped": True, "prev_files": prev_files, "new_files_delta": 0}
+    harvest_summary: Dict[str, Any] = {"skipped": True, "prev_files": prev_files, "files_scanned": prev_files, "new_files_delta": 0}
     if resolved_proofs is not None:
         m = harvest_verified_lean_corpus(proofs_root=resolved_proofs, output_dir=datasets_dir)
         new_delta = max(0, int(m["files_scanned"]) - prev_files)
@@ -525,15 +633,43 @@ def run_autonomous_evolution_cycle(
         }
         _append_log(daemon_log_path, f"Harvested {m['files_scanned']} verified Lean modules (delta=+{new_delta})")
 
-    # 3. Verify 21-engine das-mathpy-universal-toolkit v0.3.0
+    # 3. Verify 25-engine das-mathpy-universal-toolkit v0.4.0 & ProblemContourLedger integrity
     tk_smoke = _run_mathpy_toolkit_smoke(portfolio_root)
-    _append_log(daemon_log_path, f"Toolkit v0.3.0 smoke: passed={tk_smoke.get('passed')}")
+    _append_log(daemon_log_path, f"Toolkit v0.4.0 smoke: passed={tk_smoke.get('passed')} rc={tk_smoke.get('rc')}")
+    if not tk_smoke.get("passed"):
+        alerts.append({"severity": "ERROR", "code": "TOOLKIT_SMOKE_FAILED", "detail": str(tk_smoke), "utc": _utc_now()})
 
-    # 4. Select best promoted formal adapter automatically
-    ckpt_v3 = orchestrator_root / "checkpoints" / "promoted_H-LoRA_r16_qwen25_7b_v3_formal.pt"
-    adapter_mode = str(ckpt_v3) if ckpt_v3.is_file() else "promoted_v2"
+    ledger_path = datasets_dir / "problem_contour_ledger_v1.jsonl"
+    if not ledger_path.is_file():
+        seed_historical_contour_ledger(ledger_path)
+    ledger_integrity = verify_ledger_integrity(ledger_path)
+    if not ledger_integrity.get("valid"):
+        alerts.append({"severity": "CRITICAL", "code": "CONTOUR_LEDGER_CORRUPT", "detail": str(ledger_integrity), "utc": _utc_now()})
+    ledger_cards = load_contour_ledger(ledger_path)
+    cur_physics_files = _count_verified_physics_modules(orchestrator_root, portfolio_root)
+    cur_contour_cards = len(ledger_cards)
 
-    # 5. Run Local-First Hierarchical Formalizer Sprint on frozen external Lean 4.36.0 holdout
+    # 4. Refresh Zero-Points-Weight 5-axis CEV Priority Queue & M27+ Expansion Blueprint
+    pool = build_dual_domain_candidate_pool(orchestrator_root)
+    cev_ranked = capture_and_rank_problems(pool, ledger_cards=ledger_cards)
+    _atomic_write_json(results_dir / "phase9_cev_priority_queue.json", cev_ranked)
+    exp_report = generate_cognitive_core_expansion_report(ledger_path, external_candidates=pool)
+    _atomic_write_json(results_dir / "phase9_cognitive_core_expansion_report.json", exp_report)
+    cev_top3 = [
+        {"problem_id": x["problem_id"], "domain": x["domain"], "cev_score": x["cev_score"], "flagship": x["best_flagship_core"]}
+        for x in cev_ranked["ranked_queue"][:3]
+    ]
+    _append_log(
+        daemon_log_path,
+        f"CEV Queue refreshed (points_weight=0.0, cards={cur_contour_cards}, phys_mods={cur_physics_files}, top1={cev_top3[0]['problem_id'] if cev_top3 else 'none'})",
+    )
+
+    # 5. Automatically discover highest-generation promoted adapter (v5 > v4 > v3 > v2)
+    adapter_mode = resolve_best_promoted_adapter(orchestrator_root)
+    adapter_label = Path(adapter_mode).name if adapter_mode != "promoted_v2" else adapter_mode
+    _append_log(daemon_log_path, f"Selected champion adapter: {adapter_label}")
+
+    # 6. Run Local-First Hierarchical Formalizer Sprint on frozen external Lean 4.36.0 holdout
     sprint_out = results_dir / "latest_autonomous_formal_sprint.json"
     sprint_rep = evaluate_local_hierarchical_formalizer(
         orchestrator_root=orchestrator_root,
@@ -545,49 +681,76 @@ def run_autonomous_evolution_cycle(
     )
     _append_log(
         daemon_log_path,
-        f"Formalizer sprint: lean={sprint_rep['summary']['lean_total_local_passed']}/{sprint_rep['summary']['lean_holdout_total']} "
+        f"Formalizer sprint ({adapter_label}): lean={sprint_rep['summary']['lean_total_local_passed']}/{sprint_rep['summary']['lean_holdout_total']} "
         f"combined={sprint_rep['summary']['combined_local_pass_count']}/{sprint_rep['summary']['combined_total']} "
         f"wall={sprint_rep['summary']['wall_clock_s']}s",
     )
 
-    # 6. Auto-trigger Wake-Sleep H-LoRA consolidation ONLY when new verified modules arrived
-    sleep_summary: Dict[str, Any] = {"triggered": False, "reason": "no_new_modules_delta"}
-    last_sleep_marker = state_dir / "last_sleep_harvest_count.json"
-    last_sleep_files = prev_files
-    if last_sleep_marker.is_file():
-        try:
-            last_sleep_files = int(json.loads(last_sleep_marker.read_text(encoding="utf-8")).get("files_scanned", 0))
-        except Exception:
-            pass
+    # 7. Multi-source Wake-Sleep Cognitive-Core Evolution (breaks new_files_delta==0 deadlock!)
+    wm_path = state_dir / "last_sleep_watermarks.json"
+    sleep_flag = state_dir / "trigger_sleep_evolution.flag"
     cur_files = int(harvest_summary.get("files_scanned", prev_files))
-    if enable_auto_sleep_training and (cur_files - last_sleep_files) >= sleep_trigger_new_modules:
-        _append_log(
-            daemon_log_path,
-            f"Auto-triggering Wake-Sleep 4x H-LoRA consolidation (new verified modules: {last_sleep_files} -> {cur_files})",
-        )
-        sleep_rep = run_phase7_formal_adaptation(
+    if wm_path.is_file():
+        try:
+            watermarks = json.loads(wm_path.read_text(encoding="utf-8"))
+        except Exception:
+            watermarks = {"goldbach_files": cur_files, "physics_files": cur_physics_files, "contour_cards": cur_contour_cards}
+    else:
+        watermarks = {"goldbach_files": cur_files, "physics_files": cur_physics_files, "contour_cards": cur_contour_cards}
+        _atomic_write_json(wm_path, {**watermarks, "updated_utc": _utc_now()})
+
+    should_sleep, trigger_reason, deltas = evaluate_evolution_triggers(
+        watermarks=watermarks,
+        cur_goldbach_files=cur_files,
+        cur_physics_files=cur_physics_files,
+        cur_contour_cards=cur_contour_cards,
+        force_flag=sleep_flag.is_file(),
+        goldbach_threshold=sleep_trigger_new_modules,
+        physics_threshold=1,
+        contour_threshold=3,
+    )
+    sleep_summary: Dict[str, Any] = {"triggered": False, "reason": trigger_reason, "deltas": deltas}
+    if enable_auto_sleep_training and should_sleep:
+        if sleep_flag.is_file():
+            try:
+                sleep_flag.unlink()
+            except Exception:
+                pass
+        _append_log(daemon_log_path, f"Auto-triggering Phase 9 H-LoRA Cognitive-Core Sleep Evolution ({trigger_reason})")
+        from orchestrator.phase9_cognitive_core_hlora_v5 import run_phase9_v5_cognitive_evolution
+
+        sleep_rep = run_phase9_v5_cognitive_evolution(
             orchestrator_root=orchestrator_root,
             alg_dim=4,
-            rank=16,
-            steps=72,
-            lr=2.0e-4,
-            repair_rounds=1,
+            train_steps=64,
+            lr=6.0e-5,
             output_json=results_dir / f"autonomous_sleep_cycle_{cycle_index}.json",
         )
-        _atomic_write_json(last_sleep_marker, {"files_scanned": cur_files, "updated_utc": _utc_now()})
+        _atomic_write_json(
+            wm_path,
+            {
+                "goldbach_files": cur_files,
+                "physics_files": cur_physics_files,
+                "contour_cards": cur_contour_cards,
+                "updated_utc": _utc_now(),
+            },
+        )
         sleep_summary = {
             "triggered": True,
-            "promoted": sleep_rep["promoted"],
-            "gen0_combined": sleep_rep["gen0_eval"]["combined_formal_hits"],
-            "gen1_combined": sleep_rep["gen1_eval"]["combined_formal_hits"],
-            "anchor_drop": sleep_rep["anchor_drop_hits"],
-            "poison_rejected": sleep_rep["gen2_poison_rejected"],
-            "rollback_exact": sleep_rep["rollback_sha256_exact"],
+            "reason": trigger_reason,
+            "deltas": deltas,
+            "promoted": sleep_rep["gen1"]["promoted"],
+            "gen0_lean": sleep_rep["gen0"]["total_lean_hits"],
+            "gen1_lean": sleep_rep["gen1"]["total_lean_hits"],
+            "gen1_anchors": sleep_rep["gen1"]["anchor_hits"],
+            "poison_rejected": sleep_rep["gen2_poison_gate"]["rejected"],
+            "rollback_delta": sleep_rep["gen2_poison_gate"]["rollback_max_lora_delta"],
         }
-    elif not last_sleep_marker.is_file() and cur_files > 0:
-        _atomic_write_json(last_sleep_marker, {"files_scanned": cur_files, "updated_utc": _utc_now()})
 
-    # 7. Append tamper-evident hash-chained receipt
+    # Flush explicit health alerts (empty list means healthy!)
+    _atomic_write_json(state_dir / "health_alerts.json", {"alerts": alerts, "healthy": len(alerts) == 0, "updated_utc": _utc_now()})
+
+    # 8. Append tamper-evident hash-chained receipt
     receipts_jsonl = ledger_dir / "autonomous_daemon_receipts.jsonl"
     prev_sha = "GENESIS"
     if receipts_jsonl.is_file():
@@ -599,10 +762,12 @@ def run_autonomous_evolution_cycle(
                 pass
 
     receipt_body: Dict[str, Any] = {
-        "schema_version": "autonomous_daemon_cycle_v1",
+        "schema_version": "autonomous_daemon_cycle_v2",
+        "daemon_version": DAEMON_VERSION,
         "cycle_index": cycle_index,
         "utc": _utc_now(),
         "prev_receipt_sha256": prev_sha,
+        "adapter_used": adapter_label,
         "hardware": {
             "gpu_name": tel.gpu_name,
             "gpu_used_vram_mib": tel.gpu_used_vram_mib,
@@ -610,9 +775,15 @@ def run_autonomous_evolution_cycle(
             "free_ram_gib": tel.free_ram_gib,
         },
         "harvest": harvest_summary,
-        "toolkit_v030_smoke": tk_smoke,
+        "physics_verified_modules": cur_physics_files,
+        "contour_ledger_cards": cur_contour_cards,
+        "contour_ledger_valid": bool(ledger_integrity.get("valid")),
+        "cev_top3": cev_top3,
+        "m27_blueprint": exp_report["m27_expansion_blueprint"]["recommended_next_module"],
+        "toolkit_v040_smoke": tk_smoke,
         "formalizer_summary": sprint_rep["summary"],
         "sleep_consolidation": sleep_summary,
+        "alerts_count": len(alerts),
         "elapsed_s": round(time.perf_counter() - t0, 2),
     }
     rec_sha = hashlib.sha256(json.dumps(receipt_body, sort_keys=True).encode("utf-8")).hexdigest()
@@ -620,7 +791,7 @@ def run_autonomous_evolution_cycle(
     with receipts_jsonl.open("a", encoding="utf-8") as fh:
         fh.write(json.dumps(receipt_body, ensure_ascii=False, sort_keys=True) + "\n")
 
-    _append_log(daemon_log_path, f"=== CYCLE {cycle_index} DONE ({receipt_body['elapsed_s']}s, sha={rec_sha[:12]}) ===")
+    _append_log(daemon_log_path, f"=== CYCLE {cycle_index} DONE ({receipt_body['elapsed_s']}s, sha={rec_sha[:12]}, alerts={len(alerts)}) ===")
     return receipt_body
 
 
@@ -631,17 +802,22 @@ def run_master_daemon(
     heartbeat_log_path: Path,
     proofs_root: Optional[Path],
     heartbeat_interval_sec: int = 60,
-    cycle_interval_hours: float = 6.0,
+    cycle_interval_hours: float = 1.0,
     enable_tier2_35b: bool = False,
     enable_auto_sleep: bool = True,
     max_cycles: int = 0,  # 0 = infinite 24/7 daemon
 ) -> None:
-    """Launch cooperative dual-loop daemon (Heartbeat Watchdog Thread + Evolution Cycle Loop)."""
+    """Launch cooperative dual-loop daemon (Heartbeat Watchdog Thread + Evolution Cycle Loop, v3.4.0)."""
     state_dir = orchestrator_root / "state"
     state_dir.mkdir(parents=True, exist_ok=True)
     status_path = state_dir / "autonomous_daemon_status.json"
     daemon_log = state_dir / "autonomous_daemon.log"
+    pid_path = state_dir / "daemon.pid"
+    trigger_flag = state_dir / "trigger_cycle_now.flag"
+    startup_fp = compute_daemon_code_fingerprint(orchestrator_root)
     stop_event = threading.Event()
+
+    pid_path.write_text(f"{os.getpid()}\n", encoding="utf-8", newline="\n")
 
     def _handle_sig(_signum: int, _frame: Any) -> None:
         stop_event.set()
@@ -656,19 +832,27 @@ def run_master_daemon(
         lease_state_path=lease_state_path,
         heartbeat_log_path=heartbeat_log_path,
         interval_sec=heartbeat_interval_sec,
+        auto_rotate_obstructed=True,
     )
 
     last_cycle_receipt: Dict[str, Any] = {}
     worker_state: Dict[str, Any] = {
+        "daemon_version": DAEMON_VERSION,
+        "code_fingerprint": startup_fp,
+        "code_stale": False,
         "pid": os.getpid(),
         "started_utc": _utc_now(),
         "running": True,
         "cycles_completed": 0,
         "current_phase": "starting",
+        "cycle_interval_hours": float(cycle_interval_hours),
+        "best_adapter": Path(resolve_best_promoted_adapter(orchestrator_root)).name,
         "next_cycle_utc": None,
     }
 
     def _flush_status() -> None:
+        worker_state["code_stale"] = compute_daemon_code_fingerprint(orchestrator_root) != startup_fp
+        worker_state["best_adapter"] = Path(resolve_best_promoted_adapter(orchestrator_root)).name
         _atomic_write_json(
             status_path,
             {
@@ -687,59 +871,78 @@ def run_master_daemon(
                 _flush_status()
             except Exception as exc:
                 _append_log(heartbeat_log_path, f"HEARTBEAT_LOOP_ERR: {type(exc).__name__}: {exc}")
-            # Wait cleanly in 1s slices for responsive shutdown
             stop_event.wait(timeout=float(heartbeat_interval_sec))
 
     hb_thread = threading.Thread(target=_heartbeat_loop, name="goldbach-self-healing-heartbeat", daemon=True)
     hb_thread.start()
-    _append_log(daemon_log, f"Master autonomous daemon booted (pid={os.getpid()}, interval={cycle_interval_hours}h)")
+    _append_log(
+        daemon_log,
+        f"Master autonomous daemon v{DAEMON_VERSION} booted (pid={os.getpid()}, fp={startup_fp}, interval={cycle_interval_hours}h)",
+    )
     _flush_status()
 
     cycle_idx = 0
-    while not stop_event.is_set():
-        cycle_idx += 1
-        worker_state["current_phase"] = f"executing_cycle_{cycle_idx}"
+    try:
+        while not stop_event.is_set():
+            cycle_idx += 1
+            worker_state["current_phase"] = f"executing_cycle_{cycle_idx}"
+            _flush_status()
+            try:
+                last_cycle_receipt = run_autonomous_evolution_cycle(
+                    orchestrator_root=orchestrator_root,
+                    cycle_index=cycle_idx,
+                    proofs_root=proofs_root,
+                    enable_tier2_35b=enable_tier2_35b,
+                    enable_auto_sleep_training=enable_auto_sleep,
+                    daemon_log_path=daemon_log,
+                )
+                worker_state["cycles_completed"] = cycle_idx
+            except Exception as exc:
+                _append_log(daemon_log, f"CYCLE_{cycle_idx}_EXCEPTION: {type(exc).__name__}: {exc}")
+                last_cycle_receipt = {"cycle_index": cycle_idx, "status": "ERROR", "error": f"{type(exc).__name__}: {exc}"}
+
+            if max_cycles > 0 and cycle_idx >= max_cycles:
+                break
+
+            wait_sec = max(60.0, float(cycle_interval_hours) * 3600.0)
+            deadline = time.time() + wait_sec
+            next_ts = datetime.fromtimestamp(deadline, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            worker_state["current_phase"] = "sleeping_between_cycles"
+            worker_state["next_cycle_utc"] = next_ts
+            _flush_status()
+            # Responsive 5s poll: wakes immediately on stop_event OR `state/trigger_cycle_now.flag`!
+            while not stop_event.is_set() and time.time() < deadline:
+                if trigger_flag.is_file():
+                    try:
+                        trigger_flag.unlink()
+                    except Exception:
+                        pass
+                    _append_log(daemon_log, "Woken early by state/trigger_cycle_now.flag!")
+                    break
+                stop_event.wait(timeout=min(5.0, max(0.5, deadline - time.time())))
+    finally:
+        worker_state["running"] = False
+        worker_state["current_phase"] = "stopped"
+        stop_event.set()
+        hb_thread.join(timeout=5.0)
         _flush_status()
-        try:
-            last_cycle_receipt = run_autonomous_evolution_cycle(
-                orchestrator_root=orchestrator_root,
-                cycle_index=cycle_idx,
-                proofs_root=proofs_root,
-                enable_tier2_35b=enable_tier2_35b,
-                enable_auto_sleep_training=enable_auto_sleep,
-                daemon_log_path=daemon_log,
-            )
-            worker_state["cycles_completed"] = cycle_idx
-        except Exception as exc:
-            _append_log(daemon_log, f"CYCLE_{cycle_idx}_EXCEPTION: {type(exc).__name__}: {exc}")
-            last_cycle_receipt = {"cycle_index": cycle_idx, "status": "ERROR", "error": f"{type(exc).__name__}: {exc}"}
-
-        if max_cycles > 0 and cycle_idx >= max_cycles:
-            break
-
-        wait_sec = max(60.0, float(cycle_interval_hours) * 3600.0)
-        next_ts = datetime.fromtimestamp(time.time() + wait_sec, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        worker_state["current_phase"] = "sleeping_between_cycles"
-        worker_state["next_cycle_utc"] = next_ts
-        _flush_status()
-        stop_event.wait(timeout=wait_sec)
-
-    worker_state["running"] = False
-    worker_state["current_phase"] = "stopped"
-    stop_event.set()
-    hb_thread.join(timeout=5.0)
-    _flush_status()
-    _append_log(daemon_log, "Master autonomous daemon stopped cleanly.")
+        if pid_path.is_file():
+            try:
+                if pid_path.read_text(encoding="utf-8").strip() == str(os.getpid()):
+                    pid_path.unlink()
+            except Exception:
+                pass
+        _append_log(daemon_log, "Master autonomous daemon stopped cleanly.")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="DAS 24/7 Self-Healing Heartbeat & Autonomous Self-Evolution Daemon")
+    parser = argparse.ArgumentParser(description="DAS 24/7 Self-Healing Heartbeat & Autonomous Self-Evolution Daemon (v3.4.0)")
     parser.add_argument("--goldbach-work", type=str, default="", help="Path to goldbach-work checkout (contains goldbach-proofs-cli)")
     parser.add_argument("--lease-state", type=str, default="", help="Path to active_report_lease.json")
     parser.add_argument("--heartbeat-log", type=str, default="", help="Path to heartbeat_daemon.log")
     parser.add_argument("--proofs-root", type=str, default="", help="Path to goldbach-verified-lean4-proofs checkout")
     parser.add_argument("--heartbeat-interval", type=int, default=60)
-    parser.add_argument("--cycle-interval-hours", type=float, default=6.0)
+    parser.add_argument("--cycle-interval-hours", type=float, default=1.0)
     parser.add_argument("--enable-tier2-35b", action="store_true")
     parser.add_argument("--disable-auto-sleep", action="store_true")
     parser.add_argument("--max-cycles", type=int, default=0, help="0 = infinite 24/7 daemon; >0 = run N cycles and exit")
