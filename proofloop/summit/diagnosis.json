@@ -1,0 +1,514 @@
+{
+  "changes": [
+    {
+      "before": "gain",
+      "calls": 15,
+      "case": "8.1",
+      "now": false,
+      "switches": 4
+    },
+    {
+      "before": "loss",
+      "calls": 3,
+      "case": "8.2",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 6,
+      "case": "8.6",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_fail",
+      "calls": 5,
+      "case": "9.0",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 4,
+      "case": "9.24",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "gain",
+      "calls": 15,
+      "case": "10.0",
+      "now": false,
+      "switches": 4
+    },
+    {
+      "before": "both_fail",
+      "calls": 9,
+      "case": "10.3",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "both_fail",
+      "calls": 3,
+      "case": "10.5",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 2,
+      "case": "10.8",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "both_fail",
+      "calls": 4,
+      "case": "10.10",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_pass",
+      "calls": 18,
+      "case": "10.11",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "both_pass",
+      "calls": 18,
+      "case": "10.13",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "10.14",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_pass",
+      "calls": 15,
+      "case": "10.16",
+      "now": false,
+      "switches": 3
+    },
+    {
+      "before": "loss",
+      "calls": 2,
+      "case": "10.56",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 18,
+      "case": "11.1",
+      "now": false,
+      "switches": 4
+    },
+    {
+      "before": "loss",
+      "calls": 18,
+      "case": "11.2",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "both_fail",
+      "calls": 3,
+      "case": "11.20",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "11.24",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_fail",
+      "calls": 8,
+      "case": "11.34",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_fail",
+      "calls": 15,
+      "case": "11.35",
+      "now": true,
+      "switches": 3
+    },
+    {
+      "before": "both_pass",
+      "calls": 18,
+      "case": "11.37",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "11.38",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 14,
+      "case": "11.59",
+      "now": true,
+      "switches": 4
+    },
+    {
+      "before": "both_fail",
+      "calls": 14,
+      "case": "11.62",
+      "now": true,
+      "switches": 4
+    },
+    {
+      "before": "loss",
+      "calls": 6,
+      "case": "11.64",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 4,
+      "case": "11.90",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 3,
+      "case": "11.103",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 7,
+      "case": "11.125",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "loss",
+      "calls": 11,
+      "case": "11.180",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "both_fail",
+      "calls": 5,
+      "case": "11.182",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_fail",
+      "calls": 6,
+      "case": "11.195",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_pass",
+      "calls": 21,
+      "case": "12.8",
+      "now": false,
+      "switches": 6
+    },
+    {
+      "before": "both_fail",
+      "calls": 7,
+      "case": "12.10",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_pass",
+      "calls": 18,
+      "case": "12.14",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "both_fail",
+      "calls": 6,
+      "case": "12.15",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "both_fail",
+      "calls": 7,
+      "case": "12.19",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "loss",
+      "calls": 7,
+      "case": "12.21",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_fail",
+      "calls": 8,
+      "case": "12.24",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 12,
+      "case": "12.26",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "both_pass",
+      "calls": 21,
+      "case": "12.28",
+      "now": false,
+      "switches": 6
+    },
+    {
+      "before": "loss",
+      "calls": 7,
+      "case": "12.36",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "12.41",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "both_fail",
+      "calls": 7,
+      "case": "12.43",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 6,
+      "case": "12.49",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 9,
+      "case": "12.57",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "gain",
+      "calls": 18,
+      "case": "12.66",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "loss",
+      "calls": 3,
+      "case": "12.67",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 7,
+      "case": "12.70",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "loss",
+      "calls": 8,
+      "case": "12.83",
+      "now": true,
+      "switches": 2
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "12.116",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "both_pass",
+      "calls": 21,
+      "case": "12.137",
+      "now": false,
+      "switches": 6
+    },
+    {
+      "before": "loss",
+      "calls": 4,
+      "case": "12.176",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 12,
+      "case": "12.183",
+      "now": true,
+      "switches": 3
+    },
+    {
+      "before": "loss",
+      "calls": 18,
+      "case": "12.186",
+      "now": true,
+      "switches": 5
+    },
+    {
+      "before": "both_pass",
+      "calls": 21,
+      "case": "12.193",
+      "now": false,
+      "switches": 6
+    },
+    {
+      "before": "loss",
+      "calls": 8,
+      "case": "12.205",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 6,
+      "case": "12.209",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 18,
+      "case": "12.220",
+      "now": false,
+      "switches": 5
+    },
+    {
+      "before": "loss",
+      "calls": 12,
+      "case": "12.222",
+      "now": true,
+      "switches": 3
+    },
+    {
+      "before": "loss",
+      "calls": 4,
+      "case": "12.234",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "12.374",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "both_fail",
+      "calls": 15,
+      "case": "12.381",
+      "now": true,
+      "switches": 4
+    },
+    {
+      "before": "loss",
+      "calls": 6,
+      "case": "12.496",
+      "now": true,
+      "switches": 1
+    },
+    {
+      "before": "loss",
+      "calls": 5,
+      "case": "12.497",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 2,
+      "case": "12.522",
+      "now": true,
+      "switches": 0
+    },
+    {
+      "before": "loss",
+      "calls": 13,
+      "case": "12.545",
+      "now": true,
+      "switches": 4
+    }
+  ],
+  "controls": {
+    "both_fail": {
+      "accepted": 16,
+      "after_start": 286,
+      "calls": 140,
+      "initially_flat": 3,
+      "repeated": 151,
+      "reverted": 149
+    },
+    "both_pass": {
+      "accepted": 531,
+      "after_start": 2361,
+      "calls": 2225,
+      "initially_flat": 0,
+      "repeated": 607,
+      "reverted": 640
+    },
+    "gain": {
+      "accepted": 46,
+      "after_start": 318,
+      "calls": 392,
+      "initially_flat": 0,
+      "repeated": 90,
+      "reverted": 96
+    },
+    "loss": {
+      "accepted": 36,
+      "after_start": 684,
+      "calls": 295,
+      "initially_flat": 19,
+      "repeated": 302,
+      "reverted": 294
+    }
+  },
+  "counts": {
+    "both_fail": 17,
+    "both_pass": 540,
+    "gain": 49,
+    "loss": 39
+  },
+  "source_sha256": "e549da441582a698756c807e899a44e04f56652f78dbb681f7801caba73162e1"
+}

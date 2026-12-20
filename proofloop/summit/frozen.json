@@ -1,0 +1,1205 @@
+{
+  "calibration": [
+    {
+      "by": {
+        "seen13": [
+          1168,
+          1301
+        ]
+      },
+      "calls": 11373,
+      "hits": 1168,
+      "rule": {
+        "main": "legacy"
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1138,
+          1301
+        ]
+      },
+      "calls": 10706,
+      "hits": 1138,
+      "rule": {
+        "main": "shuffle"
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1273,
+          1301
+        ]
+      },
+      "calls": 7450,
+      "hits": 1273,
+      "rule": {
+        "main": "focus"
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1272,
+          1301
+        ]
+      },
+      "calls": 7786,
+      "hits": 1272,
+      "rule": {
+        "alt": "legacy",
+        "main": "focus",
+        "retain": 6,
+        "threshold": 2
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1283,
+          1301
+        ]
+      },
+      "calls": 7213,
+      "hits": 1283,
+      "rule": {
+        "alt": "legacy",
+        "bonus": 0,
+        "decay": 0,
+        "main": "focus",
+        "retain": 6,
+        "threshold": 2
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1277,
+          1301
+        ]
+      },
+      "calls": 7327,
+      "hits": 1277,
+      "rule": {
+        "alt": "legacy",
+        "bonus": 0,
+        "decay": 0.7,
+        "main": "focus",
+        "retain": 6,
+        "threshold": 2
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1277,
+          1301
+        ]
+      },
+      "calls": 7223,
+      "hits": 1277,
+      "rule": {
+        "alt": "legacy",
+        "bonus": 0.5,
+        "decay": 0.7,
+        "main": "focus",
+        "retain": 6,
+        "threshold": 2
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1277,
+          1301
+        ]
+      },
+      "calls": 7258,
+      "hits": 1277,
+      "rule": {
+        "alt": "legacy",
+        "bonus": 0.5,
+        "decay": 0.95,
+        "main": "focus",
+        "retain": 6,
+        "threshold": 2
+      }
+    },
+    {
+      "by": {
+        "seen13": [
+          1264,
+          1301
+        ]
+      },
+      "calls": 7514,
+      "hits": 1264,
+      "rule": {
+        "alt": "legacy",
+        "bonus": 0,
+        "decay": 1,
+        "main": "focus",
+        "retain": 6,
+        "threshold": 2
+      }
+    }
+  ],
+  "history": {
+    "by": {
+      "both_fail": [
+        16,
+        17
+      ],
+      "both_pass": [
+        531,
+        540
+      ],
+      "gain": [
+        46,
+        49
+      ],
+      "loss": [
+        36,
+        39
+      ]
+    },
+    "calls": 3052,
+    "hits": 629,
+    "rule": {
+      "alt": "legacy",
+      "bonus": 0,
+      "decay": 0,
+      "main": "focus",
+      "retain": 6,
+      "threshold": 2
+    }
+  },
+  "judge": {
+    "before": {
+      "case": {
+        "E": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "L": [
+          1,
+          2
+        ],
+        "required": false
+      },
+      "error": "IndexError list index out of range",
+      "prior": 40
+    },
+    "checked": 911,
+    "comparison_line": 11,
+    "dimension": "dim2",
+    "global_edits": 15,
+    "levels": 5,
+    "program": "def valid(E, L):\n    n = len(E)\n    if len(L) != n:\n        return False\n    if sorted(set(L)) != list(range(1, n + 1)):\n        return False\n    incident_sums = [0] * (max((max(u, v) for (u, v) in E)) + 1)\n    for (u, v) in E:\n        incident_sums[u] += L[E.index((u, v))]\n        incident_sums[v] += L[E.index((u, v))]\n    if len(set(incident_sums)) != max((max(u, v) for (u, v) in E)) + 1:\n        return False\n    return True",
+    "substitutions": 117,
+    "survivors": 2,
+    "teacher": "verify3"
+  },
+  "learning": {
+    "champion": {
+      "alt": "legacy",
+      "main": "focus",
+      "retain": 6,
+      "threshold": 2
+    },
+    "full": [
+      {
+        "by": {
+          "both_fail": [
+            0,
+            17
+          ],
+          "both_pass": [
+            540,
+            540
+          ],
+          "gain": [
+            49,
+            49
+          ],
+          "loss": [
+            0,
+            39
+          ]
+        },
+        "calls": 4294,
+        "hits": 589,
+        "rule": {
+          "main": "legacy"
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            0,
+            17
+          ],
+          "both_pass": [
+            540,
+            540
+          ],
+          "gain": [
+            0,
+            49
+          ],
+          "loss": [
+            39,
+            39
+          ]
+        },
+        "calls": 4020,
+        "hits": 579,
+        "rule": {
+          "main": "shuffle"
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            6,
+            17
+          ],
+          "both_pass": [
+            513,
+            540
+          ],
+          "gain": [
+            37,
+            49
+          ],
+          "loss": [
+            27,
+            39
+          ]
+        },
+        "calls": 4429,
+        "hits": 583,
+        "rule": {
+          "main": "novel"
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            14,
+            17
+          ],
+          "both_pass": [
+            531,
+            540
+          ],
+          "gain": [
+            46,
+            49
+          ],
+          "loss": [
+            35,
+            39
+          ]
+        },
+        "calls": 3114,
+        "hits": 626,
+        "rule": {
+          "main": "focus"
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            9,
+            17
+          ],
+          "both_pass": [
+            510,
+            540
+          ],
+          "gain": [
+            28,
+            49
+          ],
+          "loss": [
+            30,
+            39
+          ]
+        },
+        "calls": 3987,
+        "hits": 577,
+        "rule": {
+          "main": "model"
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            9,
+            17
+          ],
+          "both_pass": [
+            511,
+            540
+          ],
+          "gain": [
+            29,
+            49
+          ],
+          "loss": [
+            30,
+            39
+          ]
+        },
+        "calls": 3975,
+        "hits": 579,
+        "rule": {
+          "main": "model_focus"
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            16,
+            17
+          ],
+          "both_pass": [
+            530,
+            540
+          ],
+          "gain": [
+            44,
+            49
+          ],
+          "loss": [
+            38,
+            39
+          ]
+        },
+        "calls": 3283,
+        "hits": 628,
+        "rule": {
+          "alt": "legacy",
+          "main": "focus",
+          "threshold": 2
+        }
+      },
+      {
+        "by": {
+          "both_fail": [
+            16,
+            17
+          ],
+          "both_pass": [
+            530,
+            540
+          ],
+          "gain": [
+            44,
+            49
+          ],
+          "loss": [
+            38,
+            39
+          ]
+        },
+        "calls": 3283,
+        "hits": 628,
+        "rule": {
+          "alt": "legacy",
+          "main": "focus",
+          "retain": 6,
+          "threshold": 2
+        }
+      }
+    ],
+    "operators": {
+      "10": {
+        "operator1": 9,
+        "orbit0": 6,
+        "orbit2": 3
+      },
+      "11": {
+        "operator1": 10,
+        "orbit0": 9,
+        "orbit2": 4
+      },
+      "7": {
+        "operator1": 6,
+        "orbit0": 5,
+        "orbit2": 1
+      },
+      "8": {
+        "operator1": 7,
+        "orbit0": 4,
+        "orbit2": 1
+      },
+      "9": {
+        "operator1": 8,
+        "orbit0": 6,
+        "orbit2": 2
+      }
+    },
+    "rounds": [
+      {
+        "scores": [
+          {
+            "by": {
+              "both_fail": [
+                0,
+                17
+              ],
+              "gain": [
+                49,
+                49
+              ],
+              "loss": [
+                0,
+                39
+              ]
+            },
+            "calls": 1393,
+            "hits": 49,
+            "rule": {
+              "main": "legacy"
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                0,
+                17
+              ],
+              "gain": [
+                0,
+                49
+              ],
+              "loss": [
+                39,
+                39
+              ]
+            },
+            "calls": 1521,
+            "hits": 39,
+            "rule": {
+              "main": "shuffle"
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                6,
+                17
+              ],
+              "gain": [
+                37,
+                49
+              ],
+              "loss": [
+                27,
+                39
+              ]
+            },
+            "calls": 1288,
+            "hits": 70,
+            "rule": {
+              "main": "novel"
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                14,
+                17
+              ],
+              "gain": [
+                46,
+                49
+              ],
+              "loss": [
+                35,
+                39
+              ]
+            },
+            "calls": 900,
+            "hits": 95,
+            "rule": {
+              "main": "focus"
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                9,
+                17
+              ],
+              "gain": [
+                28,
+                49
+              ],
+              "loss": [
+                30,
+                39
+              ]
+            },
+            "calls": 1239,
+            "hits": 67,
+            "rule": {
+              "main": "model"
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                9,
+                17
+              ],
+              "gain": [
+                29,
+                49
+              ],
+              "loss": [
+                30,
+                39
+              ]
+            },
+            "calls": 1229,
+            "hits": 68,
+            "rule": {
+              "main": "model_focus"
+            }
+          }
+        ],
+        "winner": {
+          "main": "focus"
+        }
+      },
+      {
+        "scores": [
+          {
+            "by": {
+              "both_fail": [
+                14,
+                17
+              ],
+              "gain": [
+                46,
+                49
+              ],
+              "loss": [
+                35,
+                39
+              ]
+            },
+            "calls": 900,
+            "hits": 95,
+            "rule": {
+              "main": "focus"
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                12,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                37,
+                39
+              ]
+            },
+            "calls": 969,
+            "hits": 93,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "threshold": 1
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                38,
+                39
+              ]
+            },
+            "calls": 933,
+            "hits": 98,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                14,
+                17
+              ],
+              "gain": [
+                43,
+                49
+              ],
+              "loss": [
+                36,
+                39
+              ]
+            },
+            "calls": 909,
+            "hits": 93,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "threshold": 4
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                11,
+                17
+              ],
+              "gain": [
+                38,
+                49
+              ],
+              "loss": [
+                30,
+                39
+              ]
+            },
+            "calls": 1059,
+            "hits": 79,
+            "rule": {
+              "alt": "shuffle",
+              "main": "focus",
+              "threshold": 1
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                11,
+                17
+              ],
+              "gain": [
+                36,
+                49
+              ],
+              "loss": [
+                34,
+                39
+              ]
+            },
+            "calls": 1048,
+            "hits": 81,
+            "rule": {
+              "alt": "shuffle",
+              "main": "focus",
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                12,
+                17
+              ],
+              "gain": [
+                38,
+                49
+              ],
+              "loss": [
+                38,
+                39
+              ]
+            },
+            "calls": 951,
+            "hits": 88,
+            "rule": {
+              "alt": "shuffle",
+              "main": "focus",
+              "threshold": 4
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                13,
+                17
+              ],
+              "gain": [
+                41,
+                49
+              ],
+              "loss": [
+                36,
+                39
+              ]
+            },
+            "calls": 962,
+            "hits": 90,
+            "rule": {
+              "alt": "novel",
+              "main": "focus",
+              "threshold": 1
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                13,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                38,
+                39
+              ]
+            },
+            "calls": 916,
+            "hits": 95,
+            "rule": {
+              "alt": "novel",
+              "main": "focus",
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                37,
+                39
+              ]
+            },
+            "calls": 898,
+            "hits": 97,
+            "rule": {
+              "alt": "novel",
+              "main": "focus",
+              "threshold": 4
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                42,
+                49
+              ],
+              "loss": [
+                37,
+                39
+              ]
+            },
+            "calls": 907,
+            "hits": 95,
+            "rule": {
+              "alt": "model",
+              "main": "focus",
+              "threshold": 1
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                41,
+                49
+              ],
+              "loss": [
+                36,
+                39
+              ]
+            },
+            "calls": 949,
+            "hits": 93,
+            "rule": {
+              "alt": "model",
+              "main": "focus",
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                13,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                35,
+                39
+              ]
+            },
+            "calls": 928,
+            "hits": 92,
+            "rule": {
+              "alt": "model",
+              "main": "focus",
+              "threshold": 4
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                41,
+                49
+              ],
+              "loss": [
+                37,
+                39
+              ]
+            },
+            "calls": 908,
+            "hits": 94,
+            "rule": {
+              "alt": "model_focus",
+              "main": "focus",
+              "threshold": 1
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                42,
+                49
+              ],
+              "loss": [
+                36,
+                39
+              ]
+            },
+            "calls": 943,
+            "hits": 94,
+            "rule": {
+              "alt": "model_focus",
+              "main": "focus",
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                13,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                36,
+                39
+              ]
+            },
+            "calls": 930,
+            "hits": 93,
+            "rule": {
+              "alt": "model_focus",
+              "main": "focus",
+              "threshold": 4
+            }
+          }
+        ],
+        "winner": {
+          "alt": "legacy",
+          "main": "focus",
+          "threshold": 2
+        }
+      },
+      {
+        "scores": [
+          {
+            "by": {
+              "both_fail": [
+                6,
+                17
+              ],
+              "gain": [
+                28,
+                49
+              ],
+              "loss": [
+                22,
+                39
+              ]
+            },
+            "calls": 1368,
+            "hits": 56,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 0,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                2,
+                17
+              ],
+              "gain": [
+                17,
+                49
+              ],
+              "loss": [
+                13,
+                39
+              ]
+            },
+            "calls": 1570,
+            "hits": 32,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 1,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                4,
+                17
+              ],
+              "gain": [
+                26,
+                49
+              ],
+              "loss": [
+                20,
+                39
+              ]
+            },
+            "calls": 1383,
+            "hits": 50,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 2,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                1,
+                17
+              ],
+              "gain": [
+                19,
+                49
+              ],
+              "loss": [
+                14,
+                39
+              ]
+            },
+            "calls": 1568,
+            "hits": 34,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 3,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                15,
+                17
+              ],
+              "gain": [
+                40,
+                49
+              ],
+              "loss": [
+                32,
+                39
+              ]
+            },
+            "calls": 1082,
+            "hits": 87,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 4,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                7,
+                17
+              ],
+              "gain": [
+                33,
+                49
+              ],
+              "loss": [
+                30,
+                39
+              ]
+            },
+            "calls": 1255,
+            "hits": 70,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 5,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                16,
+                17
+              ],
+              "gain": [
+                44,
+                49
+              ],
+              "loss": [
+                38,
+                39
+              ]
+            },
+            "calls": 933,
+            "hits": 98,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 6,
+              "threshold": 2
+            }
+          },
+          {
+            "by": {
+              "both_fail": [
+                9,
+                17
+              ],
+              "gain": [
+                31,
+                49
+              ],
+              "loss": [
+                29,
+                39
+              ]
+            },
+            "calls": 1190,
+            "hits": 69,
+            "rule": {
+              "alt": "legacy",
+              "main": "focus",
+              "retain": 7,
+              "threshold": 2
+            }
+          }
+        ],
+        "winner": {
+          "alt": "legacy",
+          "main": "focus",
+          "retain": 6,
+          "threshold": 2
+        }
+      }
+    ]
+  },
+  "lost": [
+    "8.1",
+    "10.0",
+    "10.11",
+    "10.13",
+    "10.16",
+    "11.37",
+    "12.8",
+    "12.14",
+    "12.28",
+    "12.66",
+    "12.137",
+    "12.193"
+  ],
+  "networkx": "3.4.2",
+  "replace": false,
+  "selected": {
+    "alt": "legacy",
+    "bonus": 0,
+    "decay": 0,
+    "main": "focus",
+    "retain": 6,
+    "threshold": 2
+  },
+  "sources": {
+    "challenge.py": "f5e6b37d43b5a0534d219cad171d44bb7a4ac52b40429b66778fa43a135f9445",
+    "evolve.py": "345418e417036c366b9a51bb66b76c0956e6d4076cd285f384e3b975242761a1",
+    "external.py": "769f5632c8fddf02966b98d9adb555996b23cdb3c46b9011fcccf8b3f601f7b2",
+    "freeze.py": "6180fa2cc844ebab9278f18f0963d16c1f5fc50bdb9c7a43af3e7bec140c0b91",
+    "generations.json": "31f7df3d79cb26da3aac340550bfe12ff12f4086bba367959f8fe8aee7873536",
+    "induce.py": "0f2f84b19d649e2145ab5233f7aafbc47fb4fa53602365d27dd073f4be724d9f",
+    "landscape.py": "60ce1e5dc222e7eedc2591be69ff07fb4cd6ca6600ed80f3552dd2698b8251e0",
+    "program.py": "e7ac3986b7b083cda0fe73767b6b9c1caa9240f91d13cbfe9059d932d797a77b",
+    "reconstruct.py": "6b4af68be3986be821172a93d336423e644845757766c63f8541ff679607892c"
+  },
+  "unrepaired": [
+    "11.1",
+    "11.2",
+    "12.220"
+  ]
+}

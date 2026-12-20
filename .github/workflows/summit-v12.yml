@@ -1,0 +1,43 @@
+name: Reproduce learned checker and verify finite certificates
+on:
+  push:
+    branches: [research/experience-v12]
+    paths:
+      - 'proofloop/summit/**'
+      - 'tests/test_summit.py'
+      - '.github/workflows/summit-v12.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check every listed tree in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/proofloop/summit/Certificates.lean" | tee kernel.log
+          test "$(grep -c 'new_.*does not depend on any axioms' kernel.log)" = 36
+          test "$(grep -c 'oldShuffle_.*does not depend on any axioms' kernel.log)" = 3
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reconstruct the frozen program and both external evaluations
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2
+          python -B -m unittest discover -s tests -p 'test_summit.py' -v
+          python -B -m proofloop.summit.replay "$RUNNER_TEMP/graphs"
