@@ -1,0 +1,91 @@
+{
+  "archive_shapes": 203,
+  "archive_sha256": "499259b97553ee1425586299ff9019897c81acb504196c6b1fe568ad115bdb94",
+  "order": [
+    "shuffle",
+    "nonworsening",
+    "archive"
+  ],
+  "groups": {
+    "new_trees_target": {
+      "cases": 664,
+      "solved": [
+        596,
+        601,
+        601
+      ],
+      "calls": [
+        4708,
+        5353,
+        5353
+      ],
+      "first_selected": 0,
+      "gained_over_second": 0,
+      "lost_from_second": 0
+    },
+    "new_trees_other": {
+      "cases": 637,
+      "solved": [
+        542,
+        567,
+        567
+      ],
+      "calls": [
+        5998,
+        6020,
+        6020
+      ],
+      "first_selected": 0,
+      "gained_over_second": 0,
+      "lost_from_second": 0
+    },
+    "new_dense": {
+      "cases": 96,
+      "solved": [
+        96,
+        96,
+        96
+      ],
+      "calls": [
+        141,
+        340,
+        141
+      ],
+      "first_selected": 96,
+      "gained_over_second": 0,
+      "lost_from_second": 0
+    },
+    "new_rectangles": {
+      "cases": 144,
+      "solved": [
+        81,
+        144,
+        144
+      ],
+      "calls": [
+        12591,
+        6484,
+        6484
+      ],
+      "first_selected": 0,
+      "gained_over_second": 0,
+      "lost_from_second": 0
+    },
+    "old_1600_replay": {
+      "cases": 1600,
+      "solved": [
+        1586,
+        1595,
+        1595
+      ],
+      "calls": [
+        10274,
+        10609,
+        10609
+      ],
+      "first_selected": 0,
+      "gained_over_second": 0,
+      "lost_from_second": 0
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "training": 800,
+  "distilled": {
+    "candidates": 45,
+    "faithful": 1,
+    "levels": 5,
+    "expression": [
+      [
+        "column_sums",
+        "row_sums"
+      ],
+      "length",
+      "support"
+    ]
+  },
+  "options": [
+    {
+      "action": "swap",
+      "rule": 0,
+      "solved": 767,
+      "calls": 2981
+    },
+    {
+      "action": "swap",
+      "rule": 1,
+      "solved": 711,
+      "calls": 3739
+    },
+    {
+      "action": "swap",
+      "rule": 2,
+      "solved": 767,
+      "calls": 2931
+    },
+    {
+      "action": "swap",
+      "rule": 3,
+      "solved": 701,
+      "calls": 3787
+    },
+    {
+      "action": "swap",
+      "rule": 4,
+      "solved": 800,
+      "calls": 2337
+    },
+    {
+      "action": "swap",
+      "rule": 5,
+      "solved": 795,
+      "calls": 2565
+    },
+    {
+      "action": "swap",
+      "rule": 6,
+      "solved": 800,
+      "calls": 2255
+    },
+    {
+      "action": "swap",
+      "rule": 7,
+      "solved": 799,
+      "calls": 2503
+    },
+    {
+      "action": "shuffle",
+      "rule": 0,
+      "solved": 800,
+      "calls": 2062
+    }
+  ],
+  "chosen": {
+    "action": "shuffle",
+    "rule": 0,
+    "solved": 800,
+    "calls": 2062
+  },
+  "source": {
+    "trace_search.py": "0b033b5775b750f6f24b3b55909e9fe73ddfc16c3de6a2f1e86b9d539266acc4",
+    "proposed.py": "c0dfbef2d9903a63dbe9eb68ad6a0da16dedd0f68dd03cd8b9596010cd495069",
+    "evolve.py": "0ec0ab72b30bac8273e87a99565f4f3d84c9f6f52372246ed77e54c0e7c8f6a6"
+  }
+}

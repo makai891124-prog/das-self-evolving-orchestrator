@@ -1,5 +1,7 @@
 # Which parts of a mathematical search can repair themselves?
 
+**Follow-up study** [A graded objective inferred from traces, a frozen transfer test and 1,220 checked assignments](TRACE.md). The 1,600 cases below have since been reused as replay data.
+
 This is a finite experiment on the [LeftToSolve reduction](https://github.com/lefttosolve2/open-math-agents/pull/329214) and the bipartite subproblem of [an independently formalized theorem](../multipartite/README.md). It gives no new witness to the reduction and no competition credit.
 
 ## Replay

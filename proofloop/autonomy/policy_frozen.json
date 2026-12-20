@@ -1,0 +1,86 @@
+{
+  "from": {
+    "action": "shuffle",
+    "rule": 0,
+    "solved": 800,
+    "calls": 2062
+  },
+  "expression": [
+    [
+      "column_sums",
+      "row_sums"
+    ],
+    "length",
+    "support"
+  ],
+  "events": [
+    {
+      "factor": 2,
+      "cases": 192,
+      "options": [
+        {
+          "action": "swap",
+          "rule": 0,
+          "solved": 154,
+          "calls": 2504
+        },
+        {
+          "action": "swap",
+          "rule": 1,
+          "solved": 100,
+          "calls": 3847
+        },
+        {
+          "action": "swap",
+          "rule": 2,
+          "solved": 161,
+          "calls": 2222
+        },
+        {
+          "action": "swap",
+          "rule": 3,
+          "solved": 104,
+          "calls": 3665
+        },
+        {
+          "action": "swap",
+          "rule": 4,
+          "solved": 191,
+          "calls": 1276
+        },
+        {
+          "action": "swap",
+          "rule": 5,
+          "solved": 179,
+          "calls": 2011
+        },
+        {
+          "action": "swap",
+          "rule": 6,
+          "solved": 192,
+          "calls": 1194
+        },
+        {
+          "action": "swap",
+          "rule": 7,
+          "solved": 180,
+          "calls": 2004
+        },
+        {
+          "action": "shuffle",
+          "rule": 0,
+          "solved": 189,
+          "calls": 1383
+        }
+      ]
+    }
+  ],
+  "chosen": {
+    "action": "swap",
+    "rule": 6,
+    "solved": 192,
+    "calls": 1194
+  },
+  "parent": "aa1b9a3250d38a4a4a675d2968f83525f5519c876f3ab073fc7ef657bb51d78a",
+  "code": "42589ef46b9c93760bb614730eb581c692aacb8e347522fa7723d647e27d1f09"
+}

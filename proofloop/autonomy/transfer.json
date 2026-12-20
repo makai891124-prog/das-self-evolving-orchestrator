@@ -1,0 +1,135 @@
+{
+  "methods": [
+    [
+      "one_swap",
+      "swap",
+      0
+    ],
+    [
+      "walk",
+      "swap",
+      7
+    ],
+    [
+      "first",
+      "shuffle",
+      0
+    ],
+    [
+      "second",
+      "swap",
+      6
+    ]
+  ],
+  "networkx": "3.4.2",
+  "policy": "13ed98c1f2f2e4811c35ed6d46af455928d28e231fb23dac5d787d8490711116",
+  "summary": {
+    "atlas_irregular": {
+      "cases": 59,
+      "solved": [
+        54,
+        54,
+        56,
+        56
+      ],
+      "calls": [
+        230,
+        234,
+        224,
+        227
+      ],
+      "neither_first_second_both": [
+        0,
+        3,
+        3,
+        53
+      ]
+    },
+    "trees_target": {
+      "cases": 645,
+      "solved": [
+        496,
+        555,
+        579,
+        589
+      ],
+      "calls": [
+        5508,
+        4749,
+        4020,
+        4294
+      ],
+      "neither_first_second_both": [
+        17,
+        39,
+        49,
+        540
+      ]
+    },
+    "trees_other": {
+      "cases": 317,
+      "solved": [
+        221,
+        247,
+        278,
+        285
+      ],
+      "calls": [
+        3235,
+        3029,
+        2400,
+        2644
+      ],
+      "neither_first_second_both": [
+        9,
+        23,
+        30,
+        255
+      ]
+    },
+    "synthetic_dense": {
+      "cases": 153,
+      "solved": [
+        145,
+        153,
+        153,
+        153
+      ],
+      "calls": [
+        1527,
+        954,
+        297,
+        799
+      ],
+      "neither_first_second_both": [
+        0,
+        0,
+        0,
+        153
+      ]
+    },
+    "synthetic_long": {
+      "cases": 144,
+      "solved": [
+        2,
+        2,
+        2,
+        137
+      ],
+      "calls": [
+        25577,
+        25550,
+        25431,
+        12130
+      ],
+      "neither_first_second_both": [
+        7,
+        0,
+        135,
+        2
+      ]
+    }
+  },
+  "witnesses": 1220,
+  "sha256": "6256d1bc15929626841cc2512bff1d1c2ef01a9e18f1aa75c17b2ab958ecf1b4"
+}
