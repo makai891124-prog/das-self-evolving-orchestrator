@@ -10,10 +10,21 @@ from .gate import read_data,decide,ROOT
 from .freeze import build
 
 
+def match_rendering(actual,expected):
+    """Permit only formatting differences in a reconstructed function, preserving all AST nodes."""
+    import ast
+    a=actual["program"]
+    b=expected["program"]
+    if ast.dump(ast.parse(a))!=ast.dump(ast.parse(b)):
+        raise ValueError("checker syntax tree changed")
+    return dict(actual,program=b)
+
+
 def replay(folder):
     frozen,old=read_data()
     folder.mkdir(parents=True,exist_ok=True)
     rebuilt=json.loads(json.dumps(build()))
+    rebuilt["judge"]=match_rendering(rebuilt["judge"],frozen["judge"])
     if frozen!=rebuilt:
         raise ValueError("different training outcome")
     print("training and selection reproduced",flush=True)

@@ -38,7 +38,7 @@ One budget is three times the size of the larger bipartition, or three times hal
 
 ## Replay
 
-Use Python 3.10 with NetworkX 3.4.2, running from the repository root. The full replay downloads the two public data files into a supplied cache after rebuilding the policy. It checks the two file digests, all performance totals, 3,618 successful label sequences and 34 regression records. No credentials are needed.
+Use Python 3.10 or 3.12 with NetworkX 3.4.2, running from the repository root. The full replay downloads the two public data files into a supplied cache after rebuilding the policy. It checks the two file digests, all performance totals, 3,618 successful label sequences and 34 regression records. No credentials are needed. The first 3.12 run omitted three pairs of parentheses around tuple targets when rendering Python code. The replay checks syntax trees before comparing the remaining fields exactly. A changed return value is a negative control. The original frozen artifact is unchanged.
 
 ```sh
 python -B -m unittest discover -s tests -p test_summit.py -v

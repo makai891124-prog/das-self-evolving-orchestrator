@@ -15,7 +15,12 @@ class SummitTests(TestCase):
         cls.judge=load_judge(cls.policy["judge"])
 
     def test_generation_can_be_repeated(self):
-        self.assertEqual(json.loads(json.dumps(induce.synthesize(induce.sources()))),self.policy["judge"])
+        from proofloop.summit.replay import match_rendering
+        actual=json.loads(json.dumps(induce.synthesize(induce.sources())))
+        self.assertEqual(match_rendering(actual,self.policy["judge"]),self.policy["judge"])
+        with self.assertRaises(ValueError):
+            match_rendering(dict(actual,program=actual["program"].replace("return True","return False")),
+                            self.policy["judge"])
         self.assertEqual(finite.generate(),(gate.ROOT/"Certificates.lean").read_text(encoding="utf8"))
 
     def test_diagnostics(self):
