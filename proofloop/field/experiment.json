@@ -1,0 +1,47 @@
+{
+  "calls_per_case": 96,
+  "trials": 128,
+  "transport": {
+    "matrix_agrees": true,
+    "inverse_agrees": true,
+    "median_reversal": 0.8613705,
+    "same_additive_summary": 128
+  },
+  "results": {
+    "local": {
+      "success": 18,
+      "median": 0.305023312,
+      "mean": 0.25751205
+    },
+    "inverted": {
+      "success": 18,
+      "median": 0.305023312,
+      "mean": 0.25751205
+    },
+    "random": {
+      "success": 3,
+      "median": 0.015394828,
+      "mean": 0.0287356
+    },
+    "restart": {
+      "success": 74,
+      "median": 0.0,
+      "mean": 0.046437536
+    },
+    "far": {
+      "success": 79,
+      "median": 0.0,
+      "mean": 0.037008337
+    },
+    "mass": {
+      "success": 39,
+      "median": 0.093738928,
+      "mean": 0.135966467
+    },
+    "both": {
+      "success": 58,
+      "median": 0.093738928,
+      "mean": 0.076949113
+    }
+  }
+}

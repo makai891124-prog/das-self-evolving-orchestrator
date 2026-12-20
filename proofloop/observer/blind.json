@@ -1,0 +1,126 @@
+{
+  "hashes": {
+    "sunspots.csv": "f67889b1d9002cd5227f0e0ef54e35b419cdd85a31279adef6f73fb41e5c0a9b",
+    "co2.csv": "16695fa2786e53414e5a6b54767a3fdf5de99cfbc68617f69d1362d92776a92f",
+    "macrodata.csv": "d93c0d3a7a77ef83c3af14e46032bb1d02ae3a512b22ab94159a8ca226fcf708",
+    "tree15.all.tar.gz": "f88c537cf534b299011652c9ee2a08b48b007318a0eba7c8428876e74ebc0e43"
+  },
+  "batches": {
+    "sunspots": {
+      "n": 305,
+      "loss": {
+        "A": 5587.5,
+        "B": 5080.6,
+        "direct": 11222.8,
+        "candidate": 5091.6,
+        "no_context": 5213.9,
+        "no_forgetting": 5091.6,
+        "last": 5512.3,
+        "sgd": 5558.1
+      },
+      "calls": {},
+      "paid_pair": 0,
+      "wins": 0,
+      "losses": 2,
+      "ablated_decisions": 82,
+      "actions": {
+        "reuse": 223,
+        "revise": 82,
+        "forget": 0
+      },
+      "gate": false,
+      "beats_controls": false,
+      "decisions": "51c3ca73ebbc28d9bf07c8bc7f68235d1c3880d4ebb8faede364705f15381d06"
+    },
+    "co2": {
+      "n": 2221,
+      "loss": {
+        "A": 874.6,
+        "B": 1151.5,
+        "direct": 1505.35,
+        "candidate": 878.7,
+        "no_context": 943.9,
+        "no_forgetting": 878.7,
+        "last": 1021.4,
+        "sgd": 959.4
+      },
+      "calls": {},
+      "paid_pair": 0,
+      "wins": 1182,
+      "losses": 832,
+      "ablated_decisions": 468,
+      "actions": {
+        "reuse": 1753,
+        "revise": 468,
+        "forget": 0
+      },
+      "gate": true,
+      "beats_controls": false,
+      "decisions": "67d9b4872947c407e6d2828b6fcd7150565b01c560212788ced41cb18179e1cc"
+    },
+    "macrodata": {
+      "n": 199,
+      "loss": {
+        "A": 13027.879,
+        "B": 9876.083,
+        "direct": 29512.1245,
+        "candidate": 9924.885,
+        "no_context": 10303.348,
+        "no_forgetting": 9972.296,
+        "last": 9975.507,
+        "sgd": 10085.444
+      },
+      "calls": {},
+      "paid_pair": 0,
+      "wins": 3,
+      "losses": 3,
+      "ablated_decisions": 21,
+      "actions": {
+        "reuse": 177,
+        "revise": 21,
+        "forget": 1
+      },
+      "gate": false,
+      "beats_controls": false,
+      "decisions": "85a8fb83836b4a32fda7d3352dfbacca53692789949de8bb0415a842f484d03b"
+    },
+    "order15": {
+      "n": 768,
+      "loss": {
+        "A": 79,
+        "B": 13,
+        "direct": 12,
+        "shuffle": 131,
+        "candidate": 13,
+        "no_context": 13,
+        "no_forgetting": 13,
+        "last": 24,
+        "sgd": 16
+      },
+      "calls": {
+        "A": 8056,
+        "B": 5049,
+        "direct": 4971,
+        "shuffle": 8233,
+        "candidate": 5049,
+        "no_context": 5049,
+        "no_forgetting": 5049,
+        "last": 5568,
+        "sgd": 5239
+      },
+      "paid_pair": 13105,
+      "wins": 0,
+      "losses": 0,
+      "ablated_decisions": 0,
+      "actions": {
+        "reuse": 768,
+        "revise": 0,
+        "forget": 0
+      },
+      "gate": false,
+      "beats_controls": false,
+      "decisions": "1b1c08af714b3f3f6f5cafb74783b571dc82d6ac612ecffbe816df938117b099"
+    }
+  },
+  "promote": false
+}

@@ -1,0 +1,57 @@
+name: Verify observer trials and signed transport
+on:
+  push:
+    branches: [research/observer-v13]
+    paths:
+      - 'proofloop/observer/**'
+      - 'proofloop/field/**'
+      - 'proofloop/observer_lab.py'
+      - 'proofloop/observer_replay.py'
+      - 'proofloop/observer_index.py'
+      - 'proofloop/observer_pairs.py'
+      - 'tests/test_observer.py'
+      - '.github/workflows/observer-v13.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check signed transport and lifting in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/proofloop/observer/Transport.lean" | tee kernel.log
+          test "$(grep -c 'Transport[.].*does not depend on any axioms' kernel.log)" = 5
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Reconstruct the frozen program and both external evaluations
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2
+          python -B -m unittest discover -s tests -p 'test_observer.py' -v
+          python -B -m proofloop.observer.transfer "$RUNNER_TEMP/graphs"
+          python -B -m proofloop.observer_pairs "$RUNNER_TEMP/graphs"
+          python -B -m proofloop.observer_lab "$RUNNER_TEMP/graphs"
+          python -B -m proofloop.observer_replay "$RUNNER_TEMP/graphs"

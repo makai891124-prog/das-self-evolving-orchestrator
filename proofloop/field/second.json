@@ -1,0 +1,80 @@
+{
+  "hashes": {
+    "nile.csv": "88e97bea7249e5832a85e41aec6ce4b8f7b1b14aae930c8363da7f193286b598",
+    "elnino.csv": "b647be00e0fd264be9764e317e6b963f35030014ecca2b21b204521716e463ad",
+    "tree16.all.tar.gz": "f44bc6d62d243fc45f57f20c2d38b464503ada80d7a8e0202d1170d091b25956"
+  },
+  "batches": {
+    "nile": {
+      "n": 96,
+      "loss": {
+        "old": 12708000,
+        "incumbent": 21937000,
+        "direct": 11557000,
+        "last": 14303500,
+        "rolling": 11615500,
+        "all": 11587000,
+        "generated": 11615500
+      },
+      "selected_calls": {},
+      "paid": 0,
+      "accept": false,
+      "same_as_rolling": true,
+      "actions": [
+        25,
+        0,
+        71
+      ]
+    },
+    "elnino": {
+      "n": 728,
+      "loss": {
+        "old": 708830,
+        "incumbent": 484200,
+        "direct": 1521155,
+        "last": 570980,
+        "rolling": 484350,
+        "all": 484350,
+        "generated": 484350
+      },
+      "selected_calls": {},
+      "paid": 0,
+      "accept": false,
+      "same_as_rolling": true,
+      "actions": [
+        1,
+        727,
+        0
+      ]
+    },
+    "order16": {
+      "n": 768,
+      "loss": {
+        "old": 102,
+        "incumbent": 14,
+        "direct": 13,
+        "last": 38,
+        "rolling": 14,
+        "all": 16,
+        "generated": 14
+      },
+      "selected_calls": {
+        "old": 9508,
+        "incumbent": 5547,
+        "direct": 5441,
+        "last": 6849,
+        "rolling": 5533,
+        "all": 5535,
+        "generated": 5533
+      },
+      "paid": 20496,
+      "accept": false,
+      "same_as_rolling": true,
+      "actions": [
+        1,
+        356,
+        411
+      ]
+    }
+  }
+}
