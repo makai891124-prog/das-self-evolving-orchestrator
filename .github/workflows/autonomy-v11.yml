@@ -1,0 +1,43 @@
+name: Reproduce v11 decision receipts
+on:
+  push:
+    branches: [research/verified-search-v11]
+    paths:
+      - 'proofloop/autonomy/**'
+      - 'tests/test_autonomy_v11.py'
+      - '.github/workflows/autonomy-v11.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test and reproduce frozen decisions
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2
+          python -B -m unittest discover -s tests -p test_autonomy_v11.py -v
+          python -B -m proofloop.autonomy.cycle "$RUNNER_TEMP/replay" --large
+          python -B -m proofloop.autonomy.cycle "$RUNNER_TEMP/replay" --large | grep '^duplicate '
+          python -B - "$RUNNER_TEMP/replay" <<'PY'
+          import json, sys
+          from pathlib import Path
+          def load(p):
+              r=json.loads(p.read_bytes())["report"]
+              for k in ("replay","direct_reference"):
+                  for name in ("filter_seconds","direct_seconds"):
+                      del r[k][name]
+              return r
+          original=load(Path("proofloop/autonomy/receipt.json"))
+          reproduced=load(next(Path(sys.argv[1]).glob("*.json")))
+          if original!=reproduced:
+              raise ValueError("Different experimental outcome")
+          print("Reproduced", reproduced["band"], reproduced["replay"])
+          print("Counterfactual", reproduced["graph"]["recovery"])
+          PY
