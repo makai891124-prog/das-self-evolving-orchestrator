@@ -1,0 +1,35 @@
+name: Verify complete multipartite graphs
+on:
+  push:
+    branches: [research/verified-search-v11]
+    paths:
+      - 'proofloop/multipartite/**'
+      - '.github/workflows/multipartite-v11.yml'
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Lean 4.36.0 and matching Mathlib
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          rm lean.tar.zst
+          export PATH="$RUNNER_TEMP/lean-4.36.0-linux/bin:$PATH"
+          echo "$RUNNER_TEMP/lean-4.36.0-linux/bin" >> "$GITHUB_PATH"
+          git clone --quiet --depth=1 --branch v4.36.0 https://github.com/leanprover-community/mathlib4.git mathlib
+          cd mathlib
+          test "$(git rev-parse HEAD)" = fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+          lake exe cache get
+      - name: Build the six pinned dependencies and check the exact statement
+        run: |
+          cd "$RUNNER_TEMP/mathlib"
+          lake env python3 -B "$GITHUB_WORKSPACE/proofloop/multipartite/check.py" "$RUNNER_TEMP/proof"
