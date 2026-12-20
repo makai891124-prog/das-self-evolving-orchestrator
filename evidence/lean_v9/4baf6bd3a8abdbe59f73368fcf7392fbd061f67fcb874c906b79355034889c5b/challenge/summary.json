@@ -1,0 +1,107 @@
+{
+  "totals": {
+    "learned": {
+      "solved": 1,
+      "calls": 18
+    },
+    "restart": {
+      "solved": 1,
+      "calls": 16
+    },
+    "direct": {
+      "solved": 1,
+      "calls": 4
+    },
+    "counterfactual": {
+      "calls": 18
+    }
+  },
+  "results": [
+    {
+      "mode": "learned",
+      "key": "90",
+      "calls": 5,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "restart",
+      "key": "90",
+      "calls": 4,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "direct",
+      "key": "90",
+      "calls": 1,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "learned",
+      "key": "91",
+      "calls": 3,
+      "route": "lift",
+      "verified": true
+    },
+    {
+      "mode": "restart",
+      "key": "91",
+      "calls": 3,
+      "route": "lift",
+      "verified": true
+    },
+    {
+      "mode": "direct",
+      "key": "91",
+      "calls": 1,
+      "route": "reuse+lift",
+      "verified": true
+    },
+    {
+      "mode": "learned",
+      "key": "92",
+      "calls": 5,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "restart",
+      "key": "92",
+      "calls": 4,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "direct",
+      "key": "92",
+      "calls": 1,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "learned",
+      "key": "93",
+      "calls": 5,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "restart",
+      "key": "93",
+      "calls": 5,
+      "route": null,
+      "verified": false
+    },
+    {
+      "mode": "direct",
+      "key": "93",
+      "calls": 1,
+      "route": null,
+      "verified": false
+    }
+  ],
+  "event_head": "ea9b274b62b5413fadcae3c57f85d7d5849ef0a9bc8e4be4db171775217164e1",
+  "policy_sha256": "d87b0e99bce71116b028f1b3725e510fad025e34bfe872adcd8b95a29ba6e2e9"
+}

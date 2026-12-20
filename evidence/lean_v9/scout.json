@@ -1,0 +1,29 @@
+{
+  "source": "goldbach.tech",
+  "purpose": "Metadata only. The final scout also tightens null flag parsing and timestamps freshness at detail fetch. These counts describe the live diagnostic run.",
+  "desks": 10,
+  "writes": 0,
+  "runs": [
+    {
+      "scanned": 64,
+      "summary_candidates_total": 0,
+      "detail_probed_total": 0,
+      "open_count": 0,
+      "eligible_count": 0,
+      "points_weight": 0.0,
+      "observed_unix": 1797760185.0086339,
+      "closed_or_err": 0
+    },
+    {
+      "scanned": 64,
+      "summary_candidates_total": 64,
+      "detail_probed_total": 10,
+      "open_count": 5,
+      "eligible_count": 0,
+      "points_weight": 0.0,
+      "observed_unix": 1797760419.748389,
+      "missing_contest_evidence": 5,
+      "closed_or_err": 5
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "totals": {
+    "transfer": {
+      "solved": 6,
+      "calls": 14
+    },
+    "restart": {
+      "solved": 6,
+      "calls": 22
+    }
+  },
+  "results": [
+    {
+      "key": "01",
+      "mode": "transfer",
+      "verified": true,
+      "calls": 3,
+      "route": "lift"
+    },
+    {
+      "key": "12",
+      "mode": "transfer",
+      "verified": true,
+      "calls": 2,
+      "route": "reuse"
+    },
+    {
+      "key": "14",
+      "mode": "transfer",
+      "verified": true,
+      "calls": 5,
+      "route": "reuse+lift"
+    },
+    {
+      "key": "41",
+      "mode": "transfer",
+      "verified": true,
+      "calls": 2,
+      "route": "lift"
+    },
+    {
+      "key": "43",
+      "mode": "transfer",
+      "verified": true,
+      "calls": 1,
+      "route": "reuse+lift"
+    },
+    {
+      "key": "82",
+      "mode": "transfer",
+      "verified": true,
+      "calls": 1,
+      "route": "lift"
+    },
+    {
+      "key": "01",
+      "mode": "restart",
+      "verified": true,
+      "calls": 3,
+      "route": "lift"
+    },
+    {
+      "key": "12",
+      "mode": "restart",
+      "verified": true,
+      "calls": 4,
+      "route": "reuse"
+    },
+    {
+      "key": "14",
+      "mode": "restart",
+      "verified": true,
+      "calls": 5,
+      "route": "reuse+lift"
+    },
+    {
+      "key": "41",
+      "mode": "restart",
+      "verified": true,
+      "calls": 3,
+      "route": "lift"
+    },
+    {
+      "key": "43",
+      "mode": "restart",
+      "verified": true,
+      "calls": 4,
+      "route": "lift"
+    },
+    {
+      "key": "82",
+      "mode": "restart",
+      "verified": true,
+      "calls": 3,
+      "route": "lift"
+    }
+  ],
+  "event_head": "44e73895a9b06c73fa298023951a2c424a9c7db368ce07f32ddc61ab801e2df7",
+  "winners": {
+    "01": "lift",
+    "12": "reuse",
+    "14": "reuse+lift",
+    "41": "lift",
+    "43": "reuse+lift",
+    "82": "lift"
+  },
+  "stop": "queue_drained",
+  "version": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+}

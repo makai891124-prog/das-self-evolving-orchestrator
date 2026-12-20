@@ -1,5 +1,11 @@
 # Latest DAS Autonomous Cognitive-Core Self-Evolution Cycle
 
+## 2026-12-20 · Foreground Lean verification
+
+Three remote runs reproduced a six-problem development set, then a frozen comparison on four new TIP statements. The learned policy scored 1/4, tied both controls and used more calls. It was rejected. All three misses were repaired after inspection and stayed outside the original score. Repeated inputs added no work. The background polling pause remains in effect. [Evidence and limits](../docs/LEAN_EVIDENCE_V9.zh.md)
+
+### Earlier cycles
+
 - **Cycle UTC**: `2026-12-19T21:41:00Z`
 - **Active Daemon**: `autonomous_master_daemon.py` `v3.5.0` (OS-detached PID `12464`, `code_stale: false`, `best_adapter: promoted_H-LoRA_r16_qwen25_7b_v5_cognitive_core.pt`)
 - **Windows Watchdog**: `DAS-Autonomous-Evolution-Watchdog` (`Ready`, `TRIGGERED_VIA_SCHEDULED_TASK`)

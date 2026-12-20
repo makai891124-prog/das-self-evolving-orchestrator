@@ -1,5 +1,7 @@
 # DAS Self-Evolving Orchestrator (v3.3.0)
 
+> **2026-12-20 · 远端 Lean 实验**　[三次运行、负结果与复现方法](docs/LEAN_EVIDENCE_V9.zh.md) · [事件驱动入口](proofloop/cycle.py) · [第三次 Linux 验证](https://github.com/makai891124-prog/das-self-evolving-orchestrator/actions/runs/50611511126)
+
 **Top-Level Verifiable Self-Evolution, Zero-Points-Weight Cognitive-Core Problem Capturer (`CEV`), Hash-Chained Success+Failure Problem-Contour Ledger, Dual Math–Theoretical Physics (`PhyslibAlpha`) Cross-Domain Verification, Local Multi-Tier GPU `H-LoRA v5` Consolidation & 24/7 Hardware-Governed Orchestrator**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

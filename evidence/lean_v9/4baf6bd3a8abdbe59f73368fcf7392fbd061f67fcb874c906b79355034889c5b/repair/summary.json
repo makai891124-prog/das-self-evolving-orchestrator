@@ -1,0 +1,94 @@
+{
+  "trigger": "779c59336ed650a8e4feae2f895d175c2b56c301b91ac4a3d97787ec8a1c08b0",
+  "source_head": "ea9b274b62b5413fadcae3c57f85d7d5849ef0a9bc8e4be4db171775217164e1",
+  "prior_decision": "reject",
+  "post_test_only": true,
+  "proposals": [
+    {
+      "origin": "90",
+      "verdict": "no_new_claim"
+    },
+    {
+      "origin": "92",
+      "verdict": "refuted",
+      "counterexample": {
+        "z": [
+          0
+        ],
+        "n": 0,
+        "y": 0,
+        "left": [],
+        "right": [
+          0
+        ]
+      }
+    },
+    {
+      "origin": "93",
+      "verdict": "requires_proof",
+      "counterexample": null
+    }
+  ],
+  "repaired": {
+    "90": "f5af71f361775ba03671eebd28ca33622d85bde60965e38a02aef0225582870c",
+    "92": "c38727ab4b5b3ea29a044cccbb2e33b1bece09cd274a7d5fe945822a3dd0a07e",
+    "93": "db994e6f2fee3f64b19454c73586caba803fa77ca0f040ceab7e9c720a6ee145"
+  },
+  "unresolved": [],
+  "attempts": [
+    {
+      "key": "90",
+      "family": "boundary",
+      "plan": {
+        "empty_index": 1,
+        "leaf": "reuse"
+      },
+      "program_sha256": "f5af71f361775ba03671eebd28ca33622d85bde60965e38a02aef0225582870c",
+      "verdict": "verified",
+      "detail": "'Evidence.tip90' does not depend on any axioms"
+    },
+    {
+      "key": "92",
+      "family": "permutation",
+      "plan": {
+        "order": "i + j",
+        "reduction": "Nat.add_succ",
+        "swaps": [
+          [
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "program_sha256": "c38727ab4b5b3ea29a044cccbb2e33b1bece09cd274a7d5fe945822a3dd0a07e",
+      "verdict": "verified",
+      "detail": "'Evidence.tip92' does not depend on any axioms"
+    },
+    {
+      "key": "93",
+      "family": "permutation",
+      "plan": {
+        "order": "i + j",
+        "reduction": "Nat.add_succ",
+        "swaps": [
+          [
+            "w",
+            "x"
+          ],
+          [
+            "w",
+            "y"
+          ],
+          [
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "program_sha256": "db994e6f2fee3f64b19454c73586caba803fa77ca0f040ceab7e9c720a6ee145",
+      "verdict": "verified",
+      "detail": "'Evidence.tip93' does not depend on any axioms"
+    }
+  ],
+  "stop": "no_remaining_work"
+}

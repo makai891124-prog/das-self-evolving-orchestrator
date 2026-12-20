@@ -1,0 +1,88 @@
+{
+  "scope": "Selected public job log lines. See linked runs for full logs.",
+  "runs": [
+    {
+      "run": 50610637791,
+      "job": 156165998936,
+      "commit": "2a00bcd64adf3bb4cdb698f73774215bb99258b1",
+      "url": "https://github.com/makai891124-prog/das-self-evolving-orchestrator/actions/runs/50610637791",
+      "conclusion": "success",
+      "extract": [
+        "2026-12-20T10:00:29.8788086Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-20T10:00:36.3160955Z TOTAL {\"restart\":{\"calls\":22,\"solved\":6},\"transfer\":{\"calls\":14,\"solved\":6}} HEAD 44e73895a9b06c73fa298023951a2c424a9c7db368ce07f32ddc61ab801e2df7",
+        "2026-12-20T10:00:37.6529088Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-20T10:00:37.6530729Z 'Evidence.tip01' does not depend on any axioms 84eab20fb1a3a65ba77e2756bcd1120d192c55c9fa2edfc66bc9e9653a33449c",
+        "2026-12-20T10:00:37.6532098Z 'Evidence.tip12' does not depend on any axioms 38dbf2743f81c1f7f820424c02c4a00608236bf133597507f7b8a20eee342ace",
+        "2026-12-20T10:00:37.6533386Z 'Evidence.tip14' does not depend on any axioms c273101a28adfbb2e227a75ec55068192e8b74718258946a08080d1f58238100",
+        "2026-12-20T10:00:37.6534131Z 'Evidence.tip41' does not depend on any axioms 23a04583091264a709d7e97bdb624047767eebe21b77f0e5726618e86f6bdda9",
+        "2026-12-20T10:00:37.6535010Z 'Evidence.tip43' does not depend on any axioms bf7ecee7653b1a2da5f141fdc16982adf2005e27acf45d65c20dd4109cc97777",
+        "2026-12-20T10:00:37.6535757Z 'Evidence.tip82' does not depend on any axioms 481cbc8275dd0570fe27466c18362eec4b273af38e813e4a3ea0f42e8d2377d8",
+        "2026-12-20T10:00:37.6536379Z NEGATIVE CONTROL rejected. All submitted proof bodies independently replayed."
+      ]
+    },
+    {
+      "run": 50611177966,
+      "job": 156167659870,
+      "commit": "efa0519537863dc35fbc470339c1b5b52c1f5c35",
+      "url": "https://github.com/makai891124-prog/das-self-evolving-orchestrator/actions/runs/50611177966",
+      "conclusion": "success",
+      "extract": [
+        "2026-12-20T10:05:38.5701785Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-20T10:05:48.3476727Z TOTAL {\"restart\":{\"calls\":22,\"solved\":6},\"transfer\":{\"calls\":14,\"solved\":6}} HEAD 44e73895a9b06c73fa298023951a2c424a9c7db368ce07f32ddc61ab801e2df7",
+        "2026-12-20T10:05:50.3404623Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-20T10:05:50.3405880Z 'Evidence.tip01' does not depend on any axioms 84eab20fb1a3a65ba77e2756bcd1120d192c55c9fa2edfc66bc9e9653a33449c",
+        "2026-12-20T10:05:50.3407307Z 'Evidence.tip12' does not depend on any axioms 38dbf2743f81c1f7f820424c02c4a00608236bf133597507f7b8a20eee342ace",
+        "2026-12-20T10:05:50.3408530Z 'Evidence.tip14' does not depend on any axioms c273101a28adfbb2e227a75ec55068192e8b74718258946a08080d1f58238100",
+        "2026-12-20T10:05:50.3409735Z 'Evidence.tip41' does not depend on any axioms 23a04583091264a709d7e97bdb624047767eebe21b77f0e5726618e86f6bdda9",
+        "2026-12-20T10:05:50.3410960Z 'Evidence.tip43' does not depend on any axioms bf7ecee7653b1a2da5f141fdc16982adf2005e27acf45d65c20dd4109cc97777",
+        "2026-12-20T10:05:50.3412114Z 'Evidence.tip82' does not depend on any axioms 481cbc8275dd0570fe27466c18362eec4b273af38e813e4a3ea0f42e8d2377d8",
+        "2026-12-20T10:05:50.3413115Z NEGATIVE CONTROL rejected. All submitted proof bodies independently replayed.",
+        "2026-12-20T10:05:55.3812211Z FROZEN d87b0e99bce71116b028f1b3725e510fad025e34bfe872adcd8b95a29ba6e2e9 {\"catalog\":[\"lift\",\"reuse\",\"reuse+lift\"],\"disputed_shapes\":[\"count\",\"predicate\"],\"support\":{\"count\":{\"lift\":3,\"reuse\":1,\"reuse+lift\":4},\"predicate\":{\"lift\":1,\"reuse+lift\":2}},\"table\":{\"count\":\"reuse+lift\",\"predicate\":\"reuse+lift\"}}",
+        "2026-12-20T10:06:05.4262981Z CHALLENGE {\"counterfactual\":{\"calls\":18},\"direct\":{\"calls\":4,\"solved\":1},\"learned\":{\"calls\":18,\"solved\":1},\"restart\":{\"calls\":16,\"solved\":1}} HEAD ea9b274b62b5413fadcae3c57f85d7d5849ef0a9bc8e4be4db171775217164e1",
+        "2026-12-20T10:06:20.4929705Z learned 'Evidence.tip91' does not depend on any axioms 1f79bfc36ed81f18f2e82edd7dee86abeecd191333978cee29a878ed1b0231f9",
+        "2026-12-20T10:06:20.4931103Z restart 'Evidence.tip91' does not depend on any axioms 1f79bfc36ed81f18f2e82edd7dee86abeecd191333978cee29a878ed1b0231f9",
+        "2026-12-20T10:06:20.4932409Z direct 'Evidence.tip91' does not depend on any axioms ea103c464975e2e68db3adae06a90c0d766784ca7824c67ea2e7b34e50a4be8f",
+        "2026-12-20T10:06:20.4933654Z Replayed all comparative verdicts ea9b274b62b5413fadcae3c57f85d7d5849ef0a9bc8e4be4db171775217164e1"
+      ]
+    },
+    {
+      "run": 50611511126,
+      "job": 156168703367,
+      "commit": "c7fdccb10db9ca7561220b24fc23194c792dccea",
+      "url": "https://github.com/makai891124-prog/das-self-evolving-orchestrator/actions/runs/50611511126",
+      "conclusion": "success",
+      "extract": [
+        "2026-12-20T10:09:01.0131614Z NEW EVIDENCE 4baf6bd3a8abdbe59f73368fcf7392fbd061f67fcb874c906b79355034889c5b",
+        "2026-12-20T10:09:01.2771698Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-20T10:09:08.6651025Z TOTAL {\"restart\":{\"calls\":22,\"solved\":6},\"transfer\":{\"calls\":14,\"solved\":6}} HEAD 44e73895a9b06c73fa298023951a2c424a9c7db368ce07f32ddc61ab801e2df7",
+        "2026-12-20T10:09:10.1485853Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-20T10:09:10.1487341Z 'Evidence.tip01' does not depend on any axioms 84eab20fb1a3a65ba77e2756bcd1120d192c55c9fa2edfc66bc9e9653a33449c",
+        "2026-12-20T10:09:10.1489169Z 'Evidence.tip12' does not depend on any axioms 38dbf2743f81c1f7f820424c02c4a00608236bf133597507f7b8a20eee342ace",
+        "2026-12-20T10:09:10.1490412Z 'Evidence.tip14' does not depend on any axioms c273101a28adfbb2e227a75ec55068192e8b74718258946a08080d1f58238100",
+        "2026-12-20T10:09:10.1491162Z 'Evidence.tip41' does not depend on any axioms 23a04583091264a709d7e97bdb624047767eebe21b77f0e5726618e86f6bdda9",
+        "2026-12-20T10:09:10.1492028Z 'Evidence.tip43' does not depend on any axioms bf7ecee7653b1a2da5f141fdc16982adf2005e27acf45d65c20dd4109cc97777",
+        "2026-12-20T10:09:10.1493287Z 'Evidence.tip82' does not depend on any axioms 481cbc8275dd0570fe27466c18362eec4b273af38e813e4a3ea0f42e8d2377d8",
+        "2026-12-20T10:09:10.1494034Z NEGATIVE CONTROL rejected. All submitted proof bodies independently replayed.",
+        "2026-12-20T10:09:13.9603762Z FROZEN d87b0e99bce71116b028f1b3725e510fad025e34bfe872adcd8b95a29ba6e2e9 {\"catalog\":[\"lift\",\"reuse\",\"reuse+lift\"],\"disputed_shapes\":[\"count\",\"predicate\"],\"support\":{\"count\":{\"lift\":3,\"reuse\":1,\"reuse+lift\":4},\"predicate\":{\"lift\":1,\"reuse+lift\":2}},\"table\":{\"count\":\"reuse+lift\",\"predicate\":\"reuse+lift\"}}",
+        "2026-12-20T10:09:21.3894041Z CHALLENGE {\"counterfactual\":{\"calls\":18},\"direct\":{\"calls\":4,\"solved\":1},\"learned\":{\"calls\":18,\"solved\":1},\"restart\":{\"calls\":16,\"solved\":1}} HEAD ea9b274b62b5413fadcae3c57f85d7d5849ef0a9bc8e4be4db171775217164e1",
+        "2026-12-20T10:09:32.5531378Z learned 'Evidence.tip91' does not depend on any axioms 1f79bfc36ed81f18f2e82edd7dee86abeecd191333978cee29a878ed1b0231f9",
+        "2026-12-20T10:09:32.5533291Z restart 'Evidence.tip91' does not depend on any axioms 1f79bfc36ed81f18f2e82edd7dee86abeecd191333978cee29a878ed1b0231f9",
+        "2026-12-20T10:09:32.5534793Z direct 'Evidence.tip91' does not depend on any axioms ea103c464975e2e68db3adae06a90c0d766784ca7824c67ea2e7b34e50a4be8f",
+        "2026-12-20T10:09:32.5535553Z Replayed all comparative verdicts ea9b274b62b5413fadcae3c57f85d7d5849ef0a9bc8e4be4db171775217164e1",
+        "2026-12-20T10:09:32.8692855Z DECISION reject residuals ['90', '92', '93']",
+        "2026-12-20T10:09:32.8693499Z PROPOSAL {\"origin\":\"90\",\"verdict\":\"no_new_claim\"}",
+        "2026-12-20T10:09:32.8694093Z PROPOSAL {\"counterexample\":{\"left\":[],\"n\":0,\"right\":[0],\"y\":0,\"z\":[0]},\"origin\":\"92\",\"verdict\":\"refuted\"}",
+        "2026-12-20T10:09:32.8694692Z PROPOSAL {\"counterexample\":null,\"origin\":\"93\",\"verdict\":\"requires_proof\"}",
+        "2026-12-20T10:09:32.8695206Z REPAIR 90 boundary verified f5af71f361775ba03671eebd28ca33622d85bde60965e38a02aef0225582870c",
+        "2026-12-20T10:09:33.2618018Z 'Evidence.tip90' does not depend on any axioms",
+        "2026-12-20T10:09:33.2618583Z REPAIR 92 permutation verified c38727ab4b5b3ea29a044cccbb2e33b1bece09cd274a7d5fe945822a3dd0a07e",
+        "2026-12-20T10:09:33.6501403Z 'Evidence.tip92' does not depend on any axioms",
+        "2026-12-20T10:09:33.6502099Z REPAIR 93 permutation verified db994e6f2fee3f64b19454c73586caba803fa77ca0f040ceab7e9c720a6ee145",
+        "2026-12-20T10:09:33.8408326Z 'Evidence.tip93' does not depend on any axioms",
+        "2026-12-20T10:09:33.8409001Z POSTTEST 3 of 3 trigger 779c59336ed650a8e4feae2f895d175c2b56c301b91ac4a3d97787ec8a1c08b0",
+        "2026-12-20T10:09:33.8702114Z COMPLETE {\"auto_promoted\": false, \"decision\": \"reject\", \"development\": {\"restart\": {\"calls\": 22, \"solved\": 6}, \"transfer\": {\"calls\": 14, \"solved\": 6}}, \"held_out\": {\"counterfactual\": {\"calls\": 18}, \"direct\": {\"calls\": 4, \"solved\": 1}, \"learned\": {\"calls\": 18, \"solved\": 1}, \"restart\": {\"calls\": 16, \"solved\": 1}}, \"open\": [], \"post_test_repairs\": [\"90\", \"92\", \"93\"]}",
+        "2026-12-20T10:09:33.9240543Z DUPLICATE 4baf6bd3a8abdbe59f73368fcf7392fbd061f67fcb874c906b79355034889c5b no Lean process launched"
+      ]
+    }
+  ]
+}

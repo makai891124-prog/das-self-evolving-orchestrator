@@ -1,0 +1,60 @@
+{
+  "input": "4baf6bd3a8abdbe59f73368fcf7392fbd061f67fcb874c906b79355034889c5b",
+  "result": {
+    "development": {
+      "transfer": {
+        "solved": 6,
+        "calls": 14
+      },
+      "restart": {
+        "solved": 6,
+        "calls": 22
+      }
+    },
+    "held_out": {
+      "learned": {
+        "solved": 1,
+        "calls": 18
+      },
+      "restart": {
+        "solved": 1,
+        "calls": 16
+      },
+      "direct": {
+        "solved": 1,
+        "calls": 4
+      },
+      "counterfactual": {
+        "calls": 18
+      }
+    },
+    "post_test_repairs": [
+      "90",
+      "92",
+      "93"
+    ],
+    "open": [],
+    "decision": "reject",
+    "auto_promoted": false
+  },
+  "files": {
+    "challenge/direct_91.lean": "ea103c464975e2e68db3adae06a90c0d766784ca7824c67ea2e7b34e50a4be8f",
+    "challenge/events.jsonl": "f42ae24884df35e124d9ef01efda0dbead9a59a0ebffdf73c1aec1ac03cf4c9f",
+    "challenge/learned_91.lean": "1f79bfc36ed81f18f2e82edd7dee86abeecd191333978cee29a878ed1b0231f9",
+    "challenge/policy.json": "77c76d6c8e77e7b3c61e05f5335c9d85602c6f8590047253222b81103d0e5877",
+    "challenge/restart_91.lean": "1f79bfc36ed81f18f2e82edd7dee86abeecd191333978cee29a878ed1b0231f9",
+    "challenge/summary.json": "4f2fcf0e17a48353f54d4efd5895ff889cb3689ee8c9747a9042cceef59345d4",
+    "events.jsonl": "97fa36751b8dd32a57d8b0ae055888589d2353d4051f307b988a23c052a66b33",
+    "repair/summary.json": "5eab0ec83b0a64a783715ef5a9ad371346a4121503e89d3077366e66f2a1df17",
+    "repair/tip90.lean": "f5af71f361775ba03671eebd28ca33622d85bde60965e38a02aef0225582870c",
+    "repair/tip92.lean": "c38727ab4b5b3ea29a044cccbb2e33b1bece09cd274a7d5fe945822a3dd0a07e",
+    "repair/tip93.lean": "db994e6f2fee3f64b19454c73586caba803fa77ca0f040ceab7e9c720a6ee145",
+    "summary.json": "a13204806f7156ac006169d04c2bae24f3fe20cde619b65721811a176fb6f1a0",
+    "tip01.lean": "84eab20fb1a3a65ba77e2756bcd1120d192c55c9fa2edfc66bc9e9653a33449c",
+    "tip12.lean": "38dbf2743f81c1f7f820424c02c4a00608236bf133597507f7b8a20eee342ace",
+    "tip14.lean": "c273101a28adfbb2e227a75ec55068192e8b74718258946a08080d1f58238100",
+    "tip41.lean": "23a04583091264a709d7e97bdb624047767eebe21b77f0e5726618e86f6bdda9",
+    "tip43.lean": "bf7ecee7653b1a2da5f141fdc16982adf2005e27acf45d65c20dd4109cc97777",
+    "tip82.lean": "481cbc8275dd0570fe27466c18362eec4b273af38e813e4a3ea0f42e8d2377d8"
+  }
+}

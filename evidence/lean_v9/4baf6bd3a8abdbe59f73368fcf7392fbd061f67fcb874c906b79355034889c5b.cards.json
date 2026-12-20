@@ -1,0 +1,265 @@
+{
+  "event": "4baf6bd3a8abdbe59f73368fcf7392fbd061f67fcb874c906b79355034889c5b",
+  "contour_cards": [
+    {
+      "problem_id": "TIP-isaplanner-prop_01",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_01.smt2",
+      "description": "theorem tip01 {a : Type} (n : Nat) (xs : List (a)) : (cat (grab n xs) (omitN n xs)) = xs",
+      "lean_statement": "theorem tip01 {a : Type} (n : Nat) (xs : List (a)) : (cat (grab n xs) (omitN n xs)) = xs",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "development / isaplanner/prop_01.smt2 / lift",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, lift.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "development",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_12",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_12.smt2",
+      "description": "theorem tip12 {a b : Type} (n : Nat) (f : (a → b)) (xs : List (a)) : (omitN n (each f xs)) = (each f (omitN n xs))",
+      "lean_statement": "theorem tip12 {a b : Type} (n : Nat) (f : (a → b)) (xs : List (a)) : (omitN n (each f xs)) = (each f (omitN n xs))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "development / isaplanner/prop_12.smt2 / reuse",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, reuse.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "development",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_14",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_14.smt2",
+      "description": "theorem tip14 {a : Type} (p : (a → Bool)) (xs : List (a)) (ys : List (a)) : (keep p (cat xs ys)) = (cat (keep p xs) (keep p ys))",
+      "lean_statement": "theorem tip14 {a : Type} (p : (a → Bool)) (xs : List (a)) (ys : List (a)) : (keep p (cat xs ys)) = (cat (keep p xs) (keep p ys))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "development / isaplanner/prop_14.smt2 / reuse+lift",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, reuse+lift.",
+      "tags": [
+        "lean",
+        "induction",
+        "predicate",
+        "development",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_41",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_41.smt2",
+      "description": "theorem tip41 {a b : Type} (n : Nat) (f : (a → b)) (xs : List (a)) : (grab n (each f xs)) = (each f (grab n xs))",
+      "lean_statement": "theorem tip41 {a b : Type} (n : Nat) (f : (a → b)) (xs : List (a)) : (grab n (each f xs)) = (each f (grab n xs))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "development / isaplanner/prop_41.smt2 / lift",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, lift.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "development",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_43",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_43.smt2",
+      "description": "theorem tip43 {a : Type} (p : (a → Bool)) (xs : List (a)) : (cat (spanL p xs) (spanR p xs)) = xs",
+      "lean_statement": "theorem tip43 {a : Type} (p : (a → Bool)) (xs : List (a)) : (cat (spanL p xs) (spanR p xs)) = xs",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "development / isaplanner/prop_43.smt2 / reuse+lift",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, reuse+lift.",
+      "tags": [
+        "lean",
+        "induction",
+        "predicate",
+        "development",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_82",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_82.smt2",
+      "description": "theorem tip82 {a b : Type} (n : Nat) (xs : List (a)) (ys : List (b)) : (grab n (pairUp xs ys)) = (pairUp (grab n xs) (grab n ys))",
+      "lean_statement": "theorem tip82 {a b : Type} (n : Nat) (xs : List (a)) (ys : List (b)) : (grab n (pairUp xs ys)) = (pairUp (grab n xs) (grab n ys))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "development / isaplanner/prop_82.smt2 / lift",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, lift.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "development",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_58",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_58.smt2",
+      "description": "theorem tip90 {a b : Type} (n : Nat) (xs : List (a)) (ys : List (b)) : (omitN n (pairUp xs ys)) = (pairUp (omitN n xs) (omitN n ys))",
+      "lean_statement": "theorem tip90 {a b : Type} (n : Nat) (xs : List (a)) (ys : List (b)) : (omitN n (pairUp xs ys)) = (pairUp (omitN n xs) (omitN n ys))",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "MODEL_TACTIC_GAP",
+      "gap_contour_diagnosis": "frozen / isaplanner/prop_58.smt2 / exhausted",
+      "minimal_missing_lemma": "Induction leaves residual goals.",
+      "reusable_insight": "Preserve the miss before any diagnostic repair.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "frozen",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-prod-lemma_22",
+      "domain": "math",
+      "desk": "tip-prod",
+      "title": "prod/lemma_22.smt2",
+      "description": "theorem tip91 {a : Type} (xs : List (a)) (ys : List (a)) (zs : List (a)) : (cat (cat xs ys) zs) = (cat xs (cat ys zs))",
+      "lean_statement": "theorem tip91 {a : Type} (xs : List (a)) (ys : List (a)) (zs : List (a)) : (cat (cat xs ys) zs) = (cat xs (cat ys zs))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "frozen / prod/lemma_22.smt2 / lift",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, lift.",
+      "tags": [
+        "lean",
+        "induction",
+        "structural",
+        "frozen",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-prod-prop_08",
+      "domain": "math",
+      "desk": "tip-prod",
+      "title": "prod/prop_08.smt2",
+      "description": "theorem tip92 {a : Type} (x : Nat) (y : Nat) (z : List (a)) : (omitN x (omitN y z)) = (omitN y (omitN x z))",
+      "lean_statement": "theorem tip92 {a : Type} (x : Nat) (y : Nat) (z : List (a)) : (omitN x (omitN y z)) = (omitN y (omitN x z))",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "MODEL_TACTIC_GAP",
+      "gap_contour_diagnosis": "frozen / prod/prop_08.smt2 / exhausted",
+      "minimal_missing_lemma": "Induction leaves residual goals.",
+      "reusable_insight": "Preserve the miss before any diagnostic repair.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "frozen",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-prod-prop_09",
+      "domain": "math",
+      "desk": "tip-prod",
+      "title": "prod/prop_09.smt2",
+      "description": "theorem tip93 {a : Type} (x : Nat) (y : Nat) (z : List (a)) (w : Nat) : (omitN w (omitN x (omitN y z))) = (omitN y (omitN x (omitN w z)))",
+      "lean_statement": "theorem tip93 {a : Type} (x : Nat) (y : Nat) (z : List (a)) (w : Nat) : (omitN w (omitN x (omitN y z))) = (omitN y (omitN x (omitN w z)))",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "MODEL_TACTIC_GAP",
+      "gap_contour_diagnosis": "frozen / prod/prop_09.smt2 / exhausted",
+      "minimal_missing_lemma": "Induction leaves residual goals.",
+      "reusable_insight": "Preserve the miss before any diagnostic repair.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "frozen",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-isaplanner-prop_58",
+      "domain": "math",
+      "desk": "tip-isaplanner",
+      "title": "isaplanner/prop_58.smt2",
+      "description": "theorem tip90 {a b : Type} (n : Nat) (xs : List (a)) (ys : List (b)) : (omitN n (pairUp xs ys)) = (pairUp (omitN n xs) (omitN n ys))",
+      "lean_statement": "theorem tip90 {a b : Type} (n : Nat) (xs : List (a)) (ys : List (b)) : (omitN n (pairUp xs ys)) = (pairUp (omitN n xs) (omitN n ys))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "diagnostic-only / isaplanner/prop_58.smt2 / boundary",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, boundary.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "diagnostic-only",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-prod-prop_08",
+      "domain": "math",
+      "desk": "tip-prod",
+      "title": "prod/prop_08.smt2",
+      "description": "theorem tip92 {a : Type} (x : Nat) (y : Nat) (z : List (a)) : (omitN x (omitN y z)) = (omitN y (omitN x z))",
+      "lean_statement": "theorem tip92 {a : Type} (x : Nat) (y : Nat) (z : List (a)) : (omitN x (omitN y z)) = (omitN y (omitN x z))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "diagnostic-only / prod/prop_08.smt2 / permutation",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, permutation.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "diagnostic-only",
+        "tip"
+      ]
+    },
+    {
+      "problem_id": "TIP-prod-prop_09",
+      "domain": "math",
+      "desk": "tip-prod",
+      "title": "prod/prop_09.smt2",
+      "description": "theorem tip93 {a : Type} (x : Nat) (y : Nat) (z : List (a)) (w : Nat) : (omitN w (omitN x (omitN y z))) = (omitN y (omitN x (omitN w z)))",
+      "lean_statement": "theorem tip93 {a : Type} (x : Nat) (y : Nat) (z : List (a)) (w : Nat) : (omitN w (omitN x (omitN y z))) = (omitN y (omitN x (omitN w z)))",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "gap_contour_diagnosis": "diagnostic-only / prod/prop_09.smt2 / permutation",
+      "minimal_missing_lemma": "",
+      "reusable_insight": "Lean 4.36.0 zero-axiom replay, permutation.",
+      "tags": [
+        "lean",
+        "induction",
+        "count",
+        "diagnostic-only",
+        "tip"
+      ]
+    }
+  ]
+}
