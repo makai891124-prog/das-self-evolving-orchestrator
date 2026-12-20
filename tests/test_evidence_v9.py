@@ -7,11 +7,38 @@ import unittest
 from unittest.mock import patch
 
 from orchestrator.fast_math_target_scout import run_fast_parallel_math_scout
-from proofloop import loop, challenge
+from proofloop import loop, challenge, recover, cycle
 from proofloop.tasks import tasks, translate
 
 
 class TestEvidence(unittest.TestCase):
+    def test_counterexamples_and_repair_paths(self):
+        self.assertEqual(recover.counterexample(1), dict(z=[0], n=0, y=0, left=[], right=[0]))
+        self.assertIsNone(recover.counterexample(0))
+        self.assertEqual(len(recover.swap_path("wxy", "yxw")), 3)
+        self.assertIsNone(recover.swap_path("xy", "xx"))
+        with self.assertRaises(ValueError):
+            recover.counterexample(True)
+
+    def test_no_promotion_for_tie_or_excess_calls(self):
+        controls = dict(restart=dict(solved=1, calls=16), direct=dict(solved=1, calls=4))
+        for solved, calls in [(1,18), (2,18), (1,3)]:
+            metrics = dict(controls, learned=dict(solved=solved, calls=calls))
+            self.assertEqual(recover.promotion(metrics), "reject")
+
+    def test_no_restart_on_duplicate_or_tamper(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(cycle, "gate", return_value={}), \
+             patch.object(cycle.subprocess, "run") as runner:
+            key = cycle.event_id(cycle.inventory(cycle.ROOT, source=True))
+            out = Path(folder) / key
+            out.mkdir()
+            (out / "completed.json").write_text(json.dumps(dict(input=key, result={}, files={})))
+            self.assertEqual(cycle.run(Path(folder)), out)
+            (out / "changed.txt").write_text("unexpected")
+            with self.assertRaises(ValueError):
+                cycle.run(Path(folder))
+            runner.assert_not_called()
+
     def test_missing_summary_fields_allow_get_but_do_not_dispatch(self):
         class Client:
             def request(self, method, endpoint, **kwargs):
