@@ -102,7 +102,7 @@ class CEVv2Config:
     points_weight: float = 0.0
 
     def __post_init__(self) -> None:
-        if (not math.isfinite(self.points_weight)) or self.points_weight != 0.0:
+        if isinstance(self.points_weight, bool) or (not math.isfinite(self.points_weight)) or self.points_weight != 0.0:
             raise ValueError("CEVv2Config.points_weight MUST remain strictly 0.0.")
         pos_weights = (
             self.skyline_weight,
@@ -334,9 +334,16 @@ def score_problem_cev_v2(
         skyline_gain = min(1.0, 0.72 * max_flagship + 0.28 * min(1.0, gap_mag / 0.45))
 
     # 2. Parallel-Transport Connection & Barycenter Pull
-    # Exclude self/canonical alias AND unbreakable OBSTRUCTED_GAP walls from transfer credits!
+    # Exclude self + full bidirectional (forward & reverse) canonical alias family AND unbreakable walls!
+    alias_family = {pid}
     alias_pid = _CANONICAL_ALIASES.get(pid)
-    excluded_ids = {pid} | ({alias_pid} if alias_pid else set())
+    if alias_pid:
+        alias_family.add(alias_pid)
+    for src_a, dst_a in _CANONICAL_ALIASES.items():
+        if dst_a == pid or (alias_pid and dst_a == alias_pid):
+            alias_family.add(src_a)
+            alias_family.add(dst_a)
+    excluded_ids = alias_family
     transfer_pool = [
         c
         for c in ledger_cards
@@ -371,7 +378,12 @@ def score_problem_cev_v2(
 
     # 3. Contour Info Gain (novelty relative to mapped contours)
     known_ids = {str(c.get("problem_id", "")): c for c in ledger_cards}
-    matched_rec = known_ids.get(pid) or (known_ids.get(alias_pid) if alias_pid else None)
+    matched_rec = known_ids.get(pid)
+    if matched_rec is None:
+        for alt_id in sorted(alias_family):
+            if alt_id in known_ids:
+                matched_rec = known_ids[alt_id]
+                break
 
     if matched_rec is not None:
         existing_outcome = str(matched_rec.get("outcome", "")).upper()

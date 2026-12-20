@@ -1,0 +1,84 @@
+{
+  "wavefront": {
+    "method": "wavefront_skyline_pack",
+    "chunk_count": 4,
+    "chunks": [
+      [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ],
+      [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      [
+        "c1",
+        "c2",
+        "top"
+      ]
+    ],
+    "chunk_bytes": {
+      "chunk_00": 1200,
+      "chunk_01": 11700,
+      "chunk_02": 11700,
+      "chunk_03": 9300
+    },
+    "intra_chunk_edges": 10,
+    "cross_chunk_node_edges": 9,
+    "raw_chunk_import_edges": 5,
+    "hasse_redundant_edges_pruned": 1,
+    "minimal_hasse_chunk_edges": 4,
+    "receipt_sha256": "3bc6ac1f6b333d3a6544dd61feabe57e662bafec2df2be25ca1b39dda16bcecd"
+  },
+  "naive": {
+    "method": "naive_lex_topo_pack",
+    "chunk_count": 4,
+    "chunks": [
+      [
+        "r0",
+        "a1",
+        "r1",
+        "a2",
+        "a3"
+      ],
+      [
+        "a4",
+        "b1",
+        "r2",
+        "b2"
+      ],
+      [
+        "b3",
+        "b4",
+        "c1"
+      ],
+      [
+        "c2",
+        "top"
+      ]
+    ],
+    "chunk_bytes": {
+      "chunk_00": 9900,
+      "chunk_01": 9000,
+      "chunk_02": 9100,
+      "chunk_03": 5900
+    },
+    "intra_chunk_edges": 8,
+    "cross_chunk_node_edges": 11,
+    "raw_chunk_import_edges": 6,
+    "hasse_redundant_edges_pruned": 3,
+    "minimal_hasse_chunk_edges": 3,
+    "receipt_sha256": "748f307e3c88e632fee48dd77b6b4037a6ac9745769e211a66634010a764ebec"
+  },
+  "cross_chunk_node_edge_reduction": 2,
+  "minimal_hasse_edge_reduction": -1
+}

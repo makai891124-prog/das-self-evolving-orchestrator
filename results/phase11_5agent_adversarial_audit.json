@@ -1,0 +1,71 @@
+{
+  "schema_version": "phase11_5agent_adversarial_audit_v1",
+  "branch": "feat/phase11-signature-align-oma-guard-shadow",
+  "audited_utc": "2026-12-20T23:46:40Z",
+  "review_disclaimer": "Performed by 5 independent read-only subagent contexts running the same model family; NOT equivalent to external human peer review.",
+  "final_status": "5/5 PASS (0 Critical, 0 Moderate)",
+  "receipts": {
+    "ledger_head_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
+    "ledger_entries": 43,
+    "ablation_sha256": "d1c4adda76bf755080114a75bdac1aa80940edbbb215022eb58fda5289c48e9e",
+    "shadow_receipt_sha256": "d5d7564591a5e7217ab036f8504f9a75afacb8cb4d945466dafa88d3ed2e217d",
+    "full_29repo_synergy_sha256": "53419db97858d7686ec55d4961f84797097cc010a6fc22dc66a4575589d1bcf9",
+    "wavefront_receipt_sha256": "3bc6ac1f6b333d3a6544dd61feabe57e662bafec2df2be25ca1b39dda16bcecd",
+    "naive_receipt_sha256": "748f307e3c88e632fee48dd77b6b4037a6ac9745769e211a66634010a764ebec",
+    "cycle2_unittest_passed": "11/11 OK",
+    "full_suite_note": "28 pre-Phase-11/11 tests have 7 torch ModuleNotFoundError and 2 sibling-presence failures on CPU-only VM (unchanged baseline)"
+  },
+  "auditors": [
+    {
+      "id": 1,
+      "role": "Cycle2 Lean Kernel & OMA Guard Auditor",
+      "subagent_id": "a3acedcbe43c2a2a019b100a8d991c1c",
+      "rounds": [
+        {"round": 1, "verdict": "FAIL", "critical": 3, "moderate": 1, "note": "Live elab/raw-str/char-lit/dup-target bypasses in oma_guard_harness.py"},
+        {"round": 2, "verdict": "FAIL", "critical": 2, "moderate": 1, "note": "import «Lean»/Lake + addDeclCore + @[command_elab] + s! interpolation + section/mutual/end/guillemet"},
+        {"round": 3, "verdict": "FAIL", "critical": 0, "moderate": 2, "note": "Architectural rewrite solid (0 Critical); newline/comment/guillemet import & namespace regexes"},
+        {"round": 4, "verdict": "PASS", "critical": 0, "moderate": 0, "note": "All bypasses blocked live under Lean 4.36.0; 11/11 OK"}
+      ],
+      "final_verdict": "PASS"
+    },
+    {
+      "id": 2,
+      "role": "Cycle2 Pure Math & Duality Breaker",
+      "subagent_id": "39b4e7954855b545059e32f0e7ba8d7a",
+      "rounds": [
+        {"round": 1, "verdict": "FAIL", "critical": 0, "moderate": 2},
+        {"round": 2, "verdict": "PASS", "critical": 0, "moderate": 0}
+      ],
+      "final_verdict": "PASS"
+    },
+    {
+      "id": 3,
+      "role": "Cycle2 Python & Alignment Auditor",
+      "subagent_id": "b2361bbdc15e7b8c7e255e562c793129",
+      "rounds": [
+        {"round": 1, "verdict": "FAIL", "critical": 2, "moderate": 2, "note": "C1 target_problem_id filter + reverse-alias leakage; C2 safe_ledger wall erasure; M1 closure_modules=1 confound; M2 spherical_cap"},
+        {"round": 2, "verdict": "PASS", "critical": 0, "moderate": 0, "note": "40/40 live transfers intact; reverse/forward alias walls blocked; 0.386748 (#14) unconfounded"}
+      ],
+      "final_verdict": "PASS"
+    },
+    {
+      "id": 4,
+      "role": "Cycle2 29-Repo & Epistemic Auditor",
+      "subagent_id": "597a638303831a38049d353518be3055",
+      "rounds": [
+        {"round": 1, "verdict": "FAIL", "critical": 0, "moderate": 3, "note": "Apples-to-oranges table, pending PR wording, EvolutionGovernanceNoGo -> das-unified-ql-agi"},
+        {"round": 2, "verdict": "PASS", "critical": 0, "moderate": 0, "note": "29/29 live HEAD SHAs & all SHA-256 receipts match verbatim"}
+      ],
+      "final_verdict": "PASS"
+    },
+    {
+      "id": 5,
+      "role": "Cycle2 Hygiene & Release Auditor",
+      "subagent_id": "f052a6a5f24a6376e4dc23bc88a51860",
+      "rounds": [
+        {"round": 1, "verdict": "PASS", "critical": 0, "moderate": 0, "note": "Hygiene, protected invariance, version consistency, and link integrity PASS"}
+      ],
+      "final_verdict": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "phase11_signature_alignment_ablation_v1",
+  "ledger_integrity": {
+    "valid": true,
+    "entries_checked": 43,
+    "head_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6"
+  },
+  "points_weight": 0.0,
+  "points_perturbation_max_delta": 0.0,
+  "points_perturbation_rank_exact": true,
+  "exact_wall_clone_source_id": "L-brownian-buried-points-marked-closure",
+  "exact_wall_clone_chordal_dist_before": 0.503039,
+  "exact_wall_clone_chordal_dist_after": 0.0,
+  "exact_wall_clone_unaligned_score_and_rank": {
+    "score": 0.507613,
+    "rank": 9,
+    "cosine_before": 0.873476
+  },
+  "exact_wall_clone_aligned_score_and_rank": {
+    "score": 0.386748,
+    "rank": 14,
+    "cosine_after": 1.0
+  },
+  "alignment_summary": {
+    "cards_total": 43,
+    "cards_with_nonzero_drift_before": 32,
+    "mean_drift_before_chordal": 0.242932,
+    "max_drift_before_chordal": 0.884031,
+    "cards_with_nonzero_diag_vs_query_drift": 32,
+    "mean_diag_vs_query_drift_chordal": 0.242932,
+    "max_diag_vs_query_drift_chordal": 0.884031,
+    "mean_query_self_alignment_chordal": 0.0,
+    "max_query_self_alignment_chordal": 0.0,
+    "mean_drift_after_chordal": 0.0,
+    "max_drift_after_chordal": 0.0
+  },
+  "unaligned_v2_top5": {
+    "top_k_ids": [
+      "L-kourovka-finite-group-cohomology-probe",
+      "L-perfect-factors-sixty-four-eight-type-split-prefix",
+      "physlib-issue-1978-local-gauge-jet-iso",
+      "L-written-on-the-wall-quartile-two-domination",
+      "L-optimization-constants-union-closed-sharp-half"
+    ],
+    "wall_hits_lt_025": 0,
+    "mean_wall_dist": 0.807729,
+    "mean_proved_dist": 0.626512
+  },
+  "aligned_v2_top5": {
+    "top_k_ids": [
+      "L-kourovka-finite-group-cohomology-probe",
+      "L-optimization-constants-union-closed-sharp-half",
+      "physlib-issue-1978-local-gauge-jet-iso",
+      "L-written-on-the-wall-quartile-two-domination",
+      "L-quantum-problems-six-dimensional-mub-three"
+    ],
+    "wall_hits_lt_025": 0,
+    "mean_wall_dist": 0.862213,
+    "mean_proved_dist": 0.587539
+  },
+  "aligned_v2_top5_on_unaligned_walls": {
+    "top_k_ids": [
+      "L-kourovka-finite-group-cohomology-probe",
+      "L-optimization-constants-union-closed-sharp-half",
+      "physlib-issue-1978-local-gauge-jet-iso",
+      "L-written-on-the-wall-quartile-two-domination",
+      "L-quantum-problems-six-dimensional-mub-three"
+    ],
+    "wall_hits_lt_025": 0,
+    "mean_wall_dist": 0.788866,
+    "mean_proved_dist": 0.634549
+  },
+  "shadow_receipt_sha256": "d5d7564591a5e7217ab036f8504f9a75afacb8cb4d945466dafa88d3ed2e217d",
+  "ablation_sha256": "d1c4adda76bf755080114a75bdac1aa80940edbbb215022eb58fda5289c48e9e"
+}
