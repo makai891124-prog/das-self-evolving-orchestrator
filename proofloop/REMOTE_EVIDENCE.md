@@ -27,6 +27,14 @@ Every observation filters candidate rules. A disagreement triggers the smallest 
 
 Each experiment used the same 720 development labels and the same six other diagnostic inputs. These examples include previously inspected cases. They test repair, not independent transfer. The initial faulty rule produced 3,646 flagged triples on nine inputs. The revised rule produced zero. In a separate C++ run over the first full scale the minimum relay count was 8. All of these are finite observations.
 
+The two extremal even inputs at k = 20 were outside the nine examples used above. A Python replay with the learned rule reproduced both minima, rechecked every stored positive witness by trial division and compared all 3,360 ordered triples per input. The initial rule flagged 783 triples at 1,058,738 and 743 at 1,642,928. The revised rule flagged none. Nine triples attained the lower bound at the first input and one at the second. These are deliberately selected boundary cases.
+
+```sh
+g++ -std=c++17 -O3 -fopenmp proofloop/hyperarc.cpp -o hyperarc
+OMP_NUM_THREADS=4 ./hyperarc
+python3 -B proofloop/extremes.py
+```
+
 ## Four right triangles with a common hypotenuse
 
 For [MathOverflow 375295](https://mathoverflow.net/questions/375295), the [Left to Solve parent reduction](https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/mo-375295.R1.lean) relates pairs of squares around a centre to twice the product of the legs. Enumerate primitive triples by coprime parameters of opposite parity and all multiples. For doubled products x and y keep only 0 < x < y and x + 2y < c². Both x + y and x + 2y must occur at the same hypotenuse. The independent small oracle enumerates positive square roots directly.
@@ -49,9 +57,25 @@ python3 -B proofloop/square_oracle.py ./scan
 
 [Scale.lean](Scale.lean) proves that any finite set of rational squares has a least positive integer scale whose square turns each entry into an integer square. The proof is by finite induction, clearing one denominator at a time, followed by well ordering. It leaves the existence of a balanced rational grid open. Use Lean 4.33.1 and Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474. The workflow prints the transitive axioms. A successful repository workflow is independent of platform review and credit.
 
+## Normalized search and remote review
+
+[Upstream PR 329214](https://github.com/lefttosolve2/open-math-agents/pull/329214) proves a conditional reduction. It passed the [upstream Lean check](https://github.com/lefttosolve2/open-math-agents/actions/runs/50681845204). Our [separate replay](https://github.com/makai891124-prog/das-self-evolving-orchestrator/actions/runs/50681683675) checked the scale lemma independently. The exact H1 step also passed the local platform checker. The second hypothesis still needs two rational numbers a and b with 1 < a² < b², a² + 2b² < 4 and six further rational square conditions. No complete solution or award has been verified.
+
+Use x = a² − 1 and y = b² − 1. Instead of choosing a common hypotenuse first, bound the two primitive hypotenuses separately. Test sums exactly after clearing denominators. The new search produced 7,960 offsets and tested 2,256,137 admissible pairs at bound 50,000. In 2,139,579 of those pairs the least common multiple exceeded 10,000,000. The largest such multiple was 2,493,101,845. This is sparse coverage above the original cutoff. The two searches overlap and their counts cannot be added. No pair even satisfied both square tests for x + y. A separate Fraction implementation matched aggregate counts at 5, 125, 1500 and 3000.
+
+```sh
+g++ -std=c++17 -O3 proofloop/rational_scan.cpp -o rat
+python3 -B proofloop/rational_oracle.py ./rat
+./rat 50000
+python3 -B -m unittest discover -s tests -p 'test_*v10.py' -v
+python3 -B proofloop/review.py OUT
+```
+
+The last command takes one read-only public snapshot of this PR. A changed review, kernel result or upstream file can cause a new decision. An identical snapshot returns `duplicate`. Errors reading the service cannot authorize filing. Only a merged PR and the matching parent blob on main can lead to checking eligibility for the child. That check still requires the official desk, absence of competing work and a fresh lease. There is no automatic submission. The [platform rules](https://lefttosolve.com/join.txt) hold step points until the entire proof tree closes. The snapshot leaves credit unset.
+
 ## What should trigger another attempt
 
-[Automated Curriculum Learning](https://arxiv.org/abs/1704.03003) motivates spending work where measured progress changes. [Reflexion](https://arxiv.org/abs/2303.11366) motivates carrying an explicit failure record. [InterCode](https://arxiv.org/abs/2306.14898) motivates execution feedback. The implementation below uses only a small part of those ideas.
+[Automated Curriculum Learning](https://arxiv.org/abs/1704.03003) motivates spending work where measured progress changes. [Reflexion](https://arxiv.org/abs/2303.11366) motivates carrying an explicit failure record. [InterCode](https://arxiv.org/abs/2306.14898) motivates execution feedback. This experiment implements the first rule in a limited language and records review changes separately.
 
 * A new counterexample removes hypotheses. Preserve passing examples, reject regressions and refuse to guess when the representation is insufficient.
 * A disagreement between two independent checks reopens the statement audit. A plateau ends the bounded run. A larger scan is a separate experiment.

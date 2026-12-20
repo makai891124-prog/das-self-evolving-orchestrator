@@ -4,7 +4,7 @@ on:
     branches: [research/remote-evidence-v10]
     paths:
       - 'proofloop/**'
-      - 'tests/test_contrast_v10.py'
+      - 'tests/test_*v10.py'
       - '.github/workflows/remote-evidence-v10.yml'
 permissions:
   contents: read
@@ -19,11 +19,19 @@ jobs:
       - name: Replay predicate learning and two independent square enumerators
         run: |
           set -euo pipefail
-          python3 -B -m unittest discover -s tests -p test_contrast_v10.py -v
+          python3 -B -m unittest discover -s tests -p 'test_*v10.py' -v
+          g++ -std=c++17 -O3 -Wall -Wextra -fopenmp proofloop/hyperarc.cpp -o "$RUNNER_TEMP/hyperarc"
+          OMP_NUM_THREADS=4 "$RUNNER_TEMP/hyperarc" | tee "$RUNNER_TEMP/extremes"
+          grep -Fx 'checked 524288 minimum 8 at 1058738 1642928' "$RUNNER_TEMP/extremes"
+          python3 -B proofloop/extremes.py
           g++ -O3 -std=c++17 -Wall -Wextra proofloop/square_scan.cpp -o "$RUNNER_TEMP/scan"
           python3 -B proofloop/square_oracle.py "$RUNNER_TEMP/scan"
           "$RUNNER_TEMP/scan" 10000000 | tee "$RUNNER_TEMP/scanned"
           grep -Fx 'bound 10000000 pairs 23471475 peak 202 ordered 4987938 three 0 four 0' "$RUNNER_TEMP/scanned"
+          g++ -std=c++17 -O3 -Wall -Wextra proofloop/rational_scan.cpp -o "$RUNNER_TEMP/rat"
+          python3 -B proofloop/rational_oracle.py "$RUNNER_TEMP/rat"
+          "$RUNNER_TEMP/rat" 50000 | tee "$RUNNER_TEMP/normalized"
+          grep -Fx 'denominator 50000 offsets 7960 tested 2256137 beyond_10m 2139579 max_lcm 2493101845 three 0 four 0' "$RUNNER_TEMP/normalized"
       - name: Install pinned Lean and Mathlib
         run: |
           set -euo pipefail
