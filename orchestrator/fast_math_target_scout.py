@@ -17,6 +17,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
+from collections import Counter
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -24,7 +26,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
-from orchestrator.gap_contour_transfer_engine import load_contour_ledger
+from orchestrator.capability_problem_capturer import capture_and_rank_problems, dispatch_rejection
+from orchestrator.gap_contour_transfer_engine import load_contour_ledger, verify_ledger_integrity
 from orchestrator.portfolio_registry import resolve_portfolio_root
 
 
@@ -46,8 +49,39 @@ DEFAULT_SCOUT_DESKS: Tuple[str, ...] = (
 
 
 def _extract_imports(task_obj: Dict[str, Any]) -> List[str]:
-    imps = task_obj.get("imports") or task_obj.get("allowed_imports") or []
-    return [str(x) for x in imps if isinstance(x, str)]
+    imps = task_obj.get("imports", task_obj.get("allowed_imports"))
+    if not isinstance(imps, list) or not all(isinstance(x, str) and re.fullmatch(
+            r"[\w']+(?:\.[\w']+)*", x) for x in imps):
+        raise ValueError("imports_not_confirmed")
+    return imps
+
+
+def _present(lean_root: Path, imp: str) -> bool:
+    name = imp.replace(".", "/")
+    lib = Path(".lake/build/lib/lean") / (name + ".olean")
+    return ((lean_root / (name + ".lean")).is_file() or (lean_root / lib).is_file()
+            or any((pkg / lib).is_file() for pkg in (lean_root / ".lake/packages").glob("*")))
+
+
+def _hard(raw: Any) -> bool:
+    if isinstance(raw, dict):
+        return raw.get("status") not in ("rejected", "none")
+    return raw is not False
+
+
+def _uncontested(row: Dict[str, Any]) -> bool:
+    count = row.get("reported_users")
+    return type(count) is int and count == 0 and row.get("active_claims", 0) == 0
+
+
+def _can_request_detail(row: Dict[str, Any]) -> bool:
+    """An incomplete index permits a GET only. It never authorizes a claim or upload."""
+    if row.get("status", "open") != "open" or row.get("challenge_only") is True:
+        return False
+    if row.get("hard_flag") is not None and _hard(row["hard_flag"]):
+        return False
+    return all(row.get(k) is None or (type(row[k]) is int and row[k] == 0)
+               for k in ("reported_users", "active_claims"))
 
 
 def run_fast_parallel_math_scout(
@@ -83,8 +117,12 @@ def run_fast_parallel_math_scout(
     # Load ledger exclusions so we NEVER waste cycles re-probing solved or known unbreakable walls
     ledger_path = orchestrator_root / "datasets" / "problem_contour_ledger_v1.jsonl"
     blocked_ids: set[str] = set()
+    cards = []
     if ledger_path.is_file():
-        for rec in load_contour_ledger(ledger_path):
+        if not verify_ledger_integrity(ledger_path)["valid"]:
+            raise ValueError("invalid contour ledger")
+        cards = load_contour_ledger(ledger_path)
+        for rec in cards:
             out = str(rec.get("outcome", "")).upper()
             obs = str(rec.get("obstruction_class", "")).upper()
             if out in {"PROVED", "REFUTED"} or (
@@ -94,6 +132,7 @@ def run_fast_parallel_math_scout(
                     "CI_CLOSURE_LIMIT",
                     "OPEN_FRONTIER_EQUIVALENCE",
                     "NUMERICAL_LOWER_BOUND_WALL",
+                    "API_OR_THEORY_CUT_MISSING",
                 }
             ):
                 blocked_ids.add(str(rec.get("problem_id", "")))
@@ -147,26 +186,27 @@ def run_fast_parallel_math_scout(
             rows: List[Dict[str, Any]] = []
             for t in tasks:
                 tid = str(t.get("id") or "")
-                if not tid or tid in blocked_ids:
+                if not re.fullmatch(r"[A-Za-z0-9_-]+", tid) or tid in blocked_ids:
                     continue
-                hf_raw = t.get("hard_flag")
-                hf = bool(hf_raw.get("status") == "approved") if isinstance(hf_raw, dict) else bool(hf_raw)
+                if not _can_request_detail(t):
+                    continue
+                hf = _hard(t["hard_flag"]) if t.get("hard_flag") is not None else None
                 rows.append(
                     {
                         "desk": slug,
                         "gap_id": tid,
                         "hard_flag": hf,
-                        "reported_users": int(t.get("reported_users") or 0),
+                        "reported_users": t.get("reported_users"),
                         "open_in_desk": live_open_desks.get(slug, {}).get("open_tasks", 999),
                         "generated": "-cut-" in tid,
                         # Preserve external points ONLY as unranked diagnostic metadata (points_weight == 0.0!)
-                        "external_points_metadata": int(t.get("points") or 0),
+                        "external_points_metadata": t.get("points"),
                     }
                 )
             meta = {
                 "ready_open_scanned": len(tasks),
                 "unblocked_candidates": len(rows),
-                "uncontested_count": sum(1 for x in rows if x["reported_users"] == 0 and not x["hard_flag"]),
+                "uncontested_count": sum(1 for x in rows if x["reported_users"] == 0 and x["hard_flag"] is False),
             }
             return slug, meta, rows
         except (Exception, SystemExit) as exc:
@@ -181,8 +221,8 @@ def run_fast_parallel_math_scout(
     # 1) no hard_flag, 2) lowest active contest (`reported_users`), 3) generated sublemma or compact desk
     summary_candidates.sort(
         key=lambda x: (
-            1 if x["hard_flag"] else 0,
-            x["reported_users"],
+            int(x["hard_flag"] is not False),
+            int(x["reported_users"] is None),
             0 if x["generated"] else 1,
             x["open_in_desk"],
             x["gap_id"],
@@ -192,7 +232,7 @@ def run_fast_parallel_math_scout(
     # Diversify detail probes across desks (at most 3 per desk) so one huge desk cannot monopolize guidance
     detail_queue: List[Dict[str, Any]] = []
     per_desk_taken: Dict[str, int] = {}
-    for cand in summary_candidates:
+    for cand in summary_candidates if max_detail_probes > 0 else []:
         d = cand["desk"]
         if per_desk_taken.get(d, 0) >= 3:
             continue
@@ -207,17 +247,17 @@ def run_fast_parallel_math_scout(
         prob = cand["desk"]
         try:
             g = client.request("GET", f"/api/v1/tasks/{gid}")
-            if str(g.get("status") or "open").lower() != "open":
+            if (g.get("id", gid) != gid or g.get("desk", prob) != prob or g.get("challenge_only") is True
+                    or str(g.get("status")).lower() != "open"):
                 return {"desk": prob, "gap_id": gid, "open": False, "err": f"status={g.get('status')}"}
             imps = _extract_imports(g)
             missing = [
                 imp
                 for imp in imps
-                if imp.startswith(("Conjectures.", "ResearchSupport."))
-                and not (lean_root / (imp.replace(".", "/") + ".lean")).is_file()
+                if not _present(lean_root, imp)
             ]
-            hf_raw = g.get("hard_flag")
-            hf = bool(hf_raw.get("status") == "approved") if isinstance(hf_raw, dict) else bool(hf_raw)
+            hf_raw = g.get("hard_flag", True)
+            hf = _hard(hf_raw)
             stmt = str(g.get("statement") or "")
             brief = g.get("brief") or g.get("plain_statement") or {}
             en = str(brief.get("en") or "") if isinstance(brief, dict) else str(brief)
@@ -226,13 +266,16 @@ def run_fast_parallel_math_scout(
                 "desk": prob,
                 "gap_id": gid,
                 "open": True,
-                "generated": cand["generated"],
+                "generated": cand["generated"] or bool(g.get("parent_task_id") or g.get("parent_id")),
+                "is_root": g.get("is_root"),
+                "finite_decidable": g.get("finite_decidable") is True,
+                "active_claims": g.get("active_claims", 0),
                 "file": g.get("file") or g.get("file_path"),
                 "module": g.get("module"),
                 "imports": imps,
                 "missing_local_imports": missing,
                 "hard_flag": hf,
-                "reported_users": int(g.get("reported_users") or cand["reported_users"]),
+                "reported_users": g.get("reported_users"),
                 "stmt_len": len(stmt),
                 "statement": stmt,
                 "zh": zh,
@@ -243,24 +286,27 @@ def run_fast_parallel_math_scout(
             return {"desk": prob, "gap_id": gid, "open": False, "err": str(exc)[:120]}
 
     detail_workers = max(1, min(3, int(max_workers), max(1, len(detail_queue))))
+    # Fresh detail responses, not the preceding desk index, determine eligibility.
+    observed = time.time()
     with ThreadPoolExecutor(max_workers=detail_workers) as pool:
         detailed = list(pool.map(_fetch_detail, detail_queue))
 
     opened = [r for r in detailed if r.get("open")]
-    # Final zero-points-weight actionability ranking:
-    # unflagged -> zero missing local imports -> lowest contest (`reported_users`) -> compact clean statement
-    opened.sort(
-        key=lambda r: (
-            1 if r.get("hard_flag") else 0,
-            len(r.get("missing_local_imports") or []),
-            int(r.get("reported_users") or 0),
-            int(r.get("stmt_len") or 999999),
-            str(r.get("gap_id") or ""),
-        )
-    )
+    reasons = Counter(dispatch_rejection(r) for r in opened)
+    pool = [dict(r, problem_id=r["gap_id"], description=r["en"] or r["zh"] or r["gap_id"],
+                 lean_statement=r["statement"]) for r in opened if dispatch_rejection(r) is None]
+    ranked = capture_and_rank_problems(pool, ledger_cards=cards)["dispatch_queue"]
+    by_id = {r["gap_id"]: r for r in opened}
+    accepted = [dict(by_id[r["problem_id"]], cev_score=r["cev_score"]) for r in ranked]
+    reasons.pop(None, None)
+    if len(pool) != len(accepted):
+        reasons["ledger_or_policy"] = len(pool) - len(accepted)
+    if accepted and not 0 <= time.time() - observed <= 60:
+        reasons["stale_observation"] = len(accepted)
+        accepted = []
 
     payload: Dict[str, Any] = {
-        "schema_version": "fast_math_target_guidance_v2",
+        "schema_version": "fast_math_target_guidance_v3",
         "ok": True,
         "points_weight": 0.0,
         "elapsed_s": round(time.perf_counter() - t0, 2),
@@ -269,18 +315,23 @@ def run_fast_parallel_math_scout(
         "desk_counts": desk_counts,
         "summary_candidates_total": len(summary_candidates),
         "detail_probed_total": len(detailed),
+        "detail_errors": sum(1 for r in detailed if not r.get("open")),
+        "missing_contest_evidence": sum(r.get("reported_users") is None for r in opened),
         "open_count": len(opened),
         "closed_or_err": len(detailed) - len(opened),
-        "top_open_cuts": opened[:20],
+        "top_open_cuts": accepted[:20],
+        "rejections": dict(reasons),
+        "eligible_count": len(accepted),
+        "observed_unix": observed,
         "recommended_next_action": (
             {
-                "gap_id": opened[0]["gap_id"],
-                "desk": opened[0]["desk"],
-                "reported_users": opened[0]["reported_users"],
-                "missing_local_imports": len(opened[0]["missing_local_imports"]),
-                "next_step": f"Run `goldbach_cli.py prepare {opened[0]['gap_id']}` and `report {opened[0]['gap_id']}`, then begin immediate Red-Blue proof/refutation.",
+                "gap_id": accepted[0]["gap_id"],
+                "desk": accepted[0]["desk"],
+                "reported_users": accepted[0]["reported_users"],
+                "missing_local_imports": len(accepted[0]["missing_local_imports"]),
+                "next_step": "Refresh status and verify the frozen declaration locally before any foreground action.",
             }
-            if opened
+            if accepted
             else None
         ),
     }

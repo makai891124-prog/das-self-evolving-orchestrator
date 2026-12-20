@@ -28,6 +28,7 @@ Five Cognitive Expansion Axes (Default Plan Weights):
 from __future__ import annotations
 
 import hashlib
+import time
 import json
 import math
 import sys
@@ -179,6 +180,7 @@ def score_problem_cev(
     model_gap_cards = [
         c for c in ledger_cards if str(c.get("obstruction_class", "")).upper() == "MODEL_TACTIC_GAP"
     ]
+    model_gap_cards = [c for c in model_gap_cards if c.get("signature_vector")]
     if model_gap_cards:
         max_gap_sim = max(
             _cosine(sig_vec, c["signature_vector"]) for c in model_gap_cards if c.get("signature_vector")
@@ -226,6 +228,7 @@ def score_problem_cev(
             "CI_CLOSURE_LIMIT",
             "OPEN_FRONTIER_EQUIVALENCE",
             "NUMERICAL_LOWER_BOUND_WALL",
+            "API_OR_THEORY_CUT_MISSING",
         }:
             redundant_wall_penalty = 0.75
             wall_reason = f"known_wall:{obs}"
@@ -280,6 +283,25 @@ def score_problem_cev(
     }
 
 
+def dispatch_rejection(item: Mapping[str, Any]) -> Optional[str]:
+    """Require positive evidence. A high CEV alone never authorizes execution."""
+    if item.get("open") is not True:
+        return "open_not_confirmed"
+    if item.get("hard_flag") is not False:
+        return "hard_or_unknown"
+    users = item.get("reported_users")
+    if type(users) is not int or users != 0 or item.get("active_claims", 0) != 0:
+        return "contested_or_unknown"
+    if item.get("missing_local_imports") != [] or not isinstance(item.get("imports"), list):
+        return "dependencies_unconfirmed"
+    if not str(item.get("statement") or "").strip():
+        return "missing_statement"
+    if item.get("is_root") or not (item.get("generated") is True or
+                                   item.get("finite_decidable") is True):
+        return "no_decomposition_evidence"
+    return None
+
+
 def capture_and_rank_problems(
     candidates: Sequence[Mapping[str, Any]],
     ledger_cards: Sequence[Mapping[str, Any]] = (),
@@ -287,12 +309,20 @@ def capture_and_rank_problems(
     top_k: Optional[int] = None,
 ) -> Dict[str, Any]:
     """Rank all math & physics candidates strictly by 5-axis CEV (0% leaderboard points)."""
-    scored = [score_problem_cev(c, ledger_cards=ledger_cards, weights=weights) for c in candidates]
+    scored = []
+    for candidate in candidates:
+        score = score_problem_cev(candidate, ledger_cards=ledger_cards, weights=weights)
+        reason = dispatch_rejection(candidate)
+        if score["wall_reason"] != "none":
+            reason = score["wall_reason"]
+        score["dispatch_rejection"] = reason
+        scored.append(score)
     scored.sort(key=lambda item: (-item["cev_score"], item["problem_id"]))
+    eligible = [x for x in scored if x["dispatch_rejection"] is None]
     selected = scored[:top_k] if top_k is not None else scored
 
     receipt_payload = [
-        {"problem_id": s["problem_id"], "cev_score": s["cev_score"], "axes": s["axes_breakdown"]}
+        {"problem_id": s["problem_id"], "cev_score": s["cev_score"], "axes": s["axes_breakdown"], "rejection": s["dispatch_rejection"]}
         for s in selected
     ]
     receipt_sha = hashlib.sha256(
@@ -311,7 +341,8 @@ def capture_and_rank_problems(
             "points_weight": 0.0,
         },
         "total_candidates_evaluated": len(candidates),
-        "ranked_queue": selected,
+        "ranked_queue": selected,  # research backlog, including long shots
+        "dispatch_queue": eligible[:top_k] if top_k is not None else eligible,
         "receipt_sha256": receipt_sha,
     }
 
@@ -477,7 +508,17 @@ def build_dual_domain_candidate_pool(orchestrator_root: Path) -> List[Dict[str, 
             gdata = json.loads(guidance_path.read_text(encoding="utf-8"))
             for item in (gdata.get("top_open_cuts") or [])[:12]:
                 gid = str(item.get("gap_id", ""))
-                if not gid or gid in existing_ids or not item.get("open", True):
+                if not gid or not item.get("open", False):
+                    continue
+                # Historical snapshots remain in the research backlog, never in dispatch.
+                evidence = {k: item.get(k) for k in (
+                    "open", "hard_flag", "reported_users", "missing_local_imports", "imports",
+                    "statement", "generated", "finite_decidable", "is_root")}
+                evidence["active_claims"] = item.get("active_claims", 0)
+                if not 0 <= time.time() - float(gdata.get("observed_unix") or 0) <= 60:
+                    evidence["open"] = False
+                if gid in existing_ids:
+                    next(c for c in pool if c["problem_id"] == gid).update(evidence)
                     continue
                 desk = str(item.get("desk", "goldbach"))
                 pool.append(
@@ -488,6 +529,7 @@ def build_dual_domain_candidate_pool(orchestrator_root: Path) -> List[Dict[str, 
                         "title": str(item.get("en") or item.get("zh") or gid)[:140],
                         "description": str(item.get("en") or item.get("zh") or gid),
                         "lean_statement": str(item.get("statement") or "")[:900],
+                        **evidence,
                         "tags": [desk, "live_open_cut"],
                         "oracle_kind": "goldbach_lean4",
                         "closure_modules": max(16, 16 * (1 + len(item.get("imports") or []))),
@@ -516,7 +558,7 @@ def main() -> int:
             {
                 "points_weight": ranked["points_weight"],
                 "total_candidates": ranked["total_candidates_evaluated"],
-                "top_5": [
+                "dispatch_top_5": [
                     {
                         "rank": i + 1,
                         "problem_id": item["problem_id"],
@@ -526,7 +568,7 @@ def main() -> int:
                         "flagship": item["best_flagship_core"],
                         "wall_reason": item["wall_reason"],
                     }
-                    for i, item in enumerate(ranked["ranked_queue"][:5])
+                    for i, item in enumerate(ranked["dispatch_queue"][:5])
                 ],
                 "bottom_3_known_walls": [
                     {
