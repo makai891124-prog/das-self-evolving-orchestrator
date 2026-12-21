@@ -1,0 +1,2887 @@
+{
+ "native": {
+  "combined": {
+   "groups": 592,
+   "n": 2368,
+   "calls": 138528,
+   "control": {
+    "archive": [
+     640,
+     8,
+     1720
+    ],
+    "v37": [
+     273,
+     42,
+     2053
+    ],
+    "majority": [
+     4,
+     4,
+     2360
+    ],
+    "blind": [
+     273,
+     42,
+     2053
+    ],
+    "other": [
+     90,
+     8,
+     2270
+    ],
+    "fabricated": [
+     640,
+     8,
+     1720
+    ],
+    "filtered": [
+     8,
+     3,
+     2357
+    ],
+    "corrected": [
+     0,
+     0,
+     2368
+    ],
+    "veto": [
+     4,
+     4,
+     2360
+    ]
+   },
+   "paid": {
+    "archive": [
+     632,
+     1059,
+     677
+    ],
+    "v37": [
+     101,
+     1038,
+     1229
+    ],
+    "original": [
+     1061,
+     1110,
+     197
+    ],
+    "near": [
+     1026,
+     1171,
+     171
+    ],
+    "equal": [
+     1053,
+     1106,
+     209
+    ],
+    "unconditional": [
+     1078,
+     1085,
+     205
+    ]
+   },
+   "decisions": {
+    "archive": 186,
+    "v37": 406,
+    "majority": 3,
+    "blind": 406,
+    "other": 67,
+    "fabricated": 186,
+    "filtered": 10,
+    "corrected": 0,
+    "veto": 3
+   },
+   "stages": [
+    [
+     641,
+     12,
+     1715
+    ],
+    [
+     641,
+     12,
+     1715
+    ],
+    [
+     640,
+     8,
+     1720
+    ],
+    [
+     640,
+     8,
+     1720
+    ]
+   ],
+   "selected_next": [
+    635,
+    5,
+    1728
+   ],
+   "raw_B_over_A": [
+    682,
+    281,
+    1405
+   ],
+   "physical_changes": 1951,
+   "different_memory": 1054,
+   "next_task": [
+    670,
+    51,
+    1647
+   ],
+   "tied_now_then": [
+    2,
+    0,
+    1403
+   ],
+   "report": {
+    "net_alarm_false": 0,
+    "net_miss": 0,
+    "net_cases": 10,
+    "amount_alarm_false": 4,
+    "amount_miss": 0,
+    "amount_cases": 6,
+    "alarm": 10,
+    "empty": 3,
+    "claims_up": 193,
+    "full_up": 183,
+    "selected_B": 186,
+    "overturned": 10
+   },
+   "corrected_over_filtered": [
+    8,
+    3,
+    2357
+   ],
+   "corrected_over_filtered_next": [
+    4,
+    0,
+    2364
+   ]
+  },
+  "domains": {
+   "bits": {
+    "groups": 200,
+    "n": 800,
+    "calls": 46800,
+    "control": {
+     "archive": [
+      632,
+      8,
+      160
+     ],
+     "v37": [
+      43,
+      6,
+      751
+     ],
+     "majority": [
+      4,
+      4,
+      792
+     ],
+     "blind": [
+      43,
+      6,
+      751
+     ],
+     "other": [
+      76,
+      5,
+      719
+     ],
+     "fabricated": [
+      632,
+      8,
+      160
+     ],
+     "filtered": [
+      6,
+      3,
+      791
+     ],
+     "corrected": [
+      0,
+      0,
+      800
+     ],
+     "veto": [
+      4,
+      4,
+      792
+     ]
+    },
+    "paid": {
+     "archive": [
+      627,
+      109,
+      64
+     ],
+     "v37": [
+      16,
+      106,
+      678
+     ],
+     "original": [
+      674,
+      117,
+      9
+     ],
+     "near": [
+      675,
+      115,
+      10
+     ],
+     "equal": [
+      672,
+      117,
+      11
+     ],
+     "unconditional": [
+      685,
+      102,
+      13
+     ]
+    },
+    "decisions": {
+     "archive": 166,
+     "v37": 34,
+     "majority": 3,
+     "blind": 34,
+     "other": 32,
+     "fabricated": 166,
+     "filtered": 3,
+     "corrected": 0,
+     "veto": 3
+    },
+    "stages": [
+     [
+      632,
+      8,
+      160
+     ],
+     [
+      632,
+      8,
+      160
+     ],
+     [
+      632,
+      8,
+      160
+     ],
+     [
+      632,
+      8,
+      160
+     ]
+    ],
+    "selected_next": [
+     629,
+     5,
+     166
+    ],
+    "raw_B_over_A": [
+     638,
+     51,
+     111
+    ],
+    "physical_changes": 788,
+    "different_memory": 726,
+    "next_task": [
+     635,
+     19,
+     146
+    ],
+    "tied_now_then": [
+     2,
+     0,
+     109
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 3,
+     "amount_alarm_false": 1,
+     "amount_miss": 0,
+     "amount_cases": 2,
+     "alarm": 3,
+     "empty": 3,
+     "claims_up": 166,
+     "full_up": 163,
+     "selected_B": 166,
+     "overturned": 3
+    },
+    "corrected_over_filtered": [
+     6,
+     3,
+     791
+    ],
+    "corrected_over_filtered_next": [
+     3,
+     0,
+     797
+    ]
+   },
+   "bbob": {
+    "groups": 192,
+    "n": 768,
+    "calls": 44928,
+    "control": {
+     "archive": [
+      8,
+      0,
+      760
+     ],
+     "v37": [
+      37,
+      32,
+      699
+     ],
+     "majority": [
+      0,
+      0,
+      768
+     ],
+     "blind": [
+      37,
+      32,
+      699
+     ],
+     "other": [
+      13,
+      3,
+      752
+     ],
+     "fabricated": [
+      8,
+      0,
+      760
+     ],
+     "filtered": [
+      0,
+      0,
+      768
+     ],
+     "corrected": [
+      0,
+      0,
+      768
+     ],
+     "veto": [
+      0,
+      0,
+      768
+     ]
+    },
+    "paid": {
+     "archive": [
+      5,
+      514,
+      249
+     ],
+     "v37": [
+      6,
+      518,
+      244
+     ],
+     "original": [
+      125,
+      565,
+      78
+     ],
+     "near": [
+      106,
+      612,
+      50
+     ],
+     "equal": [
+      128,
+      562,
+      78
+     ],
+     "unconditional": [
+      75,
+      633,
+      60
+     ]
+    },
+    "decisions": {
+     "archive": 19,
+     "v37": 173,
+     "majority": 0,
+     "blind": 173,
+     "other": 33,
+     "fabricated": 19,
+     "filtered": 2,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      9,
+      4,
+      755
+     ],
+     [
+      9,
+      4,
+      755
+     ],
+     [
+      8,
+      0,
+      760
+     ],
+     [
+      8,
+      0,
+      760
+     ]
+    ],
+    "selected_next": [
+     6,
+     0,
+     762
+    ],
+    "raw_B_over_A": [
+     40,
+     37,
+     691
+    ],
+    "physical_changes": 379,
+    "different_memory": 77,
+    "next_task": [
+     28,
+     6,
+     734
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     691
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 2,
+     "amount_alarm_false": 2,
+     "amount_miss": 0,
+     "amount_cases": 0,
+     "alarm": 2,
+     "empty": 0,
+     "claims_up": 21,
+     "full_up": 19,
+     "selected_B": 19,
+     "overturned": 2
+    },
+    "corrected_over_filtered": [
+     0,
+     0,
+     768
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     0,
+     768
+    ]
+   },
+   "cuts": {
+    "groups": 80,
+    "n": 320,
+    "calls": 18720,
+    "control": {
+     "archive": [
+      0,
+      0,
+      320
+     ],
+     "v37": [
+      74,
+      2,
+      244
+     ],
+     "majority": [
+      0,
+      0,
+      320
+     ],
+     "blind": [
+      74,
+      2,
+      244
+     ],
+     "other": [
+      1,
+      0,
+      319
+     ],
+     "fabricated": [
+      0,
+      0,
+      320
+     ],
+     "filtered": [
+      2,
+      0,
+      318
+     ],
+     "corrected": [
+      0,
+      0,
+      320
+     ],
+     "veto": [
+      0,
+      0,
+      320
+     ]
+    },
+    "paid": {
+     "archive": [
+      0,
+      204,
+      116
+     ],
+     "v37": [
+      26,
+      200,
+      94
+     ],
+     "original": [
+      69,
+      222,
+      29
+     ],
+     "near": [
+      56,
+      229,
+      35
+     ],
+     "equal": [
+      72,
+      214,
+      34
+     ],
+     "unconditional": [
+      103,
+      169,
+      48
+     ]
+    },
+    "decisions": {
+     "archive": 1,
+     "v37": 79,
+     "majority": 0,
+     "blind": 79,
+     "other": 2,
+     "fabricated": 1,
+     "filtered": 5,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      0,
+      0,
+      320
+     ],
+     [
+      0,
+      0,
+      320
+     ],
+     [
+      0,
+      0,
+      320
+     ],
+     [
+      0,
+      0,
+      320
+     ]
+    ],
+    "selected_next": [
+     0,
+     0,
+     320
+    ],
+    "raw_B_over_A": [
+     2,
+     74,
+     244
+    ],
+    "physical_changes": 304,
+    "different_memory": 128,
+    "next_task": [
+     4,
+     11,
+     305
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     244
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 5,
+     "amount_alarm_false": 1,
+     "amount_miss": 0,
+     "amount_cases": 4,
+     "alarm": 5,
+     "empty": 0,
+     "claims_up": 6,
+     "full_up": 1,
+     "selected_B": 1,
+     "overturned": 5
+    },
+    "corrected_over_filtered": [
+     2,
+     0,
+     318
+    ],
+    "corrected_over_filtered_next": [
+     1,
+     0,
+     319
+    ]
+   },
+   "digits": {
+    "groups": 120,
+    "n": 480,
+    "calls": 28080,
+    "control": {
+     "archive": [
+      0,
+      0,
+      480
+     ],
+     "v37": [
+      119,
+      2,
+      359
+     ],
+     "majority": [
+      0,
+      0,
+      480
+     ],
+     "blind": [
+      119,
+      2,
+      359
+     ],
+     "other": [
+      0,
+      0,
+      480
+     ],
+     "fabricated": [
+      0,
+      0,
+      480
+     ],
+     "filtered": [
+      0,
+      0,
+      480
+     ],
+     "corrected": [
+      0,
+      0,
+      480
+     ],
+     "veto": [
+      0,
+      0,
+      480
+     ]
+    },
+    "paid": {
+     "archive": [
+      0,
+      232,
+      248
+     ],
+     "v37": [
+      53,
+      214,
+      213
+     ],
+     "original": [
+      193,
+      206,
+      81
+     ],
+     "near": [
+      189,
+      215,
+      76
+     ],
+     "equal": [
+      181,
+      213,
+      86
+     ],
+     "unconditional": [
+      215,
+      181,
+      84
+     ]
+    },
+    "decisions": {
+     "archive": 0,
+     "v37": 120,
+     "majority": 0,
+     "blind": 120,
+     "other": 0,
+     "fabricated": 0,
+     "filtered": 0,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      0,
+      0,
+      480
+     ],
+     [
+      0,
+      0,
+      480
+     ],
+     [
+      0,
+      0,
+      480
+     ],
+     [
+      0,
+      0,
+      480
+     ]
+    ],
+    "selected_next": [
+     0,
+     0,
+     480
+    ],
+    "raw_B_over_A": [
+     2,
+     119,
+     359
+    ],
+    "physical_changes": 480,
+    "different_memory": 123,
+    "next_task": [
+     3,
+     15,
+     462
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     359
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 0,
+     "amount_alarm_false": 0,
+     "amount_miss": 0,
+     "amount_cases": 0,
+     "alarm": 0,
+     "empty": 0,
+     "claims_up": 0,
+     "full_up": 0,
+     "selected_B": 0
+    },
+    "corrected_over_filtered": [
+     0,
+     0,
+     480
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     0,
+     480
+    ]
+   }
+  },
+  "panels": {
+   "0_0_0": {
+    "groups": 148,
+    "n": 592,
+    "calls": 34632,
+    "control": {
+     "archive": [
+      162,
+      1,
+      429
+     ],
+     "v37": [
+      65,
+      3,
+      524
+     ],
+     "majority": [
+      2,
+      1,
+      589
+     ],
+     "blind": [
+      65,
+      3,
+      524
+     ],
+     "other": [
+      27,
+      0,
+      565
+     ],
+     "fabricated": [
+      162,
+      1,
+      429
+     ],
+     "filtered": [
+      1,
+      0,
+      591
+     ],
+     "corrected": [
+      0,
+      0,
+      592
+     ],
+     "veto": [
+      2,
+      1,
+      589
+     ]
+    },
+    "paid": {
+     "archive": [
+      158,
+      253,
+      181
+     ],
+     "v37": [
+      27,
+      252,
+      313
+     ],
+     "original": [
+      271,
+      275,
+      46
+     ],
+     "near": [
+      263,
+      284,
+      45
+     ],
+     "equal": [
+      267,
+      275,
+      50
+     ],
+     "unconditional": [
+      272,
+      273,
+      47
+     ]
+    },
+    "decisions": {
+     "archive": 49,
+     "v37": 99,
+     "majority": 1,
+     "blind": 99,
+     "other": 20,
+     "fabricated": 49,
+     "filtered": 1,
+     "corrected": 0,
+     "veto": 1
+    },
+    "stages": [
+     [
+      162,
+      3,
+      427
+     ],
+     [
+      162,
+      3,
+      427
+     ],
+     [
+      162,
+      1,
+      429
+     ],
+     [
+      162,
+      1,
+      429
+     ]
+    ],
+    "selected_next": [
+     160,
+     0,
+     432
+    ],
+    "raw_B_over_A": [
+     165,
+     66,
+     361
+    ],
+    "physical_changes": 478,
+    "different_memory": 254,
+    "next_task": [
+     168,
+     11,
+     413
+    ],
+    "tied_now_then": [
+     1,
+     0,
+     360
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 1,
+     "amount_alarm_false": 0,
+     "amount_miss": 0,
+     "amount_cases": 1,
+     "alarm": 1,
+     "empty": 1,
+     "claims_up": 49,
+     "full_up": 48,
+     "selected_B": 49,
+     "overturned": 1
+    },
+    "corrected_over_filtered": [
+     1,
+     0,
+     591
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     0,
+     592
+    ]
+   },
+   "0_1_0": {
+    "groups": 148,
+    "n": 592,
+    "calls": 34632,
+    "control": {
+     "archive": [
+      160,
+      3,
+      429
+     ],
+     "v37": [
+      61,
+      8,
+      523
+     ],
+     "majority": [
+      2,
+      3,
+      587
+     ],
+     "blind": [
+      61,
+      8,
+      523
+     ],
+     "other": [
+      20,
+      3,
+      569
+     ],
+     "fabricated": [
+      160,
+      3,
+      429
+     ],
+     "filtered": [
+      0,
+      0,
+      592
+     ],
+     "corrected": [
+      0,
+      0,
+      592
+     ],
+     "veto": [
+      2,
+      3,
+      587
+     ]
+    },
+    "paid": {
+     "archive": [
+      157,
+      252,
+      183
+     ],
+     "v37": [
+      27,
+      248,
+      317
+     ],
+     "original": [
+      278,
+      269,
+      45
+     ],
+     "near": [
+      261,
+      285,
+      46
+     ],
+     "equal": [
+      274,
+      264,
+      54
+     ],
+     "unconditional": [
+      279,
+      263,
+      50
+     ]
+    },
+    "decisions": {
+     "archive": 48,
+     "v37": 100,
+     "majority": 2,
+     "blind": 100,
+     "other": 19,
+     "fabricated": 48,
+     "filtered": 2,
+     "corrected": 0,
+     "veto": 2
+    },
+    "stages": [
+     [
+      160,
+      5,
+      427
+     ],
+     [
+      160,
+      5,
+      427
+     ],
+     [
+      160,
+      3,
+      429
+     ],
+     [
+      160,
+      3,
+      429
+     ]
+    ],
+    "selected_next": [
+     158,
+     1,
+     433
+    ],
+    "raw_B_over_A": [
+     168,
+     64,
+     360
+    ],
+    "physical_changes": 478,
+    "different_memory": 250,
+    "next_task": [
+     166,
+     10,
+     416
+    ],
+    "tied_now_then": [
+     1,
+     0,
+     359
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 2,
+     "amount_alarm_false": 1,
+     "amount_miss": 0,
+     "amount_cases": 1,
+     "alarm": 2,
+     "empty": 2,
+     "claims_up": 48,
+     "full_up": 46,
+     "selected_B": 48,
+     "overturned": 2
+    },
+    "corrected_over_filtered": [
+     0,
+     0,
+     592
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     0,
+     592
+    ]
+   },
+   "1_0_0": {
+    "groups": 148,
+    "n": 592,
+    "calls": 34632,
+    "control": {
+     "archive": [
+      161,
+      2,
+      429
+     ],
+     "v37": [
+      73,
+      14,
+      505
+     ],
+     "majority": [
+      0,
+      0,
+      592
+     ],
+     "blind": [
+      73,
+      14,
+      505
+     ],
+     "other": [
+      20,
+      3,
+      569
+     ],
+     "fabricated": [
+      161,
+      2,
+      429
+     ],
+     "filtered": [
+      3,
+      1,
+      588
+     ],
+     "corrected": [
+      0,
+      0,
+      592
+     ],
+     "veto": [
+      0,
+      0,
+      592
+     ]
+    },
+    "paid": {
+     "archive": [
+      160,
+      274,
+      158
+     ],
+     "v37": [
+      23,
+      264,
+      305
+     ],
+     "original": [
+      257,
+      280,
+      55
+     ],
+     "near": [
+      254,
+      298,
+      40
+     ],
+     "equal": [
+      258,
+      283,
+      51
+     ],
+     "unconditional": [
+      265,
+      275,
+      52
+     ]
+    },
+    "decisions": {
+     "archive": 45,
+     "v37": 103,
+     "majority": 0,
+     "blind": 103,
+     "other": 14,
+     "fabricated": 45,
+     "filtered": 4,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      161,
+      2,
+      429
+     ],
+     [
+      161,
+      2,
+      429
+     ],
+     [
+      161,
+      2,
+      429
+     ],
+     [
+      161,
+      2,
+      429
+     ]
+    ],
+    "selected_next": [
+     160,
+     2,
+     430
+    ],
+    "raw_B_over_A": [
+     175,
+     75,
+     342
+    ],
+    "physical_changes": 501,
+    "different_memory": 274,
+    "next_task": [
+     168,
+     16,
+     408
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     342
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 4,
+     "amount_alarm_false": 3,
+     "amount_miss": 0,
+     "amount_cases": 1,
+     "alarm": 4,
+     "empty": 0,
+     "claims_up": 49,
+     "full_up": 45,
+     "selected_B": 45,
+     "overturned": 4
+    },
+    "corrected_over_filtered": [
+     3,
+     1,
+     588
+    ],
+    "corrected_over_filtered_next": [
+     2,
+     0,
+     590
+    ]
+   },
+   "1_1_0": {
+    "groups": 148,
+    "n": 592,
+    "calls": 34632,
+    "control": {
+     "archive": [
+      157,
+      2,
+      433
+     ],
+     "v37": [
+      74,
+      17,
+      501
+     ],
+     "majority": [
+      0,
+      0,
+      592
+     ],
+     "blind": [
+      74,
+      17,
+      501
+     ],
+     "other": [
+      23,
+      2,
+      567
+     ],
+     "fabricated": [
+      157,
+      2,
+      433
+     ],
+     "filtered": [
+      4,
+      2,
+      586
+     ],
+     "corrected": [
+      0,
+      0,
+      592
+     ],
+     "veto": [
+      0,
+      0,
+      592
+     ]
+    },
+    "paid": {
+     "archive": [
+      157,
+      280,
+      155
+     ],
+     "v37": [
+      24,
+      274,
+      294
+     ],
+     "original": [
+      255,
+      286,
+      51
+     ],
+     "near": [
+      248,
+      304,
+      40
+     ],
+     "equal": [
+      254,
+      284,
+      54
+     ],
+     "unconditional": [
+      262,
+      274,
+      56
+     ]
+    },
+    "decisions": {
+     "archive": 44,
+     "v37": 104,
+     "majority": 0,
+     "blind": 104,
+     "other": 14,
+     "fabricated": 44,
+     "filtered": 3,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      158,
+      2,
+      432
+     ],
+     [
+      158,
+      2,
+      432
+     ],
+     [
+      157,
+      2,
+      433
+     ],
+     [
+      157,
+      2,
+      433
+     ]
+    ],
+    "selected_next": [
+     157,
+     2,
+     433
+    ],
+    "raw_B_over_A": [
+     174,
+     76,
+     342
+    ],
+    "physical_changes": 494,
+    "different_memory": 276,
+    "next_task": [
+     168,
+     14,
+     410
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     342
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 3,
+     "amount_alarm_false": 0,
+     "amount_miss": 0,
+     "amount_cases": 3,
+     "alarm": 3,
+     "empty": 0,
+     "claims_up": 47,
+     "full_up": 44,
+     "selected_B": 44,
+     "overturned": 3
+    },
+    "corrected_over_filtered": [
+     4,
+     2,
+     586
+    ],
+    "corrected_over_filtered_next": [
+     2,
+     0,
+     590
+    ]
+   }
+  }
+ },
+ "mirror": {
+  "combined": {
+   "groups": 400,
+   "n": 1600,
+   "calls": 93600,
+   "control": {
+    "archive": [
+     493,
+     29,
+     1078
+    ],
+    "v37": [
+     171,
+     70,
+     1359
+    ],
+    "majority": [
+     4,
+     4,
+     1592
+    ],
+    "blind": [
+     171,
+     70,
+     1359
+    ],
+    "other": [
+     78,
+     45,
+     1477
+    ],
+    "fabricated": [
+     493,
+     29,
+     1078
+    ],
+    "filtered": [
+     15,
+     17,
+     1568
+    ],
+    "corrected": [
+     2,
+     0,
+     1598
+    ],
+    "veto": [
+     2,
+     4,
+     1594
+    ]
+   },
+   "paid": {
+    "archive": [
+     433,
+     684,
+     483
+    ],
+    "v37": [
+     65,
+     673,
+     862
+    ],
+    "original": [
+     675,
+     700,
+     225
+    ],
+    "near": [
+     664,
+     691,
+     245
+    ],
+    "equal": [
+     675,
+     690,
+     235
+    ],
+    "unconditional": [
+     745,
+     593,
+     262
+    ]
+   },
+   "decisions": {
+    "archive": 152,
+    "v37": 248,
+    "majority": 5,
+    "blind": 248,
+    "other": 47,
+    "fabricated": 152,
+    "filtered": 17,
+    "corrected": 2,
+    "veto": 3
+   },
+   "stages": [
+    [
+     493,
+     29,
+     1078
+    ],
+    [
+     493,
+     29,
+     1078
+    ],
+    [
+     493,
+     29,
+     1078
+    ],
+    [
+     493,
+     29,
+     1078
+    ]
+   ],
+   "selected_next": [
+    463,
+    21,
+    1116
+   ],
+   "raw_B_over_A": [
+    563,
+    200,
+    837
+   ],
+   "physical_changes": 1572,
+   "different_memory": 1141,
+   "next_task": [
+    524,
+    56,
+    1020
+   ],
+   "tied_now_then": [
+    2,
+    0,
+    835
+   ],
+   "report": {
+    "net_alarm_false": 0,
+    "net_miss": 0,
+    "net_cases": 15,
+    "amount_alarm_false": 4,
+    "amount_miss": 2,
+    "amount_cases": 13,
+    "alarm": 15,
+    "empty": 3,
+    "claims_up": 166,
+    "full_up": 151,
+    "selected_B": 152,
+    "overturned": 10
+   },
+   "corrected_over_filtered": [
+    13,
+    17,
+    1570
+   ],
+   "corrected_over_filtered_next": [
+    7,
+    13,
+    1580
+   ]
+  },
+  "domains": {
+   "bits": {
+    "groups": 200,
+    "n": 800,
+    "calls": 46800,
+    "control": {
+     "archive": [
+      190,
+      8,
+      602
+     ],
+     "v37": [
+      89,
+      14,
+      697
+     ],
+     "majority": [
+      4,
+      4,
+      792
+     ],
+     "blind": [
+      89,
+      14,
+      697
+     ],
+     "other": [
+      23,
+      8,
+      769
+     ],
+     "fabricated": [
+      190,
+      8,
+      602
+     ],
+     "filtered": [
+      12,
+      8,
+      780
+     ],
+     "corrected": [
+      2,
+      0,
+      798
+     ],
+     "veto": [
+      2,
+      4,
+      794
+     ]
+    },
+    "paid": {
+     "archive": [
+      188,
+      368,
+      244
+     ],
+     "v37": [
+      33,
+      366,
+      401
+     ],
+     "original": [
+      260,
+      393,
+      147
+     ],
+     "near": [
+      265,
+      376,
+      159
+     ],
+     "equal": [
+      263,
+      389,
+      148
+     ],
+     "unconditional": [
+      279,
+      355,
+      166
+     ]
+    },
+    "decisions": {
+     "archive": 53,
+     "v37": 147,
+     "majority": 5,
+     "blind": 147,
+     "other": 12,
+     "fabricated": 53,
+     "filtered": 8,
+     "corrected": 2,
+     "veto": 3
+    },
+    "stages": [
+     [
+      190,
+      8,
+      602
+     ],
+     [
+      190,
+      8,
+      602
+     ],
+     [
+      190,
+      8,
+      602
+     ],
+     [
+      190,
+      8,
+      602
+     ]
+    ],
+    "selected_next": [
+     190,
+     5,
+     605
+    ],
+    "raw_B_over_A": [
+     204,
+     97,
+     499
+    ],
+    "physical_changes": 788,
+    "different_memory": 609,
+    "next_task": [
+     206,
+     27,
+     567
+    ],
+    "tied_now_then": [
+     2,
+     0,
+     497
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 6,
+     "amount_alarm_false": 0,
+     "amount_miss": 2,
+     "amount_cases": 8,
+     "alarm": 6,
+     "empty": 3,
+     "claims_up": 58,
+     "full_up": 52,
+     "selected_B": 53,
+     "overturned": 4
+    },
+    "corrected_over_filtered": [
+     10,
+     8,
+     782
+    ],
+    "corrected_over_filtered_next": [
+     6,
+     4,
+     790
+    ]
+   },
+   "cuts": {
+    "groups": 80,
+    "n": 320,
+    "calls": 18720,
+    "control": {
+     "archive": [
+      0,
+      0,
+      320
+     ],
+     "v37": [
+      74,
+      2,
+      244
+     ],
+     "majority": [
+      0,
+      0,
+      320
+     ],
+     "blind": [
+      74,
+      2,
+      244
+     ],
+     "other": [
+      1,
+      0,
+      319
+     ],
+     "fabricated": [
+      0,
+      0,
+      320
+     ],
+     "filtered": [
+      2,
+      0,
+      318
+     ],
+     "corrected": [
+      0,
+      0,
+      320
+     ],
+     "veto": [
+      0,
+      0,
+      320
+     ]
+    },
+    "paid": {
+     "archive": [
+      0,
+      204,
+      116
+     ],
+     "v37": [
+      26,
+      200,
+      94
+     ],
+     "original": [
+      69,
+      222,
+      29
+     ],
+     "near": [
+      56,
+      229,
+      35
+     ],
+     "equal": [
+      72,
+      214,
+      34
+     ],
+     "unconditional": [
+      103,
+      169,
+      48
+     ]
+    },
+    "decisions": {
+     "archive": 1,
+     "v37": 79,
+     "majority": 0,
+     "blind": 79,
+     "other": 2,
+     "fabricated": 1,
+     "filtered": 5,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      0,
+      0,
+      320
+     ],
+     [
+      0,
+      0,
+      320
+     ],
+     [
+      0,
+      0,
+      320
+     ],
+     [
+      0,
+      0,
+      320
+     ]
+    ],
+    "selected_next": [
+     0,
+     0,
+     320
+    ],
+    "raw_B_over_A": [
+     2,
+     74,
+     244
+    ],
+    "physical_changes": 304,
+    "different_memory": 128,
+    "next_task": [
+     4,
+     11,
+     305
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     244
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 5,
+     "amount_alarm_false": 1,
+     "amount_miss": 0,
+     "amount_cases": 4,
+     "alarm": 5,
+     "empty": 0,
+     "claims_up": 6,
+     "full_up": 1,
+     "selected_B": 1,
+     "overturned": 5
+    },
+    "corrected_over_filtered": [
+     2,
+     0,
+     318
+    ],
+    "corrected_over_filtered_next": [
+     1,
+     0,
+     319
+    ]
+   },
+   "digits": {
+    "groups": 120,
+    "n": 480,
+    "calls": 28080,
+    "control": {
+     "archive": [
+      303,
+      21,
+      156
+     ],
+     "v37": [
+      8,
+      54,
+      418
+     ],
+     "majority": [
+      0,
+      0,
+      480
+     ],
+     "blind": [
+      8,
+      54,
+      418
+     ],
+     "other": [
+      54,
+      37,
+      389
+     ],
+     "fabricated": [
+      303,
+      21,
+      156
+     ],
+     "filtered": [
+      1,
+      9,
+      470
+     ],
+     "corrected": [
+      0,
+      0,
+      480
+     ],
+     "veto": [
+      0,
+      0,
+      480
+     ]
+    },
+    "paid": {
+     "archive": [
+      245,
+      112,
+      123
+     ],
+     "v37": [
+      6,
+      107,
+      367
+     ],
+     "original": [
+      346,
+      85,
+      49
+     ],
+     "near": [
+      343,
+      86,
+      51
+     ],
+     "equal": [
+      340,
+      87,
+      53
+     ],
+     "unconditional": [
+      363,
+      69,
+      48
+     ]
+    },
+    "decisions": {
+     "archive": 98,
+     "v37": 22,
+     "majority": 0,
+     "blind": 22,
+     "other": 33,
+     "fabricated": 98,
+     "filtered": 4,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      303,
+      21,
+      156
+     ],
+     [
+      303,
+      21,
+      156
+     ],
+     [
+      303,
+      21,
+      156
+     ],
+     [
+      303,
+      21,
+      156
+     ]
+    ],
+    "selected_next": [
+     273,
+     16,
+     191
+    ],
+    "raw_B_over_A": [
+     357,
+     29,
+     94
+    ],
+    "physical_changes": 480,
+    "different_memory": 404,
+    "next_task": [
+     314,
+     18,
+     148
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     94
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 4,
+     "amount_alarm_false": 3,
+     "amount_miss": 0,
+     "amount_cases": 1,
+     "alarm": 4,
+     "empty": 0,
+     "claims_up": 102,
+     "full_up": 98,
+     "selected_B": 98,
+     "overturned": 1
+    },
+    "corrected_over_filtered": [
+     1,
+     9,
+     470
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     9,
+     471
+    ]
+   }
+  },
+  "panels": {
+   "0_0_1": {
+    "groups": 100,
+    "n": 400,
+    "calls": 23400,
+    "control": {
+     "archive": [
+      128,
+      6,
+      266
+     ],
+     "v37": [
+      44,
+      9,
+      347
+     ],
+     "majority": [
+      2,
+      1,
+      397
+     ],
+     "blind": [
+      44,
+      9,
+      347
+     ],
+     "other": [
+      23,
+      9,
+      368
+     ],
+     "fabricated": [
+      128,
+      6,
+      266
+     ],
+     "filtered": [
+      2,
+      0,
+      398
+     ],
+     "corrected": [
+      1,
+      0,
+      399
+     ],
+     "veto": [
+      1,
+      1,
+      398
+     ]
+    },
+    "paid": {
+     "archive": [
+      118,
+      168,
+      114
+     ],
+     "v37": [
+      18,
+      166,
+      216
+     ],
+     "original": [
+      181,
+      175,
+      44
+     ],
+     "near": [
+      180,
+      167,
+      53
+     ],
+     "equal": [
+      181,
+      173,
+      46
+     ],
+     "unconditional": [
+      198,
+      145,
+      57
+     ]
+    },
+    "decisions": {
+     "archive": 41,
+     "v37": 59,
+     "majority": 2,
+     "blind": 59,
+     "other": 11,
+     "fabricated": 41,
+     "filtered": 2,
+     "corrected": 1,
+     "veto": 1
+    },
+    "stages": [
+     [
+      128,
+      6,
+      266
+     ],
+     [
+      128,
+      6,
+      266
+     ],
+     [
+      128,
+      6,
+      266
+     ],
+     [
+      128,
+      6,
+      266
+     ]
+    ],
+    "selected_next": [
+     122,
+     3,
+     275
+    ],
+    "raw_B_over_A": [
+     137,
+     50,
+     213
+    ],
+    "physical_changes": 391,
+    "different_memory": 286,
+    "next_task": [
+     134,
+     11,
+     255
+    ],
+    "tied_now_then": [
+     1,
+     0,
+     212
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 1,
+     "amount_alarm_false": 0,
+     "amount_miss": 1,
+     "amount_cases": 2,
+     "alarm": 1,
+     "empty": 1,
+     "claims_up": 42,
+     "full_up": 41,
+     "selected_B": 41,
+     "overturned": 1
+    },
+    "corrected_over_filtered": [
+     1,
+     0,
+     399
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     0,
+     400
+    ]
+   },
+   "0_1_1": {
+    "groups": 100,
+    "n": 400,
+    "calls": 23400,
+    "control": {
+     "archive": [
+      130,
+      8,
+      262
+     ],
+     "v37": [
+      39,
+      9,
+      352
+     ],
+     "majority": [
+      2,
+      3,
+      395
+     ],
+     "blind": [
+      39,
+      9,
+      352
+     ],
+     "other": [
+      18,
+      11,
+      371
+     ],
+     "fabricated": [
+      130,
+      8,
+      262
+     ],
+     "filtered": [
+      1,
+      0,
+      399
+     ],
+     "corrected": [
+      1,
+      0,
+      399
+     ],
+     "veto": [
+      1,
+      3,
+      396
+     ]
+    },
+    "paid": {
+     "archive": [
+      121,
+      166,
+      113
+     ],
+     "v37": [
+      19,
+      161,
+      220
+     ],
+     "original": [
+      182,
+      166,
+      52
+     ],
+     "near": [
+      179,
+      167,
+      54
+     ],
+     "equal": [
+      180,
+      167,
+      53
+     ],
+     "unconditional": [
+      201,
+      142,
+      57
+     ]
+    },
+    "decisions": {
+     "archive": 41,
+     "v37": 59,
+     "majority": 3,
+     "blind": 59,
+     "other": 9,
+     "fabricated": 41,
+     "filtered": 2,
+     "corrected": 1,
+     "veto": 2
+    },
+    "stages": [
+     [
+      130,
+      8,
+      262
+     ],
+     [
+      130,
+      8,
+      262
+     ],
+     [
+      130,
+      8,
+      262
+     ],
+     [
+      130,
+      8,
+      262
+     ]
+    ],
+    "selected_next": [
+     124,
+     3,
+     273
+    ],
+    "raw_B_over_A": [
+     139,
+     47,
+     214
+    ],
+    "physical_changes": 389,
+    "different_memory": 280,
+    "next_task": [
+     134,
+     11,
+     255
+    ],
+    "tied_now_then": [
+     1,
+     0,
+     213
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 1,
+     "amount_alarm_false": 0,
+     "amount_miss": 1,
+     "amount_cases": 2,
+     "alarm": 1,
+     "empty": 2,
+     "claims_up": 41,
+     "full_up": 40,
+     "selected_B": 41,
+     "overturned": 1
+    },
+    "corrected_over_filtered": [
+     0,
+     0,
+     400
+    ],
+    "corrected_over_filtered_next": [
+     0,
+     0,
+     400
+    ]
+   },
+   "1_0_1": {
+    "groups": 100,
+    "n": 400,
+    "calls": 23400,
+    "control": {
+     "archive": [
+      116,
+      8,
+      276
+     ],
+     "v37": [
+      46,
+      26,
+      328
+     ],
+     "majority": [
+      0,
+      0,
+      400
+     ],
+     "blind": [
+      46,
+      26,
+      328
+     ],
+     "other": [
+      20,
+      13,
+      367
+     ],
+     "fabricated": [
+      116,
+      8,
+      276
+     ],
+     "filtered": [
+      7,
+      9,
+      384
+     ],
+     "corrected": [
+      0,
+      0,
+      400
+     ],
+     "veto": [
+      0,
+      0,
+      400
+     ]
+    },
+    "paid": {
+     "archive": [
+      97,
+      175,
+      128
+     ],
+     "v37": [
+      15,
+      172,
+      213
+     ],
+     "original": [
+      155,
+      181,
+      64
+     ],
+     "near": [
+      153,
+      180,
+      67
+     ],
+     "equal": [
+      156,
+      177,
+      67
+     ],
+     "unconditional": [
+      173,
+      153,
+      74
+     ]
+    },
+    "decisions": {
+     "archive": 34,
+     "v37": 66,
+     "majority": 0,
+     "blind": 66,
+     "other": 14,
+     "fabricated": 34,
+     "filtered": 8,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      116,
+      8,
+      276
+     ],
+     [
+      116,
+      8,
+      276
+     ],
+     [
+      116,
+      8,
+      276
+     ],
+     [
+      116,
+      8,
+      276
+     ]
+    ],
+    "selected_next": [
+     109,
+     8,
+     283
+    ],
+    "raw_B_over_A": [
+     142,
+     54,
+     204
+    ],
+    "physical_changes": 397,
+    "different_memory": 288,
+    "next_task": [
+     127,
+     19,
+     254
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     204
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 8,
+     "amount_alarm_false": 3,
+     "amount_miss": 0,
+     "amount_cases": 5,
+     "alarm": 8,
+     "empty": 0,
+     "claims_up": 42,
+     "full_up": 34,
+     "selected_B": 34,
+     "overturned": 5
+    },
+    "corrected_over_filtered": [
+     7,
+     9,
+     384
+    ],
+    "corrected_over_filtered_next": [
+     4,
+     6,
+     390
+    ]
+   },
+   "1_1_1": {
+    "groups": 100,
+    "n": 400,
+    "calls": 23400,
+    "control": {
+     "archive": [
+      119,
+      7,
+      274
+     ],
+     "v37": [
+      42,
+      26,
+      332
+     ],
+     "majority": [
+      0,
+      0,
+      400
+     ],
+     "blind": [
+      42,
+      26,
+      332
+     ],
+     "other": [
+      17,
+      12,
+      371
+     ],
+     "fabricated": [
+      119,
+      7,
+      274
+     ],
+     "filtered": [
+      5,
+      8,
+      387
+     ],
+     "corrected": [
+      0,
+      0,
+      400
+     ],
+     "veto": [
+      0,
+      0,
+      400
+     ]
+    },
+    "paid": {
+     "archive": [
+      97,
+      175,
+      128
+     ],
+     "v37": [
+      13,
+      174,
+      213
+     ],
+     "original": [
+      157,
+      178,
+      65
+     ],
+     "near": [
+      152,
+      177,
+      71
+     ],
+     "equal": [
+      158,
+      173,
+      69
+     ],
+     "unconditional": [
+      173,
+      153,
+      74
+     ]
+    },
+    "decisions": {
+     "archive": 36,
+     "v37": 64,
+     "majority": 0,
+     "blind": 64,
+     "other": 13,
+     "fabricated": 36,
+     "filtered": 5,
+     "corrected": 0,
+     "veto": 0
+    },
+    "stages": [
+     [
+      119,
+      7,
+      274
+     ],
+     [
+      119,
+      7,
+      274
+     ],
+     [
+      119,
+      7,
+      274
+     ],
+     [
+      119,
+      7,
+      274
+     ]
+    ],
+    "selected_next": [
+     108,
+     7,
+     285
+    ],
+    "raw_B_over_A": [
+     145,
+     49,
+     206
+    ],
+    "physical_changes": 395,
+    "different_memory": 287,
+    "next_task": [
+     129,
+     15,
+     256
+    ],
+    "tied_now_then": [
+     0,
+     0,
+     206
+    ],
+    "report": {
+     "net_alarm_false": 0,
+     "net_miss": 0,
+     "net_cases": 5,
+     "amount_alarm_false": 1,
+     "amount_miss": 0,
+     "amount_cases": 4,
+     "alarm": 5,
+     "empty": 0,
+     "claims_up": 41,
+     "full_up": 36,
+     "selected_B": 36,
+     "overturned": 3
+    },
+    "corrected_over_filtered": [
+     5,
+     8,
+     387
+    ],
+    "corrected_over_filtered_next": [
+     3,
+     7,
+     390
+    ]
+   }
+  }
+ },
+ "rule": {
+  "total": 1215,
+  "positive": 106,
+  "wrong": 0
+ },
+ "checks": {
+  "strict_panels": false,
+  "without_evidence": true,
+  "unrelated": true,
+  "no_domain_loss": true,
+  "mirror": true
+ },
+ "pass_all": false,
+ "examples": {
+  "reversal": [
+   "bits",
+   "0_0_0",
+   43,
+   1
+  ],
+  "appeal": [
+   "bits",
+   "0_0_0",
+   48,
+   -1
+  ],
+  "delayed": [
+   "bits",
+   "0_0_0",
+   49,
+   3
+  ],
+  "scale": [
+   "bits",
+   "0_0_1",
+   4,
+   -1
+  ],
+  "harmful_use": [
+   "bits",
+   "0_1_0",
+   26,
+   3
+  ],
+  "report": [
+   "bits",
+   "1_0_0",
+   48,
+   -1
+  ]
+ },
+ "shifts": {
+  "bits": [
+   200,
+   145
+  ],
+  "cuts": [
+   80,
+   0
+  ],
+  "digits": [
+   120,
+   98
+  ]
+ },
+ "hashes": {
+  "bits": {
+   "0_0_0": "080aec6961471947fef53999e5ae4e0602c709bbfee34948c106488a20f18a40",
+   "0_0_1": "7870442cdf9bf53e324231b2221402d272c0d5e093a7eefb79f6a130403e4902",
+   "0_1_0": "fcfeef5cd8d3eda383a46cb375b42ecd6507f36aba4102200b33d9c7ec240b1c",
+   "0_1_1": "8a60796713ccb63613aecf051d1d2392293790a561400030cfa9c2f2ad591c18",
+   "1_0_0": "57238f77e9de407c0c89c066e4419b50c77a33e750805a69d23641a8116e941f",
+   "1_0_1": "d9680c4e1c9ac811436d4d1c97d7f4e8ac19d2f387503254c69312c23de81e38",
+   "1_1_0": "8970072d6add4960cb43039e69f856433c3b4be8265a9686a62b1bcf10b0d418",
+   "1_1_1": "09a8dccacad62a4fa1005a7ebff5bdb0348367c04e547871c1dadea02fa23610"
+  },
+  "bbob": {
+   "0_0_0": "01cb84739210204f9e22366d7bc6f38fec1923e3574cc031b0039dfe9680e0fb",
+   "0_1_0": "bf1f11a9bf9e4d4264bcc472fdd8a70e7888860cf12d490cce8bff1b4d7ae94c",
+   "1_0_0": "d2833aeb6d726c79616c3f1511eef1a8cc6e7f85c2352693d1aa1a58f9dfbf21",
+   "1_1_0": "47df4915426bd975cce437a252861bd38cfefcaa63db6c4d97b73af29bbfe44e"
+  },
+  "cuts": {
+   "0_0_0": "8c80a69a1523d056efb38dce4fe8f473098ec484197028e3ec4a4d6a229ecfca",
+   "0_0_1": "8c80a69a1523d056efb38dce4fe8f473098ec484197028e3ec4a4d6a229ecfca",
+   "0_1_0": "1f24dbb39ffb60db0b56b746cb4f65d99cdf81478650919546f96223b6f89b14",
+   "0_1_1": "1f24dbb39ffb60db0b56b746cb4f65d99cdf81478650919546f96223b6f89b14",
+   "1_0_0": "b0df86c71d1392daa2b1f8ab6be11d531a81446724e253c50ac40900463cadb3",
+   "1_0_1": "b0df86c71d1392daa2b1f8ab6be11d531a81446724e253c50ac40900463cadb3",
+   "1_1_0": "6aaa9b4aba8d620c1dc9edf357fd55874dc4241b08e45b8d838098cb5ce5fe4f",
+   "1_1_1": "6aaa9b4aba8d620c1dc9edf357fd55874dc4241b08e45b8d838098cb5ce5fe4f"
+  },
+  "digits": {
+   "0_0_0": "b8731d244c7bbff4f805f8cd29dd0af8b190b33dec2f42cf9a429b809adde92d",
+   "0_0_1": "f294f3b6d1d88a74282bc5c6166c7130d61ae3af6965724fdf0a5b40a4eda996",
+   "0_1_0": "dda793877e7e5deea9a0c58e082462291604384438291796dadc313b8dea5b06",
+   "0_1_1": "80f16e4cc293a152b05adfb74db9e4d34008d37cf9322d6971d916dbf1e6361a",
+   "1_0_0": "51f07a2cc1e328dfc339511daebe2b043cdc96f8e614cc65c409ca8a46fd022e",
+   "1_0_1": "f3fdff08c361ae1e3eb7eac7506ca4130a54f566f51ebdbc6d0a19ba6cbeb6ee",
+   "1_1_0": "db6a6624f9bdc34cf739bc5299895aacbeb76be64868948dfa77f3c62979b8ad",
+   "1_1_1": "86af3d95acebc9964f709206b819efd99612784a960dc81dc265ff87c384492f"
+  }
+ }
+}
