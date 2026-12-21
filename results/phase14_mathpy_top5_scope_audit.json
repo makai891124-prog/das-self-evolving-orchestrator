@@ -1,0 +1,351 @@
+{
+  "schema": "phase14_mathpy_top5_scope_audit.v1",
+  "source_repo": "makai891124-prog/mathpy",
+  "source_sha": "eeea77e048669beec288e19728f15686a17872ba",
+  "points_weight": 0.0,
+  "yaml_pdf_count": 199,
+  "contents_pdf_count": 748,
+  "total_unique_pdf_refs_in_top5": 27,
+  "matrix_totals": {
+    "YC": 11,
+    "-C": 15,
+    "Y-": 0,
+    "--": 1
+  },
+  "families": [
+    {
+      "doc": "lean/docs/140.md",
+      "family_id": "140",
+      "topic": "Memory-sample lower bounds in noiseless Gaussian regression",
+      "title_line": "# Memory–sample lower bounds for noiseless Gaussian regression",
+      "doc_sha256": "71f6b45431c698c92960574de306b727271ea53b7b9e6b6a099d22f5a2336dd3",
+      "doc_bytes": 7886,
+      "doc_lines": 49,
+      "prior_cev_score": 0.8575,
+      "unique_pdf_count": 6,
+      "matrix_counts": {
+        "YC": 5,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Localization-costs-and-information-growth-for-exact-Gaussian-observations-September-27-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Memory-and-precision-in-noiseless-Gaussian-regression-September-27-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Posterior-replicas-and-conditional-information-in-Gaussian-regression-September-27-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Projection-moments-positive-cap-domination-and-Riesz-estimates-on-the-sphere-September-27-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Replacing-Gaussian-observations-in-memory-constrained-inference-September-27-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "In noiseless Gaussian regression, a learner observes inner products of an unknown unit vector in $\\mathbb R^d$ with independent standard Gaussian vectors. The formalization proves that, for every fixed $A>0$, there is $c_A>0$ such that, in ",
+        "For memory $o(d^2)$, the constant can be universal, and the selected statement also permits success at least $2/3$ separately for every signal. The linked supporting results include inverse Gram-matrix moments, exact-projection densities, r",
+        "The paper studies how posterior replicas—independent signals drawn conditionally on the same observed data—control information in noiseless Gaussian regression. The formalization establishes the equal-label identity for finite measures, its",
+        "For a learner using $M(d)=o(d^2)$ bits of memory, the resulting bound says that, for sufficiently large $d$ and $0<\\varepsilon\\le1/10$, success probability at least $2/3$ under the uniform unit-sphere prior requires $T\\ge c d\\log(1/\\varepsi"
+      ],
+      "points_weight": 0.0,
+      "base_toolkit_mapping": [
+        "M07",
+        "M03"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M33 (Cycle 6 planned)"
+      ]
+    },
+    {
+      "doc": "lean/docs/238.md",
+      "family_id": "238",
+      "topic": "Optimal logarithmic mixing of the Thorp shuffle",
+      "title_line": "# Optimal logarithmic mixing of the Thorp shuffle",
+      "doc_sha256": "90935144b3f4346476ff852911ad709fe354446bc383e291db4afb90a98aaa49",
+      "doc_bytes": 9797,
+      "doc_lines": 64,
+      "prior_cev_score": 0.835,
+      "unique_pdf_count": 10,
+      "matrix_counts": {
+        "YC": 3,
+        "-C": 7,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/A-strict-four-row-permanent-inequality-and-permutation-moments-September-26-2026/main.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Compatibility-entropy-and-the-spectrum-of-a-Thorp-sweep-September-26-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Conditional-coordinate-sweeps-and-analytic-transfer-September-26-2026/main.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Conditional-permutations-in-a-revealed-switching-environment-September-26-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/From-partial-permutation-information-to-Fourier-bounds-September-26-2026/main.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Random-subspace-tests-and-trace-smoothing-for-coordinate-sweeps-September-26-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Row-column-symmetry-and-contraction-of-coordinate-sweeps-September-26-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Signed-tensor-densities-and-diagram-budgets-for-coordinate-sweeps-September-26-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization proves optimal-order mixing of the Thorp shuffle on $2^d$ cards. After $1600d$ complete shuffles, the full permutation law converges in total variation to uniform as $d\\to\\infty$, uniformly over initial decks. Together wit",
+        "The linked supporting results include frame and conditional-list estimates, regular trace and spectral bounds, signed moments, and full-density $L^2$ control. They also bound reciprocal Specht-dimension sums and give the eight-block Fourier",
+        "The formalized supporting result turns bounds on partial-permutation cosets into Fourier bounds. Partition a finite set into $b\\ge1$ nonempty blocks, and let $f\\ge0$ be a subprobability weight on its symmetric group whose left-coset masses ",
+        "The paper's asymptotic conclusion about the product of two random permutations is outside this selected finite estimate."
+      ],
+      "points_weight": 0.0,
+      "base_toolkit_mapping": [
+        "M17",
+        "M12"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M33 (Cycle 6 planned)"
+      ]
+    },
+    {
+      "doc": "lean/docs/227.md",
+      "family_id": "227",
+      "topic": "Critical Sherrington-Kirkpatrick autocorrelation processes",
+      "title_line": "# Critical SK autocorrelation processes and dynamics across the temperature transition",
+      "doc_sha256": "ecacd9dd0af0bf4f53804288815f2b6d286dcfd2abae45f11b0de7a99ab3f863",
+      "doc_bytes": 4377,
+      "doc_lines": 34,
+      "prior_cev_score": 0.7975,
+      "unique_pdf_count": 4,
+      "matrix_counts": {
+        "YC": 1,
+        "-C": 3,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/main.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Critical-slowing-down-in-the-Sherrington-Kirkpatrick-model-September-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Cutoff-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Stretched-exponential-barriers-for-typical-SK-initial-states-September-24-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "For every fixed inverse temperature $0<\\beta<1$, the formalization proves a dimension-independent Poincaré inequality for the zero-field Gaussian Sherrington–Kirkpatrick model with probability tending to one over the disorder. Equivalently,",
+        "The formalized supporting result proves ratio cutoff for discrete single-site heat-bath dynamics in the zero-field Gaussian Sherrington–Kirkpatrick model for $0\\le\\beta<1/2$. For every $0<\\varepsilon<1/2$ and $\\eta>0$, the probability over ",
+        "The paper's full range $\\beta<1$, explicit cutoff location, and continuous-time conclusion are outside this selected statement.",
+        "At criticality in the zero-field Sherrington–Kirkpatrick model, the formalization proves that for every fixed $\\varepsilon>0$, the continuous-time mixing time lies between $n^{2/3-\\varepsilon}$ and $e^{\\varepsilon n}$, and the discrete-time"
+      ],
+      "points_weight": 0.0,
+      "base_toolkit_mapping": [
+        "M06",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M33 (Cycle 6 planned)"
+      ]
+    },
+    {
+      "doc": "lean/docs/376.md",
+      "family_id": "376",
+      "topic": "Universal computation in forced Navier-Stokes flows",
+      "title_line": "# Universal computation in forced Navier–Stokes flows",
+      "doc_sha256": "364be27f3ccd8f7b09e2ae9ab18ffcb5c5ad26665d44711abea51d2cd7b51bcc",
+      "doc_bytes": 5001,
+      "doc_lines": 37,
+      "prior_cev_score": 0.7975,
+      "unique_pdf_count": 4,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 3,
+        "Y-": 0,
+        "--": 1
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026/manuscript.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Geometric-Programs-for-Solenoidal-Forcing-September-27-2026/manuscript.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Incompressible-Box-Transport-and-Finite-Computation-September-27-2026/manuscript.pdf",
+          "in_yaml": false,
+          "in_contents": false,
+          "matrix_code": "--"
+        },
+        {
+          "path": "preprints/Velocity-Field-Detection-of-Computation-in-Forced-Navier-Stokes-Flows-September-27-2026/manuscript.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization realizes finite families of prescribed positive diagonal maps on coding sheets by smooth incompressible flows on a flat three-torus. At every positive computable viscosity, it supplies a solution starting from rest with ze",
+        "This selected statement covers the sheet programs. The paper's fixed-particle halting detector and its reciprocal maps on solid boxes are outside its scope.",
+        "The formalization proves that a fluid particle can detect arbitrary finite-machine halting using alternating-coordinate memory in smooth incompressible Navier–Stokes flows whose velocity and force decay faster than every inverse power of ti",
+        "The velocity and force share one compact support for every machine and input. The solution-uniqueness assertion uses the stated energy comparison class."
+      ],
+      "points_weight": 0.0,
+      "base_toolkit_mapping": [
+        "M16",
+        "M07"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M33 (Cycle 6 planned)"
+      ]
+    },
+    {
+      "doc": "lean/docs/087.md",
+      "family_id": "087",
+      "topic": "Mahler conjectures & polar-product symplectic width",
+      "title_line": "# The Mahler conjectures, functional inequalities and polar-product symplectic width",
+      "doc_sha256": "85fdda35b4d2c609d330331cde9972b51dcda6127eef31d42e451c1bb644b0eb",
+      "doc_bytes": 2474,
+      "doc_lines": 30,
+      "prior_cev_score": 0.7675,
+      "unique_pdf_count": 3,
+      "matrix_counts": {
+        "YC": 2,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Symplectic-Balls-in-Symmetric-Polar-Products-September-22-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/The-symmetric-Mahler-conjecture-and-its-equality-cases-September-22-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "The symmetric Mahler conjecture predicts $|K||K^\\circ|\\ge4^n/n!$ for every origin-symmetric convex body $K\\subset\\mathbb R^n$. The formalization establishes this for every $n\\ge1$ and characterizes equality exactly by invertible linear imag",
+        "The nonsymmetric Mahler conjecture and the functional inequalities are not included.",
+        "The general Mahler conjecture gives a sharp lower bound for the volume product of a convex body and its polar. For every $n\\ge1$ and compact convex body $K\\subset\\mathbb R^n$ with nonempty interior, the formalization proves",
+        "$\\inf_{z\\in\\mathrm{int}\\,K}|K|\\,|(K-z)^\\circ|\\ge (n+1)^{n+1}/(n!)^2$."
+      ],
+      "points_weight": 0.0,
+      "base_toolkit_mapping": [
+        "M04",
+        "M11"
+      ],
+      "formalized_in": [
+        "M32"
+      ],
+      "queued_for": []
+    }
+  ],
+  "honest_note": "Read-only live parse at pinned mathpy@eeea77e0; unrefereed preprints are never imported as Lean axioms; zero points weight.",
+  "receipt_sha256": "d1a61ef1d6b3661de5a07d07e2bd20f2cce31e66aed6716df8db39280c32accc"
+}

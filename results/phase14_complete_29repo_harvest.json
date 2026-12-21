@@ -1,0 +1,648 @@
+{
+  "schema": "phase14_complete_29repo_harvest.v1",
+  "owner": "makai891124-prog",
+  "repo_count": 29,
+  "prior_cycle4_repo_count": 20,
+  "new_in_cycle5_count": 9,
+  "coverage_pct": 100.0,
+  "verified_key_paths_http_200": 61,
+  "failed_key_paths": [],
+  "points_weight": 0.0,
+  "repos": [
+    {
+      "repo": "mathpy",
+      "default_branch": "main",
+      "role": "17-discipline scope reconciliation, Family 032 withdrawals, Families 032/379/382/383/384 exclusions",
+      "key_paths": [
+        "lean/docs/032.md",
+        "lean/docs/379.md",
+        "lean/docs/382.md",
+        "lean/docs/383.md",
+        "lean/docs/384.md",
+        "lean/formalization.yaml",
+        "history.md"
+      ],
+      "harvested_to": [
+        "results/phase12_mathpy_scope_reconciliation.json"
+      ],
+      "honest_limitation": "Tree truncated at 53,774 blobs over GitHub API due to 211k .lean files; unrefereed preprints never imported as Lean axioms.",
+      "head_sha": "eeea77e048669beec288e19728f15686a17872ba",
+      "pushed_at": "2026-12-16T15:35:09Z",
+      "key_path_http_status": {
+        "lean/docs/032.md": 200,
+        "lean/docs/379.md": 200,
+        "lean/docs/382.md": 200,
+        "lean/docs/383.md": 200,
+        "lean/docs/384.md": 200,
+        "lean/formalization.yaml": 200,
+        "history.md": 200
+      },
+      "is_fork": true,
+      "is_private": false
+    },
+    {
+      "repo": "H2Q-MicroStream",
+      "default_branch": "main",
+      "role": "Inverse stereographic unit-sphere identity & bounded-RAM sliding working-set streaming pattern",
+      "key_paths": [
+        "sta_core.py",
+        "cuda_ext/binary_sta_fused_kernel.cu",
+        "train.py",
+        "research/math-audit-2026-12-16/REPORT.md"
+      ],
+      "harvested_to": [
+        "M30.inv_stereo_unit_sphere_identity",
+        "orchestrator/streaming_wavefront_executor.py"
+      ],
+      "honest_limitation": "'rank-8' refers to Kronecker rank (matrix rank 384); RollingWheelLoader collapses codepoints >= 256 to space 32; ~0.2 GB VRAM is point-sampled not peak.",
+      "head_sha": "f24638780babca8b01b22c1a0b1b7ea207fdbdd7",
+      "pushed_at": "2026-12-16T15:27:37Z",
+      "key_path_http_status": {
+        "sta_core.py": 200,
+        "cuda_ext/binary_sta_fused_kernel.cu": 200,
+        "train.py": 200,
+        "research/math-audit-2026-12-16/REPORT.md": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "rlm",
+      "default_branch": "main",
+      "role": "Fork of alexzhang13/rlm (ahead=1, behind=55); atomic pre-deduction budget reservation invariant",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "research/math-audit-2026-12-16/check.py"
+      ],
+      "harvested_to": [
+        "M30.atomic_budget_reservation_invariant",
+        "orchestrator/streaming_wavefront_executor.py::AtomicBudgetLedger",
+        "M31.budget_trace_preserves_invariant"
+      ],
+      "honest_limitation": "Fork ahead=1 behind=55; research/math-audit-2026-12-16/REPORT.md shows post-turn budget checks (>) can overshoot by 800 on 3x600 with 1000 left; AtomicBudgetLedger fixes that invariant locally without modifying fork.",
+      "head_sha": "4c04f1006ac6bf2116cf204e14a4d1a52e729e00",
+      "pushed_at": "2026-12-16T15:27:51Z",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "research/math-audit-2026-12-16/check.py": 200
+      },
+      "is_fork": true,
+      "is_private": false
+    },
+    {
+      "repo": "quat-qec-sim",
+      "default_branch": "main",
+      "role": "Stabilizer/logical commutation checks & exact Bloch multiplier lambda_t = 1 - 2P_t + 2iB_t",
+      "key_paths": [
+        "qec.py",
+        "research/math-audit-2026-12-16/REPORT.md"
+      ],
+      "harvested_to": [
+        "M31.qec_bloch_lambda_norm_identity",
+        "M31.qec_d3_binomial_crossterm_and_contraction",
+        "M31.qec_p_eq_trace_ambiguity"
+      ],
+      "honest_limitation": "Classical simulation only; no physical quantum hardware benchmark claimed.",
+      "head_sha": "9bccf595766a1dbb4ede3db9ce51ab611e5e0e87",
+      "pushed_at": "2026-12-16T15:28:08Z",
+      "key_path_http_status": {
+        "qec.py": 200,
+        "research/math-audit-2026-12-16/REPORT.md": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "quat-qft-sim",
+      "default_branch": "main",
+      "role": "SU(2) microcanonical overrelaxation preserving Wilson trace & operator-folding telescoping error",
+      "key_paths": [
+        "exp_q2_lgt.py",
+        "formal/Fold.lean"
+      ],
+      "harvested_to": [
+        "M30.intertwining_fold_telescoping_error",
+        "M30.su2_overrelax_preserves_staple_trace",
+        "M31.mat2_intertwining_fold_telescoping",
+        "M31.mat2_noncomm_fold_order_sep"
+      ],
+      "honest_limitation": "SU(2) overrelaxation proved over integer QuatZ with qNorm V = 1 (generalized to unit-norm staples).",
+      "head_sha": "c225559f257cbb6562d5622e87a5d079a6baf4bb",
+      "pushed_at": "2026-12-16T15:42:16Z",
+      "key_path_http_status": {
+        "exp_q2_lgt.py": 200,
+        "formal/Fold.lean": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-hypercomplex-matrix-agi",
+      "default_branch": "main",
+      "role": "Exact Cayley-Dickson doubling CD3 octonion L8^T L8 = N(a)I8, associator cocycle, CD4 sedenion zero divisor",
+      "key_paths": [
+        "lean/CayleyDicksonLadder.lean"
+      ],
+      "harvested_to": [
+        "M30.octonion_cd3_conjugate_and_norm_form",
+        "M30.octonion_left8_gram_eq_norm_I8",
+        "M30.sedenion_cd4_zero_divisor_and_oct_cocycle",
+        "M31.octonion_cd3_norm_multiplicative",
+        "M31.sedenion_cd4_moufang_failure"
+      ],
+      "honest_limitation": "CD4 sedenions admit zero divisors (e1+e10)(e4-e15)=0; norm multiplicativity terminates at CD3.",
+      "head_sha": "4921e4f139b7c7c5484b279b60f450f528d9e07b",
+      "pushed_at": "2026-12-16T15:35:00Z",
+      "key_path_http_status": {
+        "lean/CayleyDicksonLadder.lean": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-tensegrity-os",
+      "default_branch": "main",
+      "role": "Two-shear det=1 non-symplectic 4x4 counterexample (symplecticity requires A = A^T and B = B^T)",
+      "key_paths": [
+        "python/tensegrity_lm.py",
+        "research/math-audit-2026-12-16/REPORT.md"
+      ],
+      "harvested_to": [
+        "M30.two_shear_det_one_not_symplectic"
+      ],
+      "honest_limitation": "Explicit integer counterexample proves det(M)=1 is strictly insufficient for symplecticity.",
+      "head_sha": "2e6d38d71e6b62deea61ee579286ff5fed522048",
+      "pushed_at": "2026-12-16T16:14:29Z",
+      "key_path_http_status": {
+        "python/tensegrity_lm.py": 200,
+        "research/math-audit-2026-12-16/REPORT.md": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-distinction-foundations",
+      "default_branch": "main",
+      "role": "Rank-1 delta-rule write residual contraction vs amplification (alpha*||k||^2 = 3 -> -2e)",
+      "key_paths": [
+        "lean/LLMEmergenceMatrix.lean"
+      ],
+      "harvested_to": [
+        "M30.rank1_delta_contraction_and_divergence",
+        "M31.mat2_delta_contraction_and_amplification"
+      ],
+      "honest_limitation": "Scalar contraction factor identity formalized; full matrix spectral stability deferred to Cycle 4.",
+      "head_sha": "83dc66f68072ac3293dd6c72ab621de7d8373044",
+      "pushed_at": "2026-12-16T15:25:48Z",
+      "key_path_http_status": {
+        "lean/LLMEmergenceMatrix.lean": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-vital-agi",
+      "default_branch": "main",
+      "role": "HDC cyclic shift wraparound P^D = I collision witness at positions 1 and D + 1",
+      "key_paths": [
+        "das_vital/hdc_associative_cortex.py",
+        "research/math-audit-2026-12-16/REPORT.md"
+      ],
+      "harvested_to": [
+        "M30.hdc_cyclic_wraparound_collision"
+      ],
+      "honest_limitation": "Proved via pure-structural cyclicSlot for all D plus concrete Nat.mod witness at D=10240.",
+      "head_sha": "3fdfb49c4cad4fb041fa509c479e2a8702645704",
+      "pushed_at": "2026-12-16T15:30:14Z",
+      "key_path_http_status": {
+        "das_vital/hdc_associative_cortex.py": 200,
+        "research/math-audit-2026-12-16/REPORT.md": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-autoevolve-agi",
+      "default_branch": "main",
+      "role": "Mean-masking vs positive-part regression detector ([9,-3,-3,-3] sum=0 vs pos_part=9)",
+      "key_paths": [
+        "das_autoevolve/heldout_v2.py",
+        "research/math-audit-2026-12-16/REPORT.md",
+        "research/math-audit-2026-12-16/check.py"
+      ],
+      "harvested_to": [
+        "M30.mean_masking_vs_positive_part_regression"
+      ],
+      "honest_limitation": "Pre-fix max(0, mean) masks severe single-task regressions; positive-part sum captures them unconditionally.",
+      "head_sha": "6f2983fad55ae6f3fdfa364961ff86295685a1f6",
+      "pushed_at": "2026-12-16T16:14:43Z",
+      "key_path_http_status": {
+        "das_autoevolve/heldout_v2.py": 200,
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "research/math-audit-2026-12-16/check.py": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-quantum-advantage",
+      "default_branch": "main",
+      "role": "9Q CCZ-IQP hypergraph greedy (r=3, 8 branches) vs minimum optimal {1,2} (r=2, 4 branches) gap",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "research/math-audit-2026-12-16/check.py"
+      ],
+      "harvested_to": [
+        "M30.greedy_vs_opt_hitting_set_9q"
+      ],
+      "honest_limitation": "Exact 9Q hypergraph + exhaustive singleton non-coverage proved in kernel; asymptotic 2^k family scales over disjoint copies.",
+      "head_sha": "59b73e2620a9fd5e4edf99ea4677310ffc665f6f",
+      "pushed_at": "2026-12-16T15:27:22Z",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "research/math-audit-2026-12-16/check.py": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "H2Q-Evo",
+      "default_branch": "main",
+      "role": "Refutes constant-0 Z2 group op, proves Bool.xor group laws & Z2 metric averaging invariance",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "h2q_project/das_core.py"
+      ],
+      "harvested_to": [
+        "M31.z2_constant_op_not_group",
+        "M31.finite_group_metric_averaging_invariance"
+      ],
+      "honest_limitation": "Only Z2 discrete metric averaging formalized; continuous Lie-group equivariance deferred.",
+      "pushed_at": "2026-12-21T01:04:10Z",
+      "head_sha": "3a4fc5491d61435bf30c029e040af5591a41cb1e",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "h2q_project/das_core.py": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "H2Q-Transformer",
+      "default_branch": "main",
+      "role": "Kronecker sum_8(I2 x I2) = 8 I4 rank-1 vs full-rank-4 (det=4096) separation",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "main.py"
+      ],
+      "harvested_to": [
+        "M31.kronecker_sum8_rank_collapse"
+      ],
+      "honest_limitation": "Full transformer training requires GPU host (torch absent on CPU VM).",
+      "pushed_at": "2026-12-16T15:27:39Z",
+      "head_sha": "80f599ce63934f59798230aa5e8ec69771b1a3ee",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "main.py": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "QRLM-CUDA",
+      "default_branch": "main",
+      "role": "AMP untracked gradient scaling norm inflation (g^2 + h^2 <= g^2 + (Sh)^2)",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "qrlm_cuda_trainV1.0.py"
+      ],
+      "harvested_to": [
+        "M31.amp_untracked_grad_norm_inflation"
+      ],
+      "honest_limitation": "CUDA kernel benchmarks queued for RTX 4070 Ti SUPER host (CPU-only VM).",
+      "pushed_at": "2026-12-16T16:14:52Z",
+      "head_sha": "69548375176141e1444ccbec8920a6d5386be2d7",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "qrlm_cuda_trainV1.0.py": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "hyperssm-massive-qsim",
+      "default_branch": "main",
+      "role": "10-qubit projector Pauli truncation L1=1 vs L2^2=1/1024 separation",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "pauli_propagation_engine.py"
+      ],
+      "harvested_to": [
+        "M31.pauli_truncation_l1_vs_l2_separation"
+      ],
+      "honest_limitation": "Massive GPU Pauli propagation queued for RTX 4070 Ti SUPER host.",
+      "pushed_at": "2026-12-16T16:14:48Z",
+      "head_sha": "fb1a2f63cd669322a2f891a1d89ad27521f9a91b",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "pauli_propagation_engine.py": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "DAS-AGI",
+      "default_branch": "main",
+      "role": "Balanced sign-bit quotient readout collision cap (pairCorrect f k = k, 50% cap vs 2080/4096 skew)",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md"
+      ],
+      "harvested_to": [
+        "M31.quotient_group_word_collision_cap"
+      ],
+      "honest_limitation": "Exact combinatorial cap proved; empirical skew on 4096 words noted as diagnostic only.",
+      "pushed_at": "2026-12-16T16:14:54Z",
+      "head_sha": "2fd602ec4f1fba43ca4d799bfa5b7fbc285f3948",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-mobius-forcing-confinement",
+      "default_branch": "main",
+      "role": "Twisted Z2 triangle holonomy (-1) zero global sections theorem",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "lean/MobiusFrameAndForcing.lean"
+      ],
+      "harvested_to": [
+        "M31.mobius_double_cover_no_global_section"
+      ],
+      "honest_limitation": "Discrete 3-cycle double cover formalized; continuum bundle cohomology outside scope.",
+      "pushed_at": "2026-12-16T15:25:49Z",
+      "head_sha": "f4c521d729116766c60d1c4bafe41a51141a6493",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "lean/MobiusFrameAndForcing.lean": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "das-unified-ql-agi",
+      "default_branch": "main",
+      "role": "Direction-dependent Pauli X vs Z bias separation at identical L2^2 mass",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "lean/EvolutionGovernanceNoGo.lean"
+      ],
+      "harvested_to": [
+        "M31.pauli_direction_dependent_bias_sep"
+      ],
+      "honest_limitation": "Single-qubit expectation separation formalized; multi-qubit correlated noise deferred.",
+      "pushed_at": "2026-12-16T16:14:42Z",
+      "head_sha": "1448992b0c0e0465dedb5d41799966252a474a7c",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "lean/EvolutionGovernanceNoGo.lean": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "qwen4-hyperstream",
+      "default_branch": "main",
+      "role": "Speculative rejection-resampling exact drift q=2a-a^2, TV=a(1-a)<=1/4",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "src/main.rs"
+      ],
+      "harvested_to": [
+        "M31.speculative_rejection_drift_bias"
+      ],
+      "honest_limitation": "Denominator-free single-token drift proved; Rust streaming binary not compiled on this VM.",
+      "pushed_at": "2026-12-16T16:17:53Z",
+      "head_sha": "723df42a874419e94cfb525a60aee5dc8c8350b5",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "src/main.rs": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "manhua-agi-roadmap-and-audits",
+      "default_branch": "main",
+      "role": "Cross-repo math audit index coordinating Cycle 4 harvest provenance",
+      "key_paths": [
+        "research/math-audit-2026-12-16/INDEX.md"
+      ],
+      "harvested_to": [
+        "docs/PHASE13_CYCLE4_M31_CONE_STREAMING_AND_CYCLE5_PLAN.md"
+      ],
+      "honest_limitation": "Index/roadmap metadata only; no Lean theorem claimed directly from index prose.",
+      "pushed_at": "2026-12-16T17:22:34Z",
+      "head_sha": "281db5c27fa6b899e0194749d0effe15b15babcd",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/INDEX.md": 200
+      },
+      "is_fork": false,
+      "is_private": false
+    },
+    {
+      "repo": "HyperSSM",
+      "default_branch": "main",
+      "is_fork": true,
+      "is_private": false,
+      "role": "Quaternion state-space upper-triangle q q^T sign-collision analysis & real-sign affine order separation",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "README.md"
+      ],
+      "harvested_to": [
+        "M32.hyperssm_rank1_proj_sign_collision",
+        "M32.hyperssm_affine_real_sign_order_sep"
+      ],
+      "honest_limitation": "Fork repo; CPU-only verification in this VM; quaternion projection loses Z2 sign on pure imaginary product ij vs ji.",
+      "head_sha": "63a59398fc15516e5105d38b59f26a6133f0b98a",
+      "pushed_at": "2026-12-16T15:27:21Z",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "README.md": 200
+      }
+    },
+    {
+      "repo": "Xinghan-Project",
+      "default_branch": "main",
+      "is_fork": false,
+      "is_private": false,
+      "role": "r27cube 80-cell Schur sieve energy 144/65 > 2 vs axis-swapped zero-correlation collapse",
+      "key_paths": [
+        "README.md"
+      ],
+      "harvested_to": [
+        "M30.r27cube_80cell_schur_exact_lean",
+        "M32.xinghan_r27_axis_swap_energy_collapse"
+      ],
+      "honest_limitation": "Axis-swap zero correlation modeled analytically as sumDM_swap = 0; external 25+9 Chinese reports not re-executed end-to-end here.",
+      "head_sha": "d54c71eaa00c6a79259eea4c52b29ec0fa08ce1e",
+      "pushed_at": "2026-12-19T00:26:30Z",
+      "key_path_http_status": {
+        "README.md": 200
+      }
+    },
+    {
+      "repo": "finite-simple-group-obstruction-forcing",
+      "default_branch": "main",
+      "is_fork": false,
+      "is_private": false,
+      "role": "Icosahedral 12-vertex Bloch frame potential Z[sqrt(5)] (t=1..6), Euler chi=-7 non-collapse, Abel T=[3] U=[2,2,1]",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "README.md"
+      ],
+      "harvested_to": [
+        "M32.fsg_icosahedral_frame_potential_t1_to_t6",
+        "M32.fsg_euler_char_match_not_collapse",
+        "M32.fsg_list_abel_witness_p2_to_p6"
+      ],
+      "honest_limitation": "Strictly read-only sibling workspace; repository untouched; real-exponent p in (1,2) vs p > 2 deferred to Cycle 6.",
+      "head_sha": "997ff6cedcf9d061b3c3f32edf6c616a3306e87a",
+      "pushed_at": "2026-12-16T15:25:44Z",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "README.md": 200
+      }
+    },
+    {
+      "repo": "goldbach-verified-lean4-proofs",
+      "default_branch": "main",
+      "is_fork": false,
+      "is_private": false,
+      "role": "Accepted Lean 4.36.0 Goldbach proofs & CI optimizer patterns (8 accepted thms / 506 modules referenced)",
+      "key_paths": [
+        "README.md",
+        "tools/goldbach_ci_optimizer.py"
+      ],
+      "harvested_to": [
+        "docs/PHASE14_CYCLE5_M32_LAZY_STREAMING_29REPO_AND_CYCLE6_PLAN.md"
+      ],
+      "honest_limitation": "Read-only cross-reference only; no unverified proof content leaked or pushed; Goldbach proofs workspace untouched.",
+      "head_sha": "75a8b432724fafee46a91f142093435908af45df",
+      "pushed_at": "2026-12-19T10:03:11Z",
+      "key_path_http_status": {
+        "README.md": 200,
+        "tools/goldbach_ci_optimizer.py": 200
+      }
+    },
+    {
+      "repo": "gr-qc",
+      "default_branch": "main",
+      "is_fork": true,
+      "is_private": false,
+      "role": "Block Dirac ratio r(p)=|p|/(sqrt(1+p^2)+1) < 1 pointwise with sup=1; high-momentum Taylor x=4 > 1 divergence",
+      "key_paths": [
+        "research/math-audit-2026-12-16/REPORT.md",
+        "README.md"
+      ],
+      "harvested_to": [
+        "M32.grqc_dirac_ratio_pointwise_lt_one_sup_one",
+        "M32.grqc_taylor_ratio_high_momentum_diverge"
+      ],
+      "honest_limitation": "Fork repo; algebraic integer proofs verify non-uniformity without Mathlib Real.sqrt.",
+      "head_sha": "47e1687a1cd08757fc80e2c81fe171a6dd86ecf9",
+      "pushed_at": "2026-12-16T15:35:05Z",
+      "key_path_http_status": {
+        "research/math-audit-2026-12-16/REPORT.md": 200,
+        "README.md": 200
+      }
+    },
+    {
+      "repo": "math-preprints",
+      "default_branch": "main",
+      "is_fork": true,
+      "is_private": false,
+      "role": "Preprint index cross-reference for open-problem scoping (zero points weight)",
+      "key_paths": [
+        "README.md"
+      ],
+      "harvested_to": [
+        "docs/PHASE14_CYCLE5_M32_LAZY_STREAMING_29REPO_AND_CYCLE6_PLAN.md"
+      ],
+      "honest_limitation": "Fork repo; unrefereed preprints never imported as Lean axioms.",
+      "head_sha": "3499dfb5e19eae8af91900e5fe8e4328da9d177f",
+      "pushed_at": "2026-12-13T19:34:11Z",
+      "key_path_http_status": {
+        "README.md": 200
+      }
+    },
+    {
+      "repo": "open-math-agents",
+      "default_branch": "main",
+      "is_fork": true,
+      "is_private": false,
+      "role": "PR-closure & automated verification gate contract reference (fork)",
+      "key_paths": [
+        "README.md",
+        "VERIFY.md"
+      ],
+      "harvested_to": [
+        "docs/PHASE14_CYCLE5_M32_LAZY_STREAMING_29REPO_AND_CYCLE6_PLAN.md"
+      ],
+      "honest_limitation": "Fork repo; latest upstream commits focus on infra PR-closure checks; README.md and VERIFY.md both verified HTTP 200 via gh api.",
+      "head_sha": "adcdc1aaf73eb1ee8df46b55226e5ca613d87f31",
+      "pushed_at": "2026-12-20T23:03:44Z",
+      "key_path_http_status": {
+        "README.md": 200,
+        "VERIFY.md": 200
+      }
+    },
+    {
+      "repo": "das-mathpy-universal-toolkit",
+      "default_branch": "main",
+      "is_fork": false,
+      "is_private": false,
+      "role": "Host Lean 4.36.0 zero-import kernel & Python verification suite (Cycle 5 branch v0.10.0: 28 Lean files, 189 thms, 111/122 literal [], 31 engines)",
+      "key_paths": [
+        "README.md",
+        "pyproject.toml",
+        "lean/lakefile.toml"
+      ],
+      "harvested_to": [
+        "host_repo_pr6_v0100"
+      ],
+      "honest_limitation": "Host repository; Cycle 5 changes live on stacked branch feat/m32-oct-left-alt-mat3-markov-spec-29repo (main SHA recorded below).",
+      "head_sha": "60b606a1930109a00f74f14429056bb157ad3262",
+      "pushed_at": "2026-12-21T02:22:53Z",
+      "key_path_http_status": {
+        "README.md": 200,
+        "pyproject.toml": 200,
+        "lean/lakefile.toml": 200
+      }
+    },
+    {
+      "repo": "das-self-evolving-orchestrator",
+      "default_branch": "main",
+      "is_fork": false,
+      "is_private": false,
+      "role": "Host autonomous CEV (points_weight=0.0) orchestrator (Cycle 5 branch Phase 14: lazy-root cone streaming & 29-repo triage hub)",
+      "key_paths": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "harvested_to": [
+        "host_repo_pr5_phase14"
+      ],
+      "honest_limitation": "Host repository; Cycle 5 changes live on stacked branch feat/phase14-lazy-root-cone-streaming-29repo-complete (main SHA recorded below); GPU H-LoRA v6 queued for RTX 4070 Ti SUPER host.",
+      "head_sha": "06ef9ffdff3f7b5c149378ac28d721aaffe1703b",
+      "pushed_at": "2026-12-21T02:23:04Z",
+      "key_path_http_status": {
+        "README.md": 200,
+        "AGENTS.md": 200
+      }
+    }
+  ],
+  "receipt_sha256": "6cd07543bb9c9104dfd0843aa324c81c938cadc092d60b179837b933e721f76f"
+}
