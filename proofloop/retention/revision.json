@@ -1,0 +1,314 @@
+{
+ "reopened": {
+  "shift_failures": [
+   [
+    false,
+    false,
+    12,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    false,
+    13,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    false,
+    14,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    false,
+    15,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    true,
+    12,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    true,
+    13,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    true,
+    14,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    false,
+    true,
+    15,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    false,
+    12,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    false,
+    13,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    false,
+    14,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    false,
+    15,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    true,
+    12,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    true,
+    13,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    true,
+    14,
+    1,
+    "heady.fertilizer",
+    0
+   ],
+   [
+    true,
+    true,
+    15,
+    1,
+    "heady.fertilizer",
+    0
+   ]
+  ],
+  "missed": [
+   [
+    false,
+    false,
+    37,
+    "hprice1",
+    1
+   ]
+  ],
+  "expanded": [
+   11,
+   12
+  ]
+ },
+ "scanned": 18,
+ "valid": [
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (a - x)",
+    "(y if t == 0 else y) if t else (y)",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (a - x)",
+    "(y if t == 0 else y) if t else (y)",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (a - x)",
+    "y if t == 0 else y",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (a - x)",
+    "y if t == 0 else y",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (x)",
+    "(y if t == 0 else y) if t else (y)",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (x)",
+    "(y if t == 0 else y) if t else (y)",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (x)",
+    "y if t == 0 else y",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (x)",
+    "y if t == 0 else y",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "coefficient": [
+    [
+     0,
+     1
+    ]
+   ],
+   "old_vs_new": {
+    "n": 53,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  }
+ ],
+ "chosen": [
+  "(x if y > b else a - x) if t else (x)",
+  "y if t == 0 else y",
+  "(x if y > b else a - x) if t else (x)"
+ ],
+ "certified": {
+  "y": {
+   "lt": true,
+   "eq": false,
+   "gt": false
+  }
+ }
+}

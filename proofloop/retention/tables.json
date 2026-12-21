@@ -1,0 +1,3812 @@
+{
+ "sources": {
+  "archbold.apple": {
+   "sha": "39cbfb771909b3bf6a64be8a9b7510fdf763b3a318678bb2215ce14481737a8d",
+   "shape": [
+    120,
+    3
+   ],
+   "target": "trt"
+  },
+  "caribbean.maize": {
+   "sha": "f8c6539608a899baa77c56b5c151addbefe6688ef3bae1584f7c72163068f46c",
+   "shape": [
+    612,
+    3
+   ],
+   "target": "K"
+  },
+  "christidis.competition": {
+   "sha": "91d1d4421e4b5773e27a6addd05eab83fa9b22763fd82c15fe90dc193f3a1cda",
+   "shape": [
+    270,
+    4
+   ],
+   "target": "height"
+  },
+  "heady.fertilizer": {
+   "sha": "954659107d4d72de0f7aca65bdbdd0d4dc480011c6cfe1f12a09021d7efa04c1",
+   "shape": [
+    648,
+    3
+   ],
+   "target": "N"
+  },
+  "AHCAvote2017": {
+   "sha": "7ea2a42930e74a43d4ccafbd9ccdb58a15cdeabd61aa194ee2f015f9aa1c68b9",
+   "shape": [
+    430,
+    6
+   ],
+   "target": "Trump"
+  },
+  "FaithfulFaces": {
+   "sha": "d48620daf8b33e72baedd5ba02277a312a6575eb58c7748afa026f87744dcdc0",
+   "shape": [
+    170,
+    4
+   ],
+   "target": "Faithful"
+  },
+  "FirstYearGPA": {
+   "sha": "4f30544f363e9cf04ea7013f4f3fe8c5643f7be8b5c7b13ddea1bc4ad344c41c",
+   "shape": [
+    219,
+    9
+   ],
+   "target": "CollegeBound"
+  },
+  "Handwriting": {
+   "skip": "not enough complete columns Handwriting",
+   "sha": "b34c5c178514adcf53f2e3a0bc191e40d60e359f4d374269316ed54a1499bf8d"
+  },
+  "ceosal1": {
+   "sha": "6783965a700994bccc60c57e7788bb1fac98a137e5220b789ec846e037d1f708",
+   "shape": [
+    209,
+    11
+   ],
+   "target": "lsales"
+  },
+  "crime3": {
+   "sha": "f7b76ebb56938834d7431fa165448996d9e4964cdde6a5d57c017cead4c88b32",
+   "shape": [
+    106,
+    7
+   ],
+   "target": "lcrime"
+  },
+  "hprice1": {
+   "sha": "bfecc564d7275d1c43f266c259f997fc6f833143bfd8074f20be954adabd3084",
+   "shape": [
+    88,
+    9
+   ],
+   "target": "lsqrft"
+  },
+  "infmrt": {
+   "sha": "8740c1496ce83f05f33eb4671c6c3fd0bc7bcbe6f0e8e3910a1d465b7f9538dc",
+   "shape": [
+    102,
+    11
+   ],
+   "target": "lpopul"
+  }
+ },
+ "False": {
+  "total": {
+   "n": 88,
+   "mean": {
+    "learned": 0.12623464,
+    "original": 0.12703899,
+    "chosen": 0.12978837,
+    "unconditional": 0.1317406,
+    "equal": 0.12939332,
+    "near": 0.13184912,
+    "far": 0.12693511,
+    "v28": 0.12540486,
+    "wipe": 0.12942651,
+    "drop_a": 0.12963397,
+    "drop_b": 0.12623177,
+    "hide_x": 0.12963397,
+    "hide_y": 0.1204081,
+    "shuffle_y": 0.130302,
+    "stateless": 0.1317482,
+    "shift0": 0.12623464,
+    "raw_shift0": 0.12560012,
+    "shift1": 0.12623464,
+    "raw_shift1": 0.12823235,
+    "previous": 0.12560012,
+    "p0": 0.13487832,
+    "p2": 0.12660102,
+    "p3": 0.12824858,
+    "certified": 0.12623464
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original": [
+     6,
+     9
+    ],
+    "chosen": [
+     7,
+     6
+    ],
+    "unconditional": [
+     8,
+     5
+    ],
+    "equal": [
+     8,
+     9
+    ],
+    "near": [
+     8,
+     5
+    ],
+    "far": [
+     7,
+     11
+    ],
+    "v28": [
+     5,
+     7
+    ],
+    "wipe": [
+     8,
+     4
+    ],
+    "drop_a": [
+     3,
+     1
+    ],
+    "drop_b": [
+     2,
+     3
+    ],
+    "hide_x": [
+     3,
+     1
+    ],
+    "hide_y": [
+     5,
+     11
+    ],
+    "shuffle_y": [
+     8,
+     2
+    ],
+    "stateless": [
+     8,
+     9
+    ],
+    "shift0": [
+     0,
+     0
+    ],
+    "raw_shift0": [
+     3,
+     4
+    ],
+    "shift1": [
+     0,
+     0
+    ],
+    "raw_shift1": [
+     8,
+     6
+    ],
+    "previous": [
+     3,
+     4
+    ],
+    "p0": [
+     8,
+     1
+    ],
+    "p2": [
+     1,
+     0
+    ],
+    "p3": [
+     5,
+     2
+    ],
+    "certified": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "archbold.apple": {
+    "n": 8,
+    "mean": {
+     "learned": 0.00287026,
+     "original": 0.00287026,
+     "chosen": 0.00287026,
+     "unconditional": 0.00287026,
+     "equal": 0.00287026,
+     "near": 0.00287026,
+     "far": 0.00287026,
+     "v28": 0.00287026,
+     "wipe": 0.00287026,
+     "drop_a": 0.00287026,
+     "drop_b": 0.00287026,
+     "hide_x": 0.00287026,
+     "hide_y": 0.00287026,
+     "shuffle_y": 0.00287026,
+     "stateless": 0.00287026,
+     "shift0": 0.00287026,
+     "raw_shift0": 0.00143513,
+     "shift1": 0.00287026,
+     "raw_shift1": 0.00287026,
+     "previous": 0.00143513,
+     "p0": 0.00287026,
+     "p2": 0.00287026,
+     "p3": 0.00287026,
+     "certified": 0.00287026
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      1
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      1
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "caribbean.maize": {
+    "n": 8,
+    "mean": {
+     "learned": 0.0,
+     "original": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "equal": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "v28": 0.0,
+     "wipe": 0.0,
+     "drop_a": 0.0,
+     "drop_b": 0.0,
+     "hide_x": 0.0,
+     "hide_y": 0.0,
+     "shuffle_y": 0.0,
+     "stateless": 0.0,
+     "shift0": 0.0,
+     "raw_shift0": 0.0,
+     "shift1": 0.0,
+     "raw_shift1": 0.0,
+     "previous": 0.0,
+     "p0": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "certified": 0.0
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "christidis.competition": {
+    "n": 8,
+    "mean": {
+     "learned": 0.23648649,
+     "original": 0.22972973,
+     "chosen": 0.23648649,
+     "unconditional": 0.23648649,
+     "equal": 0.22972973,
+     "near": 0.23648649,
+     "far": 0.22972973,
+     "v28": 0.22297297,
+     "wipe": 0.22635135,
+     "drop_a": 0.23648649,
+     "drop_b": 0.23648649,
+     "hide_x": 0.23648649,
+     "hide_y": 0.22635135,
+     "shuffle_y": 0.23648649,
+     "stateless": 0.22297297,
+     "shift0": 0.23648649,
+     "raw_shift0": 0.23648649,
+     "shift1": 0.23648649,
+     "raw_shift1": 0.22635135,
+     "previous": 0.23648649,
+     "p0": 0.23648649,
+     "p2": 0.23648649,
+     "p3": 0.23648649,
+     "certified": 0.23648649
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "v28": [
+      0,
+      2
+     ],
+     "wipe": [
+      0,
+      1
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      1
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      2
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      1
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "heady.fertilizer": {
+    "n": 8,
+    "mean": {
+     "learned": 0.5,
+     "original": 0.5,
+     "chosen": 0.5,
+     "unconditional": 0.5,
+     "equal": 0.5,
+     "near": 0.5,
+     "far": 0.5,
+     "v28": 0.5,
+     "wipe": 0.5,
+     "drop_a": 0.5,
+     "drop_b": 0.5,
+     "hide_x": 0.5,
+     "hide_y": 0.5,
+     "shuffle_y": 0.5,
+     "stateless": 0.5,
+     "shift0": 0.5,
+     "raw_shift0": 0.5,
+     "shift1": 0.5,
+     "raw_shift1": 0.5,
+     "previous": 0.5,
+     "p0": 0.5,
+     "p2": 0.5,
+     "p3": 0.5,
+     "certified": 0.5
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "AHCAvote2017": {
+    "n": 8,
+    "mean": {
+     "learned": 0.0,
+     "original": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "equal": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "v28": 0.0,
+     "wipe": 0.0,
+     "drop_a": 0.0,
+     "drop_b": 0.0,
+     "hide_x": 0.0,
+     "hide_y": 0.0,
+     "shuffle_y": 0.0,
+     "stateless": 0.0,
+     "shift0": 0.0,
+     "raw_shift0": 0.0,
+     "shift1": 0.0,
+     "raw_shift1": 0.0,
+     "previous": 0.0,
+     "p0": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "certified": 0.0
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "FaithfulFaces": {
+    "n": 8,
+    "mean": {
+     "learned": 0.13494672,
+     "original": 0.10992405,
+     "chosen": 0.15325323,
+     "unconditional": 0.15325323,
+     "equal": 0.09992065,
+     "near": 0.12661528,
+     "far": 0.09992065,
+     "v28": 0.12661528,
+     "wipe": 0.15325323,
+     "drop_a": 0.15325323,
+     "drop_b": 0.13494672,
+     "hide_x": 0.15325323,
+     "hide_y": 0.10658014,
+     "shuffle_y": 0.15325323,
+     "stateless": 0.15325323,
+     "shift0": 0.13494672,
+     "raw_shift0": 0.12162775,
+     "shift1": 0.13494672,
+     "raw_shift1": 0.11717864,
+     "previous": 0.12162775,
+     "p0": 0.15325323,
+     "p2": 0.13494672,
+     "p3": 0.15325323,
+     "certified": 0.13494672
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      3
+     ],
+     "chosen": [
+      2,
+      0
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "near": [
+      1,
+      1
+     ],
+     "far": [
+      0,
+      4
+     ],
+     "v28": [
+      1,
+      1
+     ],
+     "wipe": [
+      2,
+      0
+     ],
+     "drop_a": [
+      2,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      2,
+      0
+     ],
+     "hide_y": [
+      2,
+      3
+     ],
+     "shuffle_y": [
+      2,
+      0
+     ],
+     "stateless": [
+      2,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      1
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      1,
+      3
+     ],
+     "previous": [
+      0,
+      1
+     ],
+     "p0": [
+      2,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      2,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "FirstYearGPA": {
+    "n": 8,
+    "mean": {
+     "learned": 0.0,
+     "original": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "equal": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "v28": 0.0,
+     "wipe": 0.0,
+     "drop_a": 0.0,
+     "drop_b": 0.0,
+     "hide_x": 0.0,
+     "hide_y": 0.0,
+     "shuffle_y": 0.0,
+     "stateless": 0.0,
+     "shift0": 0.0,
+     "raw_shift0": 0.0,
+     "shift1": 0.0,
+     "raw_shift1": 0.0,
+     "previous": 0.0,
+     "p0": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "certified": 0.0
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "ceosal1": {
+    "n": 8,
+    "mean": {
+     "learned": 0.09746886,
+     "original": 0.0901981,
+     "chosen": 0.13275909,
+     "unconditional": 0.13275909,
+     "equal": 0.0901981,
+     "near": 0.0901981,
+     "far": 0.14324763,
+     "v28": 0.0901981,
+     "wipe": 0.13275909,
+     "drop_a": 0.11874936,
+     "drop_b": 0.1114786,
+     "hide_x": 0.11874936,
+     "hide_y": 0.1114786,
+     "shuffle_y": 0.10964025,
+     "stateless": 0.13275909,
+     "shift0": 0.09746886,
+     "raw_shift0": 0.09746886,
+     "shift1": 0.09746886,
+     "raw_shift1": 0.09746886,
+     "previous": 0.09746886,
+     "p0": 0.10964025,
+     "p2": 0.09746886,
+     "p3": 0.11874936,
+     "certified": 0.09746886
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      1,
+      1
+     ],
+     "chosen": [
+      2,
+      0
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "equal": [
+      1,
+      1
+     ],
+     "near": [
+      1,
+      1
+     ],
+     "far": [
+      3,
+      0
+     ],
+     "v28": [
+      1,
+      1
+     ],
+     "wipe": [
+      2,
+      0
+     ],
+     "drop_a": [
+      1,
+      0
+     ],
+     "drop_b": [
+      1,
+      0
+     ],
+     "hide_x": [
+      1,
+      0
+     ],
+     "hide_y": [
+      2,
+      1
+     ],
+     "shuffle_y": [
+      1,
+      1
+     ],
+     "stateless": [
+      2,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      1,
+      1
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      1,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "crime3": {
+    "n": 8,
+    "mean": {
+     "learned": 0.25145471,
+     "original": 0.26937246,
+     "chosen": 0.24875244,
+     "unconditional": 0.24875244,
+     "equal": 0.26937246,
+     "near": 0.28326166,
+     "far": 0.24434802,
+     "v28": 0.25145471,
+     "wipe": 0.26937246,
+     "drop_a": 0.25145471,
+     "drop_b": 0.26041359,
+     "hide_x": 0.25145471,
+     "hide_y": 0.24434802,
+     "shuffle_y": 0.21903294,
+     "stateless": 0.25686024,
+     "shift0": 0.25145471,
+     "raw_shift0": 0.25453873,
+     "shift1": 0.25145471,
+     "raw_shift1": 0.25686024,
+     "previous": 0.25453873,
+     "p0": 0.26937246,
+     "p2": 0.25145471,
+     "p3": 0.26041359,
+     "certified": 0.25145471
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      2,
+      0
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      2,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      1,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      2
+     ],
+     "shuffle_y": [
+      2,
+      1
+     ],
+     "stateless": [
+      1,
+      1
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      1,
+      1
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      1,
+      1
+     ],
+     "previous": [
+      1,
+      1
+     ],
+     "p0": [
+      2,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      1,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "hprice1": {
+    "n": 8,
+    "mean": {
+     "learned": 0.12844246,
+     "original": 0.15622829,
+     "chosen": 0.11444451,
+     "unconditional": 0.13591905,
+     "equal": 0.19212927,
+     "near": 0.17619135,
+     "far": 0.1370639,
+     "v28": 0.15062495,
+     "wipe": 0.10217363,
+     "drop_a": 0.12844246,
+     "drop_b": 0.10544224,
+     "hide_x": 0.12844246,
+     "hide_y": 0.09814352,
+     "shuffle_y": 0.17512725,
+     "stateless": 0.14360282,
+     "shift0": 0.12844246,
+     "raw_shift0": 0.1331328,
+     "shift1": 0.12844246,
+     "raw_shift1": 0.17072046,
+     "previous": 0.1331328,
+     "p0": 0.17512725,
+     "p2": 0.13247256,
+     "p3": 0.10424431,
+     "certified": 0.12844246
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      2,
+      3
+     ],
+     "chosen": [
+      2,
+      4
+     ],
+     "unconditional": [
+      3,
+      3
+     ],
+     "equal": [
+      4,
+      2
+     ],
+     "near": [
+      4,
+      2
+     ],
+     "far": [
+      3,
+      3
+     ],
+     "v28": [
+      3,
+      2
+     ],
+     "wipe": [
+      1,
+      2
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      3
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      1,
+      3
+     ],
+     "shuffle_y": [
+      3,
+      0
+     ],
+     "stateless": [
+      2,
+      5
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      2,
+      1
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      5,
+      1
+     ],
+     "previous": [
+      2,
+      1
+     ],
+     "p0": [
+      3,
+      0
+     ],
+     "p2": [
+      1,
+      0
+     ],
+     "p3": [
+      1,
+      1
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "infmrt": {
+    "n": 8,
+    "mean": {
+     "learned": 0.03691158,
+     "original": 0.039106,
+     "chosen": 0.039106,
+     "unconditional": 0.039106,
+     "equal": 0.039106,
+     "near": 0.03471716,
+     "far": 0.039106,
+     "v28": 0.03471716,
+     "wipe": 0.03691158,
+     "drop_a": 0.03471716,
+     "drop_b": 0.03691158,
+     "hide_x": 0.03471716,
+     "hide_y": 0.03471716,
+     "shuffle_y": 0.03691158,
+     "stateless": 0.03691158,
+     "shift0": 0.03691158,
+     "raw_shift0": 0.03691158,
+     "shift1": 0.03691158,
+     "raw_shift1": 0.039106,
+     "previous": 0.03691158,
+     "p0": 0.03691158,
+     "p2": 0.03691158,
+     "p3": 0.03471716,
+     "certified": 0.03691158
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      0
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "equal": [
+      1,
+      0
+     ],
+     "near": [
+      0,
+      1
+     ],
+     "far": [
+      1,
+      0
+     ],
+     "v28": [
+      0,
+      1
+     ],
+     "wipe": [
+      1,
+      1
+     ],
+     "drop_a": [
+      0,
+      1
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      1
+     ],
+     "hide_y": [
+      0,
+      1
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      1,
+      1
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      1,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      1
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "tests": {
+   "wipe": {
+    "n": 88,
+    "path": 84,
+    "positive": 8,
+    "negative": 4
+   },
+   "drop_a": {
+    "n": 88,
+    "path": 54,
+    "positive": 3,
+    "negative": 1
+   },
+   "drop_b": {
+    "n": 88,
+    "path": 30,
+    "positive": 2,
+    "negative": 3
+   },
+   "hide_x": {
+    "n": 88,
+    "path": 54,
+    "positive": 3,
+    "negative": 1
+   },
+   "hide_y": {
+    "n": 88,
+    "path": 76,
+    "positive": 5,
+    "negative": 11
+   },
+   "shuffle_y": {
+    "n": 88,
+    "path": 51,
+    "positive": 8,
+    "negative": 2
+   },
+   "stateless": {
+    "n": 88,
+    "path": 88,
+    "positive": 8,
+    "negative": 9
+   },
+   "shift0": {
+    "n": 88,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "raw_shift0": {
+    "n": 88,
+    "path": 60,
+    "positive": 3,
+    "negative": 4
+   },
+   "shift1": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "raw_shift1": {
+    "n": 88,
+    "path": 79,
+    "positive": 8,
+    "negative": 6
+   },
+   "previous": {
+    "n": 88,
+    "path": 43,
+    "positive": 3,
+    "negative": 4
+   },
+   "raw_origin0": {
+    "n": 88,
+    "path": 21,
+    "positive": 0,
+    "negative": 0
+   },
+   "raw_origin1": {
+    "n": 88,
+    "path": 83,
+    "positive": 9,
+    "negative": 8
+   },
+   "p0": {
+    "n": 88,
+    "path": 39,
+    "positive": 8,
+    "negative": 1
+   },
+   "p2": {
+    "n": 88,
+    "path": 23,
+    "positive": 1,
+    "negative": 0
+   },
+   "p3": {
+    "n": 88,
+    "path": 39,
+    "positive": 5,
+    "negative": 2
+   },
+   "delete0": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete1": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete2": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete3": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete4": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete5": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete6": {
+    "n": 88,
+    "path": 10,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete7": {
+    "n": 88,
+    "path": 11,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete8": {
+    "n": 88,
+    "path": 12,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete9": {
+    "n": 88,
+    "path": 15,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete10": {
+    "n": 88,
+    "path": 20,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete11": {
+    "n": 88,
+    "path": 33,
+    "positive": 1,
+    "negative": 0
+   },
+   "delete12": {
+    "n": 88,
+    "path": 62,
+    "positive": 7,
+    "negative": 3
+   },
+   "certified": {
+    "n": 88,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  "hist": {
+   "witnesses": 11,
+   "found": 10,
+   "missed": 1,
+   "duplicates": 14,
+   "omitted": 861,
+   "shortened": 80,
+   "total": 1232
+  },
+  "lengths": {
+   "4": 11,
+   "3": 29,
+   "7": 2,
+   "2": 30,
+   "14": 8,
+   "6": 1,
+   "8": 1,
+   "5": 4,
+   "10": 2
+  },
+  "follow": [
+   {
+    "day": 1,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 2,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 3,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 10,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 4,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 5,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   }
+  ]
+ },
+ "True": {
+  "total": {
+   "n": 88,
+   "mean": {
+    "learned": 0.12538269,
+    "original": 0.12916616,
+    "chosen": 0.13415713,
+    "unconditional": 0.1356259,
+    "equal": 0.12770566,
+    "near": 0.13184912,
+    "far": 0.12226021,
+    "v28": 0.12576949,
+    "wipe": 0.12596165,
+    "drop_a": 0.13032255,
+    "drop_b": 0.12394107,
+    "hide_x": 0.13032255,
+    "hide_y": 0.12456477,
+    "shuffle_y": 0.13110051,
+    "stateless": 0.1253763,
+    "shift0": 0.12538269,
+    "raw_shift0": 0.12820744,
+    "shift1": 0.12538269,
+    "raw_shift1": 0.13019544,
+    "previous": 0.12820744,
+    "p0": 0.12933934,
+    "p2": 0.12538269,
+    "p3": 0.13077253,
+    "certified": 0.12538269
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original": [
+     12,
+     9
+    ],
+    "chosen": [
+     11,
+     3
+    ],
+    "unconditional": [
+     12,
+     4
+    ],
+    "equal": [
+     13,
+     9
+    ],
+    "near": [
+     10,
+     6
+    ],
+    "far": [
+     15,
+     14
+    ],
+    "v28": [
+     7,
+     10
+    ],
+    "wipe": [
+     9,
+     4
+    ],
+    "drop_a": [
+     6,
+     2
+    ],
+    "drop_b": [
+     2,
+     2
+    ],
+    "hide_x": [
+     6,
+     2
+    ],
+    "hide_y": [
+     6,
+     8
+    ],
+    "shuffle_y": [
+     8,
+     3
+    ],
+    "stateless": [
+     8,
+     9
+    ],
+    "shift0": [
+     0,
+     0
+    ],
+    "raw_shift0": [
+     2,
+     1
+    ],
+    "shift1": [
+     0,
+     0
+    ],
+    "raw_shift1": [
+     11,
+     6
+    ],
+    "previous": [
+     2,
+     1
+    ],
+    "p0": [
+     7,
+     5
+    ],
+    "p2": [
+     0,
+     0
+    ],
+    "p3": [
+     7,
+     2
+    ],
+    "certified": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "archbold.apple": {
+    "n": 8,
+    "mean": {
+     "learned": 0.00287026,
+     "original": 0.00028703,
+     "chosen": 0.00287026,
+     "unconditional": 0.00287026,
+     "equal": 0.00028703,
+     "near": 0.00287026,
+     "far": 0.00028703,
+     "v28": 0.00287026,
+     "wipe": 0.00287026,
+     "drop_a": 0.00287026,
+     "drop_b": 0.00287026,
+     "hide_x": 0.00287026,
+     "hide_y": 0.00287026,
+     "shuffle_y": 0.00287026,
+     "stateless": 0.00287026,
+     "shift0": 0.00287026,
+     "raw_shift0": 0.00143513,
+     "shift1": 0.00287026,
+     "raw_shift1": 0.00287026,
+     "previous": 0.00143513,
+     "p0": 0.00287026,
+     "p2": 0.00287026,
+     "p3": 0.00287026,
+     "certified": 0.00287026
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      2
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      1
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      1
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "caribbean.maize": {
+    "n": 8,
+    "mean": {
+     "learned": 0.0,
+     "original": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "equal": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "v28": 0.0,
+     "wipe": 0.0,
+     "drop_a": 0.0,
+     "drop_b": 0.0,
+     "hide_x": 0.0,
+     "hide_y": 0.0,
+     "shuffle_y": 0.0,
+     "stateless": 0.0,
+     "shift0": 0.0,
+     "raw_shift0": 0.0,
+     "shift1": 0.0,
+     "raw_shift1": 0.0,
+     "previous": 0.0,
+     "p0": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "certified": 0.0
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "christidis.competition": {
+    "n": 8,
+    "mean": {
+     "learned": 0.23648649,
+     "original": 0.23310811,
+     "chosen": 0.23648649,
+     "unconditional": 0.23648649,
+     "equal": 0.23648649,
+     "near": 0.23648649,
+     "far": 0.22972973,
+     "v28": 0.22297297,
+     "wipe": 0.23648649,
+     "drop_a": 0.23648649,
+     "drop_b": 0.23648649,
+     "hide_x": 0.23648649,
+     "hide_y": 0.23648649,
+     "shuffle_y": 0.23648649,
+     "stateless": 0.22972973,
+     "shift0": 0.23648649,
+     "raw_shift0": 0.23648649,
+     "shift1": 0.23648649,
+     "raw_shift1": 0.23648649,
+     "previous": 0.23648649,
+     "p0": 0.22972973,
+     "p2": 0.23648649,
+     "p3": 0.23648649,
+     "certified": 0.23648649
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      1
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "v28": [
+      0,
+      2
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      1
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      1
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "heady.fertilizer": {
+    "n": 8,
+    "mean": {
+     "learned": 0.5,
+     "original": 0.5,
+     "chosen": 0.5,
+     "unconditional": 0.5,
+     "equal": 0.5,
+     "near": 0.5,
+     "far": 0.5,
+     "v28": 0.5,
+     "wipe": 0.5,
+     "drop_a": 0.5,
+     "drop_b": 0.5,
+     "hide_x": 0.5,
+     "hide_y": 0.5,
+     "shuffle_y": 0.5,
+     "stateless": 0.5,
+     "shift0": 0.5,
+     "raw_shift0": 0.5,
+     "shift1": 0.5,
+     "raw_shift1": 0.5,
+     "previous": 0.5,
+     "p0": 0.5,
+     "p2": 0.5,
+     "p3": 0.5,
+     "certified": 0.5
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "AHCAvote2017": {
+    "n": 8,
+    "mean": {
+     "learned": 0.0,
+     "original": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "equal": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "v28": 0.0,
+     "wipe": 0.0,
+     "drop_a": 0.0,
+     "drop_b": 0.0,
+     "hide_x": 0.0,
+     "hide_y": 0.0,
+     "shuffle_y": 0.0,
+     "stateless": 0.0,
+     "shift0": 0.0,
+     "raw_shift0": 0.0,
+     "shift1": 0.0,
+     "raw_shift1": 0.0,
+     "previous": 0.0,
+     "p0": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "certified": 0.0
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "FaithfulFaces": {
+    "n": 8,
+    "mean": {
+     "learned": 0.15160961,
+     "original": 0.12159941,
+     "chosen": 0.15325323,
+     "unconditional": 0.15325323,
+     "equal": 0.09323283,
+     "near": 0.12661528,
+     "far": 0.0332691,
+     "v28": 0.12661528,
+     "wipe": 0.15325323,
+     "drop_a": 0.15325323,
+     "drop_b": 0.15160961,
+     "hide_x": 0.15325323,
+     "hide_y": 0.12990252,
+     "shuffle_y": 0.12658694,
+     "stateless": 0.1282589,
+     "shift0": 0.15160961,
+     "raw_shift0": 0.15160961,
+     "shift1": 0.15160961,
+     "raw_shift1": 0.14050102,
+     "previous": 0.15160961,
+     "p0": 0.12658694,
+     "p2": 0.15160961,
+     "p3": 0.15325323,
+     "certified": 0.15160961
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      1,
+      3
+     ],
+     "chosen": [
+      1,
+      0
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "equal": [
+      1,
+      4
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "far": [
+      0,
+      6
+     ],
+     "v28": [
+      0,
+      2
+     ],
+     "wipe": [
+      1,
+      0
+     ],
+     "drop_a": [
+      1,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      1,
+      0
+     ],
+     "hide_y": [
+      1,
+      2
+     ],
+     "shuffle_y": [
+      0,
+      2
+     ],
+     "stateless": [
+      0,
+      2
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      1,
+      2
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      2
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      1,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "FirstYearGPA": {
+    "n": 8,
+    "mean": {
+     "learned": 0.0,
+     "original": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "equal": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "v28": 0.0,
+     "wipe": 0.0,
+     "drop_a": 0.0,
+     "drop_b": 0.0,
+     "hide_x": 0.0,
+     "hide_y": 0.0,
+     "shuffle_y": 0.0,
+     "stateless": 0.0,
+     "shift0": 0.0,
+     "raw_shift0": 0.0,
+     "shift1": 0.0,
+     "raw_shift1": 0.0,
+     "previous": 0.0,
+     "p0": 0.0,
+     "p2": 0.0,
+     "p3": 0.0,
+     "certified": 0.0
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "wipe": [
+      0,
+      0
+     ],
+     "drop_a": [
+      0,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      0
+     ],
+     "hide_y": [
+      0,
+      0
+     ],
+     "shuffle_y": [
+      0,
+      0
+     ],
+     "stateless": [
+      0,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      0,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "ceosal1": {
+    "n": 8,
+    "mean": {
+     "learned": 0.09060879,
+     "original": 0.0901981,
+     "chosen": 0.13275909,
+     "unconditional": 0.13275909,
+     "equal": 0.0901981,
+     "near": 0.0901981,
+     "far": 0.14324763,
+     "v28": 0.0901981,
+     "wipe": 0.13275909,
+     "drop_a": 0.11874936,
+     "drop_b": 0.10461852,
+     "hide_x": 0.11874936,
+     "hide_y": 0.1114786,
+     "shuffle_y": 0.11874936,
+     "stateless": 0.13275909,
+     "shift0": 0.09060879,
+     "raw_shift0": 0.09060879,
+     "shift1": 0.09060879,
+     "raw_shift1": 0.07618837,
+     "previous": 0.09060879,
+     "p0": 0.11874936,
+     "p2": 0.09060879,
+     "p3": 0.11874936,
+     "certified": 0.09060879
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      2,
+      1
+     ],
+     "chosen": [
+      3,
+      0
+     ],
+     "unconditional": [
+      3,
+      0
+     ],
+     "equal": [
+      2,
+      1
+     ],
+     "near": [
+      2,
+      1
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "v28": [
+      2,
+      1
+     ],
+     "wipe": [
+      3,
+      0
+     ],
+     "drop_a": [
+      2,
+      0
+     ],
+     "drop_b": [
+      1,
+      0
+     ],
+     "hide_x": [
+      2,
+      0
+     ],
+     "hide_y": [
+      2,
+      0
+     ],
+     "shuffle_y": [
+      2,
+      0
+     ],
+     "stateless": [
+      3,
+      0
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      1,
+      1
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      2,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      2,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "crime3": {
+    "n": 8,
+    "mean": {
+     "learned": 0.25703304,
+     "original": 0.26958521,
+     "chosen": 0.24896519,
+     "unconditional": 0.2488589,
+     "equal": 0.26958521,
+     "near": 0.28326166,
+     "far": 0.26958521,
+     "v28": 0.25156117,
+     "wipe": 0.22189807,
+     "drop_a": 0.26609829,
+     "drop_b": 0.25703304,
+     "hide_x": 0.26609829,
+     "hide_y": 0.25686024,
+     "shuffle_y": 0.26609829,
+     "stateless": 0.25696661,
+     "shift0": 0.25703304,
+     "raw_shift0": 0.25703304,
+     "shift1": 0.25703304,
+     "raw_shift1": 0.27477799,
+     "previous": 0.25703304,
+     "p0": 0.26609829,
+     "p2": 0.25703304,
+     "p3": 0.26062634,
+     "certified": 0.25703304
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      4,
+      1
+     ],
+     "chosen": [
+      2,
+      2
+     ],
+     "unconditional": [
+      2,
+      3
+     ],
+     "equal": [
+      4,
+      1
+     ],
+     "near": [
+      3,
+      1
+     ],
+     "far": [
+      4,
+      1
+     ],
+     "v28": [
+      2,
+      2
+     ],
+     "wipe": [
+      2,
+      1
+     ],
+     "drop_a": [
+      2,
+      0
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      2,
+      0
+     ],
+     "hide_y": [
+      1,
+      2
+     ],
+     "shuffle_y": [
+      2,
+      0
+     ],
+     "stateless": [
+      2,
+      2
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      3,
+      2
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      2,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      3,
+      1
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "hprice1": {
+    "n": 8,
+    "mean": {
+     "learned": 0.10368985,
+     "original": 0.1669439,
+     "chosen": 0.16228818,
+     "unconditional": 0.1785509,
+     "equal": 0.17586655,
+     "near": 0.17619135,
+     "far": 0.12963766,
+     "v28": 0.15452948,
+     "wipe": 0.10139945,
+     "drop_a": 0.1213732,
+     "drop_b": 0.07382223,
+     "hide_x": 0.1213732,
+     "hide_y": 0.09789724,
+     "shuffle_y": 0.15220829,
+     "stateless": 0.09164311,
+     "shift0": 0.10368985,
+     "raw_shift0": 0.13619723,
+     "shift1": 0.10368985,
+     "raw_shift1": 0.16221967,
+     "previous": 0.13619723,
+     "p0": 0.14178653,
+     "p2": 0.10368985,
+     "p3": 0.13179496,
+     "certified": 0.10368985
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      4,
+      1
+     ],
+     "chosen": [
+      4,
+      1
+     ],
+     "unconditional": [
+      5,
+      1
+     ],
+     "equal": [
+      5,
+      1
+     ],
+     "near": [
+      5,
+      1
+     ],
+     "far": [
+      4,
+      3
+     ],
+     "v28": [
+      3,
+      2
+     ],
+     "wipe": [
+      2,
+      2
+     ],
+     "drop_a": [
+      1,
+      1
+     ],
+     "drop_b": [
+      1,
+      2
+     ],
+     "hide_x": [
+      1,
+      1
+     ],
+     "hide_y": [
+      2,
+      3
+     ],
+     "shuffle_y": [
+      3,
+      1
+     ],
+     "stateless": [
+      2,
+      3
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      2,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      5,
+      1
+     ],
+     "previous": [
+      2,
+      0
+     ],
+     "p0": [
+      3,
+      2
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      1,
+      0
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   },
+   "infmrt": {
+    "n": 8,
+    "mean": {
+     "learned": 0.03691158,
+     "original": 0.039106,
+     "chosen": 0.039106,
+     "unconditional": 0.039106,
+     "equal": 0.039106,
+     "near": 0.03471716,
+     "far": 0.039106,
+     "v28": 0.03471716,
+     "wipe": 0.03691158,
+     "drop_a": 0.03471716,
+     "drop_b": 0.03691158,
+     "hide_x": 0.03471716,
+     "hide_y": 0.03471716,
+     "shuffle_y": 0.039106,
+     "stateless": 0.03691158,
+     "shift0": 0.03691158,
+     "raw_shift0": 0.03691158,
+     "shift1": 0.03691158,
+     "raw_shift1": 0.039106,
+     "previous": 0.03691158,
+     "p0": 0.03691158,
+     "p2": 0.03691158,
+     "p3": 0.03471716,
+     "certified": 0.03691158
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "original": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      0
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "equal": [
+      1,
+      0
+     ],
+     "near": [
+      0,
+      1
+     ],
+     "far": [
+      1,
+      0
+     ],
+     "v28": [
+      0,
+      1
+     ],
+     "wipe": [
+      1,
+      1
+     ],
+     "drop_a": [
+      0,
+      1
+     ],
+     "drop_b": [
+      0,
+      0
+     ],
+     "hide_x": [
+      0,
+      1
+     ],
+     "hide_y": [
+      0,
+      1
+     ],
+     "shuffle_y": [
+      1,
+      0
+     ],
+     "stateless": [
+      1,
+      1
+     ],
+     "shift0": [
+      0,
+      0
+     ],
+     "raw_shift0": [
+      0,
+      0
+     ],
+     "shift1": [
+      0,
+      0
+     ],
+     "raw_shift1": [
+      1,
+      0
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "p0": [
+      0,
+      0
+     ],
+     "p2": [
+      0,
+      0
+     ],
+     "p3": [
+      0,
+      1
+     ],
+     "certified": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "tests": {
+   "wipe": {
+    "n": 88,
+    "path": 84,
+    "positive": 9,
+    "negative": 4
+   },
+   "drop_a": {
+    "n": 88,
+    "path": 55,
+    "positive": 6,
+    "negative": 2
+   },
+   "drop_b": {
+    "n": 88,
+    "path": 29,
+    "positive": 2,
+    "negative": 2
+   },
+   "hide_x": {
+    "n": 88,
+    "path": 55,
+    "positive": 6,
+    "negative": 2
+   },
+   "hide_y": {
+    "n": 88,
+    "path": 77,
+    "positive": 6,
+    "negative": 8
+   },
+   "shuffle_y": {
+    "n": 88,
+    "path": 52,
+    "positive": 8,
+    "negative": 3
+   },
+   "stateless": {
+    "n": 88,
+    "path": 88,
+    "positive": 8,
+    "negative": 9
+   },
+   "shift0": {
+    "n": 88,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "raw_shift0": {
+    "n": 88,
+    "path": 57,
+    "positive": 2,
+    "negative": 1
+   },
+   "shift1": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "raw_shift1": {
+    "n": 88,
+    "path": 78,
+    "positive": 11,
+    "negative": 6
+   },
+   "previous": {
+    "n": 88,
+    "path": 38,
+    "positive": 2,
+    "negative": 1
+   },
+   "raw_origin0": {
+    "n": 88,
+    "path": 24,
+    "positive": 0,
+    "negative": 0
+   },
+   "raw_origin1": {
+    "n": 88,
+    "path": 82,
+    "positive": 10,
+    "negative": 7
+   },
+   "p0": {
+    "n": 88,
+    "path": 41,
+    "positive": 7,
+    "negative": 5
+   },
+   "p2": {
+    "n": 88,
+    "path": 23,
+    "positive": 0,
+    "negative": 0
+   },
+   "p3": {
+    "n": 88,
+    "path": 38,
+    "positive": 7,
+    "negative": 2
+   },
+   "delete0": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete1": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete2": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete3": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete4": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete5": {
+    "n": 88,
+    "path": 8,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete6": {
+    "n": 88,
+    "path": 10,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete7": {
+    "n": 88,
+    "path": 12,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete8": {
+    "n": 88,
+    "path": 14,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete9": {
+    "n": 88,
+    "path": 16,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete10": {
+    "n": 88,
+    "path": 20,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete11": {
+    "n": 88,
+    "path": 34,
+    "positive": 0,
+    "negative": 0
+   },
+   "delete12": {
+    "n": 88,
+    "path": 64,
+    "positive": 7,
+    "negative": 4
+   },
+   "certified": {
+    "n": 88,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  "hist": {
+   "witnesses": 11,
+   "found": 11,
+   "missed": 0,
+   "duplicates": 14,
+   "omitted": 857,
+   "shortened": 80,
+   "total": 1232
+  },
+  "lengths": {
+   "4": 11,
+   "3": 30,
+   "7": 2,
+   "2": 29,
+   "14": 8,
+   "6": 1,
+   "8": 2,
+   "5": 3,
+   "10": 2
+  },
+  "follow": [
+   {
+    "day": 1,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 2,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 3,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 10,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 4,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   },
+   {
+    "day": 5,
+    "carry_vs_reset": {
+     "n": 11,
+     "path": 1,
+     "positive": 0,
+     "negative": 0
+    },
+    "certified": 9,
+    "partial": {
+     "omit_a": {
+      "n": 11,
+      "path": 0,
+      "positive": 0,
+      "negative": 0
+     },
+     "omit_b": {
+      "n": 11,
+      "path": 1,
+      "positive": 0,
+      "negative": 0
+     }
+    }
+   }
+  ]
+ }
+}
