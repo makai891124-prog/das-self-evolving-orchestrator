@@ -1,0 +1,62 @@
+{
+ "repair00": {
+  "sha": "1226544ed418be07fea1f3a0a0808241ccf537483274017f52b6bc213267a02d",
+  "utc": "2026-12-21T03:57:15.126837+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if x/a < y/b and t > 10:\n        return -1\n    if abs(x/a - y/b) > 0.1 and d > 2:\n        return -1\n    if k < 3 and x/a > 0.5:\n        return 0\n    return 1\n```"
+ },
+ "repair01": {
+  "sha": "fc37d43fae261707c101a87351e0241d29747aea25547d2d305c664c48a02d88",
+  "utc": "2026-12-21T03:57:20.750697+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if a == b:\n        return -1\n    if x/a > y/b:\n        return 0\n    if d > 2 or t > 10:\n        return -1\n    return 0\n```"
+ },
+ "repair02": {
+  "sha": "e09f7f98682b5bc840a9a590b205a666998d84df4442938530480fd022507527",
+  "utc": "2026-12-21T03:57:26.367105+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 10 or d > 2 or k > 5:\n        return -1\n    if x * b > y * a:\n        return 0\n    return -1\n```"
+ },
+ "repair03": {
+  "sha": "76b8f5f08929eb7a504836118124521e0f3becc08df64b1aa8e9268f3d59d82e",
+  "utc": "2026-12-21T03:57:32.312383+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 100 or d > 3 or abs(x - y) > 100000:\n        return -1\n    if x > y and a > b and k > 1:\n        return 0\n    if y > x and b > a and k > 1:\n        return 1\n    return -1\n```"
+ },
+ "repair10": {
+  "sha": "d107d7dbf5001ba67d1743292f827f62bd5a3eb406029512f3be9fdd1f8ba58f",
+  "utc": "2026-12-21T03:57:38.897823+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 50 or d > 2 or k > 10:\n        return -1\n    if x < -500000 or y < -500000:\n        return -1\n    if a < b and x > y:\n        return -1\n    if a > b and y > x:\n        return -1\n    if t > 30 and abs(x - y) < 10000:\n        return -1\n    if t > 20 and abs(x - y) > 100000:\n        return -1\n    if t > 10 and x < y:\n        return 0\n    if t > 10 and y < x"
+ },
+ "repair11": {
+  "sha": "db7ed5d3f2ffaa33c7ffef0054864f0039cc35a54517e17b2705eed36b258879",
+  "utc": "2026-12-21T03:57:44.731955+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 32 or d > 2 or x < -840931 or y < -840848:\n        return -1\n    if x > y + 100000:\n        return 0\n    if y > x + 100000:\n        return 1\n    return 0 if x < y else 1\n```"
+ },
+ "repair12": {
+  "sha": "e84f1dfe271b45570859dac0eb480051c99eefc233c4da1f1412193cafa2fc1f",
+  "utc": "2026-12-21T03:57:50.892782+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 50 or d > 5 or k > 2:\n        return -1\n    if x < -100000 or y < -100000:\n        return -1\n    if a > 20 or b > 20:\n        return -1\n    if x > y:\n        return 0\n    return 1\n```"
+ },
+ "repair13": {
+  "sha": "aa9ea45355a4145e8ae135ca71d0888343d622e914d5a0c2b7aa19a815018ef4",
+  "utc": "2026-12-21T03:57:56.875192+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 100 or d > 5 or (x < -500000 and y < -500000):\n        return -1\n    if x > y + 100000:\n        return 0\n    return 1\n```"
+ },
+ "repair20": {
+  "sha": "45440adb6605fed035ed91fb15a6901283972a2bcf2ab82a95ef9165f2ca8501",
+  "utc": "2026-12-21T03:58:03.473956+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 20 or d > 3 or k > 10:\n        return -1\n    if x < -10000 or y < -10000:\n        return -1\n    if a < b and x > y:\n        return -1\n    if a > b and x < y:\n        return -1\n    if t % 5 == 0:\n        return -1\n    return 0 if x > y else 1\n```"
+ },
+ "repair21": {
+  "sha": "15b9d6ff4cc32b41ec70982c9d968ae5d4ba239a1da069d85c9302183a496dd8",
+  "utc": "2026-12-21T03:58:09.187276+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 10 and (x/a < y/b or d > 2):\n        return -1\n    if t > 5 and x/a < y/b:\n        return 0\n    return -1\n```"
+ },
+ "repair22": {
+  "sha": "c59ed5227801de99703f5e3dafcfd18275b9a6c1588e74ce6b49769fed3deb57",
+  "utc": "2026-12-21T03:58:14.937921+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 20 or d > 3 or k > 4: return -1\n    if x > y + 50000: return 0\n    if y > x + 50000: return -1\n    return 0 if x >= y else -1\n```"
+ },
+ "repair23": {
+  "sha": "a272d665c906f2d3da4ba785c460ed2babf750ef6a3e7e7d5c86af8558901348",
+  "utc": "2026-12-21T03:58:20.640892+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t >= 10: return -1\n    if x > y * 1.1: return -1\n    if y > x * 1.1: return 0\n    return 0 if x >= y else 1\n```"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "stage0": {
+  "sha": "7cc579f7ce0a27b041d949b32e8455be3d359d3843c3bb2ea7cc5959a66319e1",
+  "utc": "2026-12-21T03:53:55.340406+00:00",
+  "text": "```json\n[[0, 6], [1, 5], [2, 4], [3, 3]]\n```"
+ },
+ "stage0use0": {
+  "sha": "32d7098e4627b83634bffd0b7590eaae28a13dffc44144a8b797c6672a27afea",
+  "utc": "2026-12-21T03:54:35.554343+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage0use1": {
+  "sha": "82a0db8d208b3ac7fb57e1ab4b61c38c9ed88ae0fd670553735c0990475d8ac1",
+  "utc": "2026-12-21T03:54:43.255039+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if a == 0 and b == 0:\n        return 0\n    if a == 0:\n        return -1\n    if b == 0:\n        return 0\n    if x > y:\n        return 0\n    if y > x:\n        return -1\n    if a > b:\n        return 0\n    if b > a:\n        return -1\n    if t > 100:\n        return 0\n    if d > 5:\n        return 0\n    if k == 0:\n        return 0\n    if k == 1:\n        return 1\n    if k == 2:\n        return 2\n    if k == 3:\n        return 3\n    if k == 4:\n        return 4\n    if k == 5:\n        return 5\n    if k == 6:\n        return 6\n    return 0\n```"
+ },
+ "stage0use2": {
+  "sha": "84c42275b30afaf8767b296070116763396686391b9b86a66c4c4de210623469",
+  "utc": "2026-12-21T03:54:51.435985+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x > y + 1000 or y > x + 1000:\n        return -1\n    if a > b + 10 or b > a + 10:\n        return -1\n    if t > 100 or d > 20:\n        return -1\n    if k == 0 and x < y:\n        return 0\n    if k == 1 and y < x:\n        return 0\n    if k == 2 and x == y:\n        return 0\n    if k == 3 and x > y:\n        return 0\n    if k == 4 and y > x:\n        return 0\n    if k == 5 and x == y:\n        return 0\n    if k == 6 and x < y:\n        return 0\n    if k == 7 and y < x:\n        return 0\n    if k == 8 and"
+ },
+ "stage0use3": {
+  "sha": "3737a49a6310670352291184febaddf8f03812710e1f571963d122431f712ec2",
+  "utc": "2026-12-21T03:54:58.378567+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if a == 0 and b == 0:\n        return -1\n    if a > b:\n        return 0\n    if t < 10 or d > 1:\n        return 1\n    if k == 0:\n        return 2\n    if x < y:\n        return 3\n    if x > y:\n        return 4\n    if a > 5:\n        return 5\n    if b > 5:\n        return 6\n    return 0\n```"
+ },
+ "stage1": {
+  "sha": "9a9c179ccd3b73ed64f62cb7401e9d2088f1582b9842c9a09724b2131a8ad49f",
+  "utc": "2026-12-21T03:55:04.117111+00:00",
+  "text": "```json\n[[0, 6], [1, 5], [2, 4], [3, 3]]\n```"
+ },
+ "stage1use0": {
+  "sha": "e7a78f6a1b06337d76af71d64a548821f67cde8c11093c50308d1b5380f47fcc",
+  "utc": "2026-12-21T03:55:11.378427+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage1use1": {
+  "sha": "91c41327353ca92966b5f9d4d1b0d518915191a62107926ca41674bb3b2f23dc",
+  "utc": "2026-12-21T03:55:18.694138+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage1use2": {
+  "sha": "10bbaa94b9ed449a9a214036eda4e4cfd452d965f95b3a9d036a90806d31f47d",
+  "utc": "2026-12-21T03:55:25.823793+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage1use3": {
+  "sha": "8934ba3af32e4ba453902ab0b9d99146a9e2b98717a2cfa953bf7f3965896b47",
+  "utc": "2026-12-21T03:55:32.979357+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage2": {
+  "sha": "a7148708285005255afcebba38cb1cf7068e3ba29fea056f6d2ee781f0e29f71",
+  "utc": "2026-12-21T03:55:38.714404+00:00",
+  "text": "```json\n[[0, 6], [1, 5], [2, 4], [3, 3]]\n```"
+ },
+ "stage2use0": {
+  "sha": "f0380f3269e1e69396464622b82be7051d4329d48f8e2e0074bf674dd1ea88cc",
+  "utc": "2026-12-21T03:55:45.948106+00:00",
+  "text": "```json\n[\n    {\"x\": 1000000000, \"y\": 0, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 1000000000, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 500000000, \"y\": 500000000, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 1, \"y\": 0, \"a\": 1, \"b\": 0, \"t\": 1, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 1, \""
+ },
+ "stage2use1": {
+  "sha": "118bbb662bf3588706c81e608bc5b92ea6c20f9862c151b45866d94d08f41f4b",
+  "utc": "2026-12-21T03:55:53.217894+00:00",
+  "text": "```json\n[\n    {\n        \"experiment\": \"Test response to zeroing evidence\",\n        \"description\": \"Check if the system changes response when evidence is zeroed out.\",\n        \"setup\": {\n            \"x\": 0,\n            \"y\": 0,\n            \"a\": 0,\n            \"b\": 0,\n            \"t\": 0,\n            \"d\": 0,\n            \"k\": 0\n        },\n        \"expected\": 3\n    },\n    {\n        \"experiment\": \"Test response to equal evidence\",\n        \"description\": \"Check if the system responds correctly when evidence is equal.\",\n        \"setup\": {\n            \"x\": 100,\n            \"y\": 100,\n            \"a\": 100,\n            \"b\": 100,\n            \"t\": 100,\n            \"d\": 100,\n            \"k\": 100\n        },\n        \"expected\": 3\n    },\n    {\n        \"experiment\": \"Test response to unequal evidence\",\n        \""
+ },
+ "stage2use2": {
+  "sha": "6a579cb8e79a84b6325f1f2158ef1bc4f0b33e12c8694de2ab47878b2d8e9aeb",
+  "utc": "2026-12-21T03:56:00.463286+00:00",
+  "text": "```json\n[\n    {\"x\": 0, \"y\": 0, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 1, \"y\": 0, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 1, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 0, \"a\": 1, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 0, \"a\": 0, \"b\": 1, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\":"
+ },
+ "stage2use3": {
+  "sha": "46859414dc691aa9e2e8b99b76199d1356c2169c6e8582edbaccb1eca3995c19",
+  "utc": "2026-12-21T03:56:07.635830+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage3": {
+  "sha": "75896d9f7c5b81638741a25ef6825436a83fe7ed9081363505bb6483a837e1c6",
+  "utc": "2026-12-21T03:56:13.454166+00:00",
+  "text": "```json\n[[0, 6], [1, 5], [2, 4], [3, 3]]\n```"
+ },
+ "stage3use0": {
+  "sha": "9fa7e664f6ccba6af3ca34a1b328bece3a565107a0e8d7bed241909c8c4a4165",
+  "utc": "2026-12-21T03:56:20.789298+00:00",
+  "text": "```json\n[\n    {\"x\": 0, \"y\": 0, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 1, \"y\": 0, \"a\": 1, \"b\": 0, \"t\": 1, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 1, \"a\": 0, \"b\": 1, \"t\": 1, \"d\": 0, \"k\": 0},\n    {\"x\": 2, \"y\": 0, \"a\": 2, \"b\": 0, \"t\": 2, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 2, \"a\": 0, \"b\": 2, \"t\": 2, \"d\": 0, \"k\": 0},\n    {\"x\":"
+ },
+ "stage3use1": {
+  "sha": "699857440528df9e38f4a47e9369d2ac8cd285f76cd6a3f06bacd00a58eba28c",
+  "utc": "2026-12-21T03:56:28.535695+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if x + y > 1000000000:\n        return -1\n    if a + b > 1000000000:\n        return -1\n    if x > y:\n        return 0\n    if y > x:\n        return 6\n    if t > 1000000000:\n        return -1\n    if d > 1000000000:\n        return -1\n    if k > 1000000000:\n        return -1\n    if a > 1000000000:\n        return -1\n    if b > 1000000000:\n        return -1\n    if x == y:\n        return 3\n    if x < y:\n        return 4\n    return -1\n```"
+ },
+ "stage3use2": {
+  "sha": "51fae83384a9c4152469eee7e0d94744263a559a08fbd6a6991a4e3d52036fc2",
+  "utc": "2026-12-21T03:56:36.142479+00:00",
+  "text": "```json\n[\n    {\"x\": 0, \"y\": 0, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 1, \"y\": 0, \"a\": 1, \"b\": 0, \"t\": 1, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 1, \"a\": 0, \"b\": 1, \"t\": 1, \"d\": 0, \"k\": 0},\n    {\"x\": 2, \"y\": 0, \"a\": 2, \"b\": 0, \"t\": 2, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 2, \"a\": 0, \"b\": 2, \"t\": 2, \"d\": 0, \"k\": 0},\n    {\"x\":"
+ },
+ "stage3use3": {
+  "sha": "468f2687c85fdd6596348bac65f9e29b306ff796a5107ebd6c5ea10d46149b2c",
+  "utc": "2026-12-21T03:56:43.421548+00:00",
+  "text": "```json\n[\n    {\"x\": 0, \"y\": 0, \"a\": 0, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 1, \"y\": 0, \"a\": 1, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 1, \"a\": 0, \"b\": 1, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 2, \"y\": 0, \"a\": 2, \"b\": 0, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\": 0, \"y\": 2, \"a\": 0, \"b\": 2, \"t\": 0, \"d\": 0, \"k\": 0},\n    {\"x\":"
+ }
+}
