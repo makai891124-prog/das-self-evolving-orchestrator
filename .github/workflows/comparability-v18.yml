@@ -1,0 +1,84 @@
+name: Audit comparison rules and sealed counterfactuals
+on:
+  push:
+    branches: [research/comparability-v18]
+    paths:
+      - 'proofloop/eligibility/**'
+      - 'proofloop/Missing.lean'
+      - 'proofloop/eligibility_review.py'
+      - 'proofloop/eligibility_confirm.py'
+      - 'proofloop/eligibility_sensitivity.py'
+      - 'tests/test_symbol_cover.py'
+      - 'tests/test_eligibility.py'
+      - 'combinatorics/**'
+      - '.github/workflows/comparability-v18.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check missing outcomes in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/proofloop/Missing.lean" | tee kernel.log
+          test "$(grep -c 'Missing[.].*does not depend on any axioms' kernel.log)" = 4
+      - name: Smoke test an independent Latin trade
+        run: python3 -B -m unittest discover -s tests -p 'test_symbol_cover.py' -v
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Replay three archived collections and infer the challengers
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m unittest discover -s tests -p 'test_boundary.py' -v
+          export CACHE="$RUNNER_TEMP/episodes"
+          python -B -m proofloop.boundary.experiment small "$CACHE" &
+          one=$!
+          python -B -m proofloop.boundary.experiment large "$CACHE" &
+          two=$!
+          python -B -m proofloop.boundary_confirmation "$CACHE"
+          wait "$one"
+          wait "$two"
+          python -B -m proofloop.eligibility.learn "$CACHE"
+          python -B -m proofloop.eligibility.refute "$CACHE"
+          python -B -m proofloop.eligibility.audit "$CACHE"
+          python -B -m proofloop.eligibility.blind seal
+          python -B -m unittest discover -s tests -p 'test_eligibility.py' -v
+      - name: Independently replay the two locked tests
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m proofloop.eligibility.blind r "$RUNNER_TEMP/blind" &
+          pid=$!
+          python -B -m proofloop.eligibility.blind p "$RUNNER_TEMP/blind"
+          wait "$pid"
+          python -B -m proofloop.eligibility_review
+          python -B -m proofloop.eligibility_confirm seal
+          python -B -m proofloop.eligibility_confirm "$RUNNER_TEMP/blind"
+          python -B -m proofloop.eligibility_sensitivity "$RUNNER_TEMP/blind"
+          git diff --exit-code -- proofloop/eligibility proofloop/boundary

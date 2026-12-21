@@ -1,0 +1,1 @@
+"""Finite design search helpers."""

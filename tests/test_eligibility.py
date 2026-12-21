@@ -6,6 +6,33 @@ from proofloop.eligibility.refute import judge
 
 
 class TestEligibility(unittest.TestCase):
+    def test_final_predictions(self):
+        from proofloop.eligibility_confirm import digest
+
+        self.assertEqual(digest(), read(HERE / "final_lock.json"))
+        prior = read(HERE / "forecast.json")
+        actual = read(HERE / "final.json")
+        self.assertEqual(len(prior["predictions"]), 31)
+        for k, expected in actual["verdict"].items():
+            good = bad = defer = 0
+            for p in prior["predictions"]:
+                if not p["decisions"][k]:
+                    defer += 1
+                    continue
+                g = actual["tests"][p["row"]]["effects"][p["control"]]["gain"]
+                good += int(sum(g) > 0)
+                bad += int(sum(g) <= 0)
+            self.assertEqual(expected, [good - bad, good, bad, defer])
+
+    def test_quota(self):
+        for k, d in read(HERE / "sensitivity.json").items():
+            receipt = read(HERE / (k + ".json"))
+            self.assertEqual(
+                sum(d["switch_counts"]), receipt["censor"]["knn"]["routes"]
+            )
+            self.assertEqual(receipt["censor"]["total"], 384)
+            self.assertEqual(d["frequency_matched"][1], 384 * 31)
+
     def test_lock(self):
         self.assertEqual(seal(), read(HERE / "lock.json"))
         self.assertEqual(collection(), read(HERE / "folds.json"))
