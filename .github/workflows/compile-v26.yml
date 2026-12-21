@@ -4,6 +4,7 @@ on:
     branches: [research/option-v26]
     paths:
       - 'proofloop/compile_options.py'
+      - 'proofloop/option_contrasts.*'
       - 'proofloop/compile_options.json'
       - 'tests/test_option_compiler.py'
       - '.github/workflows/compile-v26.yml'
@@ -30,4 +31,5 @@ jobs:
           python -m pip install --only-binary=:all: ioh==0.4.2
           python -B -m unittest discover -s tests -p 'test_option_compiler.py' -v
           python -B -m proofloop.compile_options
+          python -B -m proofloop.option_contrasts
           git diff --exit-code -- proofloop
