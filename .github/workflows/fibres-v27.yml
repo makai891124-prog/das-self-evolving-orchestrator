@@ -30,6 +30,7 @@ jobs:
           python3 -B -m horizon10.exchanges "$RUNNER_TEMP/input.txt"
           python3 -B -m horizon10.thaw "$RUNNER_TEMP/input.txt"
           python3 -B -m horizon10.transport "$RUNNER_TEMP/input.txt"
+          python3 -B -m horizon10.endpoints "$RUNNER_TEMP/input.txt"
           git diff --exit-code -- horizon10
       - name: Check propagation and parity
         run: |

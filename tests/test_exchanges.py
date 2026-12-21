@@ -5,6 +5,24 @@ from horizon10.transport import multiply
 
 
 class Exchange(unittest.TestCase):
+    def test_horizons(self):
+        panels = json.loads((ROOT / "recourse.json").read_bytes())
+        self.assertEqual(len(panels), 3)
+        for case in panels.values():
+            self.assertEqual(*case["best"])
+            a, b, c = [case["times"][str(t)] for t in (1, 2, 3)]
+            self.assertEqual(
+                [2165 - d["same_start"]["0"] for d in (a, b, c)], [825, 419, 0]
+            )
+            self.assertEqual(
+                b["move"],
+                {"(1, 1)": 395, "(2, 2)": 14, "(1, 0)": 8, "(2, 1)": 1, "(2, 0)": 1},
+            )
+            self.assertEqual(sum(b["paid"].values()), 419)
+            self.assertEqual(b["paid"]["(1, 1)"], 5)
+            self.assertEqual(b["adaptive"][0][1], b["adaptive"][0][2])
+            self.assertNotEqual(b["adaptive"][1][1], b["adaptive"][1][2])
+
     def test_shared(self):
         F = [[0, 1], [1, 2], [1, 2]]
         self.assertEqual(multiply([1, 2, 3], F), [3, 13, 10])
