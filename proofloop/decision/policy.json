@@ -1,0 +1,204 @@
+{
+ "False": {
+  "history": [
+   {
+    "proposal": "ValueError",
+    "channel": 2,
+    "src": "trace"
+   },
+   {
+    "proposal": "ValueError",
+    "channel": 2,
+    "src": "trace"
+   },
+   {
+    "proposal": "ValueError",
+    "channel": 2,
+    "src": "trace"
+   }
+  ],
+  "base": {
+   "src": "trace",
+   "channel": 2,
+   "valid": [
+    {
+     "changed": 62,
+     "net": 2536710,
+     "wins": 11,
+     "harm": 3,
+     "abstain": 130,
+     "opportunity": 3751447
+    },
+    {
+     "changed": 55,
+     "net": 1926168,
+     "wins": 14,
+     "harm": 1,
+     "abstain": 151,
+     "opportunity": 2494661
+    },
+    {
+     "changed": 59,
+     "net": 1616284,
+     "wins": 14,
+     "harm": 0,
+     "abstain": 150,
+     "opportunity": 2197662
+    }
+   ],
+   "table": {
+    "0": 0,
+    "3280": 2919628,
+    "3279": 5605942,
+    "3276": 2951059,
+    "3278": 389095,
+    "3159": 1173672,
+    "3263": 761231,
+    "3038": 141532,
+    "3272": 142454
+   }
+  },
+  "choice": {
+   "src": "trace",
+   "channel": 2,
+   "valid": [
+    {
+     "changed": 62,
+     "net": 2536710,
+     "wins": 11,
+     "harm": 3,
+     "abstain": 130,
+     "opportunity": 3751447
+    },
+    {
+     "changed": 55,
+     "net": 1926168,
+     "wins": 14,
+     "harm": 1,
+     "abstain": 151,
+     "opportunity": 2494661
+    },
+    {
+     "changed": 59,
+     "net": 1616284,
+     "wins": 14,
+     "harm": 0,
+     "abstain": 150,
+     "opportunity": 2197662
+    }
+   ],
+   "table": {
+    "0": 0,
+    "3280": 2919628,
+    "3279": 5605942,
+    "3276": 2951059,
+    "3278": 389095,
+    "3159": 1173672,
+    "3263": 761231,
+    "3038": 141532,
+    "3272": 142454
+   }
+  }
+ },
+ "True": {
+  "history": [
+   {
+    "proposal": "ValueError",
+    "channel": 0,
+    "src": "trace"
+   },
+   {
+    "proposal": "ValueError",
+    "channel": 0,
+    "src": "trace"
+   },
+   {
+    "proposal": "ValueError",
+    "channel": 0,
+    "src": "trace"
+   }
+  ],
+  "base": {
+   "src": "trace",
+   "channel": 0,
+   "valid": [
+    {
+     "changed": 46,
+     "net": 2293091,
+     "wins": 8,
+     "harm": 2,
+     "abstain": 138,
+     "opportunity": 3312981
+    },
+    {
+     "changed": 61,
+     "net": 3384110,
+     "wins": 10,
+     "harm": 1,
+     "abstain": 138,
+     "opportunity": 5050728
+    },
+    {
+     "changed": 54,
+     "net": 564131,
+     "wins": 15,
+     "harm": 0,
+     "abstain": 156,
+     "opportunity": 843668
+    }
+   ],
+   "table": {
+    "3280": 3166551,
+    "0": 0,
+    "3279": 9567685,
+    "3278": 2033189,
+    "3276": 1885551,
+    "3261": -296890,
+    "3272": 1202189,
+    "3273": 89300,
+    "3274": 187373
+   }
+  },
+  "choice": {
+   "src": "trace",
+   "channel": 0,
+   "valid": [
+    {
+     "changed": 46,
+     "net": 2293091,
+     "wins": 8,
+     "harm": 2,
+     "abstain": 138,
+     "opportunity": 3312981
+    },
+    {
+     "changed": 61,
+     "net": 3384110,
+     "wins": 10,
+     "harm": 1,
+     "abstain": 138,
+     "opportunity": 5050728
+    },
+    {
+     "changed": 54,
+     "net": 564131,
+     "wins": 15,
+     "harm": 0,
+     "abstain": 156,
+     "opportunity": 843668
+    }
+   ],
+   "table": {
+    "3280": 3166551,
+    "0": 0,
+    "3279": 9567685,
+    "3278": 2033189,
+    "3276": 1885551,
+    "3261": -296890,
+    "3272": 1202189,
+    "3273": 89300,
+    "3274": 187373
+   }
+  }
+ }
+}

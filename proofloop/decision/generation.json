@@ -1,0 +1,32 @@
+{
+ "full0": {
+  "sha": "4f8f8d7c3f200998bf42f1615801d524b46c41cb118c7c3921ae9cebc4b38558",
+  "utc": "2026-12-21T08:24:13.954955+00:00",
+  "text": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return sum(d) // len(d)\n```"
+ },
+ "full1": {
+  "sha": "f253757d086cf09f3331c5997c3d37080cf1e4fa80c1e37aa878c37b67853dbc",
+  "utc": "2026-12-21T08:24:19.751763+00:00",
+  "text": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return sum(d) // len(d)\n```"
+ },
+ "full2": {
+  "sha": "e24b20bfabf33b1d86da098a5a3498f15209589c30ea30ea54c29475cfc17dc0",
+  "utc": "2026-12-21T08:24:25.420651+00:00",
+  "text": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return int(sum(d) > 0)\n```"
+ },
+ "isolated0": {
+  "sha": "df2750c15349d2d77d58cff4f30ad6beefe18c1b6abe7cfad88559b70402665b",
+  "utc": "2026-12-21T08:24:33.216999+00:00",
+  "text": "```python\ndef vote(d):\n    if not any(d):\n        return 0\n    if all(x == -1 for x in d):\n        return -1\n    if all(x == 1 for x in d):\n        return 1\n    if d[0] == d[-1]:\n        return 0\n    if sum(d) > 0:\n        return 1\n    return -1\n```"
+ },
+ "isolated1": {
+  "sha": "78dbd7d728e16c9392a996ad4b19bae4aa677b830b84d589447caadf80c026c3",
+  "utc": "2026-12-21T08:24:39.506790+00:00",
+  "text": "```python\ndef vote(d):\n    if not any(d):\n        return 0\n    if all(x == -1 for x in d):\n        return -1\n    if all(x == 1 for x in d):\n        return 1\n    if d[0] == d[-1]:\n        return 0\n    if sum(d) > 0:\n        return 1\n    return -1\n```"
+ },
+ "isolated2": {
+  "sha": "a4743d396d2ac5e9b48b5858d7b25128301d4d36b0fd65cf044b18c6b4f97804",
+  "utc": "2026-12-21T08:24:45.802074+00:00",
+  "text": "```python\ndef vote(d):\n    if not any(d):\n        return 0\n    if all(x == -1 for x in d):\n        return -1\n    if all(x == 1 for x in d):\n        return 1\n    if d[0] == d[-1]:\n        return 0\n    if sum(d) > 0:\n        return 1\n    return -1\n```"
+ }
+}

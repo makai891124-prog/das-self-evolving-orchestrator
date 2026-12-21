@@ -1,0 +1,216 @@
+{
+ "False": {
+  "rules": [
+   {
+    "src": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return sum(d) // len(d)\n```",
+    "first": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     0
+    ],
+    "coef": [
+     1,
+     -1
+    ]
+   },
+   {
+    "src": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return int(sum(d) > 0)\n```",
+    "first": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "coef": [
+     1,
+     -1
+    ]
+   }
+  ],
+  "winner": {
+   "src": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return sum(d) // len(d)\n```",
+   "coef": [
+    1,
+    -1
+   ],
+   "channel": 11,
+   "valid": [
+    {
+     "changed": 14,
+     "net": 2628040,
+     "wins": 11,
+     "harm": 2,
+     "abstain": 226,
+     "opportunity": 3751447
+    },
+    {
+     "changed": 15,
+     "net": 2239033,
+     "wins": 15,
+     "harm": 0,
+     "abstain": 222,
+     "opportunity": 2494661
+    },
+    {
+     "changed": 17,
+     "net": 1781184,
+     "wins": 17,
+     "harm": 0,
+     "abstain": 224,
+     "opportunity": 2197662
+    }
+   ],
+   "table": {
+    "0": 0,
+    "1": -15068306
+   }
+  },
+  "selected": {
+   "src": "```python\ndef vote(d):\n    if all(x == 0 for x in d):\n        return 0\n    return sum(d) // len(d)\n```",
+   "coef": [
+    1,
+    -1
+   ],
+   "channel": 11,
+   "valid": [
+    {
+     "changed": 14,
+     "net": 2628040,
+     "wins": 11,
+     "harm": 2,
+     "abstain": 226,
+     "opportunity": 3751447
+    },
+    {
+     "changed": 15,
+     "net": 2239033,
+     "wins": 15,
+     "harm": 0,
+     "abstain": 222,
+     "opportunity": 2494661
+    },
+    {
+     "changed": 17,
+     "net": 1781184,
+     "wins": 17,
+     "harm": 0,
+     "abstain": 224,
+     "opportunity": 2197662
+    }
+   ],
+   "table": {
+    "0": 0,
+    "1": -15068306
+   }
+  }
+ },
+ "True": {
+  "rules": [
+   {
+    "src": "```python\ndef vote(d):\n    if not any(d):\n        return 0\n    if all(x == -1 for x in d):\n        return -1\n    if all(x == 1 for x in d):\n        return 1\n    if d[0] == d[-1]:\n        return 0\n    if sum(d) > 0:\n        return 1\n    return -1\n```",
+    "first": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "coef": [
+     1,
+     -1
+    ]
+   }
+  ],
+  "winner": {
+   "src": "```python\ndef vote(d):\n    if not any(d):\n        return 0\n    if all(x == -1 for x in d):\n        return -1\n    if all(x == 1 for x in d):\n        return 1\n    if d[0] == d[-1]:\n        return 0\n    if sum(d) > 0:\n        return 1\n    return -1\n```",
+   "coef": [
+    1,
+    -1
+   ],
+   "channel": 0,
+   "valid": [
+    {
+     "changed": 46,
+     "net": 2101793,
+     "wins": 8,
+     "harm": 2,
+     "abstain": 137,
+     "opportunity": 3312981
+    },
+    {
+     "changed": 61,
+     "net": 3384110,
+     "wins": 10,
+     "harm": 1,
+     "abstain": 138,
+     "opportunity": 5050728
+    },
+    {
+     "changed": 54,
+     "net": 564131,
+     "wins": 15,
+     "harm": 0,
+     "abstain": 156,
+     "opportunity": 843668
+    }
+   ],
+   "table": {
+    "2": 17647575,
+    "0": 0
+   }
+  },
+  "selected": {
+   "src": "trace",
+   "channel": 0,
+   "valid": [
+    {
+     "changed": 46,
+     "net": 2293091,
+     "wins": 8,
+     "harm": 2,
+     "abstain": 138,
+     "opportunity": 3312981
+    },
+    {
+     "changed": 61,
+     "net": 3384110,
+     "wins": 10,
+     "harm": 1,
+     "abstain": 138,
+     "opportunity": 5050728
+    },
+    {
+     "changed": 54,
+     "net": 564131,
+     "wins": 15,
+     "harm": 0,
+     "abstain": 156,
+     "opportunity": 843668
+    }
+   ],
+   "table": {
+    "3280": 3166551,
+    "0": 0,
+    "3279": 9567685,
+    "3278": 2033189,
+    "3276": 1885551,
+    "3261": -296890,
+    "3272": 1202189,
+    "3273": 89300,
+    "3274": 187373
+   }
+  }
+ }
+}

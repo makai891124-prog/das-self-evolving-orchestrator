@@ -1,0 +1,11337 @@
+{
+ "sources": {
+  "BACups": {
+   "sha": "632e592ea6ec8511398a669935989c44e8462259cab26f754d2bdc127d9e716a",
+   "target": "NH",
+   "trace": "d8f5a6890cac8b8cdf840a8af711895db274bb4d200ed7d43e5f1d83bb5383da",
+   "isolated": "f08693b9933586b0d49a1192d29acf87a0cd82008998423b44d05ffc20c8b545",
+   "shape": [
+    60,
+    4
+   ]
+  },
+  "Bornholm": {
+   "sha": "3112dbd6e2de3baa570b2861956baae44091d91a6acb460414cfd2122b625e6c",
+   "target": "A2e",
+   "trace": "396bfbbd34b5e52b8770afcb7a6de041a217d768a4474dd99e60b50e71e6cdcf",
+   "isolated": "a5c1f547ff6639f623d0a4911e1c55b1d1853db6a167b6f5a84ef6bdab854c56",
+   "shape": [
+    77,
+    39
+   ]
+  },
+  "Handaxes": {
+   "sha": "7bca7f6d491ff4e826af5cace93e9877507329de164792080ec406e84edf6ec0",
+   "target": "T1",
+   "trace": "e83459e6cec167f1aa1c6e8089d1e8d94262d45e839d7b3d9cfaf828e6dc5d8b",
+   "isolated": "25f499d77cb68ccf17dc31cd7f9800dd4bf2fb21f11329d6efee69f0cd1d3d23",
+   "shape": [
+    600,
+    6
+   ]
+  },
+  "Michelsberg": {
+   "sha": "597556330723057a37b484006f983f8efa2ba78025b46be0f2d6efca646d44fb",
+   "target": "y_utm32n",
+   "trace": "7291f136076117ce3fec4b865670114965154bfd35f0b804ed76788dd751ce6e",
+   "isolated": "7c670875c115b1f26538a5d183f9af995d8a30284959ecbe3c5f2030b0e2b169",
+   "shape": [
+    109,
+    36
+   ]
+  },
+  "RBGlass1": {
+   "sha": "3eb46de94b825421b749dc56c14573ed475e8f367daf3943c451dfb790185d9d",
+   "target": "Pb",
+   "trace": "db71148bb367bf38e1ee1ce3c29fc5d7e9ca971b086d04af657267c354394124",
+   "isolated": "176de7a58feac802be5eddacbb87b1d91c095529f10e2dbd407a951814c36ba3",
+   "shape": [
+    105,
+    10
+   ]
+  },
+  "TRBPottery": {
+   "sha": "c295ac233ad027f5b0b1266021f7961bef3566faaeffd61bac12dec2a901cb63",
+   "target": "HY",
+   "trace": "338b84fd6cfca14c9e1a0a6f2ae0345dd6f13d26cc6996ad1cb8c753f499c839",
+   "isolated": "06167a05099a4e1fe8cfe92b0769b9091c9067852c9f33caf6e7cc9300f47070",
+   "shape": [
+    118,
+    15
+   ]
+  }
+ },
+ "telemetry": {
+  "BACups": {
+   "cpu_ns": 2609375000,
+   "wall_ns": 2659545900,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1115796886,
+     17220014
+    ],
+    "features": [
+     64,
+     171442273,
+     1924919
+    ],
+    "field0": [
+     384,
+     167628235,
+     393208
+    ],
+    "field4": [
+     384,
+     162632996,
+     378331
+    ],
+    "field10": [
+     384,
+     156118868,
+     382202
+    ],
+    "own": [
+     384,
+     1111108624,
+     2722705
+    ],
+    "random": [
+     384,
+     999521,
+     2419
+    ],
+    "both": [
+     384,
+     54959687,
+     100267
+    ],
+    "knn": [
+     384,
+     3250495437,
+     1031340
+    ]
+   }
+  },
+  "Bornholm": {
+   "cpu_ns": 3906250000,
+   "wall_ns": 3979356900,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     3693149709,
+     56541825
+    ],
+    "features": [
+     64,
+     170246805,
+     2525919
+    ],
+    "field0": [
+     384,
+     343793602,
+     869630
+    ],
+    "field4": [
+     384,
+     334712439,
+     856326
+    ],
+    "field10": [
+     384,
+     334031960,
+     861890
+    ],
+    "own": [
+     384,
+     3918102907,
+     10129924
+    ],
+    "random": [
+     384,
+     1047905,
+     2419
+    ],
+    "both": [
+     384,
+     88164336,
+     175257
+    ],
+    "knn": [
+     384,
+     486936460,
+     1123867
+    ]
+   }
+  },
+  "Handaxes": {
+   "cpu_ns": 1546875000,
+   "wall_ns": 1566460800,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1312205433,
+     20469336
+    ],
+    "features": [
+     64,
+     127845841,
+     1923346
+    ],
+    "field0": [
+     384,
+     165687965,
+     419696
+    ],
+    "field4": [
+     384,
+     159206717,
+     401795
+    ],
+    "field10": [
+     384,
+     159855265,
+     406997
+    ],
+    "own": [
+     384,
+     1242186755,
+     3181469
+    ],
+    "random": [
+     384,
+     1041613,
+     2419
+    ],
+    "both": [
+     384,
+     57121297,
+     106436
+    ],
+    "knn": [
+     384,
+     423909179,
+     1013077
+    ]
+   }
+  },
+  "Michelsberg": {
+   "cpu_ns": 4046875000,
+   "wall_ns": 4110356000,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     3834682218,
+     58985135
+    ],
+    "features": [
+     64,
+     173286036,
+     2598490
+    ],
+    "field0": [
+     384,
+     353487258,
+     884144
+    ],
+    "field4": [
+     384,
+     346082705,
+     883419
+    ],
+    "field10": [
+     384,
+     345832579,
+     882814
+    ],
+    "own": [
+     384,
+     4063111052,
+     10476567
+    ],
+    "random": [
+     384,
+     1052986,
+     2419
+    ],
+    "both": [
+     384,
+     87534163,
+     173442
+    ],
+    "knn": [
+     384,
+     477305437,
+     1128584
+    ]
+   }
+  },
+  "RBGlass1": {
+   "cpu_ns": 2015625000,
+   "wall_ns": 2065478600,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1807230793,
+     28047214
+    ],
+    "features": [
+     64,
+     137257202,
+     2076953
+    ],
+    "field0": [
+     384,
+     207656391,
+     504603
+    ],
+    "field4": [
+     384,
+     199033873,
+     501459
+    ],
+    "field10": [
+     384,
+     195689596,
+     498193
+    ],
+    "own": [
+     384,
+     1783955882,
+     4540947
+    ],
+    "random": [
+     384,
+     1027350,
+     2419
+    ],
+    "both": [
+     384,
+     61277376,
+     113451
+    ],
+    "knn": [
+     384,
+     442371488,
+     1041259
+    ]
+   }
+  },
+  "TRBPottery": {
+   "cpu_ns": 2265625000,
+   "wall_ns": 2304131900,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     2008840878,
+     31422086
+    ],
+    "features": [
+     64,
+     144226829,
+     2220157
+    ],
+    "field0": [
+     384,
+     234322955,
+     577536
+    ],
+    "field4": [
+     384,
+     225115051,
+     563385
+    ],
+    "field10": [
+     384,
+     226004498,
+     569311
+    ],
+    "own": [
+     384,
+     2072517939,
+     5190691
+    ],
+    "random": [
+     384,
+     1030973,
+     2419
+    ],
+    "both": [
+     384,
+     66058306,
+     124457
+    ],
+    "knn": [
+     384,
+     432159193,
+     1011747
+    ]
+   }
+  }
+ },
+ "times": [
+  {
+   "order": 3200,
+   "knn": 40583300,
+   "v24": 4027400,
+   "prefix": 94047900,
+   "random": 95060600,
+   "noModel": 92670500,
+   "primary": 92008400,
+   "robust": 92757000,
+   "direct": 24782000,
+   "damaged1": 94359600,
+   "recovered1": 92584900,
+   "round0": 92452600,
+   "round1": 93869100,
+   "round2": 91836700
+  },
+  {
+   "order": 3200,
+   "knn": 39924700,
+   "v24": 3797900,
+   "prefix": 94185000,
+   "random": 94074500,
+   "noModel": 94629400,
+   "primary": 95385200,
+   "robust": 98082700,
+   "direct": 25407500,
+   "damaged1": 93971900,
+   "recovered1": 91611800,
+   "round0": 93104100,
+   "round1": 93287500,
+   "round2": 92695300
+  }
+ ],
+ "jobs": {
+  "calls": {
+   "records": {
+    "(14, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": 696861,
+      "apparent": 696861
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -120300,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -156013,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -120300,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -156013,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ]
+    },
+    "(14, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 222,
+      "masked": 222,
+      "moved": 6,
+      "original": 6,
+      "fixed": 6,
+      "lost": 0,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5753319,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1382420262,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": 65204,
+      "apparent": 65204
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 966,
+       "calls": 2304,
+       "cycles": 1873212114,
+       "totals": [
+        0,
+        -21429,
+        0
+       ],
+       "last": [
+        0,
+        33,
+        0
+       ]
+      },
+      {
+       "partial": [
+        9,
+        null,
+        9
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5981133,
+       "tools": 960,
+       "calls": 2304,
+       "cycles": 1871008404,
+       "totals": [
+        7143,
+        -9158,
+        -2203710
+       ],
+       "last": [
+        9,
+        48,
+        9
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 961,
+       "calls": 2304,
+       "cycles": 1870245209,
+       "totals": [
+        0,
+        -9158,
+        -2966905
+       ],
+       "last": [
+        0,
+        40,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 962,
+       "calls": 2304,
+       "cycles": 1872234354,
+       "totals": [
+        0,
+        -16301,
+        -977760
+       ],
+       "last": [
+        0,
+        41,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 966,
+       "calls": 2304,
+       "cycles": 1873212114,
+       "totals": [
+        0,
+        -2015,
+        0
+       ],
+       "last": [
+        0,
+        33,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 966,
+       "calls": 2304,
+       "cycles": 1873212114,
+       "totals": [
+        0,
+        -16301,
+        0
+       ],
+       "last": [
+        0,
+        41,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 966,
+       "calls": 2304,
+       "cycles": 1873212114,
+       "totals": [
+        0,
+        -21429,
+        0
+       ],
+       "last": [
+        0,
+        33,
+        0
+       ]
+      },
+      {
+       "partial": [
+        9,
+        null,
+        9
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5981133,
+       "tools": 960,
+       "calls": 2304,
+       "cycles": 1871008404,
+       "totals": [
+        7143,
+        -9158,
+        -2203710
+       ],
+       "last": [
+        9,
+        48,
+        9
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 961,
+       "calls": 2304,
+       "cycles": 1870245209,
+       "totals": [
+        0,
+        -9158,
+        -2966905
+       ],
+       "last": [
+        0,
+        40,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 962,
+       "calls": 2304,
+       "cycles": 1872234354,
+       "totals": [
+        0,
+        -16301,
+        -977760
+       ],
+       "last": [
+        0,
+        41,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 966,
+       "calls": 2304,
+       "cycles": 1873212114,
+       "totals": [
+        0,
+        -2015,
+        0
+       ],
+       "last": [
+        0,
+        33,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5988276,
+       "tools": 966,
+       "calls": 2304,
+       "cycles": 1873212114,
+       "totals": [
+        0,
+        -16301,
+        0
+       ],
+       "last": [
+        0,
+        41,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -165036,
+      "apparent": -165036
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386017616,
+       "totals": [
+        0,
+        36112,
+        0
+       ],
+       "last": [
+        0,
+        29,
+        0
+       ]
+      },
+      {
+       "partial": [
+        9,
+        null,
+        9
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386088733,
+       "totals": [
+        0,
+        41240,
+        71117
+       ],
+       "last": [
+        0,
+        42,
+        9
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386107121,
+       "totals": [
+        0,
+        41240,
+        89505
+       ],
+       "last": [
+        0,
+        34,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5779774,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386020516,
+       "totals": [
+        -33472,
+        7768,
+        2900
+       ],
+       "last": [
+        2,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386027048,
+       "totals": [
+        0,
+        41240,
+        9432
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386017616,
+       "totals": [
+        0,
+        41240,
+        0
+       ],
+       "last": [
+        0,
+        37,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386017616,
+       "totals": [
+        0,
+        36112,
+        0
+       ],
+       "last": [
+        0,
+        29,
+        0
+       ]
+      },
+      {
+       "partial": [
+        9,
+        null,
+        9
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386088733,
+       "totals": [
+        0,
+        41240,
+        71117
+       ],
+       "last": [
+        0,
+        42,
+        9
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386107121,
+       "totals": [
+        0,
+        41240,
+        89505
+       ],
+       "last": [
+        0,
+        34,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5779774,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386020516,
+       "totals": [
+        -33472,
+        7768,
+        2900
+       ],
+       "last": [
+        2,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386027048,
+       "totals": [
+        0,
+        41240,
+        9432
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5746302,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1386017616,
+       "totals": [
+        0,
+        41240,
+        0
+       ],
+       "last": [
+        0,
+        37,
+        0
+       ]
+      }
+     ]
+    }
+   },
+   "fixed": {
+    "knn": {
+     "loss": 5772916,
+     "cycles": 2438351616,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "field4": {
+     "loss": 5773215,
+     "cycles": 1376530560,
+     "tools": 0,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 5959192,
+     "cycles": 304631040,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 5026592,
+     "cycles": 13917044352,
+     "tools": 0,
+     "calls": 2304
+    },
+    "random": {
+     "loss": 6051646,
+     "cycles": 5573376,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  },
+  "work": {
+   "records": {
+    "(14, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": 696861,
+      "apparent": 696861
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -120300,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -156013,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -120300,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -156013,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5959192,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 304631040,
+       "totals": [
+        0,
+        -141728,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ]
+    },
+    "(14, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 222,
+      "masked": 222,
+      "moved": 6,
+      "original": 6,
+      "fixed": 6,
+      "lost": 0,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 5815717,
+       "tools": 0,
+       "calls": 2213,
+       "cycles": 1339632062,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 5,
+      "gain": 0,
+      "shift": -4042,
+      "apparent": -4042
+     },
+     "original": [
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 409,
+       "calls": 1563,
+       "cycles": 1183069548,
+       "totals": [
+        0,
+        -49,
+        0
+       ],
+       "last": [
+        0,
+        33,
+        0
+       ]
+      },
+      {
+       "partial": [
+        10,
+        null,
+        10
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 405,
+       "calls": 1563,
+       "cycles": 1182052600,
+       "totals": [
+        0,
+        -49,
+        -1016948
+       ],
+       "last": [
+        0,
+        25,
+        8
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 409,
+       "calls": 1563,
+       "cycles": 1183069548,
+       "totals": [
+        0,
+        -49,
+        0
+       ],
+       "last": [
+        0,
+        17,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 405,
+       "calls": 1563,
+       "cycles": 1182091788,
+       "totals": [
+        0,
+        -49,
+        -977760
+       ],
+       "last": [
+        0,
+        9,
+        2
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 409,
+       "calls": 1573,
+       "cycles": 1188115578,
+       "totals": [
+        0,
+        14237,
+        5046030
+       ],
+       "last": [
+        0,
+        48,
+        3
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 403,
+       "calls": 1563,
+       "cycles": 1180464282,
+       "totals": [
+        0,
+        -49,
+        -2605266
+       ],
+       "last": [
+        0,
+        41,
+        3
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 409,
+       "calls": 1563,
+       "cycles": 1183069548,
+       "totals": [
+        0,
+        -49,
+        0
+       ],
+       "last": [
+        0,
+        33,
+        0
+       ]
+      },
+      {
+       "partial": [
+        10,
+        null,
+        10
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 405,
+       "calls": 1563,
+       "cycles": 1182052600,
+       "totals": [
+        0,
+        -49,
+        -1016948
+       ],
+       "last": [
+        0,
+        25,
+        8
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 409,
+       "calls": 1563,
+       "cycles": 1183069548,
+       "totals": [
+        0,
+        -49,
+        0
+       ],
+       "last": [
+        0,
+        17,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 405,
+       "calls": 1563,
+       "cycles": 1182091788,
+       "totals": [
+        0,
+        -49,
+        -977760
+       ],
+       "last": [
+        0,
+        9,
+        2
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 409,
+       "calls": 1573,
+       "cycles": 1188115578,
+       "totals": [
+        0,
+        14237,
+        5046030
+       ],
+       "last": [
+        0,
+        48,
+        3
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 6258435,
+       "tools": 403,
+       "calls": 1563,
+       "cycles": 1180464282,
+       "totals": [
+        0,
+        -49,
+        -2605266
+       ],
+       "last": [
+        0,
+        41,
+        3
+       ]
+      }
+     ]
+    },
+    "(23, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -487577,
+      "apparent": -487577
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5808700,
+       "tools": 0,
+       "calls": 2097,
+       "cycles": 1263403868,
+       "totals": [
+        0,
+        107178,
+        0
+       ],
+       "last": [
+        0,
+        40,
+        0
+       ]
+      },
+      {
+       "partial": [
+        10,
+        null,
+        10
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5812272,
+       "tools": 0,
+       "calls": 2087,
+       "cycles": 1257728416,
+       "totals": [
+        -3572,
+        108734,
+        -5675452
+       ],
+       "last": [
+        10,
+        47,
+        10
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5812272,
+       "tools": 0,
+       "calls": 2092,
+       "cycles": 1261484398,
+       "totals": [
+        -3572,
+        108734,
+        -1919470
+       ],
+       "last": [
+        2,
+        39,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5842172,
+       "tools": 0,
+       "calls": 2093,
+       "cycles": 1259873092,
+       "totals": [
+        -33472,
+        57309,
+        -3530776
+       ],
+       "last": [
+        2,
+        48,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5808700,
+       "tools": 0,
+       "calls": 2094,
+       "cycles": 1261908923,
+       "totals": [
+        0,
+        112306,
+        -1494945
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5808700,
+       "tools": 0,
+       "calls": 2097,
+       "cycles": 1263403868,
+       "totals": [
+        0,
+        112306,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5808700,
+       "tools": 0,
+       "calls": 2097,
+       "cycles": 1263403868,
+       "totals": [
+        0,
+        107178,
+        0
+       ],
+       "last": [
+        0,
+        40,
+        0
+       ]
+      },
+      {
+       "partial": [
+        10,
+        null,
+        10
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5812272,
+       "tools": 0,
+       "calls": 2087,
+       "cycles": 1257728416,
+       "totals": [
+        -3572,
+        108734,
+        -5675452
+       ],
+       "last": [
+        10,
+        47,
+        10
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5812272,
+       "tools": 0,
+       "calls": 2092,
+       "cycles": 1261484398,
+       "totals": [
+        -3572,
+        108734,
+        -1919470
+       ],
+       "last": [
+        2,
+        39,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5842172,
+       "tools": 0,
+       "calls": 2093,
+       "cycles": 1259873092,
+       "totals": [
+        -33472,
+        57309,
+        -3530776
+       ],
+       "last": [
+        2,
+        48,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5808700,
+       "tools": 0,
+       "calls": 2094,
+       "cycles": 1261908923,
+       "totals": [
+        0,
+        112306,
+        -1494945
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5808700,
+       "tools": 0,
+       "calls": 2097,
+       "cycles": 1263403868,
+       "totals": [
+        0,
+        112306,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ]
+    }
+   },
+   "fixed": {
+    "knn": {
+     "loss": 6334884,
+     "cycles": 1165849408,
+     "tools": 1088,
+     "calls": 1088
+    },
+    "field4": {
+     "loss": 5773215,
+     "cycles": 1376530560,
+     "tools": 0,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 5959192,
+     "cycles": 304631040,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 6917928,
+     "cycles": 0,
+     "tools": 0,
+     "calls": 0
+    },
+    "random": {
+     "loss": 6051646,
+     "cycles": 5573376,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  }
+ },
+ "outcomes": {
+  "(False, 23, False)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 37,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 37,
+     "net": -1008766,
+     "wins": 12,
+     "harm": 25,
+     "movedPrice": 42,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 7,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 43,
+    "all": 235,
+    "missed": 108,
+    "quiet": 150,
+    "incorrect": 24,
+    "distinct": 8,
+    "observed": {
+     "action": 45,
+     "loss": 43,
+     "net": -191337,
+     "wins": 14,
+     "harm": 29,
+     "movedPrice": 45,
+     "movedCalls": 0
+    },
+    "selected": [
+     166,
+     51,
+     232,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     159,
+     222,
+     249,
+     55,
+     156,
+     177,
+     69,
+     98,
+     153,
+     2,
+     162,
+     21,
+     65,
+     197,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30,
+     35
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 12,
+      "all": 48,
+      "missed": 24,
+      "quiet": 72,
+      "incorrect": 7,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 31,
+      "all": 187,
+      "missed": 84,
+      "quiet": 78,
+      "incorrect": 17,
+      "distinct": 6
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 78,
+    "all": 235,
+    "missed": 71,
+    "quiet": 144,
+    "incorrect": 18,
+    "distinct": 13,
+    "observed": {
+     "action": 81,
+     "loss": 78,
+     "net": -481220,
+     "wins": 39,
+     "harm": 39,
+     "movedPrice": 81,
+     "movedCalls": 0
+    },
+    "selected": [
+     55,
+     5,
+     18,
+     25,
+     32,
+     45,
+     91,
+     97,
+     125,
+     126,
+     145,
+     155,
+     181,
+     185,
+     212,
+     225,
+     229,
+     241,
+     19,
+     51,
+     3,
+     23,
+     31,
+     33,
+     85,
+     127,
+     171,
+     173,
+     187,
+     233,
+     239,
+     191
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 26,
+      "all": 48,
+      "missed": 22,
+      "quiet": 111,
+      "incorrect": 6,
+      "distinct": 6
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 187,
+      "missed": 49,
+      "quiet": 33,
+      "incorrect": 12,
+      "distinct": 8
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 180,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 180,
+     "loss": 180,
+     "net": -2085731,
+     "wins": 68,
+     "harm": 112,
+     "movedPrice": 180,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     44,
+     47,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     151
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 191,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 191,
+     "net": -1345460,
+     "wins": 82,
+     "harm": 109,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     135,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     225,
+     232
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -1890262,
+     "wins": 69,
+     "harm": 120,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -1890262,
+     "wins": 69,
+     "harm": 120,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -1890262,
+     "wins": 69,
+     "harm": 120,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 235,
+    "missed": 7,
+    "quiet": 211,
+    "incorrect": 3,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -1673874,
+     "wins": 73,
+     "harm": 116,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     225,
+     237,
+     18,
+     19,
+     45,
+     51,
+     175,
+     177,
+     212,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172,
+     185
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 1,
+      "quiet": 117,
+      "incorrect": 1,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 93,
+      "all": 187,
+      "missed": 6,
+      "quiet": 94,
+      "incorrect": 2,
+      "distinct": 16
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 37,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 37,
+     "net": -1008766,
+     "wins": 12,
+     "harm": 25,
+     "movedPrice": 42,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 7,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -1890262,
+     "wins": 69,
+     "harm": 120,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 185,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 185,
+     "loss": 185,
+     "net": -1523247,
+     "wins": 74,
+     "harm": 111,
+     "movedPrice": 185,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     44,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     140,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 182,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 182,
+     "loss": 182,
+     "net": -2400882,
+     "wins": 69,
+     "harm": 113,
+     "movedPrice": 182,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     44,
+     45,
+     49,
+     51,
+     55,
+     109,
+     117,
+     140,
+     148,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 235,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -1890262,
+     "wins": 69,
+     "harm": 120,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 47,
+      "all": 48,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 187,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "census": {
+    "action": 276,
+    "loss": 235,
+    "net": -1517136,
+    "wins": 106,
+    "harm": 129,
+    "movedPrice": 275,
+    "movedCalls": 0
+   }
+  },
+  "(False, 23, True)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 38,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 38,
+     "net": 674579,
+     "wins": 24,
+     "harm": 14,
+     "movedPrice": 42,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 8,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 44,
+    "all": 247,
+    "missed": 120,
+    "quiet": 153,
+    "incorrect": 27,
+    "distinct": 8,
+    "observed": {
+     "action": 45,
+     "loss": 44,
+     "net": 664324,
+     "wins": 30,
+     "harm": 14,
+     "movedPrice": 45,
+     "movedCalls": 0
+    },
+    "selected": [
+     166,
+     232,
+     51,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     156,
+     159,
+     222,
+     249,
+     55,
+     177,
+     197,
+     69,
+     94,
+     98,
+     153,
+     162,
+     2,
+     21,
+     65,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 12,
+      "all": 54,
+      "missed": 27,
+      "quiet": 71,
+      "incorrect": 8,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 32,
+      "all": 193,
+      "missed": 93,
+      "quiet": 82,
+      "incorrect": 19,
+      "distinct": 6
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 67,
+    "all": 247,
+    "missed": 132,
+    "quiet": 162,
+    "incorrect": 28,
+    "distinct": 12,
+    "observed": {
+     "action": 70,
+     "loss": 67,
+     "net": -348548,
+     "wins": 31,
+     "harm": 36,
+     "movedPrice": 70,
+     "movedCalls": 0
+    },
+    "selected": [
+     51,
+     55,
+     5,
+     18,
+     23,
+     25,
+     31,
+     32,
+     33,
+     45,
+     59,
+     85,
+     91,
+     93,
+     97,
+     125,
+     126,
+     127,
+     145,
+     155,
+     171,
+     173,
+     181,
+     185,
+     187,
+     189,
+     197,
+     212,
+     221,
+     225,
+     229,
+     233
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 29,
+      "all": 54,
+      "missed": 25,
+      "quiet": 112,
+      "incorrect": 7,
+      "distinct": 7
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 24,
+      "all": 193,
+      "missed": 107,
+      "quiet": 50,
+      "incorrect": 21,
+      "distinct": 4
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 183,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 183,
+     "loss": 183,
+     "net": 167971,
+     "wins": 94,
+     "harm": 89,
+     "movedPrice": 183,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     25,
+     32,
+     44,
+     45,
+     47,
+     51,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     157,
+     169,
+     177,
+     203,
+     212,
+     225,
+     237,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 28776,
+     "wins": 97,
+     "harm": 93,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 28776,
+     "wins": 97,
+     "harm": 93,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 28776,
+     "wins": 97,
+     "harm": 93,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 28776,
+     "wins": 97,
+     "harm": 93,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 9,
+    "quiet": 208,
+    "incorrect": 6,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 513714,
+     "wins": 103,
+     "harm": 87,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     32,
+     47,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     225,
+     237,
+     13,
+     25,
+     87,
+     126,
+     129,
+     151,
+     155,
+     175,
+     177,
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 3,
+      "quiet": 115,
+      "incorrect": 3,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 6,
+      "quiet": 93,
+      "incorrect": 3,
+      "distinct": 16
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 38,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 38,
+     "net": 674579,
+     "wins": 24,
+     "harm": 14,
+     "movedPrice": 42,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 8,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 28776,
+     "wins": 97,
+     "harm": 93,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": 412088,
+     "wins": 98,
+     "harm": 91,
+     "movedPrice": 189,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     148,
+     157,
+     169,
+     172,
+     177,
+     185,
+     203,
+     212,
+     215,
+     225,
+     232,
+     237
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 1078313,
+     "wins": 109,
+     "harm": 81,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 247,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 28776,
+     "wins": 97,
+     "harm": 93,
+     "movedPrice": 190,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 54,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 193,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "census": {
+    "action": 283,
+    "loss": 247,
+    "net": 523744,
+    "wins": 133,
+    "harm": 114,
+    "movedPrice": 282,
+    "movedCalls": 0
+   }
+  },
+  "(False, 14, False)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 46,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 9,
+    "observed": {
+     "action": 48,
+     "loss": 46,
+     "net": 127946,
+     "wins": 22,
+     "harm": 23,
+     "movedPrice": 48,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 16,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 4
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 48,
+    "all": 279,
+    "missed": 140,
+    "quiet": 150,
+    "incorrect": 29,
+    "distinct": 9,
+    "observed": {
+     "action": 48,
+     "loss": 48,
+     "net": -2177119,
+     "wins": 18,
+     "harm": 30,
+     "movedPrice": 48,
+     "movedCalls": 0
+    },
+    "selected": [
+     166,
+     51,
+     232,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     159,
+     222,
+     249,
+     55,
+     156,
+     177,
+     69,
+     98,
+     153,
+     2,
+     162,
+     21,
+     65,
+     197,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30,
+     35
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 12,
+      "all": 70,
+      "missed": 42,
+      "quiet": 72,
+      "incorrect": 10,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 36,
+      "all": 209,
+      "missed": 98,
+      "quiet": 78,
+      "incorrect": 19,
+      "distinct": 7
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 78,
+    "all": 279,
+    "missed": 94,
+    "quiet": 144,
+    "incorrect": 23,
+    "distinct": 13,
+    "observed": {
+     "action": 78,
+     "loss": 78,
+     "net": 1747413,
+     "wins": 43,
+     "harm": 34,
+     "movedPrice": 78,
+     "movedCalls": 0
+    },
+    "selected": [
+     55,
+     5,
+     18,
+     25,
+     32,
+     45,
+     91,
+     97,
+     125,
+     126,
+     145,
+     155,
+     181,
+     185,
+     212,
+     225,
+     229,
+     241,
+     19,
+     51,
+     3,
+     23,
+     31,
+     33,
+     85,
+     127,
+     171,
+     173,
+     187,
+     233,
+     239,
+     191
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 37,
+      "all": 70,
+      "missed": 33,
+      "quiet": 111,
+      "incorrect": 10,
+      "distinct": 7
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 209,
+      "missed": 61,
+      "quiet": 33,
+      "incorrect": 13,
+      "distinct": 8
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 178,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 179,
+     "loss": 178,
+     "net": -2893829,
+     "wins": 72,
+     "harm": 102,
+     "movedPrice": 179,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     44,
+     47,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     151
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 56,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 192,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 192,
+     "loss": 192,
+     "net": -692168,
+     "wins": 90,
+     "harm": 98,
+     "movedPrice": 192,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     135,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     225,
+     232
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 56,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": -2805711,
+     "wins": 80,
+     "harm": 106,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": -2805711,
+     "wins": 80,
+     "harm": 106,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": -2805711,
+     "wins": 80,
+     "harm": 106,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 279,
+    "missed": 39,
+    "quiet": 211,
+    "incorrect": 11,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": -1133290,
+     "wins": 85,
+     "harm": 101,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     225,
+     237,
+     18,
+     19,
+     45,
+     51,
+     175,
+     177,
+     212,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172,
+     185
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 20,
+      "quiet": 117,
+      "incorrect": 6,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 209,
+      "missed": 19,
+      "quiet": 94,
+      "incorrect": 5,
+      "distinct": 16
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 46,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 9,
+    "observed": {
+     "action": 48,
+     "loss": 46,
+     "net": 127946,
+     "wins": 22,
+     "harm": 23,
+     "movedPrice": 48,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 16,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 4
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": -2805711,
+     "wins": 80,
+     "harm": 106,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 184,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 184,
+     "loss": 184,
+     "net": -1979310,
+     "wins": 81,
+     "harm": 99,
+     "movedPrice": 184,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     44,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     140,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 56,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 180,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 180,
+     "loss": 180,
+     "net": -1542034,
+     "wins": 80,
+     "harm": 97,
+     "movedPrice": 180,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     44,
+     45,
+     49,
+     51,
+     55,
+     109,
+     117,
+     140,
+     148,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 279,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": -2805711,
+     "wins": 80,
+     "harm": 106,
+     "movedPrice": 191,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 53,
+      "all": 70,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "census": {
+    "action": 298,
+    "loss": 279,
+    "net": 1927911,
+    "wins": 141,
+    "harm": 133,
+    "movedPrice": 298,
+    "movedCalls": 0
+   }
+  },
+  "(False, 14, True)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 12,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 153,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 12,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     166,
+     232,
+     51,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     156,
+     159,
+     222,
+     249,
+     55,
+     177,
+     197,
+     69,
+     94,
+     98,
+     153,
+     162,
+     2,
+     21,
+     65,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 71,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 82,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 162,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 24,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     51,
+     55,
+     5,
+     18,
+     23,
+     25,
+     31,
+     32,
+     33,
+     45,
+     59,
+     85,
+     91,
+     93,
+     97,
+     125,
+     126,
+     127,
+     145,
+     155,
+     171,
+     173,
+     181,
+     185,
+     187,
+     189,
+     197,
+     212,
+     221,
+     225,
+     229,
+     233
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 112,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 50,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 90,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     25,
+     32,
+     44,
+     45,
+     47,
+     51,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     157,
+     169,
+     177,
+     203,
+     212,
+     225,
+     237,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 208,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 84,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     32,
+     47,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     225,
+     237,
+     13,
+     25,
+     87,
+     126,
+     129,
+     151,
+     155,
+     175,
+     177,
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 115,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 93,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 12,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 66,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     148,
+     157,
+     169,
+     172,
+     177,
+     185,
+     203,
+     212,
+     215,
+     225,
+     232,
+     237
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 72,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "census": {
+    "action": 168,
+    "loss": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "movedPrice": 0,
+    "movedCalls": 0
+   }
+  },
+  "(True, 23, False)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 37,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 37,
+     "net": -1755287,
+     "wins": 10,
+     "harm": 27,
+     "movedPrice": 40,
+     "movedCalls": 37
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 7,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 42,
+    "all": 236,
+    "missed": 104,
+    "quiet": 150,
+    "incorrect": 22,
+    "distinct": 7,
+    "observed": {
+     "action": 43,
+     "loss": 42,
+     "net": 41437,
+     "wins": 17,
+     "harm": 25,
+     "movedPrice": 42,
+     "movedCalls": 42
+    },
+    "selected": [
+     166,
+     51,
+     232,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     159,
+     222,
+     249,
+     55,
+     156,
+     177,
+     69,
+     98,
+     153,
+     2,
+     162,
+     21,
+     65,
+     197,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30,
+     35
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 12,
+      "all": 57,
+      "missed": 26,
+      "quiet": 72,
+      "incorrect": 7,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 179,
+      "missed": 78,
+      "quiet": 78,
+      "incorrect": 15,
+      "distinct": 5
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 78,
+    "all": 236,
+    "missed": 73,
+    "quiet": 144,
+    "incorrect": 18,
+    "distinct": 13,
+    "observed": {
+     "action": 84,
+     "loss": 78,
+     "net": -1275965,
+     "wins": 37,
+     "harm": 41,
+     "movedPrice": 82,
+     "movedCalls": 79
+    },
+    "selected": [
+     55,
+     5,
+     18,
+     25,
+     32,
+     45,
+     91,
+     97,
+     125,
+     126,
+     145,
+     155,
+     181,
+     185,
+     212,
+     225,
+     229,
+     241,
+     19,
+     51,
+     3,
+     23,
+     31,
+     33,
+     85,
+     127,
+     171,
+     173,
+     187,
+     233,
+     239,
+     191
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 26,
+      "all": 57,
+      "missed": 31,
+      "quiet": 111,
+      "incorrect": 9,
+      "distinct": 6
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 179,
+      "missed": 42,
+      "quiet": 33,
+      "incorrect": 9,
+      "distinct": 8
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 182,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 184,
+     "loss": 182,
+     "net": -2919951,
+     "wins": 72,
+     "harm": 110,
+     "movedPrice": 184,
+     "movedCalls": 181
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     44,
+     47,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     151
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 54,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 191,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 191,
+     "net": -1816780,
+     "wins": 84,
+     "harm": 107,
+     "movedPrice": 191,
+     "movedCalls": 191
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     135,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     225,
+     232
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 54,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 186,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 187,
+     "loss": 186,
+     "net": -2198581,
+     "wins": 77,
+     "harm": 109,
+     "movedPrice": 187,
+     "movedCalls": 185
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 186,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 187,
+     "loss": 186,
+     "net": -2198581,
+     "wins": 77,
+     "harm": 109,
+     "movedPrice": 187,
+     "movedCalls": 185
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 186,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 187,
+     "loss": 186,
+     "net": -2198581,
+     "wins": 77,
+     "harm": 109,
+     "movedPrice": 187,
+     "movedCalls": 185
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 186,
+    "all": 236,
+    "missed": 9,
+    "quiet": 211,
+    "incorrect": 5,
+    "distinct": 32,
+    "observed": {
+     "action": 187,
+     "loss": 186,
+     "net": -2264047,
+     "wins": 80,
+     "harm": 106,
+     "movedPrice": 187,
+     "movedCalls": 185
+    },
+    "selected": [
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     225,
+     237,
+     18,
+     19,
+     45,
+     51,
+     175,
+     177,
+     212,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172,
+     185
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 5,
+      "quiet": 117,
+      "incorrect": 4,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 90,
+      "all": 179,
+      "missed": 4,
+      "quiet": 94,
+      "incorrect": 1,
+      "distinct": 16
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 37,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 37,
+     "net": -1755287,
+     "wins": 10,
+     "harm": 27,
+     "movedPrice": 40,
+     "movedCalls": 37
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 7,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 186,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 187,
+     "loss": 186,
+     "net": -2198581,
+     "wins": 77,
+     "harm": 109,
+     "movedPrice": 187,
+     "movedCalls": 185
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 189,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 189,
+     "loss": 189,
+     "net": -2281832,
+     "wins": 81,
+     "harm": 108,
+     "movedPrice": 189,
+     "movedCalls": 189
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     44,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     140,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 54,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 187,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 188,
+     "loss": 187,
+     "net": -3386456,
+     "wins": 74,
+     "harm": 113,
+     "movedPrice": 188,
+     "movedCalls": 187
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     44,
+     45,
+     49,
+     51,
+     55,
+     109,
+     117,
+     140,
+     148,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 186,
+    "all": 236,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 187,
+     "loss": 186,
+     "net": -2198581,
+     "wins": 77,
+     "harm": 109,
+     "movedPrice": 187,
+     "movedCalls": 185
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 57,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 11
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 179,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "census": {
+    "action": 292,
+    "loss": 236,
+    "net": -2418764,
+    "wins": 106,
+    "harm": 130,
+    "movedPrice": 270,
+    "movedCalls": 238
+   }
+  },
+  "(True, 23, True)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 39,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 39,
+     "net": 225413,
+     "wins": 24,
+     "harm": 15,
+     "movedPrice": 42,
+     "movedCalls": 42
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 9,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 44,
+    "all": 253,
+    "missed": 128,
+    "quiet": 153,
+    "incorrect": 29,
+    "distinct": 8,
+    "observed": {
+     "action": 45,
+     "loss": 44,
+     "net": 1858677,
+     "wins": 30,
+     "harm": 14,
+     "movedPrice": 45,
+     "movedCalls": 45
+    },
+    "selected": [
+     166,
+     232,
+     51,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     156,
+     159,
+     222,
+     249,
+     55,
+     177,
+     197,
+     69,
+     94,
+     98,
+     153,
+     162,
+     2,
+     21,
+     65,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 12,
+      "all": 55,
+      "missed": 30,
+      "quiet": 71,
+      "incorrect": 9,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 32,
+      "all": 198,
+      "missed": 98,
+      "quiet": 82,
+      "incorrect": 20,
+      "distinct": 6
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 68,
+    "all": 253,
+    "missed": 133,
+    "quiet": 162,
+    "incorrect": 30,
+    "distinct": 12,
+    "observed": {
+     "action": 70,
+     "loss": 68,
+     "net": -1062122,
+     "wins": 32,
+     "harm": 36,
+     "movedPrice": 70,
+     "movedCalls": 70
+    },
+    "selected": [
+     51,
+     55,
+     5,
+     18,
+     23,
+     25,
+     31,
+     32,
+     33,
+     45,
+     59,
+     85,
+     91,
+     93,
+     97,
+     125,
+     126,
+     127,
+     145,
+     155,
+     171,
+     173,
+     181,
+     185,
+     187,
+     189,
+     197,
+     212,
+     221,
+     225,
+     229,
+     233
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 31,
+      "all": 55,
+      "missed": 24,
+      "quiet": 112,
+      "incorrect": 8,
+      "distinct": 7
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 24,
+      "all": 198,
+      "missed": 109,
+      "quiet": 50,
+      "incorrect": 22,
+      "distinct": 4
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 180,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 180,
+     "loss": 180,
+     "net": 82666,
+     "wins": 91,
+     "harm": 89,
+     "movedPrice": 180,
+     "movedCalls": 180
+    },
+    "selected": [
+     18,
+     19,
+     25,
+     32,
+     44,
+     45,
+     47,
+     51,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     157,
+     169,
+     177,
+     203,
+     212,
+     225,
+     237,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": -506756,
+     "wins": 94,
+     "harm": 96,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": -506756,
+     "wins": 94,
+     "harm": 96,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": -506756,
+     "wins": 94,
+     "harm": 96,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": -506756,
+     "wins": 94,
+     "harm": 96,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 9,
+    "quiet": 208,
+    "incorrect": 5,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 427722,
+     "wins": 100,
+     "harm": 90,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     32,
+     47,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     225,
+     237,
+     13,
+     25,
+     87,
+     126,
+     129,
+     151,
+     155,
+     175,
+     177,
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 3,
+      "quiet": 115,
+      "incorrect": 2,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 6,
+      "quiet": 93,
+      "incorrect": 3,
+      "distinct": 16
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 39,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 7,
+    "observed": {
+     "action": 42,
+     "loss": 39,
+     "net": 225413,
+     "wins": 24,
+     "harm": 15,
+     "movedPrice": 42,
+     "movedCalls": 42
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 9,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": -506756,
+     "wins": 94,
+     "harm": 96,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 188,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 188,
+     "loss": 188,
+     "net": -287511,
+     "wins": 95,
+     "harm": 93,
+     "movedPrice": 188,
+     "movedCalls": 188
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     148,
+     157,
+     169,
+     172,
+     177,
+     185,
+     203,
+     212,
+     215,
+     225,
+     232,
+     237
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": 1429976,
+     "wins": 106,
+     "harm": 84,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 253,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 190,
+     "loss": 190,
+     "net": -506756,
+     "wins": 94,
+     "harm": 96,
+     "movedPrice": 190,
+     "movedCalls": 190
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 52,
+      "all": 55,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 198,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "census": {
+    "action": 280,
+    "loss": 253,
+    "net": 48521,
+    "wins": 132,
+    "harm": 121,
+    "movedPrice": 279,
+    "movedCalls": 274
+   }
+  },
+  "(True, 14, False)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 46,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 9,
+    "observed": {
+     "action": 48,
+     "loss": 46,
+     "net": 2910192,
+     "wins": 32,
+     "harm": 13,
+     "movedPrice": 48,
+     "movedCalls": 27
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 16,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 4
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 48,
+    "all": 277,
+    "missed": 139,
+    "quiet": 150,
+    "incorrect": 29,
+    "distinct": 9,
+    "observed": {
+     "action": 48,
+     "loss": 48,
+     "net": -2169976,
+     "wins": 18,
+     "harm": 30,
+     "movedPrice": 48,
+     "movedCalls": 22
+    },
+    "selected": [
+     166,
+     51,
+     232,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     159,
+     222,
+     249,
+     55,
+     156,
+     177,
+     69,
+     98,
+     153,
+     2,
+     162,
+     21,
+     65,
+     197,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30,
+     35
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 12,
+      "all": 68,
+      "missed": 41,
+      "quiet": 72,
+      "incorrect": 10,
+      "distinct": 2
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 36,
+      "all": 209,
+      "missed": 98,
+      "quiet": 78,
+      "incorrect": 19,
+      "distinct": 7
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 78,
+    "all": 277,
+    "missed": 92,
+    "quiet": 144,
+    "incorrect": 23,
+    "distinct": 13,
+    "observed": {
+     "action": 78,
+     "loss": 78,
+     "net": 4103223,
+     "wins": 52,
+     "harm": 25,
+     "movedPrice": 78,
+     "movedCalls": 49
+    },
+    "selected": [
+     55,
+     5,
+     18,
+     25,
+     32,
+     45,
+     91,
+     97,
+     125,
+     126,
+     145,
+     155,
+     181,
+     185,
+     212,
+     225,
+     229,
+     241,
+     19,
+     51,
+     3,
+     23,
+     31,
+     33,
+     85,
+     127,
+     171,
+     173,
+     187,
+     233,
+     239,
+     191
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 37,
+      "all": 68,
+      "missed": 31,
+      "quiet": 111,
+      "incorrect": 10,
+      "distinct": 7
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 48,
+      "all": 209,
+      "missed": 61,
+      "quiet": 33,
+      "incorrect": 13,
+      "distinct": 8
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 176,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 178,
+     "loss": 176,
+     "net": 2116671,
+     "wins": 87,
+     "harm": 86,
+     "movedPrice": 178,
+     "movedCalls": 111
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     44,
+     47,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     151
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 54,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 192,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 192,
+     "loss": 192,
+     "net": 2194673,
+     "wins": 98,
+     "harm": 90,
+     "movedPrice": 192,
+     "movedCalls": 109
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     135,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     225,
+     232
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 54,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": 940541,
+     "wins": 91,
+     "harm": 95,
+     "movedPrice": 191,
+     "movedCalls": 115
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": 940541,
+     "wins": 91,
+     "harm": 95,
+     "movedPrice": 191,
+     "movedCalls": 115
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": 940541,
+     "wins": 91,
+     "harm": 95,
+     "movedPrice": 191,
+     "movedCalls": 115
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 277,
+    "missed": 39,
+    "quiet": 211,
+    "incorrect": 11,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": 2694503,
+     "wins": 97,
+     "harm": 89,
+     "movedPrice": 191,
+     "movedCalls": 105
+    },
+    "selected": [
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     225,
+     237,
+     18,
+     19,
+     45,
+     51,
+     175,
+     177,
+     212,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172,
+     185
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 20,
+      "quiet": 117,
+      "incorrect": 6,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 94,
+      "all": 209,
+      "missed": 19,
+      "quiet": 94,
+      "incorrect": 5,
+      "distinct": 16
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 46,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 9,
+    "observed": {
+     "action": 48,
+     "loss": 46,
+     "net": 2910192,
+     "wins": 32,
+     "harm": 13,
+     "movedPrice": 48,
+     "movedCalls": 27
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 16,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 4
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 30,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 5
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": 940541,
+     "wins": 91,
+     "harm": 95,
+     "movedPrice": 191,
+     "movedCalls": 115
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 183,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 183,
+     "loss": 183,
+     "net": 2292578,
+     "wins": 94,
+     "harm": 85,
+     "movedPrice": 183,
+     "movedCalls": 106
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     44,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     140,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 54,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 13
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 178,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 179,
+     "loss": 178,
+     "net": 4149404,
+     "wins": 98,
+     "harm": 78,
+     "movedPrice": 179,
+     "movedCalls": 112
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     44,
+     45,
+     49,
+     51,
+     55,
+     109,
+     117,
+     140,
+     148,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 190,
+    "all": 277,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 32,
+    "observed": {
+     "action": 191,
+     "loss": 190,
+     "net": 940541,
+     "wins": 91,
+     "harm": 95,
+     "movedPrice": 191,
+     "movedCalls": 115
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172,
+     175,
+     177,
+     185,
+     212,
+     215,
+     232,
+     13,
+     25,
+     32,
+     47,
+     87,
+     101,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 51,
+      "all": 68,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 12
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 96,
+      "all": 209,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 16
+     }
+    }
+   },
+   "census": {
+    "action": 297,
+    "loss": 277,
+    "net": 6152792,
+    "wins": 153,
+    "harm": 120,
+    "movedPrice": 297,
+    "movedCalls": 130
+   }
+  },
+  "(True, 14, True)": {
+   "order": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 12,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "knn": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 153,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 12,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     166,
+     232,
+     51,
+     131,
+     207,
+     216,
+     243,
+     40,
+     116,
+     124,
+     126,
+     156,
+     159,
+     222,
+     249,
+     55,
+     177,
+     197,
+     69,
+     94,
+     98,
+     153,
+     162,
+     2,
+     21,
+     65,
+     5,
+     10,
+     16,
+     22,
+     25,
+     30
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 71,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 82,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "v24": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 162,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 24,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     51,
+     55,
+     5,
+     18,
+     23,
+     25,
+     31,
+     32,
+     33,
+     45,
+     59,
+     85,
+     91,
+     93,
+     97,
+     125,
+     126,
+     127,
+     145,
+     155,
+     171,
+     173,
+     181,
+     185,
+     187,
+     189,
+     197,
+     212,
+     221,
+     225,
+     229,
+     233
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 112,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 50,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "prefix": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 90,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     25,
+     32,
+     44,
+     45,
+     47,
+     51,
+     87,
+     101,
+     109,
+     126,
+     129,
+     131,
+     135,
+     137,
+     140,
+     148,
+     157,
+     169,
+     177,
+     203,
+     212,
+     225,
+     237,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "random": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "noModel": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "primary": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "robust": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "direct": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 208,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 84,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     32,
+     47,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     225,
+     237,
+     13,
+     25,
+     87,
+     126,
+     129,
+     151,
+     155,
+     175,
+     177,
+     3,
+     18,
+     19,
+     27,
+     45,
+     49,
+     51,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 115,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 93,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "damaged1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 12,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "recovered1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "round0": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 66,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     148,
+     157,
+     169,
+     172,
+     177,
+     185,
+     203,
+     212,
+     215,
+     225,
+     232,
+     237
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "round1": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 72,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     3,
+     13,
+     18,
+     19,
+     25,
+     27,
+     32,
+     45,
+     47,
+     49,
+     51,
+     55,
+     87,
+     101,
+     109,
+     117,
+     126,
+     129,
+     131,
+     133,
+     135,
+     137,
+     151,
+     155,
+     157,
+     169,
+     172,
+     175,
+     177,
+     185,
+     203,
+     212
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "round2": {
+    "tested": 32,
+    "paths": 192,
+    "hits": 0,
+    "all": 0,
+    "missed": 0,
+    "quiet": 0,
+    "incorrect": 0,
+    "distinct": 0,
+    "observed": {
+     "action": 78,
+     "loss": 0,
+     "net": 0,
+     "wins": 0,
+     "harm": 0,
+     "movedPrice": 0,
+     "movedCalls": 0
+    },
+    "selected": [
+     18,
+     19,
+     32,
+     45,
+     47,
+     51,
+     101,
+     109,
+     131,
+     133,
+     135,
+     137,
+     157,
+     169,
+     203,
+     212,
+     225,
+     237,
+     25,
+     87,
+     126,
+     129,
+     177,
+     13,
+     151,
+     155,
+     3,
+     27,
+     49,
+     55,
+     117,
+     172
+    ],
+    "byProgram": {
+     "same": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     },
+     "switch": {
+      "tested": 16,
+      "paths": 96,
+      "hits": 0,
+      "all": 0,
+      "missed": 0,
+      "quiet": 0,
+      "incorrect": 0,
+      "distinct": 0
+     }
+    }
+   },
+   "census": {
+    "action": 168,
+    "loss": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "movedPrice": 0,
+    "movedCalls": 0
+   }
+  }
+ },
+ "hash": "28b189dba667bfc0402bcc88c0cedff8b2f5942226e19175f39f187948c4f969"
+}
