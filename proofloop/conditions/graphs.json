@@ -1,0 +1,6578 @@
+{
+ "False": {
+  "twins": {
+   "pairs": 32,
+   "changed": 11,
+   "opposite": 7,
+   "disjoint": 13,
+   "same_code_disjoint": 11,
+   "same_input_disjoint": 0
+  },
+  "all": {
+   "n": 64,
+   "mean": {
+    "learned": -0.64474672,
+    "strict": -0.63723062,
+    "previous": -0.64290236,
+    "raw": -0.63445205,
+    "no_splits": -0.64342177,
+    "remove_local": -0.64474672,
+    "forget": -0.63656342,
+    "reuse": -0.63577701,
+    "verify": -0.64342177,
+    "local": -0.62339659,
+    "first_learned": -0.63723062,
+    "first_no_check": -0.64474672,
+    "first_no_menu": -0.63723062,
+    "first_no_split": -0.63723062,
+    "first_menu": -0.63723062,
+    "first_next02": -0.63723062,
+    "first_next32": -0.63723062,
+    "hide_location": -0.64474672,
+    "hide_score": -0.63656342,
+    "negative": -0.63656342,
+    "original": -0.61904739,
+    "near": -0.62338158,
+    "far": -0.61297472,
+    "equal": -0.62159702,
+    "chosen": -0.61145829,
+    "unconditional": -0.61102768
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "strict": [
+     12,
+     6
+    ],
+    "previous": [
+     4,
+     0
+    ],
+    "raw": [
+     30,
+     5
+    ],
+    "no_splits": [
+     7,
+     2
+    ],
+    "remove_local": [
+     0,
+     0
+    ],
+    "forget": [
+     15,
+     11
+    ],
+    "reuse": [
+     23,
+     3
+    ],
+    "verify": [
+     7,
+     2
+    ],
+    "local": [
+     36,
+     8
+    ],
+    "first_learned": [
+     12,
+     6
+    ],
+    "first_no_check": [
+     0,
+     0
+    ],
+    "first_no_menu": [
+     12,
+     6
+    ],
+    "first_no_split": [
+     12,
+     6
+    ],
+    "first_menu": [
+     12,
+     6
+    ],
+    "first_next02": [
+     12,
+     6
+    ],
+    "first_next32": [
+     12,
+     6
+    ],
+    "hide_location": [
+     0,
+     0
+    ],
+    "hide_score": [
+     15,
+     11
+    ],
+    "negative": [
+     15,
+     11
+    ],
+    "original": [
+     42,
+     7
+    ],
+    "near": [
+     36,
+     9
+    ],
+    "far": [
+     46,
+     7
+    ],
+    "equal": [
+     38,
+     10
+    ],
+    "chosen": [
+     48,
+     1
+    ],
+    "unconditional": [
+     50,
+     0
+    ]
+   },
+   "strict": {
+    "verify": 16,
+    "missed_better_verify": 14,
+    "bad_verify": 5,
+    "changed_from_strict": 0,
+    "forget": 48
+   },
+   "learned": {
+    "verify": 39,
+    "missed_better_verify": 2,
+    "bad_verify": 11,
+    "changed_from_strict": 29,
+    "forget": 25
+   },
+   "first_no_check": {
+    "verify": 39,
+    "missed_better_verify": 2,
+    "bad_verify": 11,
+    "changed_from_strict": 29,
+    "forget": 25
+   },
+   "ablations": {
+    "negative": 39,
+    "hide_location": 0,
+    "hide_score": 39,
+    "remove_local": 0,
+    "first_no_check": 0,
+    "no_splits": 25
+   }
+  },
+  "stable": {
+   "n": 32,
+   "mean": {
+    "learned": -0.64795801,
+    "strict": -0.63204935,
+    "previous": -0.64426928,
+    "raw": -0.63569047,
+    "no_splits": -0.64334496,
+    "remove_local": -0.64795801,
+    "forget": -0.62829122,
+    "reuse": -0.64030352,
+    "verify": -0.64334496,
+    "local": -0.61342481,
+    "first_learned": -0.63204935,
+    "first_no_check": -0.64795801,
+    "first_no_menu": -0.63204935,
+    "first_no_split": -0.63204935,
+    "first_menu": -0.63204935,
+    "first_next02": -0.63204935,
+    "first_next32": -0.63204935,
+    "hide_location": -0.64795801,
+    "hide_score": -0.62829122,
+    "negative": -0.62829122,
+    "original": -0.61168373,
+    "near": -0.6151504,
+    "far": -0.61273367,
+    "equal": -0.61313774,
+    "chosen": -0.60433521,
+    "unconditional": -0.60384308
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "strict": [
+     11,
+     1
+    ],
+    "previous": [
+     4,
+     0
+    ],
+    "raw": [
+     16,
+     2
+    ],
+    "no_splits": [
+     7,
+     0
+    ],
+    "remove_local": [
+     0,
+     0
+    ],
+    "forget": [
+     14,
+     2
+    ],
+    "reuse": [
+     9,
+     2
+    ],
+    "verify": [
+     7,
+     0
+    ],
+    "local": [
+     25,
+     0
+    ],
+    "first_learned": [
+     11,
+     1
+    ],
+    "first_no_check": [
+     0,
+     0
+    ],
+    "first_no_menu": [
+     11,
+     1
+    ],
+    "first_no_split": [
+     11,
+     1
+    ],
+    "first_menu": [
+     11,
+     1
+    ],
+    "first_next02": [
+     11,
+     1
+    ],
+    "first_next32": [
+     11,
+     1
+    ],
+    "hide_location": [
+     0,
+     0
+    ],
+    "hide_score": [
+     14,
+     2
+    ],
+    "negative": [
+     14,
+     2
+    ],
+    "original": [
+     25,
+     2
+    ],
+    "near": [
+     25,
+     1
+    ],
+    "far": [
+     23,
+     4
+    ],
+    "equal": [
+     24,
+     3
+    ],
+    "chosen": [
+     27,
+     1
+    ],
+    "unconditional": [
+     28,
+     0
+    ]
+   },
+   "strict": {
+    "verify": 8,
+    "missed_better_verify": 11,
+    "bad_verify": 1,
+    "changed_from_strict": 0,
+    "forget": 24
+   },
+   "learned": {
+    "verify": 19,
+    "missed_better_verify": 0,
+    "bad_verify": 2,
+    "changed_from_strict": 15,
+    "forget": 13
+   },
+   "first_no_check": {
+    "verify": 19,
+    "missed_better_verify": 0,
+    "bad_verify": 2,
+    "changed_from_strict": 15,
+    "forget": 13
+   },
+   "ablations": {
+    "negative": 19,
+    "hide_location": 0,
+    "hide_score": 19,
+    "remove_local": 0,
+    "first_no_check": 0,
+    "no_splits": 13
+   }
+  },
+  "shifted": {
+   "n": 32,
+   "mean": {
+    "learned": -0.64153543,
+    "strict": -0.64241189,
+    "previous": -0.64153543,
+    "raw": -0.63321363,
+    "no_splits": -0.64349857,
+    "remove_local": -0.64153543,
+    "forget": -0.64483561,
+    "reuse": -0.63125049,
+    "verify": -0.64349857,
+    "local": -0.63336838,
+    "first_learned": -0.64241189,
+    "first_no_check": -0.64153543,
+    "first_no_menu": -0.64241189,
+    "first_no_split": -0.64241189,
+    "first_menu": -0.64241189,
+    "first_next02": -0.64241189,
+    "first_next32": -0.64241189,
+    "hide_location": -0.64153543,
+    "hide_score": -0.64483561,
+    "negative": -0.64483561,
+    "original": -0.62641104,
+    "near": -0.63161276,
+    "far": -0.61321576,
+    "equal": -0.63005629,
+    "chosen": -0.61858137,
+    "unconditional": -0.61821228
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "strict": [
+     1,
+     5
+    ],
+    "previous": [
+     0,
+     0
+    ],
+    "raw": [
+     14,
+     3
+    ],
+    "no_splits": [
+     0,
+     2
+    ],
+    "remove_local": [
+     0,
+     0
+    ],
+    "forget": [
+     1,
+     9
+    ],
+    "reuse": [
+     14,
+     1
+    ],
+    "verify": [
+     0,
+     2
+    ],
+    "local": [
+     11,
+     8
+    ],
+    "first_learned": [
+     1,
+     5
+    ],
+    "first_no_check": [
+     0,
+     0
+    ],
+    "first_no_menu": [
+     1,
+     5
+    ],
+    "first_no_split": [
+     1,
+     5
+    ],
+    "first_menu": [
+     1,
+     5
+    ],
+    "first_next02": [
+     1,
+     5
+    ],
+    "first_next32": [
+     1,
+     5
+    ],
+    "hide_location": [
+     0,
+     0
+    ],
+    "hide_score": [
+     1,
+     9
+    ],
+    "negative": [
+     1,
+     9
+    ],
+    "original": [
+     17,
+     5
+    ],
+    "near": [
+     11,
+     8
+    ],
+    "far": [
+     23,
+     3
+    ],
+    "equal": [
+     14,
+     7
+    ],
+    "chosen": [
+     21,
+     0
+    ],
+    "unconditional": [
+     22,
+     0
+    ]
+   },
+   "strict": {
+    "forget": 24,
+    "missed_better_verify": 3,
+    "bad_verify": 4,
+    "changed_from_strict": 0,
+    "verify": 8
+   },
+   "learned": {
+    "forget": 12,
+    "missed_better_verify": 2,
+    "bad_verify": 9,
+    "changed_from_strict": 14,
+    "verify": 20
+   },
+   "first_no_check": {
+    "forget": 12,
+    "missed_better_verify": 2,
+    "bad_verify": 9,
+    "changed_from_strict": 14,
+    "verify": 20
+   },
+   "ablations": {
+    "negative": 20,
+    "hide_location": 0,
+    "hide_score": 20,
+    "remove_local": 0,
+    "first_no_check": 0,
+    "no_splits": 12
+   }
+  },
+  "families": {
+   "davis_southern_women_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.62640449,
+     "strict": -0.62851124,
+     "previous": -0.62640449,
+     "raw": -0.61446629,
+     "no_splits": -0.62640449,
+     "remove_local": -0.62640449,
+     "forget": -0.62921348,
+     "reuse": -0.61446629,
+     "verify": -0.62640449,
+     "local": -0.61797753,
+     "first_learned": -0.62851124,
+     "first_no_check": -0.62640449,
+     "first_no_menu": -0.62851124,
+     "first_no_split": -0.62851124,
+     "first_menu": -0.62851124,
+     "first_next02": -0.62851124,
+     "first_next32": -0.62851124,
+     "hide_location": -0.62640449,
+     "hide_score": -0.62921348,
+     "negative": -0.62921348,
+     "original": -0.61235955,
+     "near": -0.61446629,
+     "far": -0.61727528,
+     "equal": -0.61727528,
+     "chosen": -0.59831461,
+     "unconditional": -0.59831461
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      4,
+      3
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "raw": [
+      8,
+      1
+     ],
+     "no_splits": [
+      0,
+      0
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      4,
+      4
+     ],
+     "reuse": [
+      8,
+      1
+     ],
+     "verify": [
+      0,
+      0
+     ],
+     "local": [
+      9,
+      3
+     ],
+     "first_learned": [
+      4,
+      3
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      4,
+      3
+     ],
+     "first_no_split": [
+      4,
+      3
+     ],
+     "first_menu": [
+      4,
+      3
+     ],
+     "first_next02": [
+      4,
+      3
+     ],
+     "first_next32": [
+      4,
+      3
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      4,
+      4
+     ],
+     "negative": [
+      4,
+      4
+     ],
+     "original": [
+      12,
+      2
+     ],
+     "near": [
+      10,
+      3
+     ],
+     "far": [
+      11,
+      4
+     ],
+     "equal": [
+      10,
+      4
+     ],
+     "chosen": [
+      14,
+      0
+     ],
+     "unconditional": [
+      14,
+      0
+     ]
+    },
+    "strict": {
+     "verify": 4,
+     "missed_better_verify": 4,
+     "bad_verify": 1,
+     "changed_from_strict": 0,
+     "forget": 12
+    },
+    "learned": {
+     "verify": 12,
+     "missed_better_verify": 0,
+     "bad_verify": 4,
+     "changed_from_strict": 12,
+     "forget": 4
+    },
+    "first_no_check": {
+     "verify": 12,
+     "missed_better_verify": 0,
+     "bad_verify": 4,
+     "changed_from_strict": 12,
+     "forget": 4
+    },
+    "ablations": {
+     "negative": 12,
+     "hide_location": 0,
+     "hide_score": 12,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 4
+    }
+   },
+   "florentine_families_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.765625,
+     "strict": -0.734375,
+     "previous": -0.7625,
+     "raw": -0.75,
+     "no_splits": -0.765625,
+     "remove_local": -0.765625,
+     "forget": -0.73125,
+     "reuse": -0.75,
+     "verify": -0.765625,
+     "local": -0.703125,
+     "first_learned": -0.734375,
+     "first_no_check": -0.765625,
+     "first_no_menu": -0.734375,
+     "first_no_split": -0.734375,
+     "first_menu": -0.734375,
+     "first_next02": -0.734375,
+     "first_next32": -0.734375,
+     "hide_location": -0.765625,
+     "hide_score": -0.73125,
+     "negative": -0.73125,
+     "original": -0.69375,
+     "near": -0.703125,
+     "far": -0.671875,
+     "equal": -0.696875,
+     "chosen": -0.690625,
+     "unconditional": -0.690625
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      4,
+      1
+     ],
+     "previous": [
+      1,
+      0
+     ],
+     "raw": [
+      7,
+      2
+     ],
+     "no_splits": [
+      1,
+      1
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      5,
+      2
+     ],
+     "reuse": [
+      6,
+      1
+     ],
+     "verify": [
+      1,
+      1
+     ],
+     "local": [
+      10,
+      0
+     ],
+     "first_learned": [
+      4,
+      1
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      4,
+      1
+     ],
+     "first_no_split": [
+      4,
+      1
+     ],
+     "first_menu": [
+      4,
+      1
+     ],
+     "first_next02": [
+      4,
+      1
+     ],
+     "first_next32": [
+      4,
+      1
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      5,
+      2
+     ],
+     "negative": [
+      5,
+      2
+     ],
+     "original": [
+      12,
+      0
+     ],
+     "near": [
+      10,
+      0
+     ],
+     "far": [
+      14,
+      0
+     ],
+     "equal": [
+      11,
+      0
+     ],
+     "chosen": [
+      12,
+      0
+     ],
+     "unconditional": [
+      12,
+      0
+     ]
+    },
+    "strict": {
+     "forget": 12,
+     "missed_better_verify": 5,
+     "bad_verify": 1,
+     "changed_from_strict": 0,
+     "verify": 4
+    },
+    "learned": {
+     "verify": 10,
+     "missed_better_verify": 1,
+     "bad_verify": 2,
+     "changed_from_strict": 6,
+     "forget": 6
+    },
+    "first_no_check": {
+     "verify": 10,
+     "missed_better_verify": 1,
+     "bad_verify": 2,
+     "changed_from_strict": 6,
+     "forget": 6
+    },
+    "ablations": {
+     "negative": 10,
+     "hide_location": 0,
+     "hide_score": 10,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 6
+    }
+   },
+   "karate_club_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.63060897,
+     "strict": -0.63141026,
+     "previous": -0.62660256,
+     "raw": -0.62019231,
+     "no_splits": -0.62580128,
+     "remove_local": -0.63060897,
+     "forget": -0.63141026,
+     "reuse": -0.625,
+     "verify": -0.62580128,
+     "local": -0.62179487,
+     "first_learned": -0.63141026,
+     "first_no_check": -0.63060897,
+     "first_no_menu": -0.63141026,
+     "first_no_split": -0.63141026,
+     "first_menu": -0.63141026,
+     "first_next02": -0.63141026,
+     "first_next32": -0.63141026,
+     "hide_location": -0.63060897,
+     "hide_score": -0.63141026,
+     "negative": -0.63141026,
+     "original": -0.61939103,
+     "near": -0.625,
+     "far": -0.61378205,
+     "equal": -0.62179487,
+     "chosen": -0.60817308,
+     "unconditional": -0.60817308
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      1,
+      2
+     ],
+     "previous": [
+      2,
+      0
+     ],
+     "raw": [
+      7,
+      1
+     ],
+     "no_splits": [
+      4,
+      1
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      1,
+      2
+     ],
+     "reuse": [
+      3,
+      0
+     ],
+     "verify": [
+      4,
+      1
+     ],
+     "local": [
+      6,
+      3
+     ],
+     "first_learned": [
+      1,
+      2
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      1,
+      2
+     ],
+     "first_no_split": [
+      1,
+      2
+     ],
+     "first_menu": [
+      1,
+      2
+     ],
+     "first_next02": [
+      1,
+      2
+     ],
+     "first_next32": [
+      1,
+      2
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      1,
+      2
+     ],
+     "negative": [
+      1,
+      2
+     ],
+     "original": [
+      7,
+      2
+     ],
+     "near": [
+      5,
+      4
+     ],
+     "far": [
+      10,
+      1
+     ],
+     "equal": [
+      6,
+      3
+     ],
+     "chosen": [
+      11,
+      0
+     ],
+     "unconditional": [
+      11,
+      0
+     ]
+    },
+    "strict": {
+     "verify": 1,
+     "missed_better_verify": 2,
+     "bad_verify": 0,
+     "changed_from_strict": 0,
+     "forget": 15
+    },
+    "learned": {
+     "verify": 6,
+     "missed_better_verify": 1,
+     "bad_verify": 2,
+     "changed_from_strict": 5,
+     "forget": 10
+    },
+    "first_no_check": {
+     "verify": 6,
+     "missed_better_verify": 1,
+     "bad_verify": 2,
+     "changed_from_strict": 5,
+     "forget": 10
+    },
+    "ablations": {
+     "negative": 6,
+     "hide_location": 0,
+     "hide_score": 6,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 10
+    }
+   },
+   "les_miserables_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.55634843,
+     "strict": -0.55462598,
+     "previous": -0.55610236,
+     "raw": -0.55314961,
+     "no_splits": -0.5558563,
+     "remove_local": -0.55634843,
+     "forget": -0.55437992,
+     "reuse": -0.55364173,
+     "verify": -0.5558563,
+     "local": -0.55068898,
+     "first_learned": -0.55462598,
+     "first_no_check": -0.55634843,
+     "first_no_menu": -0.55462598,
+     "first_no_split": -0.55462598,
+     "first_menu": -0.55462598,
+     "first_next02": -0.55462598,
+     "first_next32": -0.55462598,
+     "hide_location": -0.55634843,
+     "hide_score": -0.55437992,
+     "negative": -0.55437992,
+     "original": -0.55068898,
+     "near": -0.55093504,
+     "far": -0.54896654,
+     "equal": -0.55044291,
+     "chosen": -0.54872047,
+     "unconditional": -0.54699803
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      3,
+      0
+     ],
+     "previous": [
+      1,
+      0
+     ],
+     "raw": [
+      8,
+      1
+     ],
+     "no_splits": [
+      2,
+      0
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      5,
+      3
+     ],
+     "reuse": [
+      6,
+      1
+     ],
+     "verify": [
+      2,
+      0
+     ],
+     "local": [
+      11,
+      2
+     ],
+     "first_learned": [
+      3,
+      0
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      3,
+      0
+     ],
+     "first_no_split": [
+      3,
+      0
+     ],
+     "first_menu": [
+      3,
+      0
+     ],
+     "first_next02": [
+      3,
+      0
+     ],
+     "first_next32": [
+      3,
+      0
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      5,
+      3
+     ],
+     "negative": [
+      5,
+      3
+     ],
+     "original": [
+      11,
+      3
+     ],
+     "near": [
+      11,
+      2
+     ],
+     "far": [
+      11,
+      2
+     ],
+     "equal": [
+      11,
+      3
+     ],
+     "chosen": [
+      11,
+      1
+     ],
+     "unconditional": [
+      13,
+      0
+     ]
+    },
+    "strict": {
+     "verify": 7,
+     "missed_better_verify": 3,
+     "bad_verify": 3,
+     "changed_from_strict": 0,
+     "forget": 9
+    },
+    "learned": {
+     "forget": 5,
+     "missed_better_verify": 0,
+     "bad_verify": 3,
+     "changed_from_strict": 6,
+     "verify": 11
+    },
+    "first_no_check": {
+     "forget": 5,
+     "missed_better_verify": 0,
+     "bad_verify": 3,
+     "changed_from_strict": 6,
+     "verify": 11
+    },
+    "ablations": {
+     "negative": 11,
+     "hide_location": 0,
+     "hide_score": 11,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 5
+    }
+   }
+  },
+  "deltas": [
+   [
+    "karate_club_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": 1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": -1,
+     "far": 1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": -1,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": -1,
+     "far": 0,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": -1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 0,
+     "near": -1,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": -1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": -1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": -1,
+     "far": 1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": -1,
+     "far": 1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 1,
+     "far": -1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": -1,
+     "near": -1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 0,
+     "far": 0,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": -1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": -1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": -1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": -1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": -1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": -1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": 1,
+     "far": -1,
+     "equal": -1,
+     "chosen": -1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": -1,
+     "far": 0,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": -1,
+     "near": -1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ]
+  ]
+ },
+ "True": {
+  "twins": {
+   "pairs": 32,
+   "changed": 12,
+   "opposite": 8,
+   "disjoint": 14,
+   "same_code_disjoint": 11,
+   "same_input_disjoint": 0
+  },
+  "all": {
+   "n": 64,
+   "mean": {
+    "learned": -0.64335972,
+    "strict": -0.63613966,
+    "previous": -0.6422966,
+    "raw": -0.63341144,
+    "no_splits": -0.64151535,
+    "remove_local": -0.64335972,
+    "forget": -0.63652583,
+    "reuse": -0.63525581,
+    "verify": -0.64151535,
+    "local": -0.62450668,
+    "first_learned": -0.63613966,
+    "first_no_check": -0.64335972,
+    "first_no_menu": -0.63613966,
+    "first_no_split": -0.63613966,
+    "first_menu": -0.63613966,
+    "first_next02": -0.63613966,
+    "first_next32": -0.63613966,
+    "hide_location": -0.64335972,
+    "hide_score": -0.63652583,
+    "negative": -0.63652583,
+    "original": -0.62276608,
+    "near": -0.62338158,
+    "far": -0.6138661,
+    "equal": -0.62481,
+    "chosen": -0.61333763,
+    "unconditional": -0.6122488
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "strict": [
+     10,
+     6
+    ],
+    "previous": [
+     3,
+     0
+    ],
+    "raw": [
+     29,
+     5
+    ],
+    "no_splits": [
+     6,
+     2
+    ],
+    "remove_local": [
+     0,
+     0
+    ],
+    "forget": [
+     13,
+     12
+    ],
+    "reuse": [
+     23,
+     3
+    ],
+    "verify": [
+     6,
+     2
+    ],
+    "local": [
+     33,
+     8
+    ],
+    "first_learned": [
+     10,
+     6
+    ],
+    "first_no_check": [
+     0,
+     0
+    ],
+    "first_no_menu": [
+     10,
+     6
+    ],
+    "first_no_split": [
+     10,
+     6
+    ],
+    "first_menu": [
+     10,
+     6
+    ],
+    "first_next02": [
+     10,
+     6
+    ],
+    "first_next32": [
+     10,
+     6
+    ],
+    "hide_location": [
+     0,
+     0
+    ],
+    "hide_score": [
+     13,
+     12
+    ],
+    "negative": [
+     13,
+     12
+    ],
+    "original": [
+     39,
+     8
+    ],
+    "near": [
+     32,
+     9
+    ],
+    "far": [
+     48,
+     8
+    ],
+    "equal": [
+     37,
+     13
+    ],
+    "chosen": [
+     45,
+     1
+    ],
+    "unconditional": [
+     48,
+     0
+    ]
+   },
+   "strict": {
+    "verify": 19,
+    "missed_better_verify": 12,
+    "bad_verify": 6,
+    "changed_from_strict": 0,
+    "forget": 45
+   },
+   "learned": {
+    "forget": 28,
+    "missed_better_verify": 2,
+    "bad_verify": 12,
+    "changed_from_strict": 25,
+    "verify": 36
+   },
+   "first_no_check": {
+    "forget": 28,
+    "missed_better_verify": 2,
+    "bad_verify": 12,
+    "changed_from_strict": 25,
+    "verify": 36
+   },
+   "ablations": {
+    "negative": 36,
+    "hide_location": 0,
+    "hide_score": 36,
+    "remove_local": 0,
+    "first_no_check": 0,
+    "no_splits": 28
+   }
+  },
+  "stable": {
+   "n": 32,
+   "mean": {
+    "learned": -0.64839363,
+    "strict": -0.63467962,
+    "previous": -0.64626739,
+    "raw": -0.63496423,
+    "no_splits": -0.64274175,
+    "remove_local": -0.64839363,
+    "forget": -0.63302824,
+    "reuse": -0.6406161,
+    "verify": -0.64274175,
+    "local": -0.61699996,
+    "first_learned": -0.63467962,
+    "first_no_check": -0.64839363,
+    "first_no_menu": -0.63467962,
+    "first_no_split": -0.63467962,
+    "first_menu": -0.63467962,
+    "first_next02": -0.63467962,
+    "first_next32": -0.63467962,
+    "hide_location": -0.64839363,
+    "hide_score": -0.63302824,
+    "negative": -0.63302824,
+    "original": -0.61393394,
+    "near": -0.6151504,
+    "far": -0.61177176,
+    "equal": -0.61614917,
+    "chosen": -0.60858862,
+    "unconditional": -0.60834255
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "strict": [
+     9,
+     2
+    ],
+    "previous": [
+     3,
+     0
+    ],
+    "raw": [
+     16,
+     2
+    ],
+    "no_splits": [
+     6,
+     0
+    ],
+    "remove_local": [
+     0,
+     0
+    ],
+    "forget": [
+     12,
+     4
+    ],
+    "reuse": [
+     10,
+     2
+    ],
+    "verify": [
+     6,
+     0
+    ],
+    "local": [
+     22,
+     0
+    ],
+    "first_learned": [
+     9,
+     2
+    ],
+    "first_no_check": [
+     0,
+     0
+    ],
+    "first_no_menu": [
+     9,
+     2
+    ],
+    "first_no_split": [
+     9,
+     2
+    ],
+    "first_menu": [
+     9,
+     2
+    ],
+    "first_next02": [
+     9,
+     2
+    ],
+    "first_next32": [
+     9,
+     2
+    ],
+    "hide_location": [
+     0,
+     0
+    ],
+    "hide_score": [
+     12,
+     4
+    ],
+    "negative": [
+     12,
+     4
+    ],
+    "original": [
+     24,
+     1
+    ],
+    "near": [
+     21,
+     1
+    ],
+    "far": [
+     27,
+     2
+    ],
+    "equal": [
+     25,
+     2
+    ],
+    "chosen": [
+     25,
+     1
+    ],
+    "unconditional": [
+     26,
+     0
+    ]
+   },
+   "strict": {
+    "verify": 9,
+    "missed_better_verify": 9,
+    "bad_verify": 2,
+    "changed_from_strict": 0,
+    "forget": 23
+   },
+   "learned": {
+    "forget": 15,
+    "missed_better_verify": 0,
+    "bad_verify": 4,
+    "changed_from_strict": 14,
+    "verify": 17
+   },
+   "first_no_check": {
+    "forget": 15,
+    "missed_better_verify": 0,
+    "bad_verify": 4,
+    "changed_from_strict": 14,
+    "verify": 17
+   },
+   "ablations": {
+    "negative": 17,
+    "hide_location": 0,
+    "hide_score": 17,
+    "remove_local": 0,
+    "first_no_check": 0,
+    "no_splits": 15
+   }
+  },
+  "shifted": {
+   "n": 32,
+   "mean": {
+    "learned": -0.6383258,
+    "strict": -0.6375997,
+    "previous": -0.6383258,
+    "raw": -0.63185866,
+    "no_splits": -0.64028894,
+    "remove_local": -0.6383258,
+    "forget": -0.64002342,
+    "reuse": -0.62989552,
+    "verify": -0.64028894,
+    "local": -0.6320134,
+    "first_learned": -0.6375997,
+    "first_no_check": -0.6383258,
+    "first_no_menu": -0.6375997,
+    "first_no_split": -0.6375997,
+    "first_menu": -0.6375997,
+    "first_next02": -0.6375997,
+    "first_next32": -0.6375997,
+    "hide_location": -0.6383258,
+    "hide_score": -0.64002342,
+    "negative": -0.64002342,
+    "original": -0.63159822,
+    "near": -0.63161276,
+    "far": -0.61596044,
+    "equal": -0.63347084,
+    "chosen": -0.61808665,
+    "unconditional": -0.61615505
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "strict": [
+     1,
+     4
+    ],
+    "previous": [
+     0,
+     0
+    ],
+    "raw": [
+     13,
+     3
+    ],
+    "no_splits": [
+     0,
+     2
+    ],
+    "remove_local": [
+     0,
+     0
+    ],
+    "forget": [
+     1,
+     8
+    ],
+    "reuse": [
+     13,
+     1
+    ],
+    "verify": [
+     0,
+     2
+    ],
+    "local": [
+     11,
+     8
+    ],
+    "first_learned": [
+     1,
+     4
+    ],
+    "first_no_check": [
+     0,
+     0
+    ],
+    "first_no_menu": [
+     1,
+     4
+    ],
+    "first_no_split": [
+     1,
+     4
+    ],
+    "first_menu": [
+     1,
+     4
+    ],
+    "first_next02": [
+     1,
+     4
+    ],
+    "first_next32": [
+     1,
+     4
+    ],
+    "hide_location": [
+     0,
+     0
+    ],
+    "hide_score": [
+     1,
+     8
+    ],
+    "negative": [
+     1,
+     8
+    ],
+    "original": [
+     15,
+     7
+    ],
+    "near": [
+     11,
+     8
+    ],
+    "far": [
+     21,
+     6
+    ],
+    "equal": [
+     12,
+     11
+    ],
+    "chosen": [
+     20,
+     0
+    ],
+    "unconditional": [
+     22,
+     0
+    ]
+   },
+   "strict": {
+    "forget": 22,
+    "missed_better_verify": 3,
+    "bad_verify": 4,
+    "changed_from_strict": 0,
+    "verify": 10
+   },
+   "learned": {
+    "forget": 13,
+    "missed_better_verify": 2,
+    "bad_verify": 8,
+    "changed_from_strict": 11,
+    "verify": 19
+   },
+   "first_no_check": {
+    "forget": 13,
+    "missed_better_verify": 2,
+    "bad_verify": 8,
+    "changed_from_strict": 11,
+    "verify": 19
+   },
+   "ablations": {
+    "negative": 19,
+    "hide_location": 0,
+    "hide_score": 19,
+    "remove_local": 0,
+    "first_no_check": 0,
+    "no_splits": 13
+   }
+  },
+  "families": {
+   "davis_southern_women_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.61797753,
+     "strict": -0.61797753,
+     "previous": -0.61797753,
+     "raw": -0.60814607,
+     "no_splits": -0.61797753,
+     "remove_local": -0.61797753,
+     "forget": -0.62289326,
+     "reuse": -0.60814607,
+     "verify": -0.61797753,
+     "local": -0.61376404,
+     "first_learned": -0.61797753,
+     "first_no_check": -0.61797753,
+     "first_no_menu": -0.61797753,
+     "first_no_split": -0.61797753,
+     "first_menu": -0.61797753,
+     "first_next02": -0.61797753,
+     "first_next32": -0.61797753,
+     "hide_location": -0.61797753,
+     "hide_score": -0.62289326,
+     "negative": -0.62289326,
+     "original": -0.61025281,
+     "near": -0.61446629,
+     "far": -0.6011236,
+     "equal": -0.61376404,
+     "chosen": -0.59269663,
+     "unconditional": -0.59269663
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      3,
+      2
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "raw": [
+      7,
+      1
+     ],
+     "no_splits": [
+      0,
+      0
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      3,
+      4
+     ],
+     "reuse": [
+      7,
+      1
+     ],
+     "verify": [
+      0,
+      0
+     ],
+     "local": [
+      8,
+      3
+     ],
+     "first_learned": [
+      3,
+      2
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      3,
+      2
+     ],
+     "first_no_split": [
+      3,
+      2
+     ],
+     "first_menu": [
+      3,
+      2
+     ],
+     "first_next02": [
+      3,
+      2
+     ],
+     "first_next32": [
+      3,
+      2
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      3,
+      4
+     ],
+     "negative": [
+      3,
+      4
+     ],
+     "original": [
+      10,
+      3
+     ],
+     "near": [
+      8,
+      3
+     ],
+     "far": [
+      12,
+      2
+     ],
+     "equal": [
+      9,
+      5
+     ],
+     "chosen": [
+      13,
+      0
+     ],
+     "unconditional": [
+      13,
+      0
+     ]
+    },
+    "strict": {
+     "verify": 6,
+     "missed_better_verify": 3,
+     "bad_verify": 2,
+     "changed_from_strict": 0,
+     "forget": 10
+    },
+    "learned": {
+     "verify": 10,
+     "missed_better_verify": 0,
+     "bad_verify": 4,
+     "changed_from_strict": 8,
+     "forget": 6
+    },
+    "first_no_check": {
+     "verify": 10,
+     "missed_better_verify": 0,
+     "bad_verify": 4,
+     "changed_from_strict": 8,
+     "forget": 6
+    },
+    "ablations": {
+     "negative": 10,
+     "hide_location": 0,
+     "hide_score": 10,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 6
+    }
+   },
+   "florentine_families_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.76875,
+     "strict": -0.74375,
+     "previous": -0.76875,
+     "raw": -0.75,
+     "no_splits": -0.765625,
+     "remove_local": -0.76875,
+     "forget": -0.740625,
+     "reuse": -0.753125,
+     "verify": -0.765625,
+     "local": -0.709375,
+     "first_learned": -0.74375,
+     "first_no_check": -0.76875,
+     "first_no_menu": -0.74375,
+     "first_no_split": -0.74375,
+     "first_menu": -0.74375,
+     "first_next02": -0.74375,
+     "first_next32": -0.74375,
+     "hide_location": -0.76875,
+     "hide_score": -0.740625,
+     "negative": -0.740625,
+     "original": -0.709375,
+     "near": -0.703125,
+     "far": -0.69375,
+     "equal": -0.7125,
+     "chosen": -0.7,
+     "unconditional": -0.696875
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      3,
+      2
+     ],
+     "previous": [
+      0,
+      0
+     ],
+     "raw": [
+      8,
+      2
+     ],
+     "no_splits": [
+      2,
+      1
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      4,
+      3
+     ],
+     "reuse": [
+      6,
+      1
+     ],
+     "verify": [
+      2,
+      1
+     ],
+     "local": [
+      10,
+      0
+     ],
+     "first_learned": [
+      3,
+      2
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      3,
+      2
+     ],
+     "first_no_split": [
+      3,
+      2
+     ],
+     "first_menu": [
+      3,
+      2
+     ],
+     "first_next02": [
+      3,
+      2
+     ],
+     "first_next32": [
+      3,
+      2
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      4,
+      3
+     ],
+     "negative": [
+      4,
+      3
+     ],
+     "original": [
+      11,
+      0
+     ],
+     "near": [
+      10,
+      0
+     ],
+     "far": [
+      14,
+      1
+     ],
+     "equal": [
+      11,
+      0
+     ],
+     "chosen": [
+      11,
+      0
+     ],
+     "unconditional": [
+      12,
+      0
+     ]
+    },
+    "strict": {
+     "forget": 12,
+     "missed_better_verify": 4,
+     "bad_verify": 1,
+     "changed_from_strict": 0,
+     "verify": 4
+    },
+    "learned": {
+     "forget": 7,
+     "missed_better_verify": 1,
+     "bad_verify": 3,
+     "changed_from_strict": 5,
+     "verify": 9
+    },
+    "first_no_check": {
+     "forget": 7,
+     "missed_better_verify": 1,
+     "bad_verify": 3,
+     "changed_from_strict": 5,
+     "verify": 9
+    },
+    "ablations": {
+     "negative": 9,
+     "hide_location": 0,
+     "hide_score": 9,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 7
+    }
+   },
+   "karate_club_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.63060897,
+     "strict": -0.62820513,
+     "previous": -0.62660256,
+     "raw": -0.62259615,
+     "no_splits": -0.62660256,
+     "remove_local": -0.63060897,
+     "forget": -0.62820513,
+     "reuse": -0.62660256,
+     "verify": -0.62660256,
+     "local": -0.62419872,
+     "first_learned": -0.62820513,
+     "first_no_check": -0.63060897,
+     "first_no_menu": -0.62820513,
+     "first_no_split": -0.62820513,
+     "first_menu": -0.62820513,
+     "first_next02": -0.62820513,
+     "first_next32": -0.62820513,
+     "hide_location": -0.63060897,
+     "hide_score": -0.62820513,
+     "negative": -0.62820513,
+     "original": -0.62099359,
+     "near": -0.625,
+     "far": -0.61137821,
+     "equal": -0.62179487,
+     "chosen": -0.61217949,
+     "unconditional": -0.61217949
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      1,
+      1
+     ],
+     "previous": [
+      2,
+      0
+     ],
+     "raw": [
+      6,
+      1
+     ],
+     "no_splits": [
+      3,
+      1
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      1,
+      1
+     ],
+     "reuse": [
+      3,
+      0
+     ],
+     "verify": [
+      3,
+      1
+     ],
+     "local": [
+      5,
+      3
+     ],
+     "first_learned": [
+      1,
+      1
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      1,
+      1
+     ],
+     "first_no_split": [
+      1,
+      1
+     ],
+     "first_menu": [
+      1,
+      1
+     ],
+     "first_next02": [
+      1,
+      1
+     ],
+     "first_next32": [
+      1,
+      1
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      1,
+      1
+     ],
+     "negative": [
+      1,
+      1
+     ],
+     "original": [
+      7,
+      2
+     ],
+     "near": [
+      4,
+      4
+     ],
+     "far": [
+      12,
+      1
+     ],
+     "equal": [
+      7,
+      3
+     ],
+     "chosen": [
+      10,
+      0
+     ],
+     "unconditional": [
+      10,
+      0
+     ]
+    },
+    "strict": {
+     "verify": 2,
+     "missed_better_verify": 2,
+     "bad_verify": 0,
+     "changed_from_strict": 0,
+     "forget": 14
+    },
+    "learned": {
+     "forget": 11,
+     "missed_better_verify": 1,
+     "bad_verify": 1,
+     "changed_from_strict": 5,
+     "verify": 5
+    },
+    "first_no_check": {
+     "forget": 11,
+     "missed_better_verify": 1,
+     "bad_verify": 1,
+     "changed_from_strict": 5,
+     "verify": 5
+    },
+    "ablations": {
+     "negative": 5,
+     "hide_location": 0,
+     "hide_score": 5,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 11
+    }
+   },
+   "les_miserables_graph": {
+    "n": 16,
+    "mean": {
+     "learned": -0.55610236,
+     "strict": -0.55462598,
+     "previous": -0.5558563,
+     "raw": -0.55290354,
+     "no_splits": -0.5558563,
+     "remove_local": -0.55610236,
+     "forget": -0.55437992,
+     "reuse": -0.55314961,
+     "verify": -0.5558563,
+     "local": -0.55068898,
+     "first_learned": -0.55462598,
+     "first_no_check": -0.55610236,
+     "first_no_menu": -0.55462598,
+     "first_no_split": -0.55462598,
+     "first_menu": -0.55462598,
+     "first_next02": -0.55462598,
+     "first_next32": -0.55462598,
+     "hide_location": -0.55610236,
+     "hide_score": -0.55437992,
+     "negative": -0.55437992,
+     "original": -0.55044291,
+     "near": -0.55093504,
+     "far": -0.5492126,
+     "equal": -0.5511811,
+     "chosen": -0.54847441,
+     "unconditional": -0.54724409
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "strict": [
+      3,
+      1
+     ],
+     "previous": [
+      1,
+      0
+     ],
+     "raw": [
+      8,
+      1
+     ],
+     "no_splits": [
+      1,
+      0
+     ],
+     "remove_local": [
+      0,
+      0
+     ],
+     "forget": [
+      5,
+      4
+     ],
+     "reuse": [
+      7,
+      1
+     ],
+     "verify": [
+      1,
+      0
+     ],
+     "local": [
+      10,
+      2
+     ],
+     "first_learned": [
+      3,
+      1
+     ],
+     "first_no_check": [
+      0,
+      0
+     ],
+     "first_no_menu": [
+      3,
+      1
+     ],
+     "first_no_split": [
+      3,
+      1
+     ],
+     "first_menu": [
+      3,
+      1
+     ],
+     "first_next02": [
+      3,
+      1
+     ],
+     "first_next32": [
+      3,
+      1
+     ],
+     "hide_location": [
+      0,
+      0
+     ],
+     "hide_score": [
+      5,
+      4
+     ],
+     "negative": [
+      5,
+      4
+     ],
+     "original": [
+      11,
+      3
+     ],
+     "near": [
+      10,
+      2
+     ],
+     "far": [
+      10,
+      4
+     ],
+     "equal": [
+      10,
+      5
+     ],
+     "chosen": [
+      11,
+      1
+     ],
+     "unconditional": [
+      13,
+      0
+     ]
+    },
+    "strict": {
+     "verify": 7,
+     "missed_better_verify": 3,
+     "bad_verify": 3,
+     "changed_from_strict": 0,
+     "forget": 9
+    },
+    "learned": {
+     "forget": 4,
+     "missed_better_verify": 0,
+     "bad_verify": 4,
+     "changed_from_strict": 7,
+     "verify": 12
+    },
+    "first_no_check": {
+     "forget": 4,
+     "missed_better_verify": 0,
+     "bad_verify": 4,
+     "changed_from_strict": 7,
+     "verify": 12
+    },
+    "ablations": {
+     "negative": 12,
+     "hide_location": 0,
+     "hide_score": 12,
+     "remove_local": 0,
+     "first_no_check": 0,
+     "no_splits": 4
+    }
+   }
+  },
+  "deltas": [
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": -1,
+     "far": 1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": -1,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": -1,
+     "far": 0,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": -1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": -1,
+     "near": -1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "karate_club_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "karate_club_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": -1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": -1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": -1,
+     "far": 1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": -1,
+     "far": 1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": 0,
+     "far": -1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": -1,
+     "near": -1,
+     "far": 0,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": -1,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": -1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "davis_southern_women_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": -1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": -1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": -1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": -1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 0,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "florentine_families_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 1,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": -1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": -1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 0,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": -1,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 1,
+     "raw": 1,
+     "no_splits": 1,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 1,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 0,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 0,
+     "near": 0,
+     "far": 0,
+     "equal": 0,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": -1,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 0,
+     "first_learned": -1,
+     "first_no_check": 0,
+     "first_no_menu": -1,
+     "first_no_split": -1,
+     "first_menu": -1,
+     "first_next02": -1,
+     "first_next32": -1,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": -1,
+     "near": 0,
+     "far": -1,
+     "equal": -1,
+     "chosen": -1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": -1,
+     "near": -1,
+     "far": 0,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 1,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 1,
+     "first_no_check": 0,
+     "first_no_menu": 1,
+     "first_no_split": 1,
+     "first_menu": 1,
+     "first_next02": 1,
+     "first_next32": 1,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    0,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 0,
+     "reuse": 0,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 0,
+     "negative": 0,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "stable",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 1,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": 1,
+     "reuse": 1,
+     "verify": 0,
+     "local": 1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": 1,
+     "negative": 1,
+     "original": 1,
+     "near": 1,
+     "far": 1,
+     "equal": 1,
+     "chosen": 1,
+     "unconditional": 1
+    }
+   ],
+   [
+    "les_miserables_graph",
+    "shifted",
+    2,
+    {
+     "learned": 0,
+     "strict": 0,
+     "previous": 0,
+     "raw": 0,
+     "no_splits": 0,
+     "remove_local": 0,
+     "forget": -1,
+     "reuse": 0,
+     "verify": 0,
+     "local": -1,
+     "first_learned": 0,
+     "first_no_check": 0,
+     "first_no_menu": 0,
+     "first_no_split": 0,
+     "first_menu": 0,
+     "first_next02": 0,
+     "first_next32": 0,
+     "hide_location": 0,
+     "hide_score": -1,
+     "negative": -1,
+     "original": -1,
+     "near": -1,
+     "far": -1,
+     "equal": -1,
+     "chosen": 0,
+     "unconditional": 0
+    }
+   ]
+  ]
+ }
+}
