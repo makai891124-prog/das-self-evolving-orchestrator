@@ -1,0 +1,44 @@
+{
+ "traces": {
+  "bits": {
+   "physical_rows": 270,
+   "repeated": 30,
+   "improved": 0,
+   "jobs": 5
+  },
+  "bbob": {
+   "physical_rows": 324,
+   "repeated": 15,
+   "improved": 3,
+   "jobs": 6
+  },
+  "cuts": {
+   "physical_rows": 270,
+   "repeated": 13,
+   "improved": 6,
+   "jobs": 5
+  },
+  "digits": {
+   "physical_rows": 270,
+   "repeated": 29,
+   "improved": 2,
+   "jobs": 5
+  }
+ },
+ "previous": [
+  {
+   "archive_observed": -427,
+   "archive_upper": 517,
+   "v37_observed": -937,
+   "v37_upper": -39,
+   "tasks": 2368
+  },
+  {
+   "archive_observed": -251,
+   "archive_upper": 378,
+   "v37_observed": -608,
+   "v37_upper": -27,
+   "tasks": 1600
+  }
+ ]
+}

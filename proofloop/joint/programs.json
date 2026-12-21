@@ -1,0 +1,92 @@
+{
+ "move0": {
+  "sha": "545899c49d72d810c1cdad5e3a868981d9840ab3ff91c19755e3f89eb455ad29",
+  "utc": "2026-12-21T23:12:58.426267+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]\n```"
+ },
+ "disprove0": {
+  "sha": "206587e1fc98b39567a637d8b8ce79e87179db0ce4369a8cfaba7728d59ae3f0",
+  "utc": "2026-12-21T23:13:04.609468+00:00",
+  "text": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) for y in Y]\n```"
+ },
+ "observe0": {
+  "sha": "8f84c8f9f18c2e1e9f674f5de33e20b8ba82a2e8908e6f77d4bc223eedd464ba",
+  "utc": "2026-12-21T23:13:10.239952+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y)]\n```"
+ },
+ "move1": {
+  "sha": "f000a7c0354bd92e9d1f27cb187d579ac56901469377217467831837cb8d41da",
+  "utc": "2026-12-21T23:13:15.868975+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]\n```"
+ },
+ "disprove1": {
+  "sha": "9b9f6371fd40af70588b8b860b135c1e3d99d11a6c64d25242698d8e72d802e5",
+  "utc": "2026-12-21T23:13:21.986405+00:00",
+  "text": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) * (y % 2 + 1) for y in Y]\n```"
+ },
+ "observe1": {
+  "sha": "28664019e4cbaba78bba07d74ef6444e460102063120887c1a3f69965b9138f1",
+  "utc": "2026-12-21T23:13:27.493922+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y)]\n```"
+ },
+ "move2": {
+  "sha": "549ecb48a6738cb55496c3990d19d1a4f9476df5bb4d5d4ecdfff3e4e5c4d0de",
+  "utc": "2026-12-21T23:13:32.989748+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]\n```"
+ },
+ "disprove2": {
+  "sha": "60849088b92588381e91db6842267e9ef73c93007d60205c99b13feea920c922",
+  "utc": "2026-12-21T23:13:39.129023+00:00",
+  "text": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) ** 2 for y in Y]\n```"
+ },
+ "observe2": {
+  "sha": "d159cbd349e6511cd855f8a12d7cfc2d432f3a96c984fc86ace0d4575fcf4984",
+  "utc": "2026-12-21T23:13:44.605305+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y)]\n```"
+ },
+ "move3": {
+  "sha": "eadb75b67ac26b99be6b5f9c3c84b0872e801eb771e274b2e7c5a1569cd985b1",
+  "utc": "2026-12-21T23:13:50.305633+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]\n```"
+ },
+ "disprove3": {
+  "sha": "16fbc64b25ee06cd71117da2db47efc6faafab66511c682d695a8db71bba786f",
+  "utc": "2026-12-21T23:13:56.590338+00:00",
+  "text": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) * (y % 2 + 1) + 1 for y in Y]\n```"
+ },
+ "observe3": {
+  "sha": "15ddd3a8ca022bc033f1f3113ce8f1c33173e3ad80949c1d99ace715b4614680",
+  "utc": "2026-12-21T23:14:02.223774+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y)]\n```"
+ },
+ "move4": {
+  "sha": "6c8077842e5bd60b578e0734e4b9e1293c2feb1dea009cea02da764879aaccb0",
+  "utc": "2026-12-21T23:14:07.764547+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]\n```"
+ },
+ "disprove4": {
+  "sha": "3980140c382ac72de9e238f55efb93438d6b100715614454d1c7b684a2c01504",
+  "utc": "2026-12-21T23:14:13.923348+00:00",
+  "text": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) * (y % 2 + 1) for y in Y]\n```"
+ },
+ "observe4": {
+  "sha": "1587f75ce856a3c3ae98de733463f603f721dc511460952019d93e1c41737582",
+  "utc": "2026-12-21T23:14:19.617450+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y)]\n```"
+ },
+ "move5": {
+  "sha": "a0251bf74001dff304f44f886f98d7d5ecc799a1f970bdb93f83a402a3dbf79b",
+  "utc": "2026-12-21T23:14:25.277542+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]\n```"
+ },
+ "disprove5": {
+  "sha": "0a63d94b3b112f7a32ba2ccc31af03a6af179a6168a6a568a8d0383e006b5302",
+  "utc": "2026-12-21T23:14:31.498223+00:00",
+  "text": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) * (y % 2 + 1) + 1 for y in Y]\n```"
+ },
+ "observe5": {
+  "sha": "134fa13c9670e147360b7bee63747b305b798b205154bf92696db03abe987f2a",
+  "utc": "2026-12-21T23:14:37.096800+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y)]\n```"
+ }
+}

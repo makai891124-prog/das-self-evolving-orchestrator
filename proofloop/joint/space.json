@@ -1,0 +1,51 @@
+{
+ "moves": [
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 3 for i in range(len(b))]"
+ ],
+ "sensors": [
+  "def observe(Y): return [max(Y)]",
+  "def observe(Y): return [sum(Y) // len(Y)]",
+  "def observe(Y): return [len(Y)]",
+  "def observe(Y): return [len(Y) % 5]",
+  "def observe(Y): return [abs(sum(Y) % 100)]"
+ ],
+ "counter": "```python\ndef disprove(Y):\n    return [abs(y - len(Y) // 2) for y in Y]\n```",
+ "rejected": [],
+ "scores": [
+  {
+   "metrics": {
+    "jobs": 21,
+    "net": 12,
+    "feedback": 9,
+    "random": 11,
+    "extra": 419,
+    "fallback": 202,
+    "improvements": 23
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 2,
+    "digits": 4
+   }
+  },
+  {
+   "metrics": {
+    "jobs": 21,
+    "net": 12,
+    "feedback": 7,
+    "random": 11,
+    "extra": 419,
+    "fallback": 142,
+    "improvements": 27
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 3,
+    "digits": 4
+   }
+  }
+ ]
+}

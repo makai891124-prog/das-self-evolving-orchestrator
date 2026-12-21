@@ -1,0 +1,52 @@
+{
+ "edit0": {
+  "sha": "85453b5b7e66a9ac837232ea2830c90d776e4efe522a2ec0c877798de601d1bd",
+  "utc": "2026-12-21T23:14:57.259364+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i] + abs(b[i] - r[i])) // 2 for i in range(len(b))]\n```"
+ },
+ "measure0": {
+  "sha": "5640b570b92691e2451ab977ab6ee7c4ca30552bd8411892ec437271837ab0c1",
+  "utc": "2026-12-21T23:15:05.158591+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(sum(Y)), len(Y), abs(max(Y) - min(Y))]\n```"
+ },
+ "edit1": {
+  "sha": "c7a9d87eb2008900b254fd3dd729d7773059ec1d2ce35da020dedf4c60473a1c",
+  "utc": "2026-12-21T23:15:11.918521+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i] + abs(b[i] - r[i]) + (b[i] > r[i]) * 100) // 2 for i in range(len(b))]\n```"
+ },
+ "measure1": {
+  "sha": "e7749c8e6c0fadb46b6e514b555f6503f23f5b2b5a4b12900dc8088ca9747f99",
+  "utc": "2026-12-21T23:15:19.854815+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(max(Y) - min(Y)), len(Y) % 5, abs(sum(Y) % 100)]\n```"
+ },
+ "edit2": {
+  "sha": "c766ea0d1dc5d1ff1122b454337bbed530aad2185eebded4091894babdafb3a1",
+  "utc": "2026-12-21T23:15:26.235544+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i] + abs(b[i] - r[i]) + (b[i] > r[i]) * 100) // 2 for i in range(len(b))]\n```"
+ },
+ "measure2": {
+  "sha": "77cb0b64f3c81c76553c7389a79d73d36e4328d43bda8cfc9c7b4bc7f8044735",
+  "utc": "2026-12-21T23:15:34.103726+00:00",
+  "text": "```python\ndef observe(Y):\n    return [min(Y), max(Y), sum(Y) // len(Y), abs(max(Y) - min(Y)), len(Y) % 5, abs(sum(Y) % 100)]\n```"
+ },
+ "edit3": {
+  "sha": "767c0edfd5ab71dcac8340603b0b65e7c32fbb993c61bd4fb37bd39ba4a7a74c",
+  "utc": "2026-12-21T23:15:41.092901+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i] + abs(b[i] - r[i]) + (b[i] > r[i]) * 100 + (b[i] * b[i] + u[i] * u[i] + v[i] * v[i] + r[i] * r[i]) // 1000) // 2 for i in range(len(b))]\n```"
+ },
+ "measure3": {
+  "sha": "fcc28dcd63b9c3fd07db1eee64bfff5434a54105dc795baf6584c2de5451a609",
+  "utc": "2026-12-21T23:15:50.762244+00:00",
+  "text": "```python\ndef observe(Y):\n    avg = sum(Y) // len(Y)\n    return [min(Y), max(Y), avg, abs(max(Y) - min(Y)), len(Y) % 5, abs(sum(Y) % 100)]\n```"
+ },
+ "edit4": {
+  "sha": "b559cdfc9816a60e892b45cbe6cae0fc6a3be532a3893a12bc9ea3b917c603ba",
+  "utc": "2026-12-21T23:15:58.140495+00:00",
+  "text": "```python\ndef move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i] + abs(b[i] - r[i]) + (b[i] > r[i]) * 100 + (b[i] * b[i] + u[i] * u[i] + v[i] * v[i] + r[i] * r[i]) // 1000 + (b[i] * u[i] + b[i] * v[i] + u[i] * v[i]) // 100) // 2 for i in range(len(b))]\n```"
+ },
+ "measure4": {
+  "sha": "8a814a504d33bc1d76a6301ad16d6998578e2f912e450c05c593f9deb1528ecd",
+  "utc": "2026-12-21T23:16:07.065752+00:00",
+  "text": "```python\ndef observe(Y):\n    avg = sum(Y) // len(Y)\n    return [min(Y), max(Y), avg, abs(max(Y) - min(Y)), len(Y) % 5, avg % 100]\n```"
+ }
+}

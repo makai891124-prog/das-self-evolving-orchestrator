@@ -1,0 +1,651 @@
+{
+ "rounds": [
+  {
+   "parent": "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+   "winner": "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+   "trials": [
+    "def move(b, u, v, r, t):\n    return [(b[i] + b[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + r[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + b[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + u[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + b[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 1 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 4 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + u[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + v[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] - r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] - v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + v[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] - u[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(r[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(u[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(v[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]"
+   ]
+  },
+  {
+   "parent": "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+   "winner": "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+   "trials": [
+    "def move(b, u, v, r, t):\n    return [(b[i] + b[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + r[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + b[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + u[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + b[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 4 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 6 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + u[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + v[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] - r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + u[i] - v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] + v[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(b[i] - u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(r[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(u[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]",
+    "def move(b, u, v, r, t):\n    return [(v[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]"
+   ]
+  }
+ ],
+ "results": {
+  "def move(b, u, v, r, t):\n    return [(b[i] + b[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 2,
+    "feedback": -3,
+    "random": -2,
+    "extra": 419,
+    "fallback": 304,
+    "improvements": 7
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 2,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + r[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 11,
+    "feedback": 2,
+    "random": 7,
+    "extra": 419,
+    "fallback": 59,
+    "improvements": 24
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 3,
+    "digits": 3
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + b[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 6,
+    "feedback": 1,
+    "random": 0,
+    "extra": 419,
+    "fallback": 301,
+    "improvements": 12
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 2,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 11,
+    "feedback": 4,
+    "random": 8,
+    "extra": 419,
+    "fallback": 142,
+    "improvements": 26
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 4,
+    "cuts": 3,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + u[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 3,
+    "feedback": 2,
+    "random": 1,
+    "extra": 419,
+    "fallback": 300,
+    "improvements": 11
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + b[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 3,
+    "feedback": 1,
+    "random": 1,
+    "extra": 419,
+    "fallback": 245,
+    "improvements": 5
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 1,
+    "cuts": 1,
+    "digits": 1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 1 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 8,
+    "feedback": 7,
+    "random": 7,
+    "extra": 419,
+    "fallback": 211,
+    "improvements": 17
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 2,
+    "cuts": 2,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 10,
+    "feedback": 5,
+    "random": 6,
+    "extra": 419,
+    "fallback": 204,
+    "improvements": 17
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 4,
+    "cuts": 2,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 12,
+    "feedback": 9,
+    "random": 11,
+    "extra": 419,
+    "fallback": 202,
+    "improvements": 23
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 2,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 4 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 10,
+    "feedback": 8,
+    "random": 7,
+    "extra": 419,
+    "fallback": 202,
+    "improvements": 23
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 4,
+    "cuts": 2,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + u[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 2,
+    "feedback": 0,
+    "random": -2,
+    "extra": 419,
+    "fallback": 210,
+    "improvements": 8
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 2,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + v[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 0,
+    "feedback": -2,
+    "random": -3,
+    "extra": 419,
+    "fallback": 170,
+    "improvements": 7
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 2,
+    "cuts": -1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] - r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 8,
+    "feedback": 6,
+    "random": 4,
+    "extra": 419,
+    "fallback": 204,
+    "improvements": 17
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 2,
+    "digits": 3
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] - v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 13,
+    "feedback": 6,
+    "random": 11,
+    "extra": 419,
+    "fallback": 173,
+    "improvements": 24
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 2,
+    "digits": 5
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + v[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 0,
+    "feedback": -3,
+    "random": -4,
+    "extra": 419,
+    "fallback": 298,
+    "improvements": 4
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 0,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] - u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 4,
+    "feedback": -1,
+    "random": 1,
+    "extra": 419,
+    "fallback": 126,
+    "improvements": 7
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 2,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(r[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 13,
+    "feedback": 4,
+    "random": 12,
+    "extra": 419,
+    "fallback": 38,
+    "improvements": 20
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 4,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(u[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 4,
+    "feedback": 1,
+    "random": -1,
+    "extra": 419,
+    "fallback": 305,
+    "improvements": 8
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 4,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(v[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 3,
+    "feedback": 0,
+    "random": -2,
+    "extra": 419,
+    "fallback": 300,
+    "improvements": 14
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + b[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 6,
+    "feedback": 0,
+    "random": 2,
+    "extra": 419,
+    "fallback": 301,
+    "improvements": 17
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + r[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 11,
+    "feedback": 1,
+    "random": 7,
+    "extra": 419,
+    "fallback": 59,
+    "improvements": 22
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 3,
+    "digits": 3
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + b[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 7,
+    "feedback": -2,
+    "random": 5,
+    "extra": 419,
+    "fallback": 301,
+    "improvements": 22
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 2,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 12,
+    "feedback": 7,
+    "random": 11,
+    "extra": 419,
+    "fallback": 142,
+    "improvements": 27
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 3,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + u[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 5,
+    "feedback": 1,
+    "random": 4,
+    "extra": 419,
+    "fallback": 300,
+    "improvements": 13
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + b[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 5,
+    "feedback": 5,
+    "random": 4,
+    "extra": 419,
+    "fallback": 244,
+    "improvements": 8
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 1,
+    "digits": 1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 6 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 9,
+    "feedback": 8,
+    "random": 5,
+    "extra": 419,
+    "fallback": 202,
+    "improvements": 13
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 2,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + u[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 4,
+    "feedback": 0,
+    "random": -1,
+    "extra": 419,
+    "fallback": 200,
+    "improvements": 22
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 4,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + v[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 1,
+    "feedback": -2,
+    "random": -1,
+    "extra": 419,
+    "fallback": 156,
+    "improvements": 19
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": -1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] - r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 10,
+    "feedback": 8,
+    "random": 10,
+    "extra": 419,
+    "fallback": 204,
+    "improvements": 22
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 5,
+    "cuts": 2,
+    "digits": 3
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] - v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 10,
+    "feedback": 6,
+    "random": 9,
+    "extra": 419,
+    "fallback": 173,
+    "improvements": 20
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 3,
+    "cuts": 2,
+    "digits": 5
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] + v[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 6,
+    "feedback": 0,
+    "random": 4,
+    "extra": 419,
+    "fallback": 296,
+    "improvements": 16
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(b[i] - u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 3,
+    "feedback": 2,
+    "random": -2,
+    "extra": 419,
+    "fallback": 126,
+    "improvements": 13
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 2,
+    "cuts": 2,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(r[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 10,
+    "feedback": -5,
+    "random": 8,
+    "extra": 419,
+    "fallback": 38,
+    "improvements": 17
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 2,
+    "cuts": 4,
+    "digits": 4
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(u[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 6,
+    "feedback": 4,
+    "random": 4,
+    "extra": 419,
+    "fallback": 301,
+    "improvements": 13
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 1,
+    "digits": -1
+   }
+  },
+  "def move(b, u, v, r, t):\n    return [(v[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": {
+   "metrics": {
+    "jobs": 21,
+    "net": 6,
+    "feedback": 4,
+    "random": 6,
+    "extra": 419,
+    "fallback": 298,
+    "improvements": 14
+   },
+   "domains": {
+    "bits": 0,
+    "bbob": 6,
+    "cuts": 1,
+    "digits": -1
+   }
+  }
+ }
+}
