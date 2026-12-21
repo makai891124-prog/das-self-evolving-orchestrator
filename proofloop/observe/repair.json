@@ -1,0 +1,102 @@
+{
+ "falsify7": {
+  "digest": "b9ff8eeb62f04999deb7ca8e2413ac54d5ee1826806115342b52baf5acfef513",
+  "utc": "2026-12-21T01:04:12.924598+00:00",
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    return [y[(i + 1) % n] for i in range(n)]\n```"
+ },
+ "cost7": {
+  "digest": "d9e9ecabd9f46bb4117eb0cb784e7c8d7af0b39339d01cfd79b1bce2b10d71e4",
+  "utc": "2026-12-21T01:04:18.335935+00:00",
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2: return 0\n    return (r[0] - r[-1]) // (n - 1)\n```"
+ },
+ "bid7": {
+  "digest": "2270c57ba00ff07da51ccd1a91b12ea98b2f38ea1038a008aa1ccc631b06ccb0",
+  "utc": "2026-12-21T01:04:23.761065+00:00",
+  "text": "```python\ndef bid(y):\n    return sum(y) * 2 // len(y) + (len(y) > 12) * 6\n```"
+ },
+ "judge7": {
+  "digest": "d4408585610a341fd1239678f80129b1f7c325627e9155b8e2523e8c36911a47",
+  "utc": "2026-12-21T01:04:29.151653+00:00",
+  "text": "```python\ndef judge(a,b,c,d):\n    return all(a[i] <= b[i] or (a[i] < b[i] and c[i] < d[i]) for i in range(len(a)))\n```"
+ },
+ "sense7": {
+  "digest": "9f2f12661a2a97fbe9f890512b9a6d1e7ca8262ec33ff1fc6a929eb3f23de93f",
+  "utc": "2026-12-21T01:04:34.471591+00:00",
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(a - b - c) for a, b, c in zip(x[0], y, q))\n```"
+ },
+ "bid8": {
+  "digest": "af478323f2f751ddfeb5e9864dd01693d0ec4460dd8b4f72b491dd85a0493d81",
+  "utc": "2026-12-21T01:04:40.087250+00:00",
+  "text": "```python\ndef bid(y):\n    return len(y) > 12 and sum(y[-6:]) > sum(y[:-6])\n```"
+ },
+ "judge8": {
+  "digest": "7a573e9c50652dac18014a40827d869990f9c41c05f68313e85d61f67efcd8ea",
+  "utc": "2026-12-21T01:04:45.508986+00:00",
+  "text": "```python\ndef judge(a, b, c, d):\n    return all(a[i] < b[i] or (a[i] == b[i] and c[i] <= d[i]) for i in range(len(a)))\n```"
+ },
+ "sense8": {
+  "digest": "557476f400b37424043c0faa1f21d3dd3f9ee20572f0d6c3927e6872e20f6bd6",
+  "utc": "2026-12-21T01:04:51.021426+00:00",
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(a - b - c) for a, b, c in zip(x, y, q))\n```"
+ },
+ "bid9": {
+  "digest": "18d95fadb6a042135eac6461d1052fb73c4c19253616301b74ac585a3cd74a10",
+  "utc": "2026-12-21T01:04:56.492982+00:00",
+  "text": "```python\ndef bid(y):\n    return sum(y) // len(y) + (len(y) > 12) * 6\n```"
+ },
+ "judge9": {
+  "digest": "4bc5169c6a67bf5b8c44684a7fd2e7cf6d5a83c56beb19dc23a59b8f5fc1115a",
+  "utc": "2026-12-21T01:05:01.741969+00:00",
+  "text": "```python\ndef judge(a,b,c,d):\n    return all(a[i] < b[i] or (a[i] == b[i] and c[i] <= d[i]) for i in range(len(a)))\n```"
+ },
+ "sense9": {
+  "digest": "f4bbae2eb13ecb7e6907e71f206e39fceb75072c99bd8d02ff643a729ad3f815",
+  "utc": "2026-12-21T01:05:07.103557+00:00",
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(a - b - c) for a, b, c in zip(x[0], y, q))\n```"
+ },
+ "bid10": {
+  "digest": "ff771d865f3f6739adbf25aa2f464c07c287ed5dbb851b3bf917185445d1c8fd",
+  "utc": "2026-12-21T01:05:12.420070+00:00",
+  "text": "```python\ndef bid(y):\n    return sum(y) // len(y) + (len(y) > 12) * 6\n```"
+ },
+ "judge10": {
+  "digest": "1dd9145ff299e3132c832b357a572ee74be91e454b9c6ec069084f4255a3a2a4",
+  "utc": "2026-12-21T01:05:17.857967+00:00",
+  "text": "```python\ndef judge(a,b,c,d):\n    return all(a[i] < b[i] or (a[i] == b[i] and c[i] <= d[i]) for i in range(len(a)))\n```"
+ },
+ "sense10": {
+  "digest": "b94767aed0d6826812d4237a84bfc1326f54f41f6bf10cb51a95ea5838d62320",
+  "utc": "2026-12-21T01:05:23.416649+00:00",
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(a - b - c) for a, b, c in zip(x[0], y, q))\n```"
+ },
+ "bid11": {
+  "digest": "7628a0af27e2ff515606329febaa887ec64bba46a71a6d5782b17327df16f37c",
+  "utc": "2026-12-21T01:05:28.593267+00:00",
+  "text": "```python\ndef bid(y):\n    return max(y) * 2 + (len(y) > 12) * 6\n```"
+ },
+ "judge11": {
+  "digest": "d6101b2f09e12c7784467e411dacd4e4e4a59b4339204e7ef007948e8e6ed8f5",
+  "utc": "2026-12-21T01:05:34.022370+00:00",
+  "text": "```python\ndef judge(a,b,c,d):\n    return all(a[i] < b[i] or (a[i] == b[i] and c[i] <= d[i]) for i in range(len(a)))\n```"
+ },
+ "sense11": {
+  "digest": "9cb679b04cd40e252862f6a44bf25e7c8d8e1472c4b93bb2c8f6a070347c02db",
+  "utc": "2026-12-21T01:05:39.284962+00:00",
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(a - b - c) for a, b, c in zip(x[0], y, q))\n```"
+ },
+ "bid12": {
+  "digest": "2f5aa04e29bcbc704f66877aef516a4fcd2abf8f4f5d9d74a61ba7ee4d6d5be4",
+  "utc": "2026-12-21T01:05:44.730956+00:00",
+  "text": "```python\ndef bid(y):\n    return max(y) * 2 // len(y) + (len(y) > 12) * 6\n```"
+ },
+ "judge12": {
+  "digest": "0ab4ec5daded727205eaf153b9a550971503e3a43a18992497be0ed876558ebf",
+  "utc": "2026-12-21T01:05:50.111000+00:00",
+  "text": "```python\ndef judge(a,b,c,d):\n    return all(a[i] < b[i] or (a[i] == b[i] and c[i] <= d[i]) for i in range(len(a)))\n```"
+ },
+ "sense12": {
+  "digest": "aadf06a99f34d373ee3cbc3df521d575bf478dbb3231c8c773a48b801dc7c7e1",
+  "utc": "2026-12-21T01:05:55.473861+00:00",
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(a - b - c) for a, b, c in zip(x[0], y, q))\n```"
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "sense0": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(q[i] - x[i]) for i in range(len(q)))\n```",
+  "digest": "90ba09662d7fa076856b355d156e3168433282fba6efb8aeada4b663e5acead9",
+  "utc": "2026-12-21T01:00:49.415665+00:00"
+ },
+ "bid0": {
+  "text": "```python\ndef bid(x, y, q):\n    return sum(y[i][1] for i in range(len(y)) if y[i][0] < 0) + 6\n```",
+  "digest": "c0edc8aad0a40a4b413c85164f07a03a06c5d0fef7e388dcdcb48ccd66943bbc",
+  "utc": "2026-12-21T01:00:54.825006+00:00"
+ },
+ "cost0": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "1b05c7a236d8eecc94aaa35aeb6aa6d7493c7e01a897d5716161fe36ab83695f",
+  "utc": "2026-12-21T01:01:00.680490+00:00"
+ },
+ "falsify0": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 2 - 1\n    return y\n```",
+  "digest": "3f51ce2173bbeb7f3f0fc7898a22ca3e1f07a88d9c996ea523f46d3d039a7905",
+  "utc": "2026-12-21T01:01:06.166062+00:00"
+ },
+ "judge0": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "f20d78c6f009030d88cc511941e254b0ae9d928a1a39ac1fe04fa30fd8ff2258",
+  "utc": "2026-12-21T01:01:11.872786+00:00"
+ },
+ "sense1": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum((q[i] - x[i]) ** 2 for i in range(len(q)))\n```",
+  "digest": "07b7849045c2e1126e414402cef08c9a74f9687dcec1a7e29510312ae3e92f2f",
+  "utc": "2026-12-21T01:01:17.325587+00:00"
+ },
+ "bid1": {
+  "text": "```python\ndef bid(x, y, q):\n    return sum(y[i][1] for i in range(len(y)) if y[i][0] < 0) + (len(y) > 12 and 6 or 0)\n```",
+  "digest": "88f8752a6d33263baf3131277888d9fc856bff993a011c34aa68d1b8e70b080d",
+  "utc": "2026-12-21T01:01:23.005857+00:00"
+ },
+ "cost1": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "2a9136544254dc0acc6a5219638f7c95b76b85ab530b1f19234ff350fdb71126",
+  "utc": "2026-12-21T01:01:29.022202+00:00"
+ },
+ "falsify1": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 2 - 1\n    return y\n```",
+  "digest": "5454c903683da311c5712e48b98f443f6c840de1abef8f0500ea00a3c38c24d6",
+  "utc": "2026-12-21T01:01:34.578310+00:00"
+ },
+ "judge1": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "a5542d06f538733107166350ec83edbb67e524ad06c43a9bcc751fd9c3c16bc0",
+  "utc": "2026-12-21T01:01:40.148907+00:00"
+ },
+ "sense2": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(q[i] - x[i]) for i in range(len(q)))\n```",
+  "digest": "aceaefa4e0f7a660a9529990da50aeb0b663a8f8a3f7502f2504996d333eeea6",
+  "utc": "2026-12-21T01:01:45.601914+00:00"
+ },
+ "bid2": {
+  "text": "```python\ndef bid(x, y, q):\n    return sum(y[i][1] for i in range(len(y)) if y[i][0] < 0) + (len(y) > 12 and 6 or 0)\n```",
+  "digest": "f666bd4e58729e2e6e9a00b2636751d4ae804c1c4414387d3d723e118d538db2",
+  "utc": "2026-12-21T01:01:51.396702+00:00"
+ },
+ "cost2": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "de2f805a7b081c9f8e31ca6f7eac587060f77c20db84ad842fef9c0e7181fc66",
+  "utc": "2026-12-21T01:01:57.319216+00:00"
+ },
+ "falsify2": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 2 - 1\n    return y\n```",
+  "digest": "5def54f57fdb3744b8e288b689c25fe0906141b3a1f6c35f70928d36b44fa2b9",
+  "utc": "2026-12-21T01:02:02.833623+00:00"
+ },
+ "judge2": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "7ff0f49311250708ef105e481093dc5699ec8d57479844f2446e630952de6d93",
+  "utc": "2026-12-21T01:02:08.443509+00:00"
+ },
+ "sense3": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum((q[i] - x[i]) ** 2 for i in range(len(q)))\n```",
+  "digest": "f5dc3c01c4a0fc6e0447e4b5c654e52e5aabb4f447f221d74e73402d19092ef2",
+  "utc": "2026-12-21T01:02:13.837458+00:00"
+ },
+ "bid3": {
+  "text": "```python\ndef bid(x, y, q):\n    return sum(y[i][1] for i in range(len(y)) if y[i][0] < 0) + (len(y) > 12 and 6 or 0)\n```",
+  "digest": "a1f2430a8537e2816912b4e2fc2749a00660dbc398a216d4ef196b52d39971ab",
+  "utc": "2026-12-21T01:02:19.561172+00:00"
+ },
+ "cost3": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "32724344cf71a5ff7cda6fb723f69b4640e70e60d79a256bde0f5e37eaeb3194",
+  "utc": "2026-12-21T01:02:25.301599+00:00"
+ },
+ "falsify3": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 4 - 2\n    return y\n```",
+  "digest": "3522fadb61e85fa3811a0095243fcd9b0fcf4fb437ff209e444d90777c5f4268",
+  "utc": "2026-12-21T01:02:30.773600+00:00"
+ },
+ "judge3": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "94aff98c575ec4a9f9fa41ed6128b75a23552f2ccabdc5a131942970abef325b",
+  "utc": "2026-12-21T01:02:36.408398+00:00"
+ },
+ "sense4": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(q[i] - x[i]) for i in range(len(q)))\n```",
+  "digest": "3fa04f274174a2a1b97e88b0792f1f6422cecdd4eb374b8a57667c92a5a8073e",
+  "utc": "2026-12-21T01:02:41.799940+00:00"
+ },
+ "bid4": {
+  "text": "```python\ndef bid(x, y, q):\n    return sum(y[i][1] for i in range(len(y)) if y[i][0] < 0) + (len(y) > 12 and 6 or 0)\n```",
+  "digest": "7c4eb836570df132fd6e6fb5683ca61899c8cea273f213dca5d0ef02b40e0b96",
+  "utc": "2026-12-21T01:02:47.354474+00:00"
+ },
+ "cost4": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "866dd9504f28bdc95105e640648a9727df7bb776bcb6fdcb37851ac31c163180",
+  "utc": "2026-12-21T01:02:53.111921+00:00"
+ },
+ "falsify4": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 3 - 1\n    return y\n```",
+  "digest": "f05bcb5c853ffceccc7fa75c59328c83f3e9f75ab38a9731bab81eed842768ce",
+  "utc": "2026-12-21T01:02:58.540160+00:00"
+ },
+ "judge4": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "e86599c2baf5b32122f124ec419f7abb6d09a6b4619c4340860518d87910beb4",
+  "utc": "2026-12-21T01:03:04.018657+00:00"
+ },
+ "sense5": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum(abs(q[i] - x[i]) for i in range(len(q)))\n```",
+  "digest": "9710ec2419be4d3e04d1258494fb22bd00de7a14c20d53d425586f92bf82f247",
+  "utc": "2026-12-21T01:03:09.259602+00:00"
+ },
+ "bid5": {
+  "text": "```python\ndef bid(x, y, q):\n    neg_count = sum(1 for _, gain in y if gain < 0)\n    return neg_count + (6 if len(y) > 12 else 0)\n```",
+  "digest": "64ef01d66fd2b572872be46e55551a4eab7da9ffbfd2e7c5fdceeabae69119f8",
+  "utc": "2026-12-21T01:03:14.639972+00:00"
+ },
+ "cost5": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "c6abff5a0c9ccf80a3c9794ad7591c975e3f0f1e13e4ed77687607f281bb4bdf",
+  "utc": "2026-12-21T01:03:20.417804+00:00"
+ },
+ "falsify5": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 4 - 1\n    return y\n```",
+  "digest": "2dac5692ef5adf7a15a5e9ffca57ffe6a92854a4c26ff981c98ef7bba082582f",
+  "utc": "2026-12-21T01:03:26.079822+00:00"
+ },
+ "judge5": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "a346f66a07ec4c2d46cb926c1d63cd54780afaad3ff448c8eeba9f071c08747d",
+  "utc": "2026-12-21T01:03:31.613606+00:00"
+ },
+ "sense6": {
+  "text": "```python\ndef sense(x, y, q):\n    return sum((q[i] - x[i]) ** 2 for i in range(len(q)))\n```",
+  "digest": "138828e32d3fcb278321b90fa5b00be8fa77160c4198d3dec7a346d623852058",
+  "utc": "2026-12-21T01:03:36.996958+00:00"
+ },
+ "bid6": {
+  "text": "```python\ndef bid(x, y, q):\n    neg_count = sum(1 for _, gain in y if gain < 0)\n    return neg_count + (6 if len(y) > 12 else 0)\n```",
+  "digest": "628ecb7305b9b5b0e355a81e1d10d0d795fe11a99df0ee8fb5d7a407f21e73ed",
+  "utc": "2026-12-21T01:03:42.491832+00:00"
+ },
+ "cost6": {
+  "text": "```python\ndef cost(r):\n    n = len(r)\n    if n < 2:\n        return 0\n    d = [r[i] - r[i-1] for i in range(1, n)]\n    if all(d[i] <= d[i-1] for i in range(1, len(d))):\n        return 0\n    return sum(d) // len(d)\n```",
+  "digest": "c577b095a11c977b1719a298b0147d824c950ebe98f5a0d32644a27e978513aa",
+  "utc": "2026-12-21T01:03:48.282453+00:00"
+ },
+ "falsify6": {
+  "text": "```python\ndef falsify(y):\n    n = len(y)\n    for i in range(n):\n        y[i] = y[i] + (i % 2) * 3 - 1\n    return y\n```",
+  "digest": "ceca367966033a53aa125985bb05958634442669db293253fe465605803b2e78",
+  "utc": "2026-12-21T01:03:54.019324+00:00"
+ },
+ "judge6": {
+  "text": "```python\ndef judge(a, b, c, d):\n    for i in range(len(a)):\n        if a[i] < b[i] or (a[i] == b[i] and c[i] > d[i]):\n            return True\n    return False\n```",
+  "digest": "84680a4de596381dc850162070b535b736a4e88a8b850134aedbb276ba870239",
+  "utc": "2026-12-21T01:03:59.626623+00:00"
+ }
+}

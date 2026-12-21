@@ -1,0 +1,334 @@
+{
+ "sensitivity": {
+  "samples": 336,
+  "minimum": 0,
+  "maximum": 6637,
+  "median_pair": [
+   722,
+   737
+  ]
+ },
+ "protocol": {
+  "selected": {
+   "falsify": "falsify7",
+   "cost": "cost7",
+   "judge": "judge7",
+   "sense": "sense7"
+  },
+  "budget": "bid10",
+  "orientation": -1
+ },
+ "claims": {
+  "stages": false,
+  "selection": false,
+  "feedback": false,
+  "timing": false,
+  "withdrawal": false
+ },
+ "domain_count": 14,
+ "diagnostic": {
+  "fires": {
+   "initial": [
+    0,
+    -16443
+   ],
+   "previous": [
+    0,
+    81963
+   ],
+   "prefix": [
+    0,
+    26596
+   ],
+   "blind": [
+    0,
+    -2996
+   ],
+   "null": [
+    0,
+    -59294
+   ]
+  },
+  "appliances": {
+   "initial": [
+    -1868,
+    -287850
+   ],
+   "previous": [
+    4672,
+    -5606
+   ],
+   "prefix": [
+    7474,
+    15889
+   ],
+   "blind": [
+    -1867,
+    -256075
+   ],
+   "null": [
+    9346,
+    -162615
+   ]
+  },
+  "servo": {
+   "initial": [
+    38658,
+    60272
+   ],
+   "previous": [
+    13457,
+    340904
+   ],
+   "prefix": [
+    7540,
+    152112
+   ],
+   "blind": [
+    1615,
+    473557
+   ],
+   "null": [
+    12918,
+    720383
+   ]
+  }
+ },
+ "comparisons": {
+  "final-random": {
+   "accepted": false,
+   "net": 4099946,
+   "wins": 13,
+   "regressions": [
+    "201_pol"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "final-knn": {
+   "accepted": false,
+   "net": 369872,
+   "wins": 8,
+   "regressions": [
+    "quakes",
+    "attenu",
+    "morley",
+    "201_pol",
+    "215_2dplanes",
+    "229_pwLinear"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "final-both": {
+   "accepted": false,
+   "net": 403255,
+   "wins": 7,
+   "regressions": [
+    "trees",
+    "rock",
+    "quakes",
+    "cars",
+    "morley",
+    "229_pwLinear"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "final-previous": {
+   "accepted": false,
+   "net": -39385,
+   "wins": 8,
+   "regressions": [
+    "quakes",
+    "cars",
+    "attenu",
+    "morley",
+    "1027_ESL"
+   ],
+   "flips": 2,
+   "reversal": true
+  },
+  "final-null": {
+   "accepted": false,
+   "net": 3885305,
+   "wins": 13,
+   "regressions": [
+    "quakes"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "final-blind": {
+   "accepted": false,
+   "net": 1708729,
+   "wins": 10,
+   "regressions": [
+    "trees",
+    "rock",
+    "quakes",
+    "201_pol"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "final-prefix": {
+   "accepted": false,
+   "net": 1122183,
+   "wins": 10,
+   "regressions": [
+    "cars",
+    "morley",
+    "201_pol"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "final-far": {
+   "accepted": false,
+   "net": 2345038,
+   "wins": 12,
+   "regressions": [
+    "rock",
+    "morley"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "s2-s1": {
+   "accepted": false,
+   "net": -7708,
+   "wins": 7,
+   "regressions": [
+    "trees",
+    "airquality",
+    "morley",
+    "1027_ESL",
+    "201_pol",
+    "215_2dplanes",
+    "229_pwLinear"
+   ],
+   "flips": 2,
+   "reversal": true
+  },
+  "s3-s2": {
+   "accepted": false,
+   "net": 166463,
+   "wins": 8,
+   "regressions": [
+    "rock",
+    "faithful",
+    "cars",
+    "attenu",
+    "229_pwLinear",
+    "529_pollen"
+   ],
+   "flips": 1,
+   "reversal": true
+  },
+  "final-s3": {
+   "accepted": false,
+   "net": 29837,
+   "wins": 5,
+   "regressions": [
+    "quakes",
+    "cars",
+    "morley",
+    "1027_ESL",
+    "1030_ERA",
+    "201_pol",
+    "215_2dplanes"
+   ],
+   "flips": 2,
+   "reversal": true
+  },
+  "learned-swap": {
+   "accepted": false,
+   "net": 102267,
+   "wins": 8,
+   "regressions": [
+    "1030_ERA",
+    "201_pol",
+    "215_2dplanes",
+    "229_pwLinear",
+    "529_pollen"
+   ],
+   "flips": 2,
+   "reversal": true
+  },
+  "learned-final": {
+   "accepted": false,
+   "net": -79070,
+   "wins": 6,
+   "regressions": [
+    "rock",
+    "faithful",
+    "1030_ERA",
+    "201_pol",
+    "215_2dplanes",
+    "229_pwLinear"
+   ],
+   "flips": 2,
+   "reversal": true
+  },
+  "learned-on_knn": {
+   "accepted": false,
+   "net": -175600,
+   "wins": 3,
+   "regressions": [
+    "quakes",
+    "cars",
+    "attenu",
+    "morley",
+    "1027_ESL",
+    "215_2dplanes",
+    "229_pwLinear",
+    "529_pollen"
+   ],
+   "flips": 1,
+   "reversal": false
+  },
+  "learned-on_both": {
+   "accepted": false,
+   "net": -9546,
+   "wins": 5,
+   "regressions": [
+    "faithful",
+    "quakes",
+    "cars",
+    "attenu",
+    "morley"
+   ],
+   "flips": 2,
+   "reversal": true
+  },
+  "learned-timed_knn": {
+   "accepted": false,
+   "net": 514384,
+   "wins": 9,
+   "regressions": [
+    "attenu",
+    "morley",
+    "201_pol",
+    "215_2dplanes",
+    "229_pwLinear"
+   ],
+   "flips": 0,
+   "reversal": false
+  },
+  "learned-timed_both": {
+   "accepted": false,
+   "net": 428471,
+   "wins": 8,
+   "regressions": [
+    "cars",
+    "morley",
+    "1027_ESL",
+    "215_2dplanes",
+    "229_pwLinear"
+   ],
+   "flips": 0,
+   "reversal": false
+  }
+ }
+}

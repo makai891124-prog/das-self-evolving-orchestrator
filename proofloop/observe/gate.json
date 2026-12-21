@@ -1,0 +1,11 @@
+{
+ "text": "def judge(a,b,c,d):\n    return all(a[i]<=b[i] for i in range(len(a))) and (any(a[i]<b[i] for i in range(len(a))) or any(c[i]<d[i] for i in range(len(a)))) and all(c[i]<=d[i] for i in range(len(a)))",
+ "errors": [
+  0,
+  6,
+  9,
+  11
+ ],
+ "search": 20,
+ "clauses": 3
+}
