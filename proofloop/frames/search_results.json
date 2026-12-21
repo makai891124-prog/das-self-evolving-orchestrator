@@ -1,0 +1,75 @@
+{
+ "map0": {
+  "error": "ValueError bad score vector"
+ },
+ "foil0": {
+  "error": "ValueError cost must be positive"
+ },
+ "judge0": {
+  "cases": {
+   "no_gain_False": 162,
+   "tradeoff_False": 81,
+   "matched_gain_True": 1,
+   "tradeoff_True": 27,
+   "matched_gain_False": 53
+  },
+  "witness": {
+   "matched_gain": [
+    -1,
+    0,
+    -1,
+    -1,
+    2,
+    2
+   ]
+  }
+ },
+ "map1": {
+  "classes": 401,
+  "breaks": 0,
+  "drift": {},
+  "witness": null
+ },
+ "foil1": {
+  "0": 0,
+  "1": 216,
+  "2": 0,
+  "3": 216,
+  "4": 0,
+  "5": 0,
+  "candidate_equal": 108,
+  "cost_equal": 324
+ },
+ "judge1": {
+  "error": "TypeError 'int' object is not subscriptable"
+ },
+ "foil2": {
+  "0": 324,
+  "1": 324,
+  "2": 324,
+  "3": 324,
+  "4": 324,
+  "5": 324,
+  "candidate_equal": 0,
+  "cost_equal": 0
+ },
+ "judge2": {
+  "cases": {
+   "no_gain_False": 162,
+   "tradeoff_False": 54,
+   "matched_gain_True": 54,
+   "tradeoff_True": 54
+  },
+  "witness": {}
+ },
+ "foil3": {
+  "0": 0,
+  "1": 0,
+  "2": 216,
+  "3": 216,
+  "4": 0,
+  "5": 0,
+  "candidate_equal": 324,
+  "cost_equal": 324
+ }
+}

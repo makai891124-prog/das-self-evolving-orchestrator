@@ -1,0 +1,202 @@
+{
+ "change0": {
+  "code": "```python\ndef change(z):\n    return [x + 42 for x in z]\n```",
+  "result": {
+   "retained_order": 448,
+   "altered": 448
+  }
+ },
+ "signal0": {
+  "code": "```python\ndef signal(z):\n    return z[0] - z[1]\n```",
+  "result": {
+   "distinct": 189,
+   "duplicate": null,
+   "drift": {
+    "change0": 0
+   }
+  }
+ },
+ "claim0": {
+  "code": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```",
+  "result": {
+   "cases": {
+    "no_gain_False": 162,
+    "tradeoff_False": 108,
+    "matched_gain_False": 54
+   },
+   "witness": {
+    "matched_gain": [
+     -1,
+     0,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "change1": {
+  "code": "```python\ndef change(z):\n    return [x * 2 - 10 for x in z]\n```",
+  "result": {
+   "retained_order": 448,
+   "altered": 448
+  }
+ },
+ "signal1": {
+  "code": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```",
+  "result": {
+   "error": "ValueError number limit"
+  }
+ },
+ "claim1": {
+  "code": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```",
+  "result": {
+   "cases": {
+    "no_gain_False": 162,
+    "tradeoff_False": 108,
+    "matched_gain_False": 54
+   },
+   "witness": {
+    "matched_gain": [
+     -1,
+     0,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "change2": {
+  "code": "```python\ndef change(z):\n    return [x * 3 + 15 for x in z]\n```",
+  "result": {
+   "retained_order": 448,
+   "altered": 448
+  }
+ },
+ "signal2": {
+  "code": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```",
+  "result": {
+   "error": "ValueError number limit"
+  }
+ },
+ "claim2": {
+  "code": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```",
+  "result": {
+   "cases": {
+    "no_gain_False": 162,
+    "tradeoff_False": 108,
+    "matched_gain_False": 54
+   },
+   "witness": {
+    "matched_gain": [
+     -1,
+     0,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "change3": {
+  "code": "```python\ndef change(z):\n    return [x ^ 0x12345678 for x in z]\n```",
+  "result": {
+   "error": "KeyError <class 'ast.BitXor'>"
+  }
+ },
+ "signal3": {
+  "code": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```",
+  "result": {
+   "error": "ValueError number limit"
+  }
+ },
+ "claim3": {
+  "code": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```",
+  "result": {
+   "cases": {
+    "no_gain_False": 162,
+    "tradeoff_False": 108,
+    "matched_gain_False": 54
+   },
+   "witness": {
+    "matched_gain": [
+     -1,
+     0,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "change4": {
+  "code": "```python\ndef change(z):\n    return [x ^ 0x12345678 for x in z]\n```",
+  "result": {
+   "error": "KeyError <class 'ast.BitXor'>"
+  }
+ },
+ "signal4": {
+  "code": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```",
+  "result": {
+   "error": "ValueError number limit"
+  }
+ },
+ "claim4": {
+  "code": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```",
+  "result": {
+   "cases": {
+    "no_gain_False": 162,
+    "tradeoff_False": 108,
+    "matched_gain_False": 54
+   },
+   "witness": {
+    "matched_gain": [
+     -1,
+     0,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "change5": {
+  "code": "```python\ndef change(z):\n    return [(x * 3 + 5) % 100 for x in z]\n```",
+  "result": {
+   "retained_order": 6,
+   "altered": 448
+  }
+ },
+ "signal5": {
+  "code": "```json\n[\n    {\n        \"code\": \"```python\\ndef signal(z):\\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\\n```\",\n        \"result\": {\n            \"error\": \"ValueError number limit\"\n        }\n    },\n    {\n        \"code\": \"```",
+  "result": {
+   "error": "SyntaxError unterminated string literal (detected at line 4) (<unknown>,"
+  }
+ },
+ "claim5": {
+  "code": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```",
+  "result": {
+   "cases": {
+    "no_gain_False": 162,
+    "tradeoff_False": 108,
+    "matched_gain_False": 54
+   },
+   "witness": {
+    "matched_gain": [
+     -1,
+     0,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   }
+  }
+ }
+}

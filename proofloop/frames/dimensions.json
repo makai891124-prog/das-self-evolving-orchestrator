@@ -1,0 +1,45 @@
+{
+ "failed": 154,
+ "attempts": {
+  "axis0": {
+   "result": {
+    "classes": 15,
+    "drift": 426,
+    "duplicate": null
+   },
+   "code": "```python\ndef dimension(z):\n    return abs(z[14] - z[0])\n```"
+  },
+  "axis1": {
+   "result": {
+    "classes": 15,
+    "drift": 426,
+    "duplicate": "axis0"
+   },
+   "code": "```python\ndef dimension(z):\n    return abs(z[14] - z[0])\n```"
+  },
+  "axis2": {
+   "result": {
+    "classes": 15,
+    "drift": 426,
+    "duplicate": "axis0"
+   },
+   "code": "```python\ndef dimension(z):\n    return abs(z[14] - z[0])\n```"
+  },
+  "axis3": {
+   "result": {
+    "classes": 15,
+    "drift": 426,
+    "duplicate": "axis0"
+   },
+   "code": "```python\ndef dimension(z):\n    return abs(z[14] - z[0])\n```"
+  },
+  "axis4": {
+   "result": {
+    "classes": 15,
+    "drift": 426,
+    "duplicate": "axis0"
+   },
+   "code": "```python\ndef dimension(z):\n    return abs(z[14] - z[0])\n```"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "map0": {
+  "sha": "673080f5443609fbc246428d69ca0f4cab6a47fae8623c82942a473efc591be3",
+  "utc": "2026-12-21T15:42:12.867560+00:00",
+  "text": "```python\ndef compress(z):\n    if not z:\n        return []\n    result = [z[0]]\n    for i in range(1, len(z)):\n        if z[i] != z[i-1]:\n            result.append(z[i])\n    return result\n```"
+ },
+ "foil0": {
+  "sha": "cfcb496853b982fdfe021bb61b486c60b4c619eba625e6aba0fdf64588ad17a8",
+  "utc": "2026-12-21T15:42:20.964686+00:00",
+  "text": "```python\ndef foil(z):\n    prev_result, next_result, prev_rival, next_rival, prev_cost, next_cost = z\n    # Generate a nontrivial alternative receipt\n    alt_prev_result = next_result - 1\n    alt_next_result = prev_result + 1\n    alt_prev_rival = next_rival - 2\n    alt_next_rival = prev_rival + 2\n    alt_prev_cost = next_cost - 10\n    alt_next_cost = prev_cost + 10\n    return [alt_prev_result, alt_next_result, alt_prev_rival, alt_next_rival, alt_prev_cost, alt_next_cost]\n```"
+ },
+ "judge0": {
+  "sha": "b624bc3a799975c09130c8e39d5e046f1ded01bdfc8bc538d5f7f784f77a4360",
+  "utc": "2026-12-21T15:42:27.976869+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == -1 and b == 0 and r == -1 and s == -1 and c == 1 and d == 1:\n        return True\n    if a < b and d < c:\n        return True\n    return False\n```"
+ },
+ "map1": {
+  "sha": "d70fa4715b52e270d6d7a8928fcc8a6f7a14e099ec6c029bae92a822c0e82f74",
+  "utc": "2026-12-21T15:42:34.365709+00:00",
+  "text": "```python\ndef compress(z):\n    unique = sorted(set(z))\n    rank = {value: idx for idx, value in enumerate(unique)}\n    return [rank[value] for value in z]\n```"
+ },
+ "foil1": {
+  "sha": "148be855b8047a5c8c90002ec2bb9d0fb0b58890b37846526256a4f0962fde7b",
+  "utc": "2026-12-21T15:42:41.661043+00:00",
+  "text": "```python\ndef foil(z):\n    prev_result, next_result, prev_rival, next_rival, prev_cost, next_cost = z\n    # Ensure the cost remains positive\n    next_cost = abs(next_cost)\n    # Change the next result to be the same as the previous result\n    next_result = prev_result\n    # Change the next rival to be the same as the previous rival\n    next_rival = prev_rival\n    return [prev_result, next_result, prev_rival, next_rival, prev_cost, next_cost]\n```"
+ },
+ "judge1": {
+  "sha": "81287a443171ce8d248896312c8dfc8a21de150901a96d2f7aff36370b149c10",
+  "utc": "2026-12-21T15:42:49.021907+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if a < b:\n        return True\n    if a > b:\n        if c < d:\n            return True\n        if c > d:\n            return False\n        return r[0] > s[0] or r[1] > s[1]\n```"
+ },
+ "foil2": {
+  "sha": "7e700b12af80996bbbc7231d0f88d266c199cbb99f1f97876898f88b1b501ec9",
+  "utc": "2026-12-21T15:42:56.732148+00:00",
+  "text": "```python\ndef foil(z):\n    previous_result, next_result, previous_rival, next_rival, previous_cost, next_cost = z\n    # Create a nontrivial alternative receipt\n    new_previous_result = previous_result + 108\n    new_next_result = next_result + 108\n    new_previous_rival = previous_rival + 108\n    new_next_rival = next_rival + 108\n    new_previous_cost = previous_cost + 108\n    new_next_cost = next_cost + 108\n    return [new_previous_result, new_next_result, new_previous_rival, new_next_rival, new_previous_cost, new_next_cost]\n```"
+ },
+ "judge2": {
+  "sha": "13dd7a1a8c8d33a5842b3e2604a5ad09db337c225f76b789cdf329bb9da360e1",
+  "utc": "2026-12-21T15:43:02.973469+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ },
+ "foil3": {
+  "sha": "5127158e5098b2605ca390cec0d02b30658ad20a7ccf5442a3de561eb454cd67",
+  "utc": "2026-12-21T15:43:09.722563+00:00",
+  "text": "```python\ndef foil(z):\n    previous_result, next_result, previous_rival, next_rival, previous_cost, next_cost = z\n    return [previous_result, next_result, next_rival, previous_rival, previous_cost, next_cost]\n```"
+ }
+}

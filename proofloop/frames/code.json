@@ -1,0 +1,92 @@
+{
+ "change0": {
+  "sha": "0e6b3795a3b20a3420d1292f83725ad068dbf451dc89eacff15bb75afc7765ea",
+  "utc": "2026-12-21T15:37:55.192583+00:00",
+  "text": "```python\ndef change(z):\n    return [x + 42 for x in z]\n```"
+ },
+ "signal0": {
+  "sha": "aacb8235de6169c36b43310c96e5fc94af20148116a0487bf6e0b14d91f26531",
+  "utc": "2026-12-21T15:38:00.816495+00:00",
+  "text": "```python\ndef signal(z):\n    return z[0] - z[1]\n```"
+ },
+ "claim0": {
+  "sha": "d993acb2cb1588426616acabbff98a7d3458dafc0a184d395ed20799bc6936a4",
+  "utc": "2026-12-21T15:38:06.635079+00:00",
+  "text": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```"
+ },
+ "change1": {
+  "sha": "0873b0eb45a16e0b5e4e168d4b9ae5767bc6b85c1a2c3ce3297122909a053612",
+  "utc": "2026-12-21T15:38:12.246704+00:00",
+  "text": "```python\ndef change(z):\n    return [x * 2 - 10 for x in z]\n```"
+ },
+ "signal1": {
+  "sha": "2fd1414ae8524f748a318879fb2e0f0250071440b8fb9e960849c93ceefa4756",
+  "utc": "2026-12-21T15:38:17.966974+00:00",
+  "text": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```"
+ },
+ "claim1": {
+  "sha": "7971483fb73c716cc490db13b262bcb680139aadd810ceeedb2ee640ebfc6ace",
+  "utc": "2026-12-21T15:38:23.651254+00:00",
+  "text": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```"
+ },
+ "change2": {
+  "sha": "f763821f24aa5eae220ac3818c712babeb1664c4d35f3bd2938f3374aafcc96e",
+  "utc": "2026-12-21T15:38:29.159082+00:00",
+  "text": "```python\ndef change(z):\n    return [x * 3 + 15 for x in z]\n```"
+ },
+ "signal2": {
+  "sha": "30b97412f18726c087be4a511fc33aa2829594bf244ee825fe004537d9c4e2e0",
+  "utc": "2026-12-21T15:38:34.813685+00:00",
+  "text": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```"
+ },
+ "claim2": {
+  "sha": "1e76fdd4ad6be6ac2e07237b1dd018fd27f744f07a98891b07d0ca843d952242",
+  "utc": "2026-12-21T15:38:41.001669+00:00",
+  "text": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```"
+ },
+ "change3": {
+  "sha": "1bf62f7e0255524ad5f06ca6731a0da9eb671717048236b4cad889d2b63eccd1",
+  "utc": "2026-12-21T15:38:46.508156+00:00",
+  "text": "```python\ndef change(z):\n    return [x ^ 0x12345678 for x in z]\n```"
+ },
+ "signal3": {
+  "sha": "2b1e04211c2bdad7025311ada156db395773cb6bfc9c99e2861f31628ddc720a",
+  "utc": "2026-12-21T15:38:52.214543+00:00",
+  "text": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```"
+ },
+ "claim3": {
+  "sha": "8a7df01831c819d2c9bb0792b3d83d67477ef6f09211b51c982af34e6f2751e2",
+  "utc": "2026-12-21T15:38:58.207610+00:00",
+  "text": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```"
+ },
+ "change4": {
+  "sha": "990474abc2c1f4b8dadb850a52d7d1b10798915416b3a5466b513b1787e32bb0",
+  "utc": "2026-12-21T15:39:03.707550+00:00",
+  "text": "```python\ndef change(z):\n    return [x ^ 0x12345678 for x in z]\n```"
+ },
+ "signal4": {
+  "sha": "e6133c363b1e547a04ee0c88466a7b268a690d185e3e173899cc9a9505574cd8",
+  "utc": "2026-12-21T15:39:09.349765+00:00",
+  "text": "```python\ndef signal(z):\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\n```"
+ },
+ "claim4": {
+  "sha": "12d6573fb8b8047fe1d4c488d4d7c2e6a2eccbc892996dc30ba1d07064a466c2",
+  "utc": "2026-12-21T15:39:15.207898+00:00",
+  "text": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```"
+ },
+ "change5": {
+  "sha": "13be577d3280be51e17cf6b96971f92cd0ae99f5d2f1ab1d91a545dc1593a750",
+  "utc": "2026-12-21T15:39:20.794421+00:00",
+  "text": "```python\ndef change(z):\n    return [(x * 3 + 5) % 100 for x in z]\n```"
+ },
+ "signal5": {
+  "sha": "b31deb705fa54918edf0b1a539e9a2fa785705c317eb9861afd2d7faf53c7e3d",
+  "utc": "2026-12-21T15:39:27.394067+00:00",
+  "text": "```json\n[\n    {\n        \"code\": \"```python\\ndef signal(z):\\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\\n```\",\n        \"result\": {\n            \"error\": \"ValueError number limit\"\n        }\n    },\n    {\n        \"code\": \"```python\\ndef signal(z):\\n    return z[0] - z[1] - (z[0] // 10) * (z[1] // 10)\\n```\",\n        \"result\": {\n            \"error\": \"ValueError number limit\"\n        }\n    }\n]\n```"
+ },
+ "claim5": {
+  "sha": "699ac85fb10a33701cdb8ffd2e34141f46e7af920eeceb94bd93947b1474fd3e",
+  "utc": "2026-12-21T15:39:33.262412+00:00",
+  "text": "```python\ndef claim(a, b, r, s, c, d):\n    return (b > a) and (b > r) and (b > s) and (b > c) and (b > d)\n```"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "attempts": 2783,
+ "domains": [
+  "bbob",
+  "bits",
+  "tables"
+ ],
+ "selected": {
+  "new": {
+   "policy": {
+    "axis": [
+     "difference",
+     5,
+     0
+    ],
+    "cut": -4,
+    "left": 0,
+    "right": 2,
+    "held": [
+     -3,
+     -2,
+     1
+    ],
+    "worst": -0.015625,
+    "macro": -0.003472222
+   },
+   "use": {
+    "0": 101,
+    "2": 347
+   },
+   "development": {
+    "0": 396,
+    "-1": 28,
+    "1": 24
+   }
+  },
+  "slot": {
+   "policy": {
+    "axis": [
+     "slot",
+     7
+    ],
+    "cut": 12,
+    "left": 2,
+    "right": 3,
+    "held": [
+     -4,
+     -3,
+     2
+    ],
+    "worst": -0.020833333,
+    "macro": -0.001736111
+   },
+   "use": {
+    "2": 436,
+    "3": 12
+   },
+   "development": {
+    "-1": 26,
+    "0": 401,
+    "1": 21
+   }
+  },
+  "constant": {
+   "policy": {
+    "axis": [
+     "constant"
+    ],
+    "cut": 0,
+    "left": 2,
+    "right": 0,
+    "held": [
+     -10,
+     -3,
+     0
+    ],
+    "worst": -0.052083333,
+    "macro": -0.022569444
+   },
+   "use": {
+    "2": 448
+   },
+   "development": {
+    "-1": 26,
+    "0": 409,
+    "1": 13
+   }
+  }
+ },
+ "leading": [
+  {
+   "axis": [
+    "difference",
+    5,
+    0
+   ],
+   "cut": -4,
+   "left": 0,
+   "right": 2,
+   "held": [
+    -3,
+    -2,
+    1
+   ],
+   "worst": -0.015625,
+   "macro": -0.003472222
+  },
+  {
+   "axis": [
+    "difference",
+    7,
+    1
+   ],
+   "cut": -5,
+   "left": 0,
+   "right": 2,
+   "held": [
+    -3,
+    -3,
+    1
+   ],
+   "worst": -0.015625,
+   "macro": -0.005208333
+  },
+  {
+   "axis": [
+    "difference",
+    3,
+    2
+   ],
+   "cut": -5,
+   "left": 0,
+   "right": 2,
+   "held": [
+    -3,
+    0,
+    -1
+   ],
+   "worst": -0.015625,
+   "macro": -0.010416667
+  },
+  {
+   "axis": [
+    "difference",
+    12,
+    3
+   ],
+   "cut": 3,
+   "left": 2,
+   "right": 0,
+   "held": [
+    -3,
+    0,
+    -1
+   ],
+   "worst": -0.015625,
+   "macro": -0.010416667
+  },
+  {
+   "axis": [
+    "difference",
+    11,
+    5
+   ],
+   "cut": 9,
+   "left": 2,
+   "right": 3,
+   "held": [
+    -4,
+    -2,
+    2
+   ],
+   "worst": -0.020833333,
+   "macro": 0.0
+  },
+  {
+   "axis": [
+    "slot",
+    7
+   ],
+   "cut": 12,
+   "left": 2,
+   "right": 3,
+   "held": [
+    -4,
+    -3,
+    2
+   ],
+   "worst": -0.020833333,
+   "macro": -0.001736111
+  },
+  {
+   "axis": [
+    "difference",
+    10,
+    0
+   ],
+   "cut": 7,
+   "left": 2,
+   "right": 3,
+   "held": [
+    -3,
+    -4,
+    2
+   ],
+   "worst": -0.020833333,
+   "macro": -0.001736111
+  },
+  {
+   "axis": [
+    "difference",
+    11,
+    10
+   ],
+   "cut": -6,
+   "left": 3,
+   "right": 2,
+   "held": [
+    -4,
+    -4,
+    2
+   ],
+   "worst": -0.020833333,
+   "macro": -0.003472222
+  }
+ ]
+}

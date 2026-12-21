@@ -1,0 +1,48 @@
+{
+ "trials": {
+  "min": {
+   "source": "basis0",
+   "program": "def display(z):\n    return min(z[:-1]) + z[-1:]",
+   "test": {
+    "error": "ValueError"
+   }
+  },
+  "len": {
+   "source": "map0",
+   "program": "def display(z):\n    return len(z[:-1]) + z[-1:]",
+   "test": {
+    "error": "ValueError"
+   }
+  },
+  "sorted": {
+   "source": "map1",
+   "program": "def display(z):\n    return sorted(z[:-1]) + z[-1:]",
+   "test": {
+    "breaks": 0,
+    "flips": 0
+   }
+  },
+  "set": {
+   "source": "map1",
+   "program": "def display(z):\n    return set(z[:-1]) + z[-1:]",
+   "test": {
+    "error": "ValueError"
+   }
+  },
+  "enumerate": {
+   "source": "map1",
+   "program": "def display(z):\n    return enumerate(z[:-1]) + z[-1:]",
+   "test": {
+    "error": "ValueError"
+   }
+  },
+  "abs": {
+   "source": "foil1",
+   "program": "def display(z):\n    return abs(z[:-1]) + z[-1:]",
+   "test": {
+    "error": "TypeError"
+   }
+  }
+ },
+ "chosen": "sorted"
+}

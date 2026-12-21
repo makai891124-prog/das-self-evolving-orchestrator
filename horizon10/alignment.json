@@ -1,0 +1,359 @@
+{
+ "334": {
+  "counts": {
+   "23": {
+    "local": 3659,
+    "need_2": 3382,
+    "need_3": 759,
+    "independent": 467,
+    "oracle": 39,
+    "need_4": 24
+   },
+   "32": {
+    "action": 3548,
+    "need_impossible": 3548,
+    "independent": 43,
+    "need_2": 571,
+    "local": 574,
+    "need_3": 46,
+    "more_symbols_lose": 5
+   },
+   "swap": {
+    "local/action": 3071,
+    "static": 4235,
+    "independent/action": 442,
+    "local/independent": 36,
+    "local/local": 552,
+    "oracle/action": 35,
+    "independent/local": 18,
+    "independent/independent": 7,
+    "oracle/local": 4
+   }
+  },
+  "witnesses": {
+   "23local": {
+    "start": 0,
+    "target": [
+     278,
+     273,
+     272,
+     274
+    ],
+    "required": 2
+   },
+   "32action": {
+    "start": 0,
+    "target": [
+     278,
+     273,
+     272,
+     274
+    ],
+    "required": null
+   },
+   "23independent": {
+    "start": 15,
+    "target": [
+     281,
+     277,
+     276,
+     278
+    ],
+    "required": 2
+   },
+   "32independent": {
+    "start": 32,
+    "target": [
+     280,
+     274,
+     276,
+     275
+    ],
+    "required": 2
+   },
+   "32local": {
+    "start": 35,
+    "target": [
+     278,
+     272,
+     275,
+     274
+    ],
+    "required": 3
+   },
+   "23oracle": {
+    "start": 274,
+    "target": [
+     279,
+     273,
+     275,
+     275
+    ],
+    "required": 2
+   },
+   "32_contrast": {
+    "start": 7360,
+    "target": [
+     280,
+     274,
+     276,
+     276
+    ],
+    "pivot": 6685,
+    "works": 7385,
+    "loses": 276,
+    "y": [
+     273,
+     269,
+     273,
+     269
+    ],
+    "z": [
+     271,
+     264,
+     267,
+     267
+    ],
+    "options": 5
+   }
+  }
+ },
+ "336": {
+  "counts": {
+   "23": {
+    "local": 3659,
+    "need_2": 3382,
+    "need_3": 759,
+    "oracle": 39,
+    "independent": 467,
+    "need_4": 24
+   },
+   "32": {
+    "action": 3548,
+    "need_impossible": 3548,
+    "independent": 43,
+    "need_2": 571,
+    "local": 574,
+    "more_symbols_lose": 5,
+    "need_3": 46
+   },
+   "swap": {
+    "static": 4235,
+    "local/action": 3071,
+    "local/independent": 36,
+    "local/local": 552,
+    "oracle/action": 35,
+    "independent/action": 442,
+    "independent/local": 18,
+    "independent/independent": 7,
+    "oracle/local": 4
+   }
+  },
+  "witnesses": {
+   "23local": {
+    "start": 1,
+    "target": [
+     278,
+     273,
+     274,
+     272
+    ],
+    "required": 2
+   },
+   "32action": {
+    "start": 1,
+    "target": [
+     278,
+     273,
+     274,
+     272
+    ],
+    "required": null
+   },
+   "32independent": {
+    "start": 4,
+    "target": [
+     277,
+     273,
+     273,
+     272
+    ],
+    "required": 2
+   },
+   "32local": {
+    "start": 5,
+    "target": [
+     279,
+     274,
+     275,
+     275
+    ],
+    "required": 2
+   },
+   "23oracle": {
+    "start": 9,
+    "target": [
+     277,
+     273,
+     275,
+     274
+    ],
+    "required": 3
+   },
+   "23independent": {
+    "start": 10,
+    "target": [
+     278,
+     273,
+     274,
+     274
+    ],
+    "required": 2
+   },
+   "32_contrast": {
+    "start": 745,
+    "target": [
+     280,
+     274,
+     276,
+     276
+    ],
+    "pivot": 1204,
+    "works": 6309,
+    "loses": 135,
+    "y": [
+     270,
+     266,
+     270,
+     266
+    ],
+    "z": [
+     272,
+     266,
+     268,
+     268
+    ],
+    "options": 5
+   }
+  }
+ },
+ "341": {
+  "counts": {
+   "23": {
+    "local": 3659,
+    "need_2": 3382,
+    "independent": 467,
+    "need_4": 24,
+    "need_3": 759,
+    "oracle": 39
+   },
+   "32": {
+    "local": 574,
+    "need_2": 571,
+    "action": 3548,
+    "need_impossible": 3548,
+    "independent": 43,
+    "more_symbols_lose": 5,
+    "need_3": 46
+   },
+   "swap": {
+    "static": 4235,
+    "local/local": 552,
+    "independent/local": 18,
+    "local/action": 3071,
+    "oracle/action": 35,
+    "independent/action": 442,
+    "oracle/local": 4,
+    "local/independent": 36,
+    "independent/independent": 7
+   }
+  },
+  "witnesses": {
+   "23local": {
+    "start": 1,
+    "target": [
+     281,
+     275,
+     278,
+     277
+    ],
+    "required": 2
+   },
+   "32local": {
+    "start": 1,
+    "target": [
+     281,
+     275,
+     278,
+     277
+    ],
+    "required": 2
+   },
+   "23independent": {
+    "start": 2,
+    "target": [
+     281,
+     275,
+     278,
+     277
+    ],
+    "required": 2
+   },
+   "32action": {
+    "start": 4,
+    "target": [
+     280,
+     274,
+     277,
+     274
+    ],
+    "required": null
+   },
+   "23oracle": {
+    "start": 60,
+    "target": [
+     281,
+     275,
+     277,
+     276
+    ],
+    "required": 2
+   },
+   "32independent": {
+    "start": 148,
+    "target": [
+     279,
+     273,
+     276,
+     274
+    ],
+    "required": 2
+   },
+   "32_contrast": {
+    "start": 511,
+    "target": [
+     280,
+     274,
+     276,
+     276
+    ],
+    "pivot": 517,
+    "works": 1851,
+    "loses": 155,
+    "y": [
+     270,
+     266,
+     270,
+     266
+    ],
+    "z": [
+     273,
+     269,
+     270,
+     270
+    ],
+    "options": 5
+   }
+  }
+ }
+}

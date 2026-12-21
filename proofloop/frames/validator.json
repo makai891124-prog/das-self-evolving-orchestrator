@@ -1,0 +1,32 @@
+{
+ "refine1": {
+  "sha": "10c8f6e095d0108cf656ac8fe5c56f21872320b45b9fef94be1b92911ccac90c",
+  "utc": "2026-12-21T15:43:54.223234+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ },
+ "refine2": {
+  "sha": "d15b19365e7f361659e232783524306d224e9d06dd85e0e7bebe3b566c548040",
+  "utc": "2026-12-21T15:44:00.155192+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ },
+ "refine3": {
+  "sha": "7ccdc2aba4839fde832e0fd64c5e23fbcadfded4e8273581102ce5dc7556e816",
+  "utc": "2026-12-21T15:44:06.126777+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ },
+ "refine4": {
+  "sha": "9d51d42aa89e406157af264350511368a634f8b9419f76117ec22c0bdb6a4e08",
+  "utc": "2026-12-21T15:44:12.119662+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ },
+ "refine5": {
+  "sha": "99d22b8907a1eda3bfd380c8e05d698719e0563b3b40b1b618f1d060d0a91fe1",
+  "utc": "2026-12-21T15:44:18.105584+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ },
+ "refine6": {
+  "sha": "cfe2aa4ee6cd7ed42d264a794841f913057367dd6cff2b00d8178d08d2c52fb5",
+  "utc": "2026-12-21T15:44:24.087368+00:00",
+  "text": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "test_log": {
+  "judge2": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  },
+  "refine1": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  },
+  "refine2": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  },
+  "refine3": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  },
+  "refine4": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  },
+  "refine5": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  },
+  "refine6": {
+   "test": {
+    "total": 1296,
+    "errors": 344,
+    "counts": {
+     "expensive_positive": 22,
+     "cheap_win": 22,
+     "KeyError": 344
+    },
+    "witnesses": {
+     "KeyError": [
+      41,
+      42,
+      41,
+      41,
+      1,
+      2
+     ]
+    }
+   },
+   "code": "```python\ndef judge(a, b, r, s, c, d):\n    if a == b:\n        return False\n    if c == d:\n        return b > a\n    if a * b > 0:\n        return (b - a) / abs(c - d) > 0\n    return b > a\n```"
+  }
+ },
+ "winner": null,
+ "operators": [
+  "map1",
+  "foil3"
+ ]
+}
