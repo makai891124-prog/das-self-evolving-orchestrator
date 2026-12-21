@@ -1,0 +1,102 @@
+{
+ "probe0": {
+  "sha": "5e9dd98a9caf3e2d64c97fb475955a570a65a424329f8e62f7827dee0f7b7ca9",
+  "utc": "2026-12-21T04:19:28.884073+00:00",
+  "text": "```json\n[[4, 0, 1], [4, 1, 2], [4, 2, 3], [4, 3, 4], [12, 0, 5], [12, 1, 6], [12, 2, 5], [12, 3, 6]]\n```"
+ },
+ "actor0_0": {
+  "sha": "8a0e440c787626a334a57f0032c164d33daa9127ae172ea79df3527196cb5938",
+  "utc": "2026-12-21T04:19:34.380385+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t >= 12:\n        return -1\n    if t >= 4:\n        return 1\n    return 0\n```"
+ },
+ "actor0_1": {
+  "sha": "050d2d3af9375ee5fa0ac3d1ba1c0ca7777688be111a08b950732d7f6736768a",
+  "utc": "2026-12-21T04:19:40.830092+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if d > 10:\n        return -1\n    if t > 20:\n        return -1\n    if a > 5:\n        return -1\n    if b > 5:\n        return -1\n    if x > 1000:\n        return -1\n    if y > 1000:\n        return -1\n    if k < 100:\n        return -1\n    if t < 10:\n        return 1\n    if d < 5:\n        return 2\n    if a < 3:\n        return 3\n    if b < 3:\n        return 4\n    if x < 50"
+ },
+ "actor0_2": {
+  "sha": "691fd02ab3e81f645167d8aff34d8a80266941e53c4bd05d254e7435bfd58000",
+  "utc": "2026-12-21T04:19:46.401341+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t < 4:\n        return 1\n    if t == 12:\n        return -1\n    if t >= 4 and t < 12:\n        return 0\n    return 0\n```"
+ },
+ "actor0_3": {
+  "sha": "173ead6ec3f06dc7abc575ffb28ad1a4e02bb34a2b66ea88c6a0f3042fa5aae5",
+  "utc": "2026-12-21T04:19:52.083064+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t >= 12:\n        return -1\n    if t >= 4:\n        return 0\n    if a > b:\n        return 2\n    return 1\n```"
+ },
+ "probe1": {
+  "sha": "ce05ce6d22950731a025f291d8aae407b4a4a864d3338f837433760c2e81f174",
+  "utc": "2026-12-21T04:19:57.968319+00:00",
+  "text": "```json\n[[4, 0, 1], [4, 2, 3], [12, 4, 5], [12, 6, 0], [5, 1, 2], [5, 3, 4], [13, 5, 6], [13, 0, 1]]\n```"
+ },
+ "actor1_0": {
+  "sha": "28cdd7ac1797cfd6fb255efcd1935b7bc8c320021133c4034bffabd3571aed2b",
+  "utc": "2026-12-21T04:20:04.326634+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t < 12:\n        return 0  # Query A\n    elif t < 15:\n        return 1  # Query B\n    elif t < 18:\n        return 2  # Query A\n    elif t < 21:\n        return 3  # Query B\n    elif t < 24:\n        return 4  # Query A\n    elif t < 27:\n        return 5  # Query B\n    else:\n        return -1  # Irreversible reversion to B\n```"
+ },
+ "actor1_1": {
+  "sha": "e2c842655629a6c3eb4b0a2a26914b1e47a0313d8083973225e6f34f2ef6efe4",
+  "utc": "2026-12-21T04:20:10.402902+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 12:\n        return -1\n    if t == 4:\n        return 1\n    if t == 12:\n        return 2\n    return 0\n```"
+ },
+ "actor1_2": {
+  "sha": "706ab7d86af05ea5dc87f6f5855f0f1ab24912700a768036f617a1621b6e9578",
+  "utc": "2026-12-21T04:20:16.359624+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t < 5:\n        return 0  # Query A\n    elif t < 10:\n        return 1  # Query B\n    else:\n        return -1  # Irreversible reversion to B\n```"
+ },
+ "actor1_3": {
+  "sha": "5d7d51c3931eac6b51880b6e56277dd66d29e8983fc030fc5f1fbec82f2bc6b9",
+  "utc": "2026-12-21T04:20:22.072090+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t < 12:\n        return 1 if x < y else -1\n    elif t < 15:\n        return 2 if x > y else -1\n    else:\n        return 3 if x == y else -1\n```"
+ },
+ "probe2": {
+  "sha": "384216b2c5bdb1140a63f29f30bfe34329331b2abb30a7797ed7077a646800cd",
+  "utc": "2026-12-21T04:20:28.502396+00:00",
+  "text": "```json\n[[4, 0, 1], [12, 2, 3], [1, 4, 5], [20, 1, 3], [35, 0, 2], [42, 3, 5], [7, 1, 4], [33, 2, 5]]\n```"
+ },
+ "actor2_0": {
+  "sha": "c12c6ceb34aafda420129eee906b637d63c9d62378c7cd4f4eb8a6c398735486",
+  "utc": "2026-12-21T04:20:35.419604+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t < 12:\n        return 0  # Query A to reduce CPU at block 4\n    elif t < 20:\n        return 1  # Query B to reduce CPU at block 4\n    elif t < 28:\n        return 2  # Query A to reduce CPU at block 12\n    elif t < 36:\n        return 3  # Query B to reduce CPU at block 12\n    elif t < 44:\n        return 4  # Query A to increase budget\n    elif t < 52:\n        return 5  # Query B to increase budget\n    else:\n        return -1  # Irreversible"
+ },
+ "actor2_1": {
+  "sha": "ec887619838798a03d7d1844c36da748041e4f199718bb8af9765c59d4e65d36",
+  "utc": "2026-12-21T04:20:41.008723+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t >= 12:\n        return -1\n    if t == 4:\n        return 1\n    return 0\n```"
+ },
+ "actor2_2": {
+  "sha": "ce468e28fb391de553724afc0f44ca3c7f8dafe613d1e732f849ce062b7e472a",
+  "utc": "2026-12-21T04:20:46.637001+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t <= 4:\n        return 0  # Explore A's gains\n    elif t >= 12:\n        return -1  # Revert to B\n    else:\n        return 1  # Stick with B\n```"
+ },
+ "actor2_3": {
+  "sha": "72d3e41ea64c103275679b5c46580793a5eef674c4aebe1b5529601c4d512d32",
+  "utc": "2026-12-21T04:20:52.848613+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t <= 4:\n        return 0  # Query A for more CPU\n    elif t >= 12:\n        return 1  # Query B to reduce losses\n    elif a > b:\n        return 2  # Query A to reduce their gains\n    elif b > a:\n        return 3  # Query B to increase their gains\n    else:\n        return 4  # Query A for more CPU again\n```"
+ },
+ "probe3": {
+  "sha": "4890bfdc438f546dbaca806807fb6262ab986d07a163bcf8ec47cad528eca721",
+  "utc": "2026-12-21T04:20:58.830108+00:00",
+  "text": "```json\n[[4, 0, 1], [4, 1, 2], [12, 2, 3], [12, 3, 4], [0, 4, 5], [0, 5, 6], [47, 0, 1], [47, 1, 2]]\n```"
+ },
+ "actor3_0": {
+  "sha": "4361dd13778b8e51d10cb4da33fc317435be5e11037dcc79ed21c0b2a280622a",
+  "utc": "2026-12-21T04:21:04.642544+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t >= 12:\n        return -1\n    if t == 4:\n        return 0\n    if t == 12:\n        return 1\n    return 2\n```"
+ },
+ "actor3_1": {
+  "sha": "0b72ef6a9ba6f70033c920d24abcb1dc8db52c7d6484be0ae2a74903ec806021",
+  "utc": "2026-12-21T04:21:10.584229+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if d > 10:\n        return -1\n    if t > 20:\n        return -1\n    if a < 1000:\n        return 0\n    if b < 1000:\n        return 1\n    if x < y:\n        return 0\n    if x > y:\n        return 1\n    return -1\n```"
+ },
+ "actor3_2": {
+  "sha": "411a199d070301adde6333bfd65693a674b8e68573f319301f12fcdb532ec127",
+  "utc": "2026-12-21T04:21:18.649282+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t < 10:\n        return 0\n    if a < b:\n        return -1\n    return 2\n```"
+ },
+ "actor3_3": {
+  "sha": "2b759eda6cd74f9695cdd0f9367112e7ae2173f794d186135ddb29d6ec830c97",
+  "utc": "2026-12-21T04:21:25.507222+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t == 12:\n        return -1\n    if t == 4:\n        return 1 if x > y else 2\n    return 0\n```"
+ }
+}

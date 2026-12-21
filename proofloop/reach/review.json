@@ -1,0 +1,77 @@
+{
+ "rule00": {
+  "sha": "83508e649f5db5ab0226a094ab524001611d0d15f3b94776dc280917066ba2c0",
+  "utc": "2026-12-21T04:23:00.693844+00:00",
+  "text": "```python\ndef stable(a, b):\n    return all(x == y for x, y in zip(a, b))\n```"
+ },
+ "rule01": {
+  "sha": "dc344214acf09627be10d3833ab6a61fda1daa22ba44cb1db513f2029265d038",
+  "utc": "2026-12-21T04:23:07.322581+00:00",
+  "text": "```python\ndef stable(a, b):\n    return 1 if a[0] < b[0] else 0\n```"
+ },
+ "rule02": {
+  "sha": "803bf850ab2a379d0ac634a99d92e0b1655450aff0d472e3eed90f993fbb4370",
+  "utc": "2026-12-21T04:23:14.032922+00:00",
+  "text": "```python\ndef stable(a, b):\n    return int(a[-1] <= b[-1])\n```"
+ },
+ "change00": {
+  "sha": "0e965423154c089113dce4a10bf1dd4744b706f3a51cdab614b5ea454a65788a",
+  "utc": "2026-12-21T04:23:21.396181+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if a > b:\n        return 0\n    elif a < b:\n        return -1\n    else:\n        if x > y:\n            return 1\n        elif x < y:\n            return 2\n        else:\n            if t > d:\n                return 3\n            elif t < d:\n                return 4\n            else:\n                if k > 0:\n                    return 5\n                else:\n                    return 6\n```"
+ },
+ "change01": {
+  "sha": "0da13e6a8011b7b673b48c0772505d183b1a53fcf37e25224c97e3fac0b01972",
+  "utc": "2026-12-21T04:23:27.709656+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 30 and a > 0 and b == 0:\n        return 0\n    if t > 20 and a > b:\n        return 1\n    if t > 10 and a < b:\n        return 2\n    if a == 0 and b > 0:\n        return -1\n    if a > b and k < 2:\n        return 3\n    if a < b and k < 2:\n        return 4\n    if k >= 2:\n        return 5\n    return 6\n```"
+ },
+ "rule10": {
+  "sha": "a6a5d13ed13d4efe03d4b759858b3b2ed484d3c0e86f6023223790c38a7ad7ff",
+  "utc": "2026-12-21T04:23:33.322737+00:00",
+  "text": "```python\ndef stable(a, b):\n    return all(x == y for x, y in zip(a, b))\n```"
+ },
+ "rule11": {
+  "sha": "122246d8eb587e7d7f2a18a8a62f81f7d6261a0f83eb5aa58c089b7ffb54cf3e",
+  "utc": "2026-12-21T04:23:38.990054+00:00",
+  "text": "def stable(a, b):\n    return all(x == y for x, y in zip(a, b)) and len(a) == len(b)"
+ },
+ "rule12": {
+  "sha": "0dea0797888cc6ae1840a8785608ad84d65c5c32aa9972644d1c31183e96985f",
+  "utc": "2026-12-21T04:23:44.617159+00:00",
+  "text": "```python\ndef stable(a, b):\n    return all(x == y for x, y in zip(a, b))\n```"
+ },
+ "change10": {
+  "sha": "d535fbd437ef8051d550bae5025db712058a8808d9e9ca4e6a284c2ab3a23114",
+  "utc": "2026-12-21T04:23:53.526295+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if x > y:\n        return 0\n    elif a > b:\n        return 1\n    elif t > 100:\n        return 2\n    elif d > 5:\n        return 3\n    elif k == 1:\n        return 4\n    elif x + y > 1000:\n        return 5\n    else:\n        return -1\n```"
+ },
+ "change11": {
+  "sha": "e636efaeb6950b983db140a9f11e25f54a806dfa4c9235657d9c9eca8d9d833b",
+  "utc": "2026-12-21T04:24:00.615353+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if t > 10 and a < 5:\n        return -1\n    if d > 2 and b < 3:\n        return 0\n    if x > y and a > b:\n        return 1\n    if y > x and b > a:\n        return 2\n    if t < 5 and a < 3:\n        return 3\n    if d < 3 and b < 2:\n        return 4\n    if x == y and a == b:\n        return 5\n    return -1\n```"
+ },
+ "rule20": {
+  "sha": "01749096b607c366ee1207b091afe84a7120caf83f91dddeace2bf04c88335c6",
+  "utc": "2026-12-21T04:24:06.663104+00:00",
+  "text": "```python\ndef stable(a, b):\n    return all(x == y for x, y in zip(a, b)) and len(a) == len(b)\n```"
+ },
+ "rule21": {
+  "sha": "dead380b59d73e7dc5252dd247725e6f691e34d89077b473f8a3daaba655d2d6",
+  "utc": "2026-12-21T04:24:12.024150+00:00",
+  "text": "```python\ndef stable(a, b):\n    return all(x == y for x, y in zip(a, b)) and len(a) == len(b)\n```"
+ },
+ "rule22": {
+  "sha": "3b57af0a09ceda8eccba6e3898756bb164e950dbed934b615d801c3bf2183cf7",
+  "utc": "2026-12-21T04:24:17.287561+00:00",
+  "text": "```python\ndef stable(a, b):\n    return all(x == y for x, y in zip(a, b)) and len(a) == len(b)\n```"
+ },
+ "change20": {
+  "sha": "92fb5a266738d3a853bb0191557b295cff315478a14cda51cb6e8afa9094f3f4",
+  "utc": "2026-12-21T04:24:23.532242+00:00",
+  "text": "```python\ndef use(x,y,a,b,t,d,k):\n    if a < b:\n        return 0\n    if t > 1000:\n        return 1\n    if d > 10:\n        return 2\n    if x < y:\n        return 3\n    if k > 5:\n        return 4\n    if a > 2 * b:\n        return 5\n    return -1\n```"
+ },
+ "change21": {
+  "sha": "f553bb3173db5f40419b86fd4309399c2fc4a5e47d14e29afb8477fe97c1d753",
+  "utc": "2026-12-21T04:24:29.600637+00:00",
+  "text": "```python\ndef use(x, y, a, b, t, d, k):\n    if t < 1000:\n        return 1\n    if d > 5:\n        return -1\n    if a < b:\n        return 0\n    return 3\n```"
+ }
+}
