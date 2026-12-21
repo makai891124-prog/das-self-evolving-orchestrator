@@ -1,0 +1,52 @@
+{
+ "mutate0": {
+  "sha": "18c7ba50061d533fe7464413e535ea920589f7f4c0d7f433eb005d01f6003124",
+  "utc": "2026-12-21T20:38:07.036320+00:00",
+  "text": "```python\ndef mutate(q):\n    return [x + 1 if x % 2 == 0 else x - 1 for x in q]\n```"
+ },
+ "finish0": {
+  "sha": "83091f1a085a551ec0bfd0254a13f3eb48cfb0b0362100cf0b2493385654186e",
+  "utc": "2026-12-21T20:38:13.310294+00:00",
+  "text": "```python\ndef finish(pointA, pointB, scoreA, scoreB, bestA, bestB, nextA, nextB, lastA, lastB, left):\n    return bestA == bestB and scoreA == scoreB and nextA == nextB and lastA == lastB and left == 0\n```"
+ },
+ "mutate1": {
+  "sha": "6c69f6129156986012554e78060db6581b8491c229c67bd90607ceb5b69ef210",
+  "utc": "2026-12-21T20:38:19.326385+00:00",
+  "text": "```python\ndef mutate(q):\n    return [x * 2 if x % 2 == 0 else x // 2 for x in q]\n```"
+ },
+ "finish1": {
+  "sha": "1ff9b235e4b40cee7aefb9389060fc5872438c23ede7e9346a0837125a9904a8",
+  "utc": "2026-12-21T20:38:25.258998+00:00",
+  "text": "```python\ndef finish(pointA, pointB, scoreA, scoreB, bestA, bestB, nextA, nextB, lastA, lastB, left):\n    return bestA == bestB and scoreA == scoreB and nextA == nextB and lastA == lastB and left == 0\n```"
+ },
+ "mutate2": {
+  "sha": "a7f5d7e4a15b9535234a7c56980a81accad4d09aa79d44203698f027328f175c",
+  "utc": "2026-12-21T20:38:31.462517+00:00",
+  "text": "```python\ndef mutate(q):\n    return [x + 1 if x % 2 == 0 else x - 1 for x in q]\n```"
+ },
+ "finish2": {
+  "sha": "a705c99898cffa4c4e882eb1459b7d584bff101f52ebe112d386368b7a1e15f2",
+  "utc": "2026-12-21T20:38:37.446030+00:00",
+  "text": "```python\ndef finish(pointA, pointB, scoreA, scoreB, bestA, bestB, nextA, nextB, lastA, lastB, left):\n    return bestA == bestB and scoreA == scoreB and nextA == nextB and lastA == lastB and left == 0\n```"
+ },
+ "mutate3": {
+  "sha": "90679f104472b2e8b3050f6cb2a66723417f14a5e115e90b01aed54fe2428f32",
+  "utc": "2026-12-21T20:38:44.006617+00:00",
+  "text": "```python\ndef mutate(q):\n    return [x - 2 if x % 2 == 0 else x + 2 for x in q]\n```"
+ },
+ "finish3": {
+  "sha": "96ce3ea930b1f78e9ca3195a3f09c80628efb89335dcf3f60b785e7611d8c81a",
+  "utc": "2026-12-21T20:38:50.150568+00:00",
+  "text": "```python\ndef finish(pointA, pointB, scoreA, scoreB, bestA, bestB, nextA, nextB, lastA, lastB, left):\n    return (bestA == bestB) and (scoreA == scoreB) and (nextA == nextB) and (lastA == lastB) and (left == 0)\n```"
+ },
+ "mutate4": {
+  "sha": "bd59a0ddae2f04fed75a99e4abb13a105f8b317c7070127d6bd572a28b15f162",
+  "utc": "2026-12-21T20:38:55.986682+00:00",
+  "text": "```python\ndef mutate(q):\n    return [x // 2 if x % 2 == 0 else x * 2 for x in q]\n```"
+ },
+ "finish4": {
+  "sha": "1b2cb643ca3890ef15afd6e268539ac6d5289c6e138bfcf2a05d52d59428db1d",
+  "utc": "2026-12-21T20:39:02.802703+00:00",
+  "text": "```python\ndef finish(pointA, pointB, scoreA, scoreB, bestA, bestB, nextA, nextB, lastA, lastB, left):\n    return (bestA == bestB) and (scoreA >= scoreB) and (nextA == nextB) and (lastA == lastB) and (left == 0)\n```"
+ }
+}

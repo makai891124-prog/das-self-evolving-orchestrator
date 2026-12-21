@@ -1,0 +1,32 @@
+{
+ "expand0": {
+  "sha": "633e59278008463d10b10ec75b77a91689da353cd232c06a0e282df24677be14",
+  "utc": "2026-12-21T20:39:19.021787+00:00",
+  "text": "```python\ndef expand(x,i,d):\n    return max(-1000, min(1000, x + (i + 1) * (1 if x % 2 == 0 else -1)))\n```"
+ },
+ "expand1": {
+  "sha": "aec4170715666f8dd323a651963d603e31f7cc8c6694c39f3f31a0a575f29482",
+  "utc": "2026-12-21T20:39:24.916309+00:00",
+  "text": "```python\ndef expand(x,i,d):\n    return max(-1000, min(1000, x + (i + 1) * (2 * (x % 2) - 1)))\n```"
+ },
+ "expand2": {
+  "sha": "f32467a581bc4931731516d7cf311db22528f23afda489120e7a3f86ae2e0053",
+  "utc": "2026-12-21T20:39:30.650023+00:00",
+  "text": "```python\ndef expand(x,i,d):\n    return max(-1000, min(1000, x + (i + 1) * (2 * (x % 2) - 1)))\n```"
+ },
+ "expand3": {
+  "sha": "bedf7eac16d9ce3d43493220077048b6898caa8b858a404a401abd1fb0f91dc8",
+  "utc": "2026-12-21T20:39:36.389273+00:00",
+  "text": "```python\ndef expand(x, i, d):\n    return max(-1000, min(1000, x + (i + 1) * ((x % 2) * 2 - 1)))\n```"
+ },
+ "expand4": {
+  "sha": "d8ebbe50c517b8626e3391a537ab087ef8afad55eb94f4ce3b40864c5d9a5546",
+  "utc": "2026-12-21T20:39:42.150292+00:00",
+  "text": "```python\ndef expand(x, i, d):\n    return max(-1000, min(1000, x + (i + 1) * (2 * (x % 2) - 1)))\n```"
+ },
+ "expand5": {
+  "sha": "1aab800231e458da13d5adf46da7e0ee2df707901e0ac9cef1d67dca26b4d0d9",
+  "utc": "2026-12-21T20:39:48.169336+00:00",
+  "text": "```python\ndef expand(x, i, d):\n    return max(-1000, min(1000, x + (i + 1) * (2 * (x % 2) - 1)))\n```"
+ }
+}

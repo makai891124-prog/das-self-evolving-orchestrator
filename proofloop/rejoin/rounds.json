@@ -1,0 +1,173 @@
+{
+ "fork0": {
+  "role": "fork",
+  "observation": {
+   "error": "ValueError operand types"
+  }
+ },
+ "scores0": {
+  "role": "scores",
+  "observation": {
+   "cases": 120,
+   "forks": 32,
+   "changed": 31,
+   "broken": {}
+  }
+ },
+ "stop0": {
+  "role": "stop",
+  "observation": [
+   418,
+   10,
+   2,
+   17
+  ]
+ },
+ "review0": {
+  "role": "review",
+  "observation": {
+   "ballots": [
+    false
+   ]
+  }
+ },
+ "fork1": {
+  "role": "fork",
+  "observation": {
+   "error": "TypeError '<' not supported between instances of 'int' and 'list'"
+  }
+ },
+ "scores1": {
+  "role": "scores",
+  "observation": {
+   "cases": 120,
+   "forks": 32,
+   "changed": 31,
+   "broken": {
+    "stop0": 1
+   }
+  }
+ },
+ "stop1": {
+  "role": "stop",
+  "observation": [
+   538,
+   12,
+   3,
+   21
+  ]
+ },
+ "review1": {
+  "role": "review",
+  "observation": {
+   "ballots": [
+    false,
+    false
+   ]
+  }
+ },
+ "fork2": {
+  "role": "fork",
+  "observation": {
+   "error": "ValueError expected a bounded integer list matching q"
+  }
+ },
+ "scores2": {
+  "role": "scores",
+  "observation": {
+   "cases": 120,
+   "forks": 32,
+   "changed": 31,
+   "broken": {
+    "stop0": 1,
+    "stop1": 1
+   }
+  }
+ },
+ "stop2": {
+  "role": "stop",
+  "observation": [
+   658,
+   14,
+   4,
+   25
+  ]
+ },
+ "review2": {
+  "role": "review",
+  "observation": {
+   "ballots": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "fork3": {
+  "role": "fork",
+  "observation": {
+   "error": "SyntaxError Generator expression must be parenthesized (<unknown>, line "
+  }
+ },
+ "scores3": {
+  "role": "scores",
+  "observation": {
+   "cases": 120,
+   "forks": 32,
+   "changed": 31,
+   "broken": {
+    "stop0": 1,
+    "stop1": 1,
+    "stop2": 1
+   }
+  }
+ },
+ "stop3": {
+  "role": "stop",
+  "observation": [
+   778,
+   20,
+   9,
+   33
+  ]
+ },
+ "review3": {
+  "role": "review",
+  "observation": {
+   "error": "TypeError 'int' object is not iterable"
+  }
+ },
+ "fork4": {
+  "role": "fork",
+  "observation": {
+   "error": "ValueError expected a bounded integer list matching q"
+  }
+ },
+ "scores4": {
+  "role": "scores",
+  "observation": {
+   "error": "ValueError Call"
+  }
+ },
+ "stop4": {
+  "role": "stop",
+  "observation": [
+   778,
+   16,
+   5,
+   29
+  ]
+ },
+ "review4": {
+  "role": "review",
+  "observation": {
+   "ballots": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ }
+}

@@ -1,0 +1,3923 @@
+{
+ "literal": {
+  "initial": [
+   0,
+   17
+  ],
+  "prior": {
+   "fork": 32,
+   "change": 31,
+   "stop0": 1,
+   "stop1": 1,
+   "stop2": 1,
+   "stop3": 2,
+   "stop4": 1
+  },
+  "chosen": [
+   0,
+   14
+  ],
+  "best": {
+   "fork": 30,
+   "change": 30,
+   "stop0": 3,
+   "stop1": 3,
+   "stop2": 3,
+   "stop3": 12,
+   "stop4": 3
+  },
+  "count": 171,
+  "distinct": 16
+ },
+ "initial": {
+  "selected": 5,
+  "result": {
+   "stats": [
+    2085,
+    11,
+    1,
+    32
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": false,
+    "review4": true
+   },
+   "tests": [
+    "bestA == bestB",
+    "nextA == nextB"
+   ]
+  },
+  "n": 63,
+  "all": {
+   "1": {
+    "stats": [
+     2085,
+     1271,
+     436,
+     3240
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB"
+    ]
+   },
+   "2": {
+    "stats": [
+     2085,
+     42,
+     10,
+     74
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB"
+    ]
+   },
+   "3": {
+    "stats": [
+     2085,
+     42,
+     10,
+     74
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB"
+    ]
+   },
+   "4": {
+    "stats": [
+     2085,
+     13,
+     3,
+     36
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB"
+    ]
+   },
+   "5": {
+    "stats": [
+     2085,
+     11,
+     1,
+     32
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": true
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB"
+    ]
+   },
+   "6": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB"
+    ]
+   },
+   "7": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB"
+    ]
+   },
+   "8": {
+    "stats": [
+     2085,
+     390,
+     93,
+     799
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB"
+    ]
+   },
+   "9": {
+    "stats": [
+     2085,
+     332,
+     39,
+     731
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB"
+    ]
+   },
+   "10": {
+    "stats": [
+     2085,
+     30,
+     10,
+     52
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB"
+    ]
+   },
+   "11": {
+    "stats": [
+     2085,
+     30,
+     10,
+     52
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB"
+    ]
+   },
+   "12": {
+    "stats": [
+     2085,
+     13,
+     3,
+     34
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "13": {
+    "stats": [
+     2085,
+     11,
+     1,
+     32
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": true
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "14": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "15": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "16": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "left == 0"
+    ]
+   },
+   "17": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "left == 0"
+    ]
+   },
+   "18": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "left == 0"
+    ]
+   },
+   "19": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "left == 0"
+    ]
+   },
+   "20": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "21": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "22": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "23": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "24": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "25": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "26": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "27": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "28": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "29": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "30": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "31": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "32": {
+    "stats": [
+     2085,
+     164,
+     132,
+     334
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA >= scoreB"
+    ]
+   },
+   "33": {
+    "stats": [
+     2085,
+     42,
+     10,
+     74
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "34": {
+    "stats": [
+     2085,
+     42,
+     10,
+     74
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "35": {
+    "stats": [
+     2085,
+     42,
+     10,
+     74
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "36": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "37": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "38": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "39": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "40": {
+    "stats": [
+     2085,
+     34,
+     14,
+     60
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "41": {
+    "stats": [
+     2085,
+     30,
+     10,
+     52
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "42": {
+    "stats": [
+     2085,
+     30,
+     10,
+     52
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "43": {
+    "stats": [
+     2085,
+     30,
+     10,
+     52
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "44": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "45": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "46": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "47": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "48": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "49": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "50": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "51": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "52": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "53": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "54": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "55": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "56": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "57": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "58": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "59": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "60": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "61": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "62": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "63": {
+    "stats": [
+     2085,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "induced": {
+   "stats": [
+    120,
+    0,
+    0,
+    0
+   ],
+   "votes": {
+    "review0": false,
+    "review1": true,
+    "review2": false,
+    "review4": false
+   }
+  },
+  "mutate0": {
+   "stats": [
+    120,
+    111,
+    0,
+    330
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  },
+  "mutate1": {
+   "stats": [
+    120,
+    50,
+    0,
+    145
+   ],
+   "votes": {
+    "review0": true,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  },
+  "mutate3": {
+   "stats": [
+    120,
+    111,
+    0,
+    328
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  },
+  "mutate4": {
+   "stats": [
+    120,
+    111,
+    0,
+    326
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  },
+  "expand0": {
+   "stats": [
+    120,
+    109,
+    0,
+    322
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  },
+  "expand1": {
+   "stats": [
+    120,
+    110,
+    0,
+    326
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  },
+  "expand3": {
+   "stats": [
+    120,
+    110,
+    0,
+    326
+   ],
+   "votes": {
+    "review0": false,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   }
+  }
+ },
+ "revised": {
+  "selected": 7,
+  "result": {
+   "stats": [
+    3045,
+    712,
+    0,
+    2103
+   ],
+   "votes": {
+    "review0": true,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   },
+   "tests": [
+    "bestA == bestB",
+    "scoreA == scoreB",
+    "nextA == nextB"
+   ]
+  },
+  "n": 63,
+  "all": {
+   "1": {
+    "stats": [
+     3045,
+     1993,
+     439,
+     5370
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB"
+    ]
+   },
+   "2": {
+    "stats": [
+     3045,
+     803,
+     39,
+     2354
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB"
+    ]
+   },
+   "3": {
+    "stats": [
+     3045,
+     764,
+     13,
+     2204
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB"
+    ]
+   },
+   "4": {
+    "stats": [
+     3045,
+     755,
+     20,
+     2262
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB"
+    ]
+   },
+   "5": {
+    "stats": [
+     3045,
+     723,
+     1,
+     2135
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB"
+    ]
+   },
+   "6": {
+    "stats": [
+     3045,
+     742,
+     17,
+     2226
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB"
+    ]
+   },
+   "7": {
+    "stats": [
+     3045,
+     712,
+     0,
+     2103
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB"
+    ]
+   },
+   "8": {
+    "stats": [
+     3045,
+     1142,
+     113,
+     2673
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB"
+    ]
+   },
+   "9": {
+    "stats": [
+     3045,
+     1051,
+     39,
+     2533
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB"
+    ]
+   },
+   "10": {
+    "stats": [
+     3045,
+     779,
+     27,
+     1922
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB"
+    ]
+   },
+   "11": {
+    "stats": [
+     3045,
+     749,
+     10,
+     1854
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB"
+    ]
+   },
+   "12": {
+    "stats": [
+     3045,
+     755,
+     20,
+     1883
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "13": {
+    "stats": [
+     3045,
+     723,
+     1,
+     1813
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "14": {
+    "stats": [
+     3045,
+     742,
+     17,
+     1849
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "15": {
+    "stats": [
+     3045,
+     712,
+     0,
+     1781
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "16": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "left == 0"
+    ]
+   },
+   "17": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "left == 0"
+    ]
+   },
+   "18": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "left == 0"
+    ]
+   },
+   "19": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "left == 0"
+    ]
+   },
+   "20": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "21": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "22": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "23": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "24": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "25": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "26": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "27": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "28": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "29": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "30": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "31": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "32": {
+    "stats": [
+     3045,
+     947,
+     183,
+     2678
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA >= scoreB"
+    ]
+   },
+   "33": {
+    "stats": [
+     3045,
+     764,
+     13,
+     2204
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "34": {
+    "stats": [
+     3045,
+     803,
+     39,
+     2354
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "35": {
+    "stats": [
+     3045,
+     764,
+     13,
+     2204
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "36": {
+    "stats": [
+     3045,
+     742,
+     17,
+     2226
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "37": {
+    "stats": [
+     3045,
+     712,
+     0,
+     2103
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "38": {
+    "stats": [
+     3045,
+     742,
+     17,
+     2226
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "39": {
+    "stats": [
+     3045,
+     712,
+     0,
+     2103
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "40": {
+    "stats": [
+     3045,
+     783,
+     31,
+     1930
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "41": {
+    "stats": [
+     3045,
+     749,
+     10,
+     1854
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "42": {
+    "stats": [
+     3045,
+     779,
+     27,
+     1922
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "43": {
+    "stats": [
+     3045,
+     749,
+     10,
+     1854
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "44": {
+    "stats": [
+     3045,
+     742,
+     17,
+     1849
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "45": {
+    "stats": [
+     3045,
+     712,
+     0,
+     1781
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "46": {
+    "stats": [
+     3045,
+     742,
+     17,
+     1849
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "47": {
+    "stats": [
+     3045,
+     712,
+     0,
+     1781
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "48": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "49": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "50": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "51": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "52": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "53": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "54": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "55": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "56": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "57": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "58": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "59": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "60": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "61": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "62": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "63": {
+    "stats": [
+     3045,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   }
+  }
+ },
+ "b": {
+  "stats": [
+   2110,
+   2,
+   0,
+   2
+  ],
+  "votes": {
+   "review0": true,
+   "review1": true,
+   "review2": true,
+   "review4": false
+  }
+ },
+ "frozen": {
+  "selected": 7,
+  "result": {
+   "stats": [
+    5155,
+    714,
+    0,
+    2105
+   ],
+   "votes": {
+    "review0": true,
+    "review1": false,
+    "review2": true,
+    "review4": false
+   },
+   "tests": [
+    "bestA == bestB",
+    "scoreA == scoreB",
+    "nextA == nextB"
+   ]
+  },
+  "n": 63,
+  "all": {
+   "1": {
+    "stats": [
+     5155,
+     3312,
+     910,
+     8727
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB"
+    ]
+   },
+   "2": {
+    "stats": [
+     5155,
+     855,
+     41,
+     2428
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB"
+    ]
+   },
+   "3": {
+    "stats": [
+     5155,
+     816,
+     15,
+     2266
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB"
+    ]
+   },
+   "4": {
+    "stats": [
+     5155,
+     758,
+     20,
+     2271
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB"
+    ]
+   },
+   "5": {
+    "stats": [
+     5155,
+     726,
+     1,
+     2140
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB"
+    ]
+   },
+   "6": {
+    "stats": [
+     5155,
+     744,
+     17,
+     2232
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB"
+    ]
+   },
+   "7": {
+    "stats": [
+     5155,
+     714,
+     0,
+     2105
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB"
+    ]
+   },
+   "8": {
+    "stats": [
+     5155,
+     1553,
+     181,
+     3525
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB"
+    ]
+   },
+   "9": {
+    "stats": [
+     5155,
+     1419,
+     75,
+     3314
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB"
+    ]
+   },
+   "10": {
+    "stats": [
+     5155,
+     797,
+     27,
+     1948
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB"
+    ]
+   },
+   "11": {
+    "stats": [
+     5155,
+     767,
+     10,
+     1878
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB"
+    ]
+   },
+   "12": {
+    "stats": [
+     5155,
+     758,
+     20,
+     1890
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "13": {
+    "stats": [
+     5155,
+     726,
+     1,
+     1818
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "14": {
+    "stats": [
+     5155,
+     744,
+     17,
+     1853
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "15": {
+    "stats": [
+     5155,
+     714,
+     0,
+     1783
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB"
+    ]
+   },
+   "16": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "left == 0"
+    ]
+   },
+   "17": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "left == 0"
+    ]
+   },
+   "18": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "left == 0"
+    ]
+   },
+   "19": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "left == 0"
+    ]
+   },
+   "20": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "21": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "22": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "23": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0"
+    ]
+   },
+   "24": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "25": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "26": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "27": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "28": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "29": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "30": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "31": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0"
+    ]
+   },
+   "32": {
+    "stats": [
+     5155,
+     1082,
+     268,
+     2928
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA >= scoreB"
+    ]
+   },
+   "33": {
+    "stats": [
+     5155,
+     816,
+     15,
+     2266
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "34": {
+    "stats": [
+     5155,
+     855,
+     41,
+     2428
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "35": {
+    "stats": [
+     5155,
+     816,
+     15,
+     2266
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "36": {
+    "stats": [
+     5155,
+     744,
+     17,
+     2232
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "37": {
+    "stats": [
+     5155,
+     714,
+     0,
+     2105
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "38": {
+    "stats": [
+     5155,
+     744,
+     17,
+     2232
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "39": {
+    "stats": [
+     5155,
+     714,
+     0,
+     2105
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "40": {
+    "stats": [
+     5155,
+     801,
+     31,
+     1956
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "41": {
+    "stats": [
+     5155,
+     767,
+     10,
+     1878
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "42": {
+    "stats": [
+     5155,
+     797,
+     27,
+     1948
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "43": {
+    "stats": [
+     5155,
+     767,
+     10,
+     1878
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "44": {
+    "stats": [
+     5155,
+     744,
+     17,
+     1853
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "45": {
+    "stats": [
+     5155,
+     714,
+     0,
+     1783
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "46": {
+    "stats": [
+     5155,
+     744,
+     17,
+     1853
+    ],
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "47": {
+    "stats": [
+     5155,
+     714,
+     0,
+     1783
+    ],
+    "votes": {
+     "review0": true,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "scoreA >= scoreB"
+    ]
+   },
+   "48": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "49": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "50": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "51": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "52": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "53": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "54": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "55": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "56": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "57": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "58": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "59": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "60": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "61": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "62": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   },
+   "63": {
+    "stats": [
+     5155,
+     0,
+     0,
+     0
+    ],
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "tests": [
+     "bestA == bestB",
+     "scoreA == scoreB",
+     "nextA == nextB",
+     "lastA == lastB",
+     "left == 0",
+     "scoreA >= scoreB"
+    ]
+   }
+  }
+ },
+ "policy": {
+  "selected": "mutate0",
+  "observations": {
+   "mutate0": [
+    [
+     18,
+     17,
+     85
+    ],
+    [
+     6,
+     4,
+     110
+    ]
+   ],
+   "mutate1": [
+    [
+     11,
+     27,
+     82
+    ],
+    [
+     4,
+     8,
+     108
+    ]
+   ],
+   "mutate3": [
+    [
+     18,
+     20,
+     82
+    ],
+    [
+     6,
+     6,
+     108
+    ]
+   ],
+   "mutate4": [
+    [
+     12,
+     27,
+     81
+    ],
+    [
+     4,
+     6,
+     110
+    ]
+   ],
+   "expand0": [
+    [
+     16,
+     21,
+     83
+    ],
+    [
+     6,
+     4,
+     110
+    ]
+   ],
+   "expand1": [
+    [
+     18,
+     19,
+     83
+    ],
+    [
+     4,
+     8,
+     108
+    ]
+   ],
+   "expand3": [
+    [
+     18,
+     19,
+     83
+    ],
+    [
+     4,
+     8,
+     108
+    ]
+   ]
+  }
+ }
+}
