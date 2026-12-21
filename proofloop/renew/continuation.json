@@ -1,0 +1,489 @@
+{
+ "sources": {
+  "codling": {
+   "sha": "f6694f9d5830177b97e3ec2ac0502b3a3a3bc6df5795c079994e22c560e6fd63",
+   "target": "numcm",
+   "trace": "8a9fb3b13f41fa062b1ab70bb268967094e30a83423e33abdc9427d78768447c",
+   "isolated": "4ebbf861f094bbe36d3da908188807e7b385b414796217aa89838442332745e5",
+   "shape": [
+    99,
+    8
+   ]
+  },
+  "cuckoos": {
+   "sha": "32321e631e1b8f849959a0884e8df5bce3442dbdef3db36cdc895a7dbc81a987",
+   "target": "breadth",
+   "trace": "185bb310e2fc3831a831ee2c46fb00d555bdf0bb77e0db65917e1415c77ba3a4",
+   "isolated": "a801c9472e19f70ce78a78b626e11fc71056d39f751cd89ed042069bc6b6afeb",
+   "shape": [
+    120,
+    1
+   ]
+  },
+  "dewpoint": {
+   "sha": "d31c3e7cdfbbff789b161a89784c26bb9eec4a567c6e88c27bf693a3d6892e70",
+   "target": "dewpt",
+   "trace": "249adb2fa7867276cdd0d7759e4d744406dc09bc9df426bd19d26523745a7260",
+   "isolated": "c70cf57eaab4ac4b68c70a1fa1321d4683fc004a82c9c6f2cd5416cd0b4bc12c",
+   "shape": [
+    72,
+    2
+   ]
+  },
+  "frogs": {
+   "sha": "5d9b394e01f1eec83c471b2cefa1671ed3a02f8b17a9b23a1b23d1922280d2a8",
+   "target": "meanmax",
+   "trace": "23bd30f0bd4c1bf555c54aecd174ca683107b9223d27d6edd5299d69e5699344",
+   "isolated": "2536d2311a3931029d8fb40d92fce6996818029f324fafc9e09fd91fc6950c86",
+   "shape": [
+    212,
+    9
+   ]
+  },
+  "hills2000": {
+   "sha": "bd78012d19ecbb9ed14f43ca6299a1a40341c64b944b1e2bc72ea31bc686ab5d",
+   "target": "time",
+   "trace": "4c43a7ffa66a422b43fbe666a0bbe89148c449dff27d22cc8b4012699f7a193f",
+   "isolated": "160aab9d0a5ae41a42822211ee942cd35b2f86477e4fda1a1b05ba6a02073930",
+   "shape": [
+    56,
+    2
+   ]
+  },
+  "intersalt": {
+   "sha": "1821b70ed3669751138f76f823fedd26c0fe9a0ac3ae3e0363a9236dadbde5be",
+   "target": "na",
+   "trace": "5498690d856c656303fbd7c4fdf406c126ba2233172cb1779ff16bdd41c5bdbb",
+   "isolated": "762723ef78ee1c6ecbb5a09b5d1ad242430466faa5fdf659625d0b6c7e0f1551",
+   "shape": [
+    52,
+    2
+   ]
+  }
+ },
+ "telemetry": {
+  "codling": {
+   "cpu_ns": 2921875000,
+   "wall_ns": 2981469700,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1567425149,
+     23987651
+    ],
+    "features": [
+     64,
+     181477007,
+     2013817
+    ],
+    "field0": [
+     384,
+     183320532,
+     459126
+    ],
+    "field4": [
+     384,
+     179859173,
+     452474
+    ],
+    "field10": [
+     384,
+     177359862,
+     450659
+    ],
+    "own": [
+     384,
+     1533862984,
+     3934382
+    ],
+    "random": [
+     384,
+     992757,
+     2178
+    ],
+    "both": [
+     384,
+     61258986,
+     107525
+    ],
+    "knn": [
+     384,
+     3108663167,
+     1040532
+    ]
+   }
+  },
+  "cuckoos": {
+   "cpu_ns": 1093750000,
+   "wall_ns": 1103098600,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     839798186,
+     12900647
+    ],
+    "features": [
+     64,
+     122734976,
+     1842915
+    ],
+    "field0": [
+     384,
+     129027523,
+     325597
+    ],
+    "field4": [
+     384,
+     122601209,
+     312534
+    ],
+    "field10": [
+     384,
+     121846005,
+     311205
+    ],
+    "own": [
+     384,
+     766005157,
+     1974267
+    ],
+    "random": [
+     384,
+     956950,
+     2298
+    ],
+    "both": [
+     384,
+     47711630,
+     88535
+    ],
+    "knn": [
+     384,
+     415123138,
+     990581
+    ]
+   }
+  },
+  "dewpoint": {
+   "cpu_ns": 1218750000,
+   "wall_ns": 1223387300,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     961217956,
+     14814681
+    ],
+    "features": [
+     64,
+     125533772,
+     1938224
+    ],
+    "field0": [
+     384,
+     138298338,
+     353416
+    ],
+    "field4": [
+     384,
+     133271906,
+     337693
+    ],
+    "field10": [
+     384,
+     131154074,
+     336362
+    ],
+    "own": [
+     384,
+     886277570,
+     2269989
+    ],
+    "random": [
+     384,
+     995170,
+     2419
+    ],
+    "both": [
+     384,
+     52377397,
+     98332
+    ],
+    "knn": [
+     384,
+     423170667,
+     1000861
+    ]
+   }
+  },
+  "frogs": {
+   "cpu_ns": 1906250000,
+   "wall_ns": 1944427500,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1727521846,
+     26908351
+    ],
+    "features": [
+     64,
+     137974203,
+     2098120
+    ],
+    "field0": [
+     384,
+     191514641,
+     480413
+    ],
+    "field4": [
+     384,
+     186320328,
+     469890
+    ],
+    "field10": [
+     384,
+     186390491,
+     475454
+    ],
+    "own": [
+     384,
+     1649204782,
+     4268809
+    ],
+    "random": [
+     384,
+     976308,
+     2178
+    ],
+    "both": [
+     384,
+     60384542,
+     108372
+    ],
+    "knn": [
+     384,
+     438580182,
+     1011021
+    ]
+   }
+  },
+  "hills2000": {
+   "cpu_ns": 1218750000,
+   "wall_ns": 1240892500,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     980343295,
+     15135924
+    ],
+    "features": [
+     64,
+     128901260,
+     1972210
+    ],
+    "field0": [
+     384,
+     140005425,
+     351722
+    ],
+    "field4": [
+     384,
+     133866490,
+     336967
+    ],
+    "field10": [
+     384,
+     131907585,
+     333822
+    ],
+    "own": [
+     384,
+     886563265,
+     2264305
+    ],
+    "random": [
+     384,
+     996385,
+     2419
+    ],
+    "both": [
+     384,
+     54110131,
+     99420
+    ],
+    "knn": [
+     384,
+     431785201,
+     999893
+    ]
+   }
+  },
+  "intersalt": {
+   "cpu_ns": 1171875000,
+   "wall_ns": 1194098600,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     953287273,
+     14864149
+    ],
+    "features": [
+     64,
+     123528171,
+     1881135
+    ],
+    "field0": [
+     384,
+     134894320,
+     339264
+    ],
+    "field4": [
+     384,
+     128238703,
+     328379
+    ],
+    "field10": [
+     384,
+     130102533,
+     334910
+    ],
+    "own": [
+     384,
+     868266194,
+     2215078
+    ],
+    "random": [
+     384,
+     1034848,
+     2419
+    ],
+    "both": [
+     384,
+     50178778,
+     96760
+    ],
+    "knn": [
+     384,
+     394638813,
+     964455
+    ]
+   }
+  }
+ },
+ "decision": "combined",
+ "comparison": {
+  "scores": {
+   "eager": {
+    "probes": 11895,
+    "opportunities": 4080,
+    "n": 11895
+   },
+   "tree": {
+    "defer": 7746,
+    "guard": 2678,
+    "probes": 1471,
+    "opportunities": 4080,
+    "n": 11895,
+    "missing": 1310,
+    "miss_actor": 1019,
+    "first_actor": 558,
+    "miss_partial": 92,
+    "miss_cold": 116,
+    "first_partial": 11,
+    "miss_edit": 83,
+    "first_edit": 16
+   },
+   "full": {
+    "probes": 5522,
+    "reads": 49698,
+    "reuse_yes": 1700,
+    "reuse_unknown": 4673,
+    "opportunities": 4080,
+    "n": 11895
+   },
+   "guards": {
+    "probes": 9217,
+    "guard": 2678,
+    "opportunities": 4080,
+    "n": 11895
+   },
+   "trace": {
+    "probes": 3938,
+    "reads": 28968,
+    "reuse_unknown": 5430,
+    "reuse_yes": 2527,
+    "opportunities": 4080,
+    "n": 11895
+   },
+   "combined": {
+    "probes": 3051,
+    "reads": 21841,
+    "guard": 2678,
+    "reuse_unknown": 5430,
+    "reuse_yes": 736,
+    "opportunities": 4080,
+    "n": 11895
+   }
+  },
+  "paid_after": 162709
+ },
+ "contrasts": {
+  "(True, False)": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 4,
+   "gain": 0,
+   "shift": 7072,
+   "apparent": 7072
+  },
+  "(True, True)": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -610902,
+   "apparent": -610902
+  },
+  "(False, False)": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -104746,
+   "apparent": -104746
+  },
+  "(False, True)": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -113926,
+   "apparent": -113926
+  }
+ }
+}
