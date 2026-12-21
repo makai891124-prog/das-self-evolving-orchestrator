@@ -1,0 +1,3657 @@
+{
+  "schema": "phase17_adaptive_flush_sweep.v1",
+  "phase": 17,
+  "cycle": 8,
+  "points_weight": 0.0,
+  "max_chunk_bytes": 12000,
+  "seeds": [
+    "phase17_s1",
+    "phase17_s2",
+    "phase17_s3",
+    "phase17_s4",
+    "phase17_s5"
+  ],
+  "sweep_specs": [
+    {
+      "label": "theta_0_4_cf",
+      "flush_num": 0,
+      "flush_den": 4,
+      "cone_first": true
+    },
+    {
+      "label": "theta_1_4_cf",
+      "flush_num": 1,
+      "flush_den": 4,
+      "cone_first": true
+    },
+    {
+      "label": "theta_2_4_cf",
+      "flush_num": 2,
+      "flush_den": 4,
+      "cone_first": true
+    },
+    {
+      "label": "theta_3_4_cf",
+      "flush_num": 3,
+      "flush_den": 4,
+      "cone_first": true
+    },
+    {
+      "label": "theta_4_4_cf",
+      "flush_num": 4,
+      "flush_den": 4,
+      "cone_first": true
+    },
+    {
+      "label": "theta_0_4_ff",
+      "flush_num": 0,
+      "flush_den": 4,
+      "cone_first": false
+    },
+    {
+      "label": "theta_2_4_ff",
+      "flush_num": 2,
+      "flush_den": 4,
+      "cone_first": false
+    },
+    {
+      "label": "theta_4_4_ff",
+      "flush_num": 4,
+      "flush_den": 4,
+      "cone_first": false
+    }
+  ],
+  "config_count": 44,
+  "theta_0_4_cf_equals_lazy_canonical": true,
+  "shuffled_family_stats": {
+    "100node_5cone": {
+      "lazy": {
+        "mean_peak": 80294.6,
+        "min_peak": 75154,
+        "max_peak": 88910,
+        "mean_chunks": 15.4,
+        "mean_cross": 89.6
+      },
+      "packed": {
+        "mean_peak": 84829.0,
+        "min_peak": 76616,
+        "max_peak": 100452,
+        "mean_chunks": 15.0,
+        "mean_cross": 94.8
+      },
+      "lazy_noflush": {
+        "mean_peak": 86103.8,
+        "min_peak": 77467,
+        "max_peak": 102504,
+        "mean_chunks": 15.0,
+        "mean_cross": 109.2
+      },
+      "theta_0_4_cf": {
+        "mean_peak": 80294.6,
+        "min_peak": 75154,
+        "max_peak": 88910,
+        "mean_chunks": 15.4,
+        "mean_cross": 89.6
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 80295.2,
+        "min_peak": 75154,
+        "max_peak": 88910,
+        "mean_chunks": 15.2,
+        "mean_cross": 89.4
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 78664.4,
+        "min_peak": 75154,
+        "max_peak": 80756,
+        "mean_chunks": 15.0,
+        "mean_cross": 89.4
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 79707.8,
+        "min_peak": 77043,
+        "max_peak": 80756,
+        "mean_chunks": 15.0,
+        "mean_cross": 91.2
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 79707.8,
+        "min_peak": 77043,
+        "max_peak": 80756,
+        "mean_chunks": 15.0,
+        "mean_cross": 91.2
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 84535.8,
+        "min_peak": 75771,
+        "max_peak": 89759,
+        "mean_chunks": 15.2,
+        "mean_cross": 92.6
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 84777.6,
+        "min_peak": 75771,
+        "max_peak": 89821,
+        "mean_chunks": 15.0,
+        "mean_cross": 93.8
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 87403.0,
+        "min_peak": 79613,
+        "max_peak": 89821,
+        "mean_chunks": 15.0,
+        "mean_cross": 94.6
+      }
+    },
+    "200node_8cone": {
+      "lazy": {
+        "mean_peak": 121715.0,
+        "min_peak": 98191,
+        "max_peak": 142112,
+        "mean_chunks": 35.8,
+        "mean_cross": 195.4
+      },
+      "packed": {
+        "mean_peak": 124335.8,
+        "min_peak": 101292,
+        "max_peak": 147289,
+        "mean_chunks": 31.0,
+        "mean_cross": 201.4
+      },
+      "lazy_noflush": {
+        "mean_peak": 123432.6,
+        "min_peak": 114878,
+        "max_peak": 137392,
+        "mean_chunks": 30.2,
+        "mean_cross": 218.2
+      },
+      "theta_0_4_cf": {
+        "mean_peak": 121715.0,
+        "min_peak": 98191,
+        "max_peak": 142112,
+        "mean_chunks": 35.8,
+        "mean_cross": 195.4
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 128258.0,
+        "min_peak": 113369,
+        "max_peak": 144977,
+        "mean_chunks": 32.4,
+        "mean_cross": 195.6
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 130377.6,
+        "min_peak": 114695,
+        "max_peak": 145629,
+        "mean_chunks": 31.4,
+        "mean_cross": 196.2
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 134778.4,
+        "min_peak": 114695,
+        "max_peak": 150194,
+        "mean_chunks": 30.4,
+        "mean_cross": 197.4
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 138131.0,
+        "min_peak": 105786,
+        "max_peak": 159908,
+        "mean_chunks": 30.0,
+        "mean_cross": 198.6
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 121246.6,
+        "min_peak": 101486,
+        "max_peak": 138360,
+        "mean_chunks": 36.0,
+        "mean_cross": 195.4
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 130562.4,
+        "min_peak": 114735,
+        "max_peak": 144977,
+        "mean_chunks": 31.6,
+        "mean_cross": 199.4
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 137951.4,
+        "min_peak": 105715,
+        "max_peak": 169493,
+        "mean_chunks": 30.0,
+        "mean_cross": 199.0
+      }
+    },
+    "500node_12cone": {
+      "lazy": {
+        "mean_peak": 215982.6,
+        "min_peak": 187965,
+        "max_peak": 247627,
+        "mean_chunks": 81.6,
+        "mean_cross": 478.6
+      },
+      "packed": {
+        "mean_peak": 232361.2,
+        "min_peak": 206175,
+        "max_peak": 250239,
+        "mean_chunks": 68.4,
+        "mean_cross": 504.2
+      },
+      "lazy_noflush": {
+        "mean_peak": 257131.6,
+        "min_peak": 247414,
+        "max_peak": 263060,
+        "mean_chunks": 68.0,
+        "mean_cross": 556.4
+      },
+      "theta_0_4_cf": {
+        "mean_peak": 215982.6,
+        "min_peak": 187965,
+        "max_peak": 247627,
+        "mean_chunks": 81.6,
+        "mean_cross": 478.6
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 228126.8,
+        "min_peak": 202346,
+        "max_peak": 268037,
+        "mean_chunks": 73.6,
+        "mean_cross": 479.8
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 234877.4,
+        "min_peak": 225791,
+        "max_peak": 261374,
+        "mean_chunks": 70.4,
+        "mean_cross": 484.0
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 245660.6,
+        "min_peak": 226233,
+        "max_peak": 274712,
+        "mean_chunks": 68.4,
+        "mean_cross": 487.6
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 241416.0,
+        "min_peak": 218552,
+        "max_peak": 259872,
+        "mean_chunks": 67.6,
+        "mean_cross": 487.4
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 217315.4,
+        "min_peak": 186346,
+        "max_peak": 248889,
+        "mean_chunks": 82.4,
+        "mean_cross": 484.0
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 239107.8,
+        "min_peak": 224327,
+        "max_peak": 262636,
+        "mean_chunks": 70.2,
+        "mean_cross": 494.0
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 251434.0,
+        "min_peak": 240390,
+        "max_peak": 262877,
+        "mean_chunks": 67.8,
+        "mean_cross": 501.6
+      }
+    },
+    "1000node_16cone": {
+      "lazy": {
+        "mean_peak": 293046.6,
+        "min_peak": 269871,
+        "max_peak": 326833,
+        "mean_chunks": 155.8,
+        "mean_cross": 891.0
+      },
+      "packed": {
+        "mean_peak": 311178.6,
+        "min_peak": 283220,
+        "max_peak": 342070,
+        "mean_chunks": 137.2,
+        "mean_cross": 937.4
+      },
+      "lazy_noflush": {
+        "mean_peak": 312606.2,
+        "min_peak": 297420,
+        "max_peak": 330684,
+        "mean_chunks": 137.0,
+        "mean_cross": 1018.4
+      },
+      "theta_0_4_cf": {
+        "mean_peak": 293046.6,
+        "min_peak": 269871,
+        "max_peak": 326833,
+        "mean_chunks": 155.8,
+        "mean_cross": 891.0
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 296965.2,
+        "min_peak": 270949,
+        "max_peak": 322912,
+        "mean_chunks": 144.0,
+        "mean_cross": 894.6
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 312405.4,
+        "min_peak": 285450,
+        "max_peak": 346659,
+        "mean_chunks": 140.2,
+        "mean_cross": 906.6
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 321646.8,
+        "min_peak": 270597,
+        "max_peak": 353532,
+        "mean_chunks": 137.8,
+        "mean_cross": 919.8
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 328056.6,
+        "min_peak": 285071,
+        "max_peak": 369846,
+        "mean_chunks": 136.6,
+        "mean_cross": 928.0
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 300804.0,
+        "min_peak": 279236,
+        "max_peak": 320577,
+        "mean_chunks": 156.4,
+        "mean_cross": 900.2
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 323100.0,
+        "min_peak": 295363,
+        "max_peak": 354694,
+        "mean_chunks": 139.8,
+        "mean_cross": 917.8
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 327820.4,
+        "min_peak": 286358,
+        "max_peak": 354428,
+        "mean_chunks": 136.6,
+        "mean_cross": 935.6
+      }
+    }
+  },
+  "fixed_cone_tie_family_stats": {
+    "100node_5cone": {
+      "theta_0_4_cf": {
+        "mean_peak": 65052.0,
+        "min_peak": 64200,
+        "max_peak": 68312,
+        "mean_chunks": 21.6,
+        "mean_cross": 89.2
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 78904.2,
+        "min_peak": 75433,
+        "max_peak": 84080,
+        "mean_chunks": 17.0,
+        "mean_cross": 88.4
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 68632.6,
+        "min_peak": 62859,
+        "max_peak": 73803,
+        "mean_chunks": 16.0,
+        "mean_cross": 91.0
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 96128.8,
+        "min_peak": 88771,
+        "max_peak": 100793,
+        "mean_chunks": 15.0,
+        "mean_cross": 96.2
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 96487.2,
+        "min_peak": 89618,
+        "max_peak": 100793,
+        "mean_chunks": 15.0,
+        "mean_cross": 96.4
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 65987.0,
+        "min_peak": 64200,
+        "max_peak": 68312,
+        "mean_chunks": 21.4,
+        "mean_cross": 89.4
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 71304.4,
+        "min_peak": 68433,
+        "max_peak": 73803,
+        "mean_chunks": 16.0,
+        "mean_cross": 92.2
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 89867.6,
+        "min_peak": 88740,
+        "max_peak": 92462,
+        "mean_chunks": 15.0,
+        "mean_cross": 98.0
+      }
+    },
+    "200node_8cone": {
+      "theta_0_4_cf": {
+        "mean_peak": 140709.6,
+        "min_peak": 132988,
+        "max_peak": 155600,
+        "mean_chunks": 41.4,
+        "mean_cross": 180.8
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 130216.2,
+        "min_peak": 117050,
+        "max_peak": 149971,
+        "mean_chunks": 35.8,
+        "mean_cross": 182.8
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 134631.8,
+        "min_peak": 126224,
+        "max_peak": 144908,
+        "mean_chunks": 32.4,
+        "mean_cross": 186.6
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 144914.8,
+        "min_peak": 141074,
+        "max_peak": 153631,
+        "mean_chunks": 31.0,
+        "mean_cross": 194.2
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 139610.2,
+        "min_peak": 136569,
+        "max_peak": 146009,
+        "mean_chunks": 30.0,
+        "mean_cross": 196.0
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 138450.8,
+        "min_peak": 131497,
+        "max_peak": 148118,
+        "mean_chunks": 43.8,
+        "mean_cross": 183.2
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 137855.2,
+        "min_peak": 126224,
+        "max_peak": 148143,
+        "mean_chunks": 31.8,
+        "mean_cross": 195.6
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 152133.8,
+        "min_peak": 144734,
+        "max_peak": 170264,
+        "mean_chunks": 30.2,
+        "mean_cross": 208.8
+      }
+    },
+    "500node_12cone": {
+      "theta_0_4_cf": {
+        "mean_peak": 227410.2,
+        "min_peak": 211835,
+        "max_peak": 243155,
+        "mean_chunks": 92.8,
+        "mean_cross": 457.6
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 232601.4,
+        "min_peak": 218173,
+        "max_peak": 243534,
+        "mean_chunks": 83.0,
+        "mean_cross": 462.4
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 243869.0,
+        "min_peak": 228226,
+        "max_peak": 270240,
+        "mean_chunks": 71.6,
+        "mean_cross": 467.0
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 264800.4,
+        "min_peak": 236776,
+        "max_peak": 304393,
+        "mean_chunks": 68.8,
+        "mean_cross": 476.6
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 239262.4,
+        "min_peak": 224865,
+        "max_peak": 257828,
+        "mean_chunks": 67.4,
+        "mean_cross": 488.6
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 232144.0,
+        "min_peak": 215309,
+        "max_peak": 249946,
+        "mean_chunks": 95.8,
+        "mean_cross": 460.2
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 277262.4,
+        "min_peak": 241554,
+        "max_peak": 316378,
+        "mean_chunks": 70.8,
+        "mean_cross": 485.8
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 301678.4,
+        "min_peak": 255403,
+        "max_peak": 335422,
+        "mean_chunks": 67.0,
+        "mean_cross": 521.2
+      }
+    },
+    "1000node_16cone": {
+      "theta_0_4_cf": {
+        "mean_peak": 310608.2,
+        "min_peak": 306009,
+        "max_peak": 324225,
+        "mean_chunks": 172.0,
+        "mean_cross": 878.8
+      },
+      "theta_1_4_cf": {
+        "mean_peak": 341875.2,
+        "min_peak": 330931,
+        "max_peak": 359361,
+        "mean_chunks": 157.4,
+        "mean_cross": 888.2
+      },
+      "theta_2_4_cf": {
+        "mean_peak": 335324.6,
+        "min_peak": 326018,
+        "max_peak": 341288,
+        "mean_chunks": 142.6,
+        "mean_cross": 894.6
+      },
+      "theta_3_4_cf": {
+        "mean_peak": 353015.4,
+        "min_peak": 336281,
+        "max_peak": 367290,
+        "mean_chunks": 138.0,
+        "mean_cross": 910.8
+      },
+      "theta_4_4_cf": {
+        "mean_peak": 368522.0,
+        "min_peak": 354903,
+        "max_peak": 376051,
+        "mean_chunks": 135.0,
+        "mean_cross": 939.2
+      },
+      "theta_0_4_ff": {
+        "mean_peak": 330821.6,
+        "min_peak": 315343,
+        "max_peak": 352173,
+        "mean_chunks": 183.8,
+        "mean_cross": 885.2
+      },
+      "theta_2_4_ff": {
+        "mean_peak": 381959.4,
+        "min_peak": 364840,
+        "max_peak": 395251,
+        "mean_chunks": 143.0,
+        "mean_cross": 937.2
+      },
+      "theta_4_4_ff": {
+        "mean_peak": 414927.4,
+        "min_peak": 388010,
+        "max_peak": 447133,
+        "mean_chunks": 135.8,
+        "mean_cross": 984.4
+      }
+    }
+  },
+  "pareto_frontier_shuffled": {
+    "100node_5cone": [
+      "theta_2_4_cf"
+    ],
+    "200node_8cone": [
+      "theta_0_4_ff",
+      "lazy",
+      "theta_0_4_cf",
+      "lazy_noflush",
+      "theta_4_4_ff"
+    ],
+    "500node_12cone": [
+      "lazy",
+      "theta_0_4_cf",
+      "theta_1_4_cf",
+      "packed",
+      "theta_4_4_cf"
+    ],
+    "1000node_16cone": [
+      "lazy",
+      "theta_0_4_cf",
+      "theta_1_4_cf",
+      "packed",
+      "lazy_noflush",
+      "theta_4_4_ff"
+    ]
+  },
+  "pareto_frontier_fixed_cone_tie": {
+    "100node_5cone": [
+      "theta_0_4_cf",
+      "theta_0_4_ff",
+      "theta_2_4_cf",
+      "theta_4_4_ff"
+    ],
+    "200node_8cone": [
+      "theta_1_4_cf",
+      "theta_2_4_cf",
+      "theta_2_4_ff",
+      "theta_4_4_cf"
+    ],
+    "500node_12cone": [
+      "theta_0_4_cf",
+      "theta_1_4_cf",
+      "theta_4_4_cf",
+      "theta_4_4_ff"
+    ],
+    "1000node_16cone": [
+      "theta_0_4_cf",
+      "theta_2_4_cf",
+      "theta_3_4_cf",
+      "theta_4_4_cf"
+    ]
+  },
+  "cone_first_vs_fits_first_shuffled_20": {
+    "0_4": {
+      "cf_wins": 11,
+      "ties": 2,
+      "ff_wins": 7
+    },
+    "2_4": {
+      "cf_wins": 13,
+      "ties": 3,
+      "ff_wins": 4
+    },
+    "4_4": {
+      "cf_wins": 11,
+      "ties": 3,
+      "ff_wins": 6
+    }
+  },
+  "threshold_vs_lazy_shuffled_20": {
+    "theta_1_4_cf": {
+      "peak_wins_of_20": 3,
+      "peak_ties_of_20": 5,
+      "peak_losses_of_20": 12,
+      "chunks_le_lazy_of_20": 20
+    },
+    "theta_2_4_cf": {
+      "peak_wins_of_20": 2,
+      "peak_ties_of_20": 3,
+      "peak_losses_of_20": 15,
+      "chunks_le_lazy_of_20": 20
+    },
+    "theta_3_4_cf": {
+      "peak_wins_of_20": 1,
+      "peak_ties_of_20": 2,
+      "peak_losses_of_20": 17,
+      "chunks_le_lazy_of_20": 20
+    },
+    "theta_4_4_cf": {
+      "peak_wins_of_20": 1,
+      "peak_ties_of_20": 2,
+      "peak_losses_of_20": 17,
+      "chunks_le_lazy_of_20": 20
+    }
+  },
+  "configs": [
+    {
+      "config": "100node_5cone_canonical_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "canonical",
+      "seed": null,
+      "node_count": 100,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 65827,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "packed": {
+          "peak_live_bytes": 79694,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 78546,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 107,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 65827,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 75464,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 18
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 64400,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 92,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 100762,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 100762,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 65827,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 64840,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 88771,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 98,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s1_shuffled_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s1",
+      "node_count": 100,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 75154,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 81,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "packed": {
+          "peak_live_bytes": 76616,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 83,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 77467,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 113,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 75154,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 81,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 75154,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 81,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 75154,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 81,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 80371,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 80371,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 75771,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 86,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 75771,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 86,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 88898,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s2_shuffled_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s2",
+      "node_count": 100,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "packed": {
+          "peak_live_bytes": 78515,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 98,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 79917,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 111,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 89759,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 89759,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 89759,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s3_shuffled_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s3",
+      "node_count": 100,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 77043,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "packed": {
+          "peak_live_bytes": 100452,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 102504,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 102,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 77043,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 77043,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 77043,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 77043,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 77043,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 88924,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 88924,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 88924,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s4_shuffled_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s4",
+      "node_count": 100,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 79610,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "packed": {
+          "peak_live_bytes": 90174,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 102,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 91179,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 109,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 79610,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 79613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 79613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 79613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 79613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 79610,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 95,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 79613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 79613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s5_shuffled_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s5",
+      "node_count": 100,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 88910,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "packed": {
+          "peak_live_bytes": 78388,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 79452,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 111,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 88910,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 88910,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 80756,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 88615,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 92,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 89821,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 89821,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s1_fixed_cone_tie_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s1",
+      "node_count": 100,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 64200,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 84080,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 89,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 64296,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 89618,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 89618,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 64200,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 71805,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 89,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 92462,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 13
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s2_fixed_cone_tie_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s2",
+      "node_count": 100,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 68312,
+          "chunk_count": 22,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 75464,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 18
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 73803,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 100731,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 100731,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 68312,
+          "chunk_count": 22,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 73803,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 88771,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s3_fixed_cone_tie_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s3",
+      "node_count": 100,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 64200,
+          "chunk_count": 22,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 84049,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 62859,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 88771,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 90563,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 66458,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 89,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 68709,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 90563,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s4_fixed_cone_tie_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s4",
+      "node_count": 100,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 64269,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 75495,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 89,
+          "minimal_hasse_chunk_edges": 18
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 68433,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 100793,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 98,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 100793,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 98,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 66686,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 68433,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 88802,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 100,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase17_s5_fixed_cone_tie_cap12000",
+      "dag_family": "100node_5cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s5",
+      "node_count": 100,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 64279,
+          "chunk_count": 22,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 75433,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 88,
+          "minimal_hasse_chunk_edges": 18
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 73772,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 100731,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 100731,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 64279,
+          "chunk_count": 22,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 27
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 73772,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 88740,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_canonical_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "canonical",
+      "seed": null,
+      "node_count": 200,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 141364,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 178,
+          "minimal_hasse_chunk_edges": 53
+        },
+        "packed": {
+          "peak_live_bytes": 138673,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 213,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 123099,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 220,
+          "minimal_hasse_chunk_edges": 30
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 141364,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 178,
+          "minimal_hasse_chunk_edges": 53
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 143457,
+          "chunk_count": 37,
+          "cross_chunk_node_edges": 183,
+          "minimal_hasse_chunk_edges": 47
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 156471,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 180,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 157226,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 193,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 159468,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 141364,
+          "chunk_count": 42,
+          "cross_chunk_node_edges": 179,
+          "minimal_hasse_chunk_edges": 54
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 152745,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 38
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 159924,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 210,
+          "minimal_hasse_chunk_edges": 29
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s1_shuffled_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s1",
+      "node_count": 200,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 120198,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 202,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "packed": {
+          "peak_live_bytes": 114569,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 125503,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 223,
+          "minimal_hasse_chunk_edges": 30
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 120198,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 202,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 123506,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 124530,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 125194,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 126768,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 30
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 123665,
+          "chunk_count": 36,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 124530,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 126768,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 29
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s2_shuffled_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s2",
+      "node_count": 200,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 134705,
+          "chunk_count": 37,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 45
+        },
+        "packed": {
+          "peak_live_bytes": 146924,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 207,
+          "minimal_hasse_chunk_edges": 31
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 123894,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 224,
+          "minimal_hasse_chunk_edges": 30
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 134705,
+          "chunk_count": 37,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 45
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 144977,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 144977,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 144977,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 199,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 159908,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 138360,
+          "chunk_count": 38,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 46
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 144977,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 202,
+          "minimal_hasse_chunk_edges": 34
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 148949,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 208,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s3_shuffled_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s3",
+      "node_count": 200,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 98191,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "packed": {
+          "peak_live_bytes": 111605,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 199,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 114878,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 212,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 98191,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 114695,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 114695,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 114695,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 105786,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 31
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 101486,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 199,
+          "minimal_hasse_chunk_edges": 38
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 114735,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 105715,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 202,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s4_shuffled_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s4",
+      "node_count": 200,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 113369,
+          "chunk_count": 34,
+          "cross_chunk_node_edges": 197,
+          "minimal_hasse_chunk_edges": 41
+        },
+        "packed": {
+          "peak_live_bytes": 101292,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 30
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 115496,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 221,
+          "minimal_hasse_chunk_edges": 30
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 113369,
+          "chunk_count": 34,
+          "cross_chunk_node_edges": 197,
+          "minimal_hasse_chunk_edges": 41
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 113369,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 198,
+          "minimal_hasse_chunk_edges": 39
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 122057,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 197,
+          "minimal_hasse_chunk_edges": 34
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 138832,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 197,
+          "minimal_hasse_chunk_edges": 29
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 138832,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 197,
+          "minimal_hasse_chunk_edges": 29
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 110286,
+          "chunk_count": 34,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 40
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 125961,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 34
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 138832,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 194,
+          "minimal_hasse_chunk_edges": 29
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s5_shuffled_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s5",
+      "node_count": 200,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 142112,
+          "chunk_count": 38,
+          "cross_chunk_node_edges": 186,
+          "minimal_hasse_chunk_edges": 49
+        },
+        "packed": {
+          "peak_live_bytes": 147289,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 137392,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 211,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 142112,
+          "chunk_count": 38,
+          "cross_chunk_node_edges": 186,
+          "minimal_hasse_chunk_edges": 49
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 144743,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 187,
+          "minimal_hasse_chunk_edges": 41
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 145629,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 191,
+          "minimal_hasse_chunk_edges": 41
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 150194,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 159361,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 132436,
+          "chunk_count": 39,
+          "cross_chunk_node_edges": 185,
+          "minimal_hasse_chunk_edges": 50
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 142609,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 204,
+          "minimal_hasse_chunk_edges": 38
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 169493,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 33
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s1_fixed_cone_tie_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s1",
+      "node_count": 200,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 135273,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 178,
+          "minimal_hasse_chunk_edges": 53
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 117050,
+          "chunk_count": 36,
+          "cross_chunk_node_edges": 185,
+          "minimal_hasse_chunk_edges": 42
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 133666,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 183,
+          "minimal_hasse_chunk_edges": 40
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 153631,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 190,
+          "minimal_hasse_chunk_edges": 38
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 137471,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 34
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 135273,
+          "chunk_count": 42,
+          "cross_chunk_node_edges": 180,
+          "minimal_hasse_chunk_edges": 54
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 128287,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 191,
+          "minimal_hasse_chunk_edges": 39
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 170264,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 210,
+          "minimal_hasse_chunk_edges": 30
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s2_fixed_cone_tie_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s2",
+      "node_count": 200,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 155600,
+          "chunk_count": 42,
+          "cross_chunk_node_edges": 183,
+          "minimal_hasse_chunk_edges": 55
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 124883,
+          "chunk_count": 37,
+          "cross_chunk_node_edges": 187,
+          "minimal_hasse_chunk_edges": 47
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 126224,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 191,
+          "minimal_hasse_chunk_edges": 39
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 145745,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 146009,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 131497,
+          "chunk_count": 47,
+          "cross_chunk_node_edges": 188,
+          "minimal_hasse_chunk_edges": 62
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 126224,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 203,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 149406,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 205,
+          "minimal_hasse_chunk_edges": 33
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s3_fixed_cone_tie_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s3",
+      "node_count": 200,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 132988,
+          "chunk_count": 42,
+          "cross_chunk_node_edges": 182,
+          "minimal_hasse_chunk_edges": 55
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 132504,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 181,
+          "minimal_hasse_chunk_edges": 47
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 144908,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 188,
+          "minimal_hasse_chunk_edges": 39
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 141074,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 139191,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 199,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 148118,
+          "chunk_count": 44,
+          "cross_chunk_node_edges": 184,
+          "minimal_hasse_chunk_edges": 57
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 145300,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 192,
+          "minimal_hasse_chunk_edges": 38
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 148195,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 208,
+          "minimal_hasse_chunk_edges": 29
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s4_fixed_cone_tie_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s4",
+      "node_count": 200,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 138273,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 181,
+          "minimal_hasse_chunk_edges": 52
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 126673,
+          "chunk_count": 36,
+          "cross_chunk_node_edges": 181,
+          "minimal_hasse_chunk_edges": 45
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 131319,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 186,
+          "minimal_hasse_chunk_edges": 41
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 141430,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 191,
+          "minimal_hasse_chunk_edges": 38
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 138811,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 196,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 137351,
+          "chunk_count": 43,
+          "cross_chunk_node_edges": 183,
+          "minimal_hasse_chunk_edges": 54
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 141322,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 194,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 148070,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 212,
+          "minimal_hasse_chunk_edges": 29
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase17_s5_fixed_cone_tie_cap12000",
+      "dag_family": "200node_8cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s5",
+      "node_count": 200,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 141414,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 180,
+          "minimal_hasse_chunk_edges": 52
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 149971,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 180,
+          "minimal_hasse_chunk_edges": 44
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 137042,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 185,
+          "minimal_hasse_chunk_edges": 41
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 142694,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 194,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 136569,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 194,
+          "minimal_hasse_chunk_edges": 34
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 140015,
+          "chunk_count": 43,
+          "cross_chunk_node_edges": 181,
+          "minimal_hasse_chunk_edges": 55
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 148143,
+          "chunk_count": 32,
+          "cross_chunk_node_edges": 198,
+          "minimal_hasse_chunk_edges": 36
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 144734,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 209,
+          "minimal_hasse_chunk_edges": 32
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_canonical_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "canonical",
+      "seed": null,
+      "node_count": 500,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 266436,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 122
+        },
+        "packed": {
+          "peak_live_bytes": 264464,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 503,
+          "minimal_hasse_chunk_edges": 90
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 250643,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 496,
+          "minimal_hasse_chunk_edges": 69
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 266436,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 122
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 236915,
+          "chunk_count": 83,
+          "cross_chunk_node_edges": 461,
+          "minimal_hasse_chunk_edges": 113
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 254625,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 464,
+          "minimal_hasse_chunk_edges": 103
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 254450,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 476,
+          "minimal_hasse_chunk_edges": 96
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 258754,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 509,
+          "minimal_hasse_chunk_edges": 88
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 215003,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 460,
+          "minimal_hasse_chunk_edges": 121
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 302408,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 497,
+          "minimal_hasse_chunk_edges": 84
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 289695,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 512,
+          "minimal_hasse_chunk_edges": 76
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s1_shuffled_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s1",
+      "node_count": 500,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 187965,
+          "chunk_count": 84,
+          "cross_chunk_node_edges": 485,
+          "minimal_hasse_chunk_edges": 120
+        },
+        "packed": {
+          "peak_live_bytes": 227917,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 495,
+          "minimal_hasse_chunk_edges": 76
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 247414,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 546,
+          "minimal_hasse_chunk_edges": 70
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 187965,
+          "chunk_count": 84,
+          "cross_chunk_node_edges": 485,
+          "minimal_hasse_chunk_edges": 120
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 202346,
+          "chunk_count": 74,
+          "cross_chunk_node_edges": 495,
+          "minimal_hasse_chunk_edges": 97
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 226819,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 487,
+          "minimal_hasse_chunk_edges": 86
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 242574,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 489,
+          "minimal_hasse_chunk_edges": 77
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 218552,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 504,
+          "minimal_hasse_chunk_edges": 71
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 186346,
+          "chunk_count": 85,
+          "cross_chunk_node_edges": 487,
+          "minimal_hasse_chunk_edges": 118
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 224327,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 499,
+          "minimal_hasse_chunk_edges": 87
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 259899,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 512,
+          "minimal_hasse_chunk_edges": 69
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s2_shuffled_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s2",
+      "node_count": 500,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 247627,
+          "chunk_count": 82,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 111
+        },
+        "packed": {
+          "peak_live_bytes": 237506,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 502,
+          "minimal_hasse_chunk_edges": 72
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 259463,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 535,
+          "minimal_hasse_chunk_edges": 72
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 247627,
+          "chunk_count": 82,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 111
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 268037,
+          "chunk_count": 74,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 99
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 261374,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 481,
+          "minimal_hasse_chunk_edges": 88
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 274712,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 80
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 259872,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 75
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 248889,
+          "chunk_count": 82,
+          "cross_chunk_node_edges": 475,
+          "minimal_hasse_chunk_edges": 111
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 262636,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 487,
+          "minimal_hasse_chunk_edges": 84
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 262877,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 485,
+          "minimal_hasse_chunk_edges": 73
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s3_shuffled_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s3",
+      "node_count": 500,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 191376,
+          "chunk_count": 85,
+          "cross_chunk_node_edges": 482,
+          "minimal_hasse_chunk_edges": 115
+        },
+        "packed": {
+          "peak_live_bytes": 206175,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 509,
+          "minimal_hasse_chunk_edges": 74
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 263060,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 561,
+          "minimal_hasse_chunk_edges": 71
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 191376,
+          "chunk_count": 85,
+          "cross_chunk_node_edges": 482,
+          "minimal_hasse_chunk_edges": 115
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 236633,
+          "chunk_count": 72,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 99
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 225791,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 478,
+          "minimal_hasse_chunk_edges": 89
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 226233,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 491,
+          "minimal_hasse_chunk_edges": 76
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 231003,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 77
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 191376,
+          "chunk_count": 87,
+          "cross_chunk_node_edges": 483,
+          "minimal_hasse_chunk_edges": 119
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 244487,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 495,
+          "minimal_hasse_chunk_edges": 80
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 252130,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 489,
+          "minimal_hasse_chunk_edges": 75
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s4_shuffled_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s4",
+      "node_count": 500,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 234817,
+          "chunk_count": 81,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 114
+        },
+        "packed": {
+          "peak_live_bytes": 250239,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 510,
+          "minimal_hasse_chunk_edges": 76
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 262539,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 563,
+          "minimal_hasse_chunk_edges": 68
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 234817,
+          "chunk_count": 81,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 114
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 222537,
+          "chunk_count": 75,
+          "cross_chunk_node_edges": 475,
+          "minimal_hasse_chunk_edges": 102
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 234476,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 482,
+          "minimal_hasse_chunk_edges": 91
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 246121,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 481,
+          "minimal_hasse_chunk_edges": 84
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 241590,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 498,
+          "minimal_hasse_chunk_edges": 76
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 231222,
+          "chunk_count": 81,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 113
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 238823,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 482,
+          "minimal_hasse_chunk_edges": 90
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 240390,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 501,
+          "minimal_hasse_chunk_edges": 72
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s5_shuffled_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s5",
+      "node_count": 500,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 218128,
+          "chunk_count": 76,
+          "cross_chunk_node_edges": 476,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "packed": {
+          "peak_live_bytes": 239969,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 505,
+          "minimal_hasse_chunk_edges": 74
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 253182,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 577,
+          "minimal_hasse_chunk_edges": 68
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 218128,
+          "chunk_count": 76,
+          "cross_chunk_node_edges": 476,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 211081,
+          "chunk_count": 73,
+          "cross_chunk_node_edges": 475,
+          "minimal_hasse_chunk_edges": 101
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 225927,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 492,
+          "minimal_hasse_chunk_edges": 88
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 238663,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 500,
+          "minimal_hasse_chunk_edges": 78
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 256063,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 485,
+          "minimal_hasse_chunk_edges": 73
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 228744,
+          "chunk_count": 77,
+          "cross_chunk_node_edges": 502,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 225266,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 507,
+          "minimal_hasse_chunk_edges": 89
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 241874,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 521,
+          "minimal_hasse_chunk_edges": 68
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s1_fixed_cone_tie_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s1",
+      "node_count": 500,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 227878,
+          "chunk_count": 93,
+          "cross_chunk_node_edges": 457,
+          "minimal_hasse_chunk_edges": 121
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 220533,
+          "chunk_count": 82,
+          "cross_chunk_node_edges": 461,
+          "minimal_hasse_chunk_edges": 116
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 238503,
+          "chunk_count": 72,
+          "cross_chunk_node_edges": 465,
+          "minimal_hasse_chunk_edges": 106
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 304393,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 468,
+          "minimal_hasse_chunk_edges": 87
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 238933,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 492,
+          "minimal_hasse_chunk_edges": 87
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 215309,
+          "chunk_count": 98,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 129
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 270073,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 490,
+          "minimal_hasse_chunk_edges": 93
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 335422,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 528,
+          "minimal_hasse_chunk_edges": 66
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s2_fixed_cone_tie_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s2",
+      "node_count": 500,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 211835,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 122
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 241299,
+          "chunk_count": 82,
+          "cross_chunk_node_edges": 463,
+          "minimal_hasse_chunk_edges": 104
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 228226,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 101
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 236776,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 88
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 240405,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 493,
+          "minimal_hasse_chunk_edges": 85
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 249946,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 458,
+          "minimal_hasse_chunk_edges": 126
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 316378,
+          "chunk_count": 70,
+          "cross_chunk_node_edges": 487,
+          "minimal_hasse_chunk_edges": 88
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 311916,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 531,
+          "minimal_hasse_chunk_edges": 67
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s3_fixed_cone_tie_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s3",
+      "node_count": 500,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 216904,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 460,
+          "minimal_hasse_chunk_edges": 126
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 218173,
+          "chunk_count": 84,
+          "cross_chunk_node_edges": 455,
+          "minimal_hasse_chunk_edges": 112
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 238203,
+          "chunk_count": 72,
+          "cross_chunk_node_edges": 475,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 272437,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 486,
+          "minimal_hasse_chunk_edges": 94
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 257828,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 490,
+          "minimal_hasse_chunk_edges": 86
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 226474,
+          "chunk_count": 95,
+          "cross_chunk_node_edges": 462,
+          "minimal_hasse_chunk_edges": 127
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 275997,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 494,
+          "minimal_hasse_chunk_edges": 85
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 314743,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 514,
+          "minimal_hasse_chunk_edges": 70
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s4_fixed_cone_tie_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s4",
+      "node_count": 500,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 237279,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 126
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 243534,
+          "chunk_count": 84,
+          "cross_chunk_node_edges": 467,
+          "minimal_hasse_chunk_edges": 117
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 270240,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 470,
+          "minimal_hasse_chunk_edges": 101
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 255726,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 483,
+          "minimal_hasse_chunk_edges": 100
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 234281,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 479,
+          "minimal_hasse_chunk_edges": 86
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 226364,
+          "chunk_count": 98,
+          "cross_chunk_node_edges": 468,
+          "minimal_hasse_chunk_edges": 128
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 282310,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 481,
+          "minimal_hasse_chunk_edges": 87
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 290908,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 520,
+          "minimal_hasse_chunk_edges": 71
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase17_s5_fixed_cone_tie_cap12000",
+      "dag_family": "500node_12cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s5",
+      "node_count": 500,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 243155,
+          "chunk_count": 89,
+          "cross_chunk_node_edges": 453,
+          "minimal_hasse_chunk_edges": 116
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 239468,
+          "chunk_count": 83,
+          "cross_chunk_node_edges": 466,
+          "minimal_hasse_chunk_edges": 111
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 244173,
+          "chunk_count": 72,
+          "cross_chunk_node_edges": 466,
+          "minimal_hasse_chunk_edges": 103
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 254670,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 98
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 224865,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 489,
+          "minimal_hasse_chunk_edges": 85
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 242627,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 454,
+          "minimal_hasse_chunk_edges": 120
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 241554,
+          "chunk_count": 71,
+          "cross_chunk_node_edges": 477,
+          "minimal_hasse_chunk_edges": 97
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 255403,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 513,
+          "minimal_hasse_chunk_edges": 69
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_canonical_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "canonical",
+      "seed": null,
+      "node_count": 1000,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 334619,
+          "chunk_count": 165,
+          "cross_chunk_node_edges": 851,
+          "minimal_hasse_chunk_edges": 212
+        },
+        "packed": {
+          "peak_live_bytes": 323472,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 943,
+          "minimal_hasse_chunk_edges": 171
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 319877,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 938,
+          "minimal_hasse_chunk_edges": 142
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 334619,
+          "chunk_count": 165,
+          "cross_chunk_node_edges": 851,
+          "minimal_hasse_chunk_edges": 212
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 334065,
+          "chunk_count": 158,
+          "cross_chunk_node_edges": 866,
+          "minimal_hasse_chunk_edges": 202
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 341773,
+          "chunk_count": 142,
+          "cross_chunk_node_edges": 909,
+          "minimal_hasse_chunk_edges": 183
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 350466,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 906,
+          "minimal_hasse_chunk_edges": 179
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 347676,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 923,
+          "minimal_hasse_chunk_edges": 165
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 334329,
+          "chunk_count": 184,
+          "cross_chunk_node_edges": 878,
+          "minimal_hasse_chunk_edges": 239
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 401922,
+          "chunk_count": 143,
+          "cross_chunk_node_edges": 937,
+          "minimal_hasse_chunk_edges": 181
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 399465,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 985,
+          "minimal_hasse_chunk_edges": 137
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s1_shuffled_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s1",
+      "node_count": 1000,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 276734,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 901,
+          "minimal_hasse_chunk_edges": 197
+        },
+        "packed": {
+          "peak_live_bytes": 342070,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 934,
+          "minimal_hasse_chunk_edges": 153
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 297420,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1000,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 276734,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 901,
+          "minimal_hasse_chunk_edges": 197
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 278480,
+          "chunk_count": 143,
+          "cross_chunk_node_edges": 902,
+          "minimal_hasse_chunk_edges": 175
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 285450,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 919,
+          "minimal_hasse_chunk_edges": 165
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 320312,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 906,
+          "minimal_hasse_chunk_edges": 153
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 301212,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 928,
+          "minimal_hasse_chunk_edges": 147
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 298395,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 911,
+          "minimal_hasse_chunk_edges": 200
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 310210,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 923,
+          "minimal_hasse_chunk_edges": 158
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 310989,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 941,
+          "minimal_hasse_chunk_edges": 138
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s2_shuffled_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s2",
+      "node_count": 1000,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 269871,
+          "chunk_count": 148,
+          "cross_chunk_node_edges": 866,
+          "minimal_hasse_chunk_edges": 188
+        },
+        "packed": {
+          "peak_live_bytes": 283220,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 924,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 305046,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 992,
+          "minimal_hasse_chunk_edges": 137
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 269871,
+          "chunk_count": 148,
+          "cross_chunk_node_edges": 866,
+          "minimal_hasse_chunk_edges": 188
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 270949,
+          "chunk_count": 142,
+          "cross_chunk_node_edges": 868,
+          "minimal_hasse_chunk_edges": 176
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 289424,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 891,
+          "minimal_hasse_chunk_edges": 164
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 270597,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 923,
+          "minimal_hasse_chunk_edges": 148
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 285071,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 931,
+          "minimal_hasse_chunk_edges": 143
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 294426,
+          "chunk_count": 148,
+          "cross_chunk_node_edges": 866,
+          "minimal_hasse_chunk_edges": 183
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 295363,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 911,
+          "minimal_hasse_chunk_edges": 162
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 286358,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 922,
+          "minimal_hasse_chunk_edges": 139
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s3_shuffled_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s3",
+      "node_count": 1000,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 326833,
+          "chunk_count": 159,
+          "cross_chunk_node_edges": 897,
+          "minimal_hasse_chunk_edges": 206
+        },
+        "packed": {
+          "peak_live_bytes": 295858,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 948,
+          "minimal_hasse_chunk_edges": 141
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 320977,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 994,
+          "minimal_hasse_chunk_edges": 142
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 326833,
+          "chunk_count": 159,
+          "cross_chunk_node_edges": 897,
+          "minimal_hasse_chunk_edges": 206
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 317482,
+          "chunk_count": 146,
+          "cross_chunk_node_edges": 901,
+          "minimal_hasse_chunk_edges": 180
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 333236,
+          "chunk_count": 142,
+          "cross_chunk_node_edges": 902,
+          "minimal_hasse_chunk_edges": 166
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 353532,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 932,
+          "minimal_hasse_chunk_edges": 147
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 364080,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 921,
+          "minimal_hasse_chunk_edges": 150
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 320577,
+          "chunk_count": 161,
+          "cross_chunk_node_edges": 915,
+          "minimal_hasse_chunk_edges": 210
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 354694,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 913,
+          "minimal_hasse_chunk_edges": 154
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 345495,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 924,
+          "minimal_hasse_chunk_edges": 140
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s4_shuffled_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s4",
+      "node_count": 1000,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 307038,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 905,
+          "minimal_hasse_chunk_edges": 198
+        },
+        "packed": {
+          "peak_live_bytes": 341811,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 939,
+          "minimal_hasse_chunk_edges": 144
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 330684,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1066,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 307038,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 905,
+          "minimal_hasse_chunk_edges": 198
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 322912,
+          "chunk_count": 145,
+          "cross_chunk_node_edges": 909,
+          "minimal_hasse_chunk_edges": 181
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 346659,
+          "chunk_count": 139,
+          "cross_chunk_node_edges": 914,
+          "minimal_hasse_chunk_edges": 157
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 352819,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 918,
+          "minimal_hasse_chunk_edges": 155
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 369846,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 935,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 311386,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 913,
+          "minimal_hasse_chunk_edges": 196
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 333431,
+          "chunk_count": 139,
+          "cross_chunk_node_edges": 922,
+          "minimal_hasse_chunk_edges": 155
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 354428,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 931,
+          "minimal_hasse_chunk_edges": 142
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s5_shuffled_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "shuffled_names",
+      "seed": "phase17_s5",
+      "node_count": 1000,
+      "methods": {
+        "lazy": {
+          "peak_live_bytes": 284757,
+          "chunk_count": 158,
+          "cross_chunk_node_edges": 886,
+          "minimal_hasse_chunk_edges": 211
+        },
+        "packed": {
+          "peak_live_bytes": 292934,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 942,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 308904,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1040,
+          "minimal_hasse_chunk_edges": 145
+        },
+        "theta_0_4_cf": {
+          "peak_live_bytes": 284757,
+          "chunk_count": 158,
+          "cross_chunk_node_edges": 886,
+          "minimal_hasse_chunk_edges": 211
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 295003,
+          "chunk_count": 144,
+          "cross_chunk_node_edges": 893,
+          "minimal_hasse_chunk_edges": 188
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 307258,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 907,
+          "minimal_hasse_chunk_edges": 164
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 310974,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 920,
+          "minimal_hasse_chunk_edges": 154
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 320074,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 925,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 279236,
+          "chunk_count": 159,
+          "cross_chunk_node_edges": 896,
+          "minimal_hasse_chunk_edges": 210
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 321802,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 920,
+          "minimal_hasse_chunk_edges": 160
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 341832,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 960,
+          "minimal_hasse_chunk_edges": 139
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s1_fixed_cone_tie_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s1",
+      "node_count": 1000,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 324225,
+          "chunk_count": 171,
+          "cross_chunk_node_edges": 884,
+          "minimal_hasse_chunk_edges": 219
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 346918,
+          "chunk_count": 155,
+          "cross_chunk_node_edges": 885,
+          "minimal_hasse_chunk_edges": 200
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 340797,
+          "chunk_count": 143,
+          "cross_chunk_node_edges": 909,
+          "minimal_hasse_chunk_edges": 190
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 366852,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 925,
+          "minimal_hasse_chunk_edges": 172
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 374140,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 942,
+          "minimal_hasse_chunk_edges": 169
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 352173,
+          "chunk_count": 180,
+          "cross_chunk_node_edges": 888,
+          "minimal_hasse_chunk_edges": 226
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 387148,
+          "chunk_count": 142,
+          "cross_chunk_node_edges": 947,
+          "minimal_hasse_chunk_edges": 183
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 404556,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 1008,
+          "minimal_hasse_chunk_edges": 135
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s2_fixed_cone_tie_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s2",
+      "node_count": 1000,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 308497,
+          "chunk_count": 172,
+          "cross_chunk_node_edges": 872,
+          "minimal_hasse_chunk_edges": 223
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 330931,
+          "chunk_count": 156,
+          "cross_chunk_node_edges": 895,
+          "minimal_hasse_chunk_edges": 201
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 331196,
+          "chunk_count": 144,
+          "cross_chunk_node_edges": 899,
+          "minimal_hasse_chunk_edges": 191
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 336281,
+          "chunk_count": 139,
+          "cross_chunk_node_edges": 900,
+          "minimal_hasse_chunk_edges": 187
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 376051,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 952,
+          "minimal_hasse_chunk_edges": 167
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 315343,
+          "chunk_count": 188,
+          "cross_chunk_node_edges": 891,
+          "minimal_hasse_chunk_edges": 236
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 364840,
+          "chunk_count": 145,
+          "cross_chunk_node_edges": 938,
+          "minimal_hasse_chunk_edges": 188
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 405129,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 987,
+          "minimal_hasse_chunk_edges": 137
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s3_fixed_cone_tie_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s3",
+      "node_count": 1000,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 306009,
+          "chunk_count": 171,
+          "cross_chunk_node_edges": 877,
+          "minimal_hasse_chunk_edges": 220
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 337863,
+          "chunk_count": 156,
+          "cross_chunk_node_edges": 887,
+          "minimal_hasse_chunk_edges": 201
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 337324,
+          "chunk_count": 142,
+          "cross_chunk_node_edges": 882,
+          "minimal_hasse_chunk_edges": 191
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 352844,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 916,
+          "minimal_hasse_chunk_edges": 174
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 367391,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 940,
+          "minimal_hasse_chunk_edges": 169
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 325586,
+          "chunk_count": 180,
+          "cross_chunk_node_edges": 870,
+          "minimal_hasse_chunk_edges": 230
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 381759,
+          "chunk_count": 143,
+          "cross_chunk_node_edges": 924,
+          "minimal_hasse_chunk_edges": 185
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 388010,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 974,
+          "minimal_hasse_chunk_edges": 139
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s4_fixed_cone_tie_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s4",
+      "node_count": 1000,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 306211,
+          "chunk_count": 174,
+          "cross_chunk_node_edges": 879,
+          "minimal_hasse_chunk_edges": 219
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 334303,
+          "chunk_count": 162,
+          "cross_chunk_node_edges": 884,
+          "minimal_hasse_chunk_edges": 203
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 326018,
+          "chunk_count": 141,
+          "cross_chunk_node_edges": 894,
+          "minimal_hasse_chunk_edges": 192
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 367290,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 914,
+          "minimal_hasse_chunk_edges": 181
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 370125,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 941,
+          "minimal_hasse_chunk_edges": 171
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 330505,
+          "chunk_count": 186,
+          "cross_chunk_node_edges": 883,
+          "minimal_hasse_chunk_edges": 233
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 380799,
+          "chunk_count": 143,
+          "cross_chunk_node_edges": 931,
+          "minimal_hasse_chunk_edges": 179
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 429809,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 986,
+          "minimal_hasse_chunk_edges": 137
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase17_s5_fixed_cone_tie_cap12000",
+      "dag_family": "1000node_16cone",
+      "mode": "fixed_cone_tie",
+      "seed": "phase17_s5",
+      "node_count": 1000,
+      "methods": {
+        "theta_0_4_cf": {
+          "peak_live_bytes": 308099,
+          "chunk_count": 172,
+          "cross_chunk_node_edges": 882,
+          "minimal_hasse_chunk_edges": 223
+        },
+        "theta_1_4_cf": {
+          "peak_live_bytes": 359361,
+          "chunk_count": 158,
+          "cross_chunk_node_edges": 890,
+          "minimal_hasse_chunk_edges": 206
+        },
+        "theta_2_4_cf": {
+          "peak_live_bytes": 341288,
+          "chunk_count": 143,
+          "cross_chunk_node_edges": 889,
+          "minimal_hasse_chunk_edges": 183
+        },
+        "theta_3_4_cf": {
+          "peak_live_bytes": 341810,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 899,
+          "minimal_hasse_chunk_edges": 173
+        },
+        "theta_4_4_cf": {
+          "peak_live_bytes": 354903,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 921,
+          "minimal_hasse_chunk_edges": 175
+        },
+        "theta_0_4_ff": {
+          "peak_live_bytes": 330501,
+          "chunk_count": 185,
+          "cross_chunk_node_edges": 894,
+          "minimal_hasse_chunk_edges": 238
+        },
+        "theta_2_4_ff": {
+          "peak_live_bytes": 395251,
+          "chunk_count": 142,
+          "cross_chunk_node_edges": 946,
+          "minimal_hasse_chunk_edges": 180
+        },
+        "theta_4_4_ff": {
+          "peak_live_bytes": 447133,
+          "chunk_count": 136,
+          "cross_chunk_node_edges": 967,
+          "minimal_hasse_chunk_edges": 143
+        }
+      }
+    }
+  ],
+  "receipt_sha256": "5e736c820c09ef9a2a166f539da1af7af24a2e2abd079ff8bc2b081eb01cae07"
+}

@@ -1,0 +1,219 @@
+{
+  "baseline_receipt_sha256": "6cd07543bb9c9104dfd0843aa324c81c938cadc092d60b179837b933e721f76f",
+  "checked_count": 29,
+  "cycle": 8,
+  "drifted": [
+    "das-mathpy-universal-toolkit",
+    "das-self-evolving-orchestrator"
+  ],
+  "drifted_count": 2,
+  "phase": 17,
+  "points_weight": 0.0,
+  "receipt_sha256": "55d63246cdb152659b37389d71e3b75f48a162de69dcce06432653256f318f3f",
+  "repos": [
+    {
+      "baseline_head_sha": "eeea77e048669beec288e19728f15686a17872ba",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "eeea77e048669beec288e19728f15686a17872ba",
+      "repo": "mathpy"
+    },
+    {
+      "baseline_head_sha": "f24638780babca8b01b22c1a0b1b7ea207fdbdd7",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "f24638780babca8b01b22c1a0b1b7ea207fdbdd7",
+      "repo": "H2Q-MicroStream"
+    },
+    {
+      "baseline_head_sha": "4c04f1006ac6bf2116cf204e14a4d1a52e729e00",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "4c04f1006ac6bf2116cf204e14a4d1a52e729e00",
+      "repo": "rlm"
+    },
+    {
+      "baseline_head_sha": "9bccf595766a1dbb4ede3db9ce51ab611e5e0e87",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "9bccf595766a1dbb4ede3db9ce51ab611e5e0e87",
+      "repo": "quat-qec-sim"
+    },
+    {
+      "baseline_head_sha": "c225559f257cbb6562d5622e87a5d079a6baf4bb",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "c225559f257cbb6562d5622e87a5d079a6baf4bb",
+      "repo": "quat-qft-sim"
+    },
+    {
+      "baseline_head_sha": "4921e4f139b7c7c5484b279b60f450f528d9e07b",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "4921e4f139b7c7c5484b279b60f450f528d9e07b",
+      "repo": "das-hypercomplex-matrix-agi"
+    },
+    {
+      "baseline_head_sha": "2e6d38d71e6b62deea61ee579286ff5fed522048",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "2e6d38d71e6b62deea61ee579286ff5fed522048",
+      "repo": "das-tensegrity-os"
+    },
+    {
+      "baseline_head_sha": "83dc66f68072ac3293dd6c72ab621de7d8373044",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "83dc66f68072ac3293dd6c72ab621de7d8373044",
+      "repo": "das-distinction-foundations"
+    },
+    {
+      "baseline_head_sha": "3fdfb49c4cad4fb041fa509c479e2a8702645704",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "3fdfb49c4cad4fb041fa509c479e2a8702645704",
+      "repo": "das-vital-agi"
+    },
+    {
+      "baseline_head_sha": "6f2983fad55ae6f3fdfa364961ff86295685a1f6",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "6f2983fad55ae6f3fdfa364961ff86295685a1f6",
+      "repo": "das-autoevolve-agi"
+    },
+    {
+      "baseline_head_sha": "59b73e2620a9fd5e4edf99ea4677310ffc665f6f",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "59b73e2620a9fd5e4edf99ea4677310ffc665f6f",
+      "repo": "das-quantum-advantage"
+    },
+    {
+      "baseline_head_sha": "3a4fc5491d61435bf30c029e040af5591a41cb1e",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "3a4fc5491d61435bf30c029e040af5591a41cb1e",
+      "repo": "H2Q-Evo"
+    },
+    {
+      "baseline_head_sha": "80f599ce63934f59798230aa5e8ec69771b1a3ee",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "80f599ce63934f59798230aa5e8ec69771b1a3ee",
+      "repo": "H2Q-Transformer"
+    },
+    {
+      "baseline_head_sha": "69548375176141e1444ccbec8920a6d5386be2d7",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "69548375176141e1444ccbec8920a6d5386be2d7",
+      "repo": "QRLM-CUDA"
+    },
+    {
+      "baseline_head_sha": "fb1a2f63cd669322a2f891a1d89ad27521f9a91b",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "fb1a2f63cd669322a2f891a1d89ad27521f9a91b",
+      "repo": "hyperssm-massive-qsim"
+    },
+    {
+      "baseline_head_sha": "2fd602ec4f1fba43ca4d799bfa5b7fbc285f3948",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "2fd602ec4f1fba43ca4d799bfa5b7fbc285f3948",
+      "repo": "DAS-AGI"
+    },
+    {
+      "baseline_head_sha": "f4c521d729116766c60d1c4bafe41a51141a6493",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "f4c521d729116766c60d1c4bafe41a51141a6493",
+      "repo": "das-mobius-forcing-confinement"
+    },
+    {
+      "baseline_head_sha": "1448992b0c0e0465dedb5d41799966252a474a7c",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "1448992b0c0e0465dedb5d41799966252a474a7c",
+      "repo": "das-unified-ql-agi"
+    },
+    {
+      "baseline_head_sha": "723df42a874419e94cfb525a60aee5dc8c8350b5",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "723df42a874419e94cfb525a60aee5dc8c8350b5",
+      "repo": "qwen4-hyperstream"
+    },
+    {
+      "baseline_head_sha": "281db5c27fa6b899e0194749d0effe15b15babcd",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "281db5c27fa6b899e0194749d0effe15b15babcd",
+      "repo": "manhua-agi-roadmap-and-audits"
+    },
+    {
+      "baseline_head_sha": "63a59398fc15516e5105d38b59f26a6133f0b98a",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "63a59398fc15516e5105d38b59f26a6133f0b98a",
+      "repo": "HyperSSM"
+    },
+    {
+      "baseline_head_sha": "d54c71eaa00c6a79259eea4c52b29ec0fa08ce1e",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "d54c71eaa00c6a79259eea4c52b29ec0fa08ce1e",
+      "repo": "Xinghan-Project"
+    },
+    {
+      "baseline_head_sha": "997ff6cedcf9d061b3c3f32edf6c616a3306e87a",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "997ff6cedcf9d061b3c3f32edf6c616a3306e87a",
+      "repo": "finite-simple-group-obstruction-forcing"
+    },
+    {
+      "baseline_head_sha": "75a8b432724fafee46a91f142093435908af45df",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "75a8b432724fafee46a91f142093435908af45df",
+      "repo": "goldbach-verified-lean4-proofs"
+    },
+    {
+      "baseline_head_sha": "47e1687a1cd08757fc80e2c81fe171a6dd86ecf9",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "47e1687a1cd08757fc80e2c81fe171a6dd86ecf9",
+      "repo": "gr-qc"
+    },
+    {
+      "baseline_head_sha": "3499dfb5e19eae8af91900e5fe8e4328da9d177f",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "3499dfb5e19eae8af91900e5fe8e4328da9d177f",
+      "repo": "math-preprints"
+    },
+    {
+      "baseline_head_sha": "adcdc1aaf73eb1ee8df46b55226e5ca613d87f31",
+      "default_branch": "main",
+      "drifted": false,
+      "live_head_sha": "adcdc1aaf73eb1ee8df46b55226e5ca613d87f31",
+      "repo": "open-math-agents"
+    },
+    {
+      "baseline_head_sha": "60b606a1930109a00f74f14429056bb157ad3262",
+      "default_branch": "main",
+      "drifted": true,
+      "live_head_sha": "1aacbfd3208dca7258ed1796d674739dba5b9b78",
+      "repo": "das-mathpy-universal-toolkit"
+    },
+    {
+      "baseline_head_sha": "06ef9ffdff3f7b5c149378ac28d721aaffe1703b",
+      "default_branch": "main",
+      "drifted": true,
+      "live_head_sha": "5420000b6ba45b6c0f217d1a199ba13a0dd331f3",
+      "repo": "das-self-evolving-orchestrator"
+    }
+  ],
+  "schema": "phase17_29repo_drift_check.v1"
+}

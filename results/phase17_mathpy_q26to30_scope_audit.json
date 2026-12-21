@@ -1,0 +1,225 @@
+{
+  "contents_pdf_count": 749,
+  "cycle": 8,
+  "families": [
+    {
+      "base_toolkit_mapping": [
+        "M16",
+        "M17"
+      ],
+      "doc": "lean/docs/261.md",
+      "doc_bytes": 1085,
+      "doc_lines": 17,
+      "doc_sha256": "05afb984b4c333c19850e62fbd2a7a119784802e9ff506809ec30e4cd42a4126",
+      "family_id": "261",
+      "formalized_in": [],
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "../preprints/Pure-Point-Spectrum-for-the-Two-Dimensional-Anderson-Model-at-Every-Positive-Disorder-September-23-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "prior_cev_score": 0.7075,
+      "queue_rank": 26,
+      "queued_for": [
+        "M36 (Cycle 9 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The linked formalization proves a supporting spectral statement for the nearest-neighbor Anderson operator on $\\mathbb Z^2$. For every disorder strength $h>0$ with independent site potentials uniform on $[-h,h]$, it constructs the bounded\u2026",
+        "This selected statement identifies the spectral set. It does not assert the pure-point spectral type claimed in the accompanying paper."
+      ],
+      "title_line": "Localization and delocalization in the Anderson model",
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M01",
+        "M09",
+        "M16",
+        "M17"
+      ],
+      "doc": "lean/docs/280.md",
+      "doc_bytes": 1162,
+      "doc_lines": 17,
+      "doc_sha256": "0958014bafcb7baa254378b37d31b5a54360b3de237cbc5e4f6be14afa8789b0",
+      "family_id": "280",
+      "formalized_in": [],
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "../preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "prior_cev_score": 0.7075,
+      "queue_rank": 27,
+      "queued_for": [
+        "M36 (Cycle 9 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The linked formalization proves the first construction step relating strongly rational unitary vertex operator algebras to conformal nets. For a simple unitary strongly rational vertex operator algebra, it establishes polynomial energy\u2026",
+        "The selected statement does not include complete rationality of the net, unitarizability of all simple modules, the braided tensor equivalence, or the classification of local extensions described in the paper."
+      ],
+      "title_line": "Unitary vertex operator algebras and conformal nets",
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M01",
+        "M09"
+      ],
+      "doc": "lean/docs/287.md",
+      "doc_bytes": 950,
+      "doc_lines": 15,
+      "doc_sha256": "ca07a1fdca2d809111fd375ed2207bfdbd52976a12b26b167b3ba766b2f11221",
+      "family_id": "287",
+      "formalized_in": [],
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "../preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "prior_cev_score": 0.7075,
+      "queue_rank": 28,
+      "queued_for": [
+        "M36 (Cycle 9 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The free group factor problem asks whether the von Neumann algebras of free groups of different ranks are isomorphic. The formalization proves that interpolated free group factors with any parameters $r,s>1$, including the infinite\u2026",
+        "| Isomorphism of all interpolated free group factors | [InterpolatedFactors.lean](../ComparatorChallenges/InterpolatedFactors.lean) |"
+      ],
+      "title_line": "Isomorphism of the free group factors",
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M02",
+        "M09",
+        "M10"
+      ],
+      "doc": "lean/docs/295.md",
+      "doc_bytes": 949,
+      "doc_lines": 15,
+      "doc_sha256": "e9d070126e226f55f07cdbaee5ce5ced8c660c7cda31ca0c7868c722f874f629",
+      "family_id": "295",
+      "formalized_in": [],
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "../preprints/Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "prior_cev_score": 0.7075,
+      "queue_rank": 29,
+      "queued_for": [
+        "M36 (Cycle 9 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The formalization proves vanishing of bounded Hochschild cohomology in every degree at least two for a complex von Neumann algebra with coefficients in itself. Every bounded multilinear cocycle of such a degree is the Hochschild\u2026",
+        "| Bounded primitives for all Hochschild cocycles of degree at least two | [KadisonRingrose.lean](../ComparatorChallenges/KadisonRingrose.lean) |"
+      ],
+      "title_line": "The Kadison\u2013Ringrose cohomology conjecture",
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M02",
+        "M17"
+      ],
+      "doc": "lean/docs/317.md",
+      "doc_bytes": 1158,
+      "doc_lines": 17,
+      "doc_sha256": "3cd6360f128b3873567572fc77537e308a203bb91f7c4ae250fee90336bff114",
+      "family_id": "317",
+      "formalized_in": [],
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "../preprints/Thomason-Model-Structures-in-Every-Strict-Higher-Dimension-September-25-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "prior_cev_score": 0.7075,
+      "queue_rank": 30,
+      "queued_for": [
+        "M36 (Cycle 9 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The formalization proves the higher-dimensional Thomason model-structure theorem for small strict globular $n$-categories in every positive finite dimension and in dimension $\\omega$. Each category has the stated proper combinatorial\u2026",
+        "The selected statements also identify weak equivalences by the Street nerve in all these dimensions. Thus the constructions model the homotopy theory of spaces throughout the stated range."
+      ],
+      "title_line": "Thomason model structures in all strict higher dimensions",
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1
+    }
+  ],
+  "family_count": 5,
+  "mathpy_commit": "eeea77e048669beec288e19728f15686a17872ba",
+  "mathpy_repo": "makai891124-prog/mathpy",
+  "matrix_counts": {
+    "--": 0,
+    "-C": 1,
+    "Y-": 0,
+    "YC": 4
+  },
+  "phase": 17,
+  "points_weight": 0.0,
+  "queue_slice": "triage_queue_top30[25:30] (completes 30/30 top-30 audit)",
+  "receipt_sha256": "e8a6a08ca69a60165f6d49b1ef10298288f97aaf4cda42e11ab708a5ff1e42ef",
+  "schema": "phase17_mathpy_q26to30_scope_audit.v1",
+  "unique_pdf_count": 5,
+  "yaml_pdf_count": 199
+}
