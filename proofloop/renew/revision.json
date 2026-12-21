@@ -1,0 +1,280 @@
+{
+ "training": {
+  "economy": {
+   "scores": {
+    "eager": {
+     "probes": 11705,
+     "opportunities": 4080,
+     "n": 11705
+    },
+    "tree": {
+     "defer": 7608,
+     "guard": 2607,
+     "probes": 1490,
+     "opportunities": 4080,
+     "n": 11705,
+     "missing": 1355,
+     "miss_actor": 1006,
+     "first_actor": 541,
+     "miss_partial": 111,
+     "miss_edit": 100,
+     "miss_cold": 138,
+     "first_partial": 9,
+     "first_edit": 16
+    },
+    "full": {
+     "probes": 5366,
+     "reads": 48294,
+     "reuse_yes": 1698,
+     "reuse_unknown": 4641,
+     "opportunities": 4080,
+     "n": 11705
+    },
+    "guards": {
+     "probes": 9098,
+     "guard": 2607,
+     "opportunities": 4080,
+     "n": 11705
+    },
+    "trace": {
+     "probes": 3854,
+     "reads": 28375,
+     "reuse_unknown": 5366,
+     "reuse_yes": 2485,
+     "opportunities": 4080,
+     "n": 11705
+    },
+    "combined": {
+     "probes": 3013,
+     "reads": 21609,
+     "guard": 2607,
+     "reuse_unknown": 5366,
+     "reuse_yes": 719,
+     "opportunities": 4080,
+     "n": 11705
+    }
+   },
+   "paid_after": 162647
+  },
+  "society": {
+   "scores": {
+    "eager": {
+     "probes": 11663,
+     "opportunities": 4080,
+     "n": 11663
+    },
+    "tree": {
+     "defer": 7463,
+     "guard": 2705,
+     "probes": 1495,
+     "opportunities": 4080,
+     "n": 11663,
+     "missing": 1278,
+     "miss_actor": 1017,
+     "first_actor": 591,
+     "miss_partial": 87,
+     "miss_cold": 97,
+     "miss_edit": 77,
+     "first_edit": 16,
+     "first_partial": 16
+    },
+    "full": {
+     "probes": 5204,
+     "reads": 46836,
+     "reuse_yes": 1825,
+     "reuse_unknown": 4634,
+     "opportunities": 4080,
+     "n": 11663
+    },
+    "guards": {
+     "probes": 8958,
+     "guard": 2705,
+     "opportunities": 4080,
+     "n": 11663
+    },
+    "trace": {
+     "probes": 3737,
+     "reads": 27425,
+     "reuse_unknown": 5346,
+     "reuse_yes": 2580,
+     "opportunities": 4080,
+     "n": 11663
+    },
+    "combined": {
+     "probes": 2870,
+     "reads": 20431,
+     "guard": 2705,
+     "reuse_unknown": 5346,
+     "reuse_yes": 742,
+     "opportunities": 4080,
+     "n": 11663
+    }
+   },
+   "paid_after": 162185
+  },
+  "field": {
+   "scores": {
+    "eager": {
+     "probes": 12704,
+     "opportunities": 4114,
+     "n": 12704
+    },
+    "tree": {
+     "defer": 8029,
+     "guard": 2684,
+     "probes": 1991,
+     "opportunities": 4114,
+     "n": 12704,
+     "missing": 1333,
+     "miss_actor": 1030,
+     "first_actor": 575,
+     "miss_partial": 85,
+     "miss_cold": 116,
+     "miss_edit": 102,
+     "first_partial": 7,
+     "first_edit": 24
+    },
+    "full": {
+     "probes": 5696,
+     "reads": 51264,
+     "reuse_yes": 1819,
+     "reuse_unknown": 5189,
+     "opportunities": 4114,
+     "n": 12704
+    },
+    "guards": {
+     "probes": 10020,
+     "guard": 2684,
+     "opportunities": 4114,
+     "n": 12704
+    },
+    "trace": {
+     "probes": 4145,
+     "reads": 29796,
+     "reuse_unknown": 6011,
+     "reuse_yes": 2548,
+     "opportunities": 4114,
+     "n": 12704
+    },
+    "combined": {
+     "probes": 3292,
+     "reads": 22986,
+     "guard": 2684,
+     "reuse_unknown": 6011,
+     "reuse_yes": 717,
+     "opportunities": 4114,
+     "n": 12704
+    }
+   },
+   "paid_after": 163706
+  }
+ },
+ "rounds": [
+  {
+   "costs": {
+    "eager": [
+     0,
+     11705,
+     0
+    ],
+    "tree": [
+     1355,
+     1490,
+     0
+    ],
+    "full": [
+     0,
+     5366,
+     48294
+    ],
+    "guards": [
+     0,
+     9098,
+     0
+    ],
+    "trace": [
+     0,
+     3854,
+     28375
+    ],
+    "combined": [
+     0,
+     3013,
+     21609
+    ]
+   },
+   "best": "combined"
+  },
+  {
+   "costs": {
+    "eager": [
+     0,
+     23368,
+     0
+    ],
+    "tree": [
+     2633,
+     2985,
+     0
+    ],
+    "full": [
+     0,
+     10570,
+     95130
+    ],
+    "guards": [
+     0,
+     18056,
+     0
+    ],
+    "trace": [
+     0,
+     7591,
+     55800
+    ],
+    "combined": [
+     0,
+     5883,
+     42040
+    ]
+   },
+   "best": "combined"
+  },
+  {
+   "costs": {
+    "eager": [
+     0,
+     36072,
+     0
+    ],
+    "tree": [
+     3966,
+     4976,
+     0
+    ],
+    "full": [
+     0,
+     16266,
+     146394
+    ],
+    "guards": [
+     0,
+     28076,
+     0
+    ],
+    "trace": [
+     0,
+     11736,
+     85596
+    ],
+    "combined": [
+     0,
+     9175,
+     65026
+    ]
+   },
+   "best": "combined"
+  }
+ ],
+ "decision": "combined"
+}

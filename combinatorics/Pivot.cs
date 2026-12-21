@@ -48,6 +48,6 @@ public sealed partial class TradeFrontier {
                 .ToArray();
     if ((long)(l[0].Count + l[1].Count) * l[2].Count > 1250000000)
       throw new ArgumentException("pair memory");
-    Explore(l, 110000, round, balanced);
+    Explore(l, 123000, round, balanced);
   }
 }
