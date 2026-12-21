@@ -1,0 +1,866 @@
+{
+  "batches": {
+    "concrete": {
+      "actions": {
+        "both": 3,
+        "knn": 45
+      },
+      "beats_controls": false,
+      "metrics": {
+        "all": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 0,
+          "maximize": 282805,
+          "minimize": 183316,
+          "total": 466121,
+          "wins": 0
+        },
+        "both": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 16,
+          "maximize": 257721,
+          "minimize": 185553,
+          "total": 443274,
+          "wins": 16
+        },
+        "far": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 9,
+          "maximize": 356208,
+          "minimize": 267322,
+          "total": 623530,
+          "wins": 30
+        },
+        "fresh": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 16,
+          "maximize": 257721,
+          "minimize": 185553,
+          "total": 443274,
+          "wins": 16
+        },
+        "full_history": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 15,
+          "maximize": 277294,
+          "minimize": 197736,
+          "total": 475030,
+          "wins": 18
+        },
+        "joint": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 0,
+          "maximize": 282805,
+          "minimize": 183316,
+          "total": 466121,
+          "wins": 0
+        },
+        "knn": {
+          "accepted": true,
+          "exact": 1,
+          "losses": 0,
+          "maximize": 308711,
+          "minimize": 184582,
+          "total": 493293,
+          "wins": 2
+        },
+        "local": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 9,
+          "maximize": 387440,
+          "minimize": 211258,
+          "total": 598698,
+          "wins": 18
+        },
+        "mass": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 11,
+          "maximize": 249502,
+          "minimize": 209679,
+          "total": 459181,
+          "wins": 12
+        },
+        "previous": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 10,
+          "maximize": 354822,
+          "minimize": 248063,
+          "total": 602885,
+          "wins": 18
+        },
+        "prior": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 14,
+          "maximize": 257721,
+          "minimize": 188589,
+          "total": 446310,
+          "wins": 16
+        },
+        "random": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 10,
+          "maximize": 390791,
+          "minimize": 270177,
+          "total": 660968,
+          "wins": 29
+        },
+        "score.0": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 2,
+          "maximize": 671318,
+          "minimize": 291263,
+          "total": 962581,
+          "wins": 35
+        },
+        "score.10": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 2,
+          "maximize": 725086,
+          "minimize": 346706,
+          "total": 1071792,
+          "wins": 39
+        },
+        "score.11": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 8,
+          "maximize": 464605,
+          "minimize": 296884,
+          "total": 761489,
+          "wins": 33
+        },
+        "score.5": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 3,
+          "maximize": 709253,
+          "minimize": 275334,
+          "total": 984587,
+          "wins": 33
+        },
+        "ucb": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 9,
+          "maximize": 453262,
+          "minimize": 295645,
+          "total": 748907,
+          "wins": 26
+        }
+      },
+      "paid": 17280,
+      "per_trial": 18,
+      "regret": [
+        11861,
+        25675,
+        6209,
+        24240,
+        7141,
+        4114,
+        15709,
+        33208,
+        2782,
+        4114,
+        5694,
+        0,
+        4919,
+        23759,
+        5742,
+        13675,
+        9387,
+        11089,
+        9219,
+        10471,
+        6447,
+        10471,
+        12270,
+        4114,
+        2782,
+        18442,
+        8863,
+        11966,
+        8863,
+        20793,
+        2782,
+        8847,
+        4903,
+        6606,
+        1231,
+        4114,
+        7056,
+        4114,
+        9972,
+        4114,
+        7056,
+        6606,
+        13733,
+        14079,
+        13543,
+        6606,
+        5152,
+        11588
+      ]
+    },
+    "energy": {
+      "actions": {
+        "knn": 48
+      },
+      "beats_controls": false,
+      "metrics": {
+        "all": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 0,
+          "maximize": 104531,
+          "minimize": 62609,
+          "total": 167140,
+          "wins": 0
+        },
+        "both": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 11,
+          "maximize": 104154,
+          "minimize": 40716,
+          "total": 144870,
+          "wins": 8
+        },
+        "far": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 6,
+          "maximize": 214209,
+          "minimize": 103790,
+          "total": 317999,
+          "wins": 33
+        },
+        "fresh": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 9,
+          "maximize": 84335,
+          "minimize": 94826,
+          "total": 179161,
+          "wins": 11
+        },
+        "full_history": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 10,
+          "maximize": 99489,
+          "minimize": 76386,
+          "total": 175875,
+          "wins": 12
+        },
+        "joint": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 0,
+          "maximize": 104531,
+          "minimize": 62609,
+          "total": 167140,
+          "wins": 0
+        },
+        "knn": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 0,
+          "maximize": 104531,
+          "minimize": 62609,
+          "total": 167140,
+          "wins": 0
+        },
+        "local": {
+          "accepted": false,
+          "exact": 4,
+          "losses": 8,
+          "maximize": 112941,
+          "minimize": 248588,
+          "total": 361529,
+          "wins": 17
+        },
+        "mass": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 9,
+          "maximize": 84335,
+          "minimize": 94826,
+          "total": 179161,
+          "wins": 11
+        },
+        "previous": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 7,
+          "maximize": 278081,
+          "minimize": 163794,
+          "total": 441875,
+          "wins": 22
+        },
+        "prior": {
+          "accepted": false,
+          "exact": 3,
+          "losses": 0,
+          "maximize": 104531,
+          "minimize": 62609,
+          "total": 167140,
+          "wins": 0
+        },
+        "random": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 3,
+          "maximize": 242060,
+          "minimize": 164168,
+          "total": 406228,
+          "wins": 34
+        },
+        "score.0": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 2,
+          "maximize": 418388,
+          "minimize": 389455,
+          "total": 807843,
+          "wins": 42
+        },
+        "score.10": {
+          "accepted": true,
+          "exact": 0,
+          "losses": 0,
+          "maximize": 592962,
+          "minimize": 431786,
+          "total": 1024748,
+          "wins": 47
+        },
+        "score.11": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 2,
+          "maximize": 452896,
+          "minimize": 178808,
+          "total": 631704,
+          "wins": 42
+        },
+        "score.5": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 3,
+          "maximize": 396469,
+          "minimize": 386786,
+          "total": 783255,
+          "wins": 42
+        },
+        "ucb": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 5,
+          "maximize": 209544,
+          "minimize": 180709,
+          "total": 390253,
+          "wins": 25
+        }
+      },
+      "paid": 17280,
+      "per_trial": 18,
+      "regret": [
+        0,
+        6255,
+        108,
+        6525,
+        1051,
+        7280,
+        2103,
+        971,
+        960,
+        1645,
+        2049,
+        17552,
+        11782,
+        8439,
+        108,
+        6255,
+        1051,
+        1645,
+        108,
+        1618,
+        1051,
+        5419,
+        971,
+        1645,
+        11728,
+        5419,
+        3154,
+        971,
+        2103,
+        4961,
+        1051,
+        377,
+        162,
+        4853,
+        0,
+        0,
+        11162,
+        2669,
+        6579,
+        377,
+        2157,
+        890,
+        960,
+        6821,
+        2049,
+        3074,
+        162,
+        8870
+      ]
+    },
+    "estate": {
+      "actions": {
+        "both": 1,
+        "knn": 47
+      },
+      "beats_controls": false,
+      "metrics": {
+        "all": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 0,
+          "maximize": 1024842,
+          "minimize": 112199,
+          "total": 1137041,
+          "wins": 0
+        },
+        "both": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 9,
+          "maximize": 1104095,
+          "minimize": 102826,
+          "total": 1206921,
+          "wins": 14
+        },
+        "far": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 6,
+          "maximize": 1200910,
+          "minimize": 131304,
+          "total": 1332214,
+          "wins": 27
+        },
+        "fresh": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 9,
+          "maximize": 1104095,
+          "minimize": 102826,
+          "total": 1206921,
+          "wins": 14
+        },
+        "full_history": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 1,
+          "maximize": 1036125,
+          "minimize": 114201,
+          "total": 1150326,
+          "wins": 3
+        },
+        "joint": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 0,
+          "maximize": 1024842,
+          "minimize": 112199,
+          "total": 1137041,
+          "wins": 0
+        },
+        "knn": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 0,
+          "maximize": 1024842,
+          "minimize": 112199,
+          "total": 1137041,
+          "wins": 0
+        },
+        "local": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 6,
+          "maximize": 1037033,
+          "minimize": 191722,
+          "total": 1228755,
+          "wins": 25
+        },
+        "mass": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 9,
+          "maximize": 1051500,
+          "minimize": 121661,
+          "total": 1173161,
+          "wins": 11
+        },
+        "previous": {
+          "accepted": false,
+          "exact": 2,
+          "losses": 7,
+          "maximize": 1041492,
+          "minimize": 193817,
+          "total": 1235309,
+          "wins": 20
+        },
+        "prior": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 8,
+          "maximize": 1087535,
+          "minimize": 104464,
+          "total": 1191999,
+          "wins": 11
+        },
+        "random": {
+          "accepted": false,
+          "exact": 4,
+          "losses": 12,
+          "maximize": 1014833,
+          "minimize": 182076,
+          "total": 1196909,
+          "wins": 28
+        },
+        "score.0": {
+          "accepted": false,
+          "exact": 5,
+          "losses": 8,
+          "maximize": 1131302,
+          "minimize": 271066,
+          "total": 1402368,
+          "wins": 35
+        },
+        "score.10": {
+          "accepted": false,
+          "exact": 6,
+          "losses": 6,
+          "maximize": 1119655,
+          "minimize": 296816,
+          "total": 1416471,
+          "wins": 37
+        },
+        "score.11": {
+          "accepted": false,
+          "exact": 1,
+          "losses": 9,
+          "maximize": 1118926,
+          "minimize": 114654,
+          "total": 1233580,
+          "wins": 19
+        },
+        "score.5": {
+          "accepted": false,
+          "exact": 4,
+          "losses": 6,
+          "maximize": 1168246,
+          "minimize": 271521,
+          "total": 1439767,
+          "wins": 37
+        },
+        "ucb": {
+          "accepted": false,
+          "exact": 4,
+          "losses": 8,
+          "maximize": 981893,
+          "minimize": 189265,
+          "total": 1171158,
+          "wins": 23
+        }
+      },
+      "paid": 17280,
+      "per_trial": 18,
+      "regret": [
+        3276,
+        42311,
+        3276,
+        50318,
+        3640,
+        35669,
+        5278,
+        45314,
+        6187,
+        39945,
+        4823,
+        52775,
+        4186,
+        49318,
+        3276,
+        54322,
+        4732,
+        35669,
+        8280,
+        35942,
+        4823,
+        58690,
+        4732,
+        39945,
+        4186,
+        35669,
+        4823,
+        43130,
+        6460,
+        39945,
+        3640,
+        49318,
+        4914,
+        49409,
+        3640,
+        57416,
+        3640,
+        49682,
+        4186,
+        35669,
+        10009,
+        43130,
+        3276,
+        35942,
+        3276,
+        45314,
+        3640,
+        0
+      ]
+    },
+    "power": {
+      "actions": {
+        "both": 2,
+        "knn": 46
+      },
+      "beats_controls": false,
+      "metrics": {
+        "all": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 0,
+          "maximize": 204091,
+          "minimize": 213257,
+          "total": 417348,
+          "wins": 0
+        },
+        "both": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 9,
+          "maximize": 171098,
+          "minimize": 232992,
+          "total": 404090,
+          "wins": 12
+        },
+        "far": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 2,
+          "maximize": 328066,
+          "minimize": 291204,
+          "total": 619270,
+          "wins": 38
+        },
+        "fresh": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 9,
+          "maximize": 171098,
+          "minimize": 232992,
+          "total": 404090,
+          "wins": 12
+        },
+        "full_history": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 7,
+          "maximize": 169548,
+          "minimize": 255589,
+          "total": 425137,
+          "wins": 14
+        },
+        "joint": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 0,
+          "maximize": 204091,
+          "minimize": 213257,
+          "total": 417348,
+          "wins": 0
+        },
+        "knn": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 1,
+          "maximize": 204091,
+          "minimize": 207840,
+          "total": 411931,
+          "wins": 0
+        },
+        "local": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 4,
+          "maximize": 246584,
+          "minimize": 263551,
+          "total": 510135,
+          "wins": 26
+        },
+        "mass": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 9,
+          "maximize": 186291,
+          "minimize": 218836,
+          "total": 405127,
+          "wins": 9
+        },
+        "previous": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 3,
+          "maximize": 319005,
+          "minimize": 321510,
+          "total": 640515,
+          "wins": 22
+        },
+        "prior": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 8,
+          "maximize": 176900,
+          "minimize": 232992,
+          "total": 409892,
+          "wins": 12
+        },
+        "random": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 4,
+          "maximize": 369588,
+          "minimize": 292911,
+          "total": 662499,
+          "wins": 38
+        },
+        "score.0": {
+          "accepted": true,
+          "exact": 0,
+          "losses": 0,
+          "maximize": 489034,
+          "minimize": 427296,
+          "total": 916330,
+          "wins": 41
+        },
+        "score.10": {
+          "accepted": true,
+          "exact": 0,
+          "losses": 0,
+          "maximize": 528172,
+          "minimize": 468529,
+          "total": 996701,
+          "wins": 44
+        },
+        "score.11": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 3,
+          "maximize": 368821,
+          "minimize": 296739,
+          "total": 665560,
+          "wins": 40
+        },
+        "score.5": {
+          "accepted": true,
+          "exact": 0,
+          "losses": 0,
+          "maximize": 502385,
+          "minimize": 442051,
+          "total": 944436,
+          "wins": 41
+        },
+        "ucb": {
+          "accepted": false,
+          "exact": 0,
+          "losses": 3,
+          "maximize": 323604,
+          "minimize": 271932,
+          "total": 595536,
+          "wins": 29
+        }
+      },
+      "paid": 17280,
+      "per_trial": 18,
+      "regret": [
+        6556,
+        13907,
+        8066,
+        4689,
+        11775,
+        7589,
+        8662,
+        8159,
+        9801,
+        16437,
+        7934,
+        12172,
+        7086,
+        5801,
+        8715,
+        15139,
+        13192,
+        10477,
+        7974,
+        12318,
+        6940,
+        11126,
+        6821,
+        6172,
+        8331,
+        1139,
+        11205,
+        8079,
+        9483,
+        1126,
+        11020,
+        3854,
+        7272,
+        8980,
+        7364,
+        18570,
+        9007,
+        3748,
+        6742,
+        3815,
+        9669,
+        7483,
+        14477,
+        6583,
+        8225,
+        12980,
+        6940,
+        3748
+      ]
+    }
+  },
+  "pins": {
+    "concrete": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7",
+    "energy": "499441eee27929a4b00417f58fd8c63c9cc14b8a71520cd0dd27fcb626738351",
+    "estate": "aa437bdac3ca23200258a0a58d251c0af90651aeaf7c7a07aaa714f0f9f25e2c",
+    "power": "cc7b2a4977c0a44e8221c91d9a7e5746b3c68186cff7e5c61c70af6432b98c7a"
+  },
+  "promote": false
+}

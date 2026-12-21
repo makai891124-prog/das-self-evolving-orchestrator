@@ -1,0 +1,574 @@
+{
+  "pins": {
+    "airfoil": "5c7767ba53ad827d3f48ba1eb9434117f4892df8f10bc4c99e118a9e8a7ae07c",
+    "yacht": "aa52b68f88c4bb552187a53ef4c5753fa178f6a36035a3771c5bc04e078487ac",
+    "hardware": "5043f19d06e6dbfd4b9640596c92eb26d6fdecabeefab98437fb07a27d748b70",
+    "wine": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4"
+  },
+  "batches": {
+    "airfoil": {
+      "metrics": {
+        "random": {
+          "total": 804349,
+          "minimize": 469319,
+          "maximize": 335030,
+          "exact": 1,
+          "wins": 24,
+          "losses": 14,
+          "accepted": false
+        },
+        "far": {
+          "total": 707127,
+          "minimize": 358218,
+          "maximize": 348909,
+          "exact": 0,
+          "wins": 21,
+          "losses": 18,
+          "accepted": false
+        },
+        "local": {
+          "total": 813295,
+          "minimize": 506098,
+          "maximize": 307197,
+          "exact": 1,
+          "wins": 17,
+          "losses": 13,
+          "accepted": false
+        },
+        "mass": {
+          "total": 644090,
+          "minimize": 390221,
+          "maximize": 253869,
+          "exact": 2,
+          "wins": 3,
+          "losses": 12,
+          "accepted": false
+        },
+        "both": {
+          "total": 577721,
+          "minimize": 266334,
+          "maximize": 311387,
+          "exact": 2,
+          "wins": 10,
+          "losses": 17,
+          "accepted": false
+        },
+        "score.5": {
+          "total": 1013181,
+          "minimize": 634878,
+          "maximize": 378303,
+          "exact": 0,
+          "wins": 25,
+          "losses": 8,
+          "accepted": false
+        },
+        "score.0": {
+          "total": 1023093,
+          "minimize": 629098,
+          "maximize": 393995,
+          "exact": 0,
+          "wins": 25,
+          "losses": 8,
+          "accepted": false
+        },
+        "score.10": {
+          "total": 1077402,
+          "minimize": 655553,
+          "maximize": 421849,
+          "exact": 0,
+          "wins": 30,
+          "losses": 10,
+          "accepted": false
+        },
+        "score.11": {
+          "total": 633244,
+          "minimize": 302566,
+          "maximize": 330678,
+          "exact": 1,
+          "wins": 22,
+          "losses": 17,
+          "accepted": false
+        },
+        "knn": {
+          "total": 571005,
+          "minimize": 282175,
+          "maximize": 288830,
+          "exact": 1,
+          "wins": 9,
+          "losses": 17,
+          "accepted": false
+        },
+        "all": {
+          "total": 742579,
+          "minimize": 432539,
+          "maximize": 310040,
+          "exact": 2,
+          "wins": 0,
+          "losses": 0,
+          "accepted": false
+        },
+        "no_intervention": {
+          "total": 574184,
+          "minimize": 280655,
+          "maximize": 293529,
+          "exact": 1,
+          "wins": 11,
+          "losses": 18,
+          "accepted": false
+        },
+        "intervention_only": {
+          "total": 666188,
+          "minimize": 365727,
+          "maximize": 300461,
+          "exact": 2,
+          "wins": 4,
+          "losses": 9,
+          "accepted": false
+        },
+        "ucb": {
+          "total": 720833,
+          "minimize": 424262,
+          "maximize": 296571,
+          "exact": 3,
+          "wins": 18,
+          "losses": 12,
+          "accepted": false
+        }
+      },
+      "traces": "aacecbf459af8cf37af15bf3355c4799794397aa06a3031c0b2896c5f704d635",
+      "trials": 48,
+      "paid_per_arm": 864,
+      "total_paid": 8640,
+      "chosen": {
+        "mass": 30,
+        "score.5": 3,
+        "far": 3,
+        "score.0": 6,
+        "both": 6
+      },
+      "beats_every_control": false
+    },
+    "yacht": {
+      "metrics": {
+        "random": {
+          "total": 516841,
+          "minimize": 3074,
+          "maximize": 513767,
+          "exact": 5,
+          "wins": 25,
+          "losses": 17,
+          "accepted": false
+        },
+        "far": {
+          "total": 430329,
+          "minimize": 2961,
+          "maximize": 427368,
+          "exact": 5,
+          "wins": 28,
+          "losses": 12,
+          "accepted": false
+        },
+        "local": {
+          "total": 321086,
+          "minimize": 2417,
+          "maximize": 318669,
+          "exact": 6,
+          "wins": 14,
+          "losses": 14,
+          "accepted": false
+        },
+        "mass": {
+          "total": 277246,
+          "minimize": 1984,
+          "maximize": 275262,
+          "exact": 7,
+          "wins": 0,
+          "losses": 9,
+          "accepted": false
+        },
+        "both": {
+          "total": 352988,
+          "minimize": 2176,
+          "maximize": 350812,
+          "exact": 9,
+          "wins": 16,
+          "losses": 18,
+          "accepted": false
+        },
+        "score.5": {
+          "total": 992724,
+          "minimize": 8233,
+          "maximize": 984491,
+          "exact": 1,
+          "wins": 34,
+          "losses": 2,
+          "accepted": false
+        },
+        "score.0": {
+          "total": 995559,
+          "minimize": 7656,
+          "maximize": 987903,
+          "exact": 1,
+          "wins": 34,
+          "losses": 1,
+          "accepted": false
+        },
+        "score.10": {
+          "total": 1256207,
+          "minimize": 18970,
+          "maximize": 1237237,
+          "exact": 1,
+          "wins": 40,
+          "losses": 1,
+          "accepted": false
+        },
+        "score.11": {
+          "total": 692226,
+          "minimize": 1568,
+          "maximize": 690658,
+          "exact": 7,
+          "wins": 22,
+          "losses": 14,
+          "accepted": false
+        },
+        "knn": {
+          "total": 280949,
+          "minimize": 1744,
+          "maximize": 279205,
+          "exact": 6,
+          "wins": 6,
+          "losses": 19,
+          "accepted": false
+        },
+        "all": {
+          "total": 512031,
+          "minimize": 2128,
+          "maximize": 509903,
+          "exact": 5,
+          "wins": 0,
+          "losses": 0,
+          "accepted": false
+        },
+        "no_intervention": {
+          "total": 329962,
+          "minimize": 2176,
+          "maximize": 327786,
+          "exact": 6,
+          "wins": 11,
+          "losses": 14,
+          "accepted": false
+        },
+        "intervention_only": {
+          "total": 393029,
+          "minimize": 2449,
+          "maximize": 390580,
+          "exact": 7,
+          "wins": 13,
+          "losses": 8,
+          "accepted": false
+        },
+        "ucb": {
+          "total": 663354,
+          "minimize": 5701,
+          "maximize": 657653,
+          "exact": 4,
+          "wins": 21,
+          "losses": 9,
+          "accepted": false
+        }
+      },
+      "traces": "eb15e0a528a72524992d99f07893e3923bc2cf48668f7d659d348752148e727d",
+      "trials": 48,
+      "paid_per_arm": 864,
+      "total_paid": 8640,
+      "chosen": {
+        "score.0": 5,
+        "score.5": 4,
+        "mass": 39
+      },
+      "beats_every_control": false
+    },
+    "hardware": {
+      "metrics": {
+        "random": {
+          "total": 1298776,
+          "minimize": 9002,
+          "maximize": 1289774,
+          "exact": 11,
+          "wins": 14,
+          "losses": 22,
+          "accepted": false
+        },
+        "far": {
+          "total": 262233,
+          "minimize": 14857,
+          "maximize": 247376,
+          "exact": 14,
+          "wins": 12,
+          "losses": 20,
+          "accepted": false
+        },
+        "local": {
+          "total": 1572205,
+          "minimize": 8654,
+          "maximize": 1563551,
+          "exact": 8,
+          "wins": 13,
+          "losses": 21,
+          "accepted": false
+        },
+        "mass": {
+          "total": 466256,
+          "minimize": 4019,
+          "maximize": 462237,
+          "exact": 21,
+          "wins": 1,
+          "losses": 27,
+          "accepted": false
+        },
+        "both": {
+          "total": 231811,
+          "minimize": 6027,
+          "maximize": 225784,
+          "exact": 16,
+          "wins": 4,
+          "losses": 29,
+          "accepted": false
+        },
+        "score.5": {
+          "total": 1827710,
+          "minimize": 27357,
+          "maximize": 1800353,
+          "exact": 3,
+          "wins": 17,
+          "losses": 4,
+          "accepted": false
+        },
+        "score.0": {
+          "total": 1829196,
+          "minimize": 25609,
+          "maximize": 1803587,
+          "exact": 3,
+          "wins": 15,
+          "losses": 1,
+          "accepted": false
+        },
+        "score.10": {
+          "total": 1842397,
+          "minimize": 38810,
+          "maximize": 1803587,
+          "exact": 1,
+          "wins": 21,
+          "losses": 1,
+          "accepted": false
+        },
+        "score.11": {
+          "total": 322809,
+          "minimize": 8389,
+          "maximize": 314420,
+          "exact": 10,
+          "wins": 10,
+          "losses": 25,
+          "accepted": false
+        },
+        "knn": {
+          "total": 360400,
+          "minimize": 4282,
+          "maximize": 356118,
+          "exact": 20,
+          "wins": 2,
+          "losses": 29,
+          "accepted": false
+        },
+        "all": {
+          "total": 1394580,
+          "minimize": 11885,
+          "maximize": 1382695,
+          "exact": 7,
+          "wins": 0,
+          "losses": 0,
+          "accepted": false
+        },
+        "no_intervention": {
+          "total": 304102,
+          "minimize": 6290,
+          "maximize": 297812,
+          "exact": 16,
+          "wins": 4,
+          "losses": 28,
+          "accepted": false
+        },
+        "intervention_only": {
+          "total": 1071064,
+          "minimize": 12496,
+          "maximize": 1058568,
+          "exact": 10,
+          "wins": 5,
+          "losses": 7,
+          "accepted": false
+        },
+        "ucb": {
+          "total": 838721,
+          "minimize": 11100,
+          "maximize": 827621,
+          "exact": 11,
+          "wins": 11,
+          "losses": 21,
+          "accepted": false
+        }
+      },
+      "traces": "c2f173be2fd21d752873f82f011fc3573ca6a78837768f8c096ebab54d8ee2fb",
+      "trials": 48,
+      "paid_per_arm": 864,
+      "total_paid": 8640,
+      "chosen": {
+        "mass": 16,
+        "score.0": 24,
+        "score.5": 6,
+        "far": 1,
+        "random": 1
+      },
+      "beats_every_control": false
+    },
+    "wine": {
+      "metrics": {
+        "random": {
+          "total": 1200000,
+          "minimize": 760000,
+          "maximize": 440000,
+          "exact": 6,
+          "wins": 5,
+          "losses": 13,
+          "accepted": false
+        },
+        "far": {
+          "total": 940000,
+          "minimize": 560000,
+          "maximize": 380000,
+          "exact": 12,
+          "wins": 2,
+          "losses": 18,
+          "accepted": false
+        },
+        "local": {
+          "total": 1060000,
+          "minimize": 760000,
+          "maximize": 300000,
+          "exact": 11,
+          "wins": 5,
+          "losses": 20,
+          "accepted": false
+        },
+        "mass": {
+          "total": 1020000,
+          "minimize": 720000,
+          "maximize": 300000,
+          "exact": 12,
+          "wins": 2,
+          "losses": 17,
+          "accepted": false
+        },
+        "both": {
+          "total": 900000,
+          "minimize": 640000,
+          "maximize": 260000,
+          "exact": 15,
+          "wins": 1,
+          "losses": 22,
+          "accepted": false
+        },
+        "score.5": {
+          "total": 1340000,
+          "minimize": 800000,
+          "maximize": 540000,
+          "exact": 3,
+          "wins": 3,
+          "losses": 6,
+          "accepted": false
+        },
+        "score.0": {
+          "total": 1380000,
+          "minimize": 800000,
+          "maximize": 580000,
+          "exact": 2,
+          "wins": 2,
+          "losses": 3,
+          "accepted": false
+        },
+        "score.10": {
+          "total": 1480000,
+          "minimize": 840000,
+          "maximize": 640000,
+          "exact": 2,
+          "wins": 8,
+          "losses": 4,
+          "accepted": false
+        },
+        "score.11": {
+          "total": 960000,
+          "minimize": 600000,
+          "maximize": 360000,
+          "exact": 12,
+          "wins": 3,
+          "losses": 18,
+          "accepted": false
+        },
+        "knn": {
+          "total": 1100000,
+          "minimize": 720000,
+          "maximize": 380000,
+          "exact": 8,
+          "wins": 4,
+          "losses": 16,
+          "accepted": false
+        },
+        "all": {
+          "total": 1380000,
+          "minimize": 840000,
+          "maximize": 540000,
+          "exact": 3,
+          "wins": 0,
+          "losses": 0,
+          "accepted": false
+        },
+        "no_intervention": {
+          "total": 880000,
+          "minimize": 620000,
+          "maximize": 260000,
+          "exact": 15,
+          "wins": 1,
+          "losses": 23,
+          "accepted": false
+        },
+        "intervention_only": {
+          "total": 1260000,
+          "minimize": 760000,
+          "maximize": 500000,
+          "exact": 6,
+          "wins": 1,
+          "losses": 5,
+          "accepted": false
+        },
+        "ucb": {
+          "total": 1080000,
+          "minimize": 700000,
+          "maximize": 380000,
+          "exact": 10,
+          "wins": 1,
+          "losses": 14,
+          "accepted": false
+        }
+      },
+      "traces": "c95ffddca44789d9a42acf34e6e67d1556e0e4ef732ba6f18ae4df246993cbe8",
+      "trials": 48,
+      "paid_per_arm": 864,
+      "total_paid": 8640,
+      "chosen": {
+        "score.0": 34,
+        "mass": 14
+      },
+      "beats_every_control": false
+    }
+  },
+  "promote": false
+}

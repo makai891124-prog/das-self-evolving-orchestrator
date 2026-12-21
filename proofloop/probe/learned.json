@@ -1,0 +1,1043 @@
+{
+  "spec": {
+    "reports": {
+      "query.0": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.0": {
+        "total": 90943,
+        "far": 127728,
+        "wins": 6,
+        "losses": 2
+      },
+      "intervene.0": "ValueError",
+      "prefer.0": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.1": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.1": {
+        "total": 90943,
+        "far": 127728,
+        "wins": 6,
+        "losses": 2
+      },
+      "intervene.1": "ValueError",
+      "prefer.1": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.2": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.2": {
+        "total": 90943,
+        "far": 127728,
+        "wins": 6,
+        "losses": 2
+      },
+      "intervene.2": "ValueError",
+      "prefer.2": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.3": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.3": {
+        "total": 90943,
+        "far": 127728,
+        "wins": 6,
+        "losses": 2
+      },
+      "intervene.3": "ValueError",
+      "prefer.3": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.4": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.4": {
+        "total": 90943,
+        "far": 127728,
+        "wins": 6,
+        "losses": 2
+      },
+      "intervene.4": "ValueError",
+      "prefer.4": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.5": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.5": {
+        "total": 83587,
+        "far": 127728,
+        "wins": 7,
+        "losses": 2
+      },
+      "intervene.5": "ValueError",
+      "prefer.5": "KeyError",
+      "query.6": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.6": {
+        "total": 83587,
+        "far": 127728,
+        "wins": 7,
+        "losses": 2
+      },
+      "intervene.6": "ValueError",
+      "prefer.6": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.7": "ValueError",
+      "score.7": "ValueError",
+      "intervene.7": "ValueError",
+      "prefer.7": "ValueError",
+      "query.8": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.8": {
+        "total": 90943,
+        "far": 127728,
+        "wins": 6,
+        "losses": 2
+      },
+      "intervene.8": {
+        "changes": 4
+      },
+      "prefer.8": {
+        "sanity": true,
+        "isolated_gain": true
+      },
+      "query.9": {
+        "operations": true,
+        "original": true,
+        "config": true,
+        "missing": true,
+        "rename": false
+      },
+      "score.9": "KeyError",
+      "intervene.9": "ValueError",
+      "prefer.9": {
+        "sanity": true,
+        "isolated_gain": false
+      },
+      "query.10": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.10": {
+        "total": 143493,
+        "far": 127728,
+        "wins": 5,
+        "losses": 4
+      },
+      "intervene.10": "IndexError",
+      "prefer.10": "KeyError",
+      "query.11": "ValueError",
+      "score.11": {
+        "total": 151953,
+        "far": 127728,
+        "wins": 3,
+        "losses": 4
+      },
+      "indices.11": 22,
+      "prefer.11": "KeyError",
+      "query.12": "ValueError",
+      "score.12": {
+        "total": 143493,
+        "far": 127728,
+        "wins": 5,
+        "losses": 4
+      },
+      "indices.12": 22,
+      "prefer.12": "KeyError",
+      "query.13": "IndexError",
+      "score.13": {
+        "total": 143493,
+        "far": 127728,
+        "wins": 5,
+        "losses": 4
+      },
+      "indices.13": "ValueError",
+      "prefer.13": "KeyError",
+      "query.14": {
+        "operations": false,
+        "original": true,
+        "config": false,
+        "missing": true,
+        "rename": true
+      },
+      "score.14": {
+        "total": 143493,
+        "far": 127728,
+        "wins": 5,
+        "losses": 4
+      },
+      "indices.14": "ValueError",
+      "prefer.14": "KeyError"
+    },
+    "scores": {
+      "score.0": 90943,
+      "score.1": 90943,
+      "score.2": 90943,
+      "score.3": 90943,
+      "score.4": 90943,
+      "score.5": 83587,
+      "score.6": 83587,
+      "score.8": 90943,
+      "score.10": 143493,
+      "score.11": 151953,
+      "score.12": 143493,
+      "score.13": 143493,
+      "score.14": 143493
+    },
+    "gate": "prefer.9",
+    "experiments": [
+      "indices.11",
+      "indices.12",
+      "intervene.8"
+    ],
+    "observer": {
+      "operators": [
+        "len",
+        "max",
+        "min",
+        "sum"
+      ],
+      "prefix": true,
+      "identity": "sum(s[:1])",
+      "configuration": "sum(p)"
+    }
+  },
+  "fields": [
+    "score.5",
+    "score.0",
+    "score.10",
+    "score.11"
+  ],
+  "orders": {
+    "indices.11": [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        1,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        1,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        1,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ]
+    ],
+    "indices.12": [
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5,
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5,
+        0,
+        2,
+        4,
+        6
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        0,
+        2,
+        4,
+        6
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ]
+    ],
+    "intervene.8": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        0
+      ]
+    ]
+  },
+  "policies": {
+    "all": {
+      "depth": 4,
+      "tree": {
+        "field": "score.10/intervene.8/change",
+        "threshold": 312063.5,
+        "left": {
+          "field": "score.10/indices.12/change",
+          "threshold": 137869.0,
+          "left": {
+            "action": "score.0",
+            "support": 10
+          },
+          "right": {
+            "field": "score.11/range",
+            "threshold": 504427.5,
+            "left": {
+              "action": "mass",
+              "support": 14
+            },
+            "right": {
+              "field": "score.10/min",
+              "threshold": -1227392.0,
+              "left": {
+                "action": "far",
+                "support": 9
+              },
+              "right": {
+                "action": "mass",
+                "support": 17
+              }
+            }
+          }
+        },
+        "right": {
+          "field": "score.10/indices.12/change",
+          "threshold": 575979.0,
+          "left": {
+            "field": "score.0/min",
+            "threshold": -3123.5,
+            "left": {
+              "field": "score.11/max",
+              "threshold": 975370.5,
+              "left": {
+                "action": "score.0",
+                "support": 9
+              },
+              "right": {
+                "action": "both",
+                "support": 22
+              }
+            },
+            "right": {
+              "field": "score.11/max",
+              "threshold": 979323.0,
+              "left": {
+                "action": "score.5",
+                "support": 10
+              },
+              "right": {
+                "action": "mass",
+                "support": 18
+              }
+            }
+          },
+          "right": {
+            "action": "random",
+            "support": 11
+          }
+        }
+      },
+      "loss": 267544,
+      "prefer": false,
+      "actions": {
+        "both": 21,
+        "far": 4,
+        "score.0": 6,
+        "mass": 21,
+        "random": 5,
+        "score.5": 3
+      }
+    },
+    "no_intervention": {
+      "depth": 2,
+      "tree": {
+        "field": "score.0/min",
+        "threshold": -3301.5,
+        "left": {
+          "field": "score.11/range",
+          "threshold": 843649.5,
+          "left": {
+            "action": "both",
+            "support": 22
+          },
+          "right": {
+            "action": "both",
+            "support": 20
+          }
+        },
+        "right": {
+          "field": "score.11/range",
+          "threshold": 567087.0,
+          "left": {
+            "action": "both",
+            "support": 43
+          },
+          "right": {
+            "action": "mass",
+            "support": 35
+          }
+        }
+      },
+      "loss": 277686,
+      "prefer": false,
+      "actions": {
+        "mass": 28,
+        "both": 32
+      }
+    },
+    "intervention_only": {
+      "depth": 3,
+      "tree": {
+        "field": "score.11/intervene.8/change",
+        "threshold": 312063.5,
+        "left": {
+          "field": "score.10/indices.12/change",
+          "threshold": 137869.0,
+          "left": {
+            "action": "score.0",
+            "support": 10
+          },
+          "right": {
+            "field": "score.11/indices.12/change",
+            "threshold": 234433.0,
+            "left": {
+              "action": "far",
+              "support": 14
+            },
+            "right": {
+              "action": "mass",
+              "support": 26
+            }
+          }
+        },
+        "right": {
+          "field": "score.11/indices.12/change",
+          "threshold": 575979.0,
+          "left": {
+            "field": "score.11/intervene.8/change",
+            "threshold": 508967.5,
+            "left": {
+              "action": "both",
+              "support": 41
+            },
+            "right": {
+              "action": "both",
+              "support": 18
+            }
+          },
+          "right": {
+            "action": "random",
+            "support": 11
+          }
+        }
+      },
+      "loss": 294296,
+      "prefer": false,
+      "actions": {
+        "both": 34,
+        "far": 6,
+        "score.0": 4,
+        "random": 5,
+        "mass": 11
+      }
+    }
+  },
+  "best_development": "both",
+  "validation": {
+    "random": 360240,
+    "far": 345224,
+    "local": 270035,
+    "mass": 259206,
+    "both": 321963,
+    "score.5": 303923,
+    "score.0": 331914,
+    "score.10": 482441,
+    "score.11": 652103
+  },
+  "cost": 29160
+}

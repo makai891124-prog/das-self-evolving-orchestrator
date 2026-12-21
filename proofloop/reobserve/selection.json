@@ -1,0 +1,350 @@
+{
+  "retired": {
+    "random": "far",
+    "far": "both",
+    "local": "mass",
+    "score.5": "random",
+    "score.0": "random",
+    "score.10": "random",
+    "score.11": "both"
+  },
+  "mechanism": "reversed_preference",
+  "names": [
+    "mass",
+    "both",
+    "knn"
+  ],
+  "trials": [
+    {
+      "paid": 4,
+      "view": "prior",
+      "depth": 1,
+      "total": 1090206,
+      "loss": [
+        299420,
+        146787,
+        83999,
+        560000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "prior",
+      "depth": 2,
+      "total": 1274071,
+      "loss": [
+        298657,
+        143039,
+        272375,
+        560000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "prior",
+      "depth": 3,
+      "total": 1274071,
+      "loss": [
+        298657,
+        143039,
+        272375,
+        560000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "fresh",
+      "depth": 1,
+      "total": 1072885,
+      "loss": [
+        262099,
+        146787,
+        83999,
+        580000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "fresh",
+      "depth": 2,
+      "total": 1078006,
+      "loss": [
+        256324,
+        157683,
+        83999,
+        580000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "fresh",
+      "depth": 3,
+      "total": 998006,
+      "loss": [
+        256324,
+        157683,
+        83999,
+        500000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "joint",
+      "depth": 1,
+      "total": 917329,
+      "loss": [
+        266543,
+        146787,
+        83999,
+        420000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "joint",
+      "depth": 2,
+      "total": 1151122,
+      "loss": [
+        300540,
+        157683,
+        272899,
+        420000
+      ]
+    },
+    {
+      "paid": 4,
+      "view": "joint",
+      "depth": 3,
+      "total": 1149881,
+      "loss": [
+        293579,
+        163403,
+        272899,
+        420000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "prior",
+      "depth": 1,
+      "total": 1240401,
+      "loss": [
+        319292,
+        144816,
+        256293,
+        520000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "prior",
+      "depth": 2,
+      "total": 1296718,
+      "loss": [
+        319292,
+        144752,
+        312674,
+        520000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "prior",
+      "depth": 3,
+      "total": 1347377,
+      "loss": [
+        354794,
+        140346,
+        312237,
+        540000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "fresh",
+      "depth": 1,
+      "total": 1131229,
+      "loss": [
+        267065,
+        141981,
+        202183,
+        520000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "fresh",
+      "depth": 2,
+      "total": 1112237,
+      "loss": [
+        267065,
+        142989,
+        202183,
+        500000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "fresh",
+      "depth": 3,
+      "total": 1171458,
+      "loss": [
+        326286,
+        142989,
+        202183,
+        500000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "joint",
+      "depth": 1,
+      "total": 1240401,
+      "loss": [
+        319292,
+        144816,
+        256293,
+        520000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "joint",
+      "depth": 2,
+      "total": 1296718,
+      "loss": [
+        319292,
+        144752,
+        312674,
+        520000
+      ]
+    },
+    {
+      "paid": 8,
+      "view": "joint",
+      "depth": 3,
+      "total": 1307890,
+      "loss": [
+        319292,
+        135924,
+        312674,
+        540000
+      ]
+    }
+  ],
+  "best": {
+    "all": {
+      "paid": 4,
+      "view": "joint",
+      "depth": 1,
+      "total": 917329,
+      "loss": [
+        266543,
+        146787,
+        83999,
+        420000
+      ],
+      "tree": {
+        "field": "score.10/intervene.8/change",
+        "threshold": 89208.0,
+        "left": {
+          "action": "both",
+          "support": 19
+        },
+        "right": {
+          "action": "knn",
+          "support": 77
+        }
+      }
+    },
+    "fresh": {
+      "paid": 4,
+      "view": "fresh",
+      "depth": 3,
+      "total": 998006,
+      "loss": [
+        256324,
+        157683,
+        83999,
+        500000
+      ],
+      "tree": {
+        "field": "sensor4",
+        "threshold": 2916.5,
+        "left": {
+          "action": "both",
+          "support": 10
+        },
+        "right": {
+          "field": "sensor0",
+          "threshold": 1156.0,
+          "left": {
+            "action": "mass",
+            "support": 17
+          },
+          "right": {
+            "field": "sensor1",
+            "threshold": 3134.5,
+            "left": {
+              "action": "both",
+              "support": 50
+            },
+            "right": {
+              "action": "mass",
+              "support": 19
+            }
+          }
+        }
+      }
+    },
+    "prior": {
+      "paid": 4,
+      "view": "prior",
+      "depth": 1,
+      "total": 1090206,
+      "loss": [
+        299420,
+        146787,
+        83999,
+        560000
+      ],
+      "tree": {
+        "field": "score.5/min",
+        "threshold": -3411.5,
+        "left": {
+          "action": "knn",
+          "support": 44
+        },
+        "right": {
+          "action": "both",
+          "support": 52
+        }
+      }
+    },
+    "joint": {
+      "paid": 4,
+      "view": "joint",
+      "depth": 1,
+      "total": 917329,
+      "loss": [
+        266543,
+        146787,
+        83999,
+        420000
+      ],
+      "tree": {
+        "field": "score.10/intervene.8/change",
+        "threshold": 89208.0,
+        "left": {
+          "action": "both",
+          "support": 19
+        },
+        "right": {
+          "action": "knn",
+          "support": 77
+        }
+      }
+    }
+  },
+  "paid_queries": 10368
+}
