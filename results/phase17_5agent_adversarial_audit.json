@@ -1,0 +1,130 @@
+{
+  "agents": [
+    {
+      "id": "145d008a10703d9a1b3c38ac6606fa31",
+      "role": "#1 Lean 4.36.0 Kernel & OMA Guard",
+      "rounds": [
+        {
+          "critical": 0,
+          "minor": 3,
+          "moderate": 1,
+          "note": "Toolkit M35 unused Int.* helpers (orchestrator unaffected)",
+          "round": 1,
+          "verdict": "FAIL"
+        },
+        {
+          "critical": 0,
+          "minor": 1,
+          "moderate": 0,
+          "note": "Toolkit M35 83/83 literal [] verified; Phase 17 Lean coupling intact",
+          "round": 2,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "2c4694553e3f9678cf8bfc4a627b0137",
+      "role": "#2 Pure Math & Duality Breaker",
+      "rounds": [
+        {
+          "critical": 0,
+          "minor": 6,
+          "moderate": 2,
+          "note": "Toolkit M35 Python FSG mirror (orchestrator unaffected)",
+          "round": 1,
+          "verdict": "FAIL"
+        },
+        {
+          "critical": 0,
+          "minor": 1,
+          "moderate": 0,
+          "note": "Adaptive flush exact rational math verified clean",
+          "round": 2,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "0c2ed43b7f269c3c3865a0abb20f4be9",
+      "role": "#3 Python Streaming & Input Guards",
+      "rounds": [
+        {
+          "critical": 1,
+          "minor": 7,
+          "moderate": 0,
+          "note": "adaptive_flush_cone_scheduler.py passed 0 Crit / 0 Mod in R1 (FAIL was toolkit M35 FSG check)",
+          "round": 1,
+          "verdict": "FAIL"
+        },
+        {
+          "critical": 0,
+          "minor": 5,
+          "moderate": 0,
+          "note": "44/44 CPU tests, theta_0==lazy, fixed_cone preserves cNN_*, N=2500 iterative safety, exact integer threshold",
+          "round": 2,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "d1465c2959e9ec921976c34b4d99e7b8",
+      "role": "#4 Harvest, Provenance & Epistemic Fidelity",
+      "rounds": [
+        {
+          "critical": 0,
+          "minor": 5,
+          "moderate": 2,
+          "note": "62.8% vs exact 61.46% chunk reduction & fixed-cone theta=2/4 cf dip (335,324.6 B)",
+          "round": 1,
+          "verdict": "FAIL"
+        },
+        {
+          "critical": 0,
+          "minor": 2,
+          "moderate": 0,
+          "note": "61.46%, fixed-cone dip, packed vs lazy_noflush 3/5 seed split, overview.pdf reconciliation & non-human disclosure all verified",
+          "round": 2,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "355e2a31873e3713725d0aedc044e418",
+      "role": "#5 Hygiene, Metadata & Stacked PR Readiness",
+      "rounds": [
+        {
+          "critical": 0,
+          "minor": 2,
+          "moderate": 0,
+          "note": "scan_repo_hygiene clean, PYC_COUNT=0, 0 broken links, protected ledger & repos untouched, PR #7 OPEN",
+          "round": 1,
+          "verdict": "PASS"
+        }
+      ]
+    }
+  ],
+  "branch": "feat/phase17-adaptive-flush-and-q26to30-completion",
+  "contents_pdf_reconciliation": {
+    "mathpy_commit": "eeea77e048669beec288e19728f15686a17872ba",
+    "overview_pdf_count": 1,
+    "preprints_pdf_count": 748,
+    "total_markdown_pdf_links": 749,
+    "yaml_pdf_count": 199
+  },
+  "cycle": 8,
+  "external_human_peer_review": false,
+  "final_verdict": "5/5 PASS",
+  "pinned_receipts": {
+    "phase17_29repo_drift_check_sha256": "55d63246cdb152659b37389d71e3b75f48a162de69dcce06432653256f318f3f",
+    "phase17_adaptive_flush_sweep_sha256": "49cb1175211c6ca60953f3574a23e45fcdb34f6ccc2175a40934f95d242f25cc",
+    "phase17_mathpy_q26to30_scope_audit_sha256": "e8a6a08ca69a60165f6d49b1ef10298288f97aaf4cda42e11ab708a5ff1e42ef",
+    "protected_contour_ledger_head_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
+    "protected_contour_ledger_lines": 43
+  },
+  "points_weight": 0.0,
+  "receipt_sha256": "2990d1b391665595367021b240e89967cea292f387b6e054b4594269d38aa720",
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "schema": "das.5agent_adversarial_audit.v1",
+  "target": "das-self-evolving-orchestrator Phase 17",
+  "tests_passed": "44/44 CPU (Phases 10, 12-17; test_phase11_cycle2 excluded in CPU-only VM lacking torch)"
+}
