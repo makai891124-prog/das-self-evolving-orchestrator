@@ -107,9 +107,7 @@ def rebuild(cache, gpu=None):
             + " Prior failures and proposals: "
             + feedback[:1700]
             + " Avoid duplicate rules "
-            + str([v["text"][:200] for k, v in saved.items() if k.startswith("j")])[
-                -610:
-            ],
+            + str([v["text"][:200] for k, v in saved.items() if k in review])[-610:],
             30700 + it,
             315,
             0.23 + 0.11 * it,
