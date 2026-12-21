@@ -1,0 +1,1308 @@
+{
+  "schema_version": "aligned_contour_view_v1",
+  "summary": {
+    "cards_total": 43,
+    "cards_with_nonzero_drift_before": 32,
+    "mean_drift_before_chordal": 0.242932,
+    "max_drift_before_chordal": 0.884031,
+    "cards_with_nonzero_diag_vs_query_drift": 32,
+    "mean_diag_vs_query_drift_chordal": 0.242932,
+    "max_diag_vs_query_drift_chordal": 0.884031,
+    "mean_query_self_alignment_chordal": 0.0,
+    "max_query_self_alignment_chordal": 0.0,
+    "mean_drift_after_chordal": 0.0,
+    "max_drift_after_chordal": 0.0
+  },
+  "aligned_cards": [
+    {
+      "problem_id": "L-goldbach-lx3-function-field-char2",
+      "domain": "math",
+      "desk": "goldbach",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.2240539151062117,
+        0.0,
+        0.9428986427367149,
+        0.0,
+        0.0,
+        0.0,
+        0.24645890661698444
+      ],
+      "signature_diagnosis_vector": [
+        0.2240539151062117,
+        0.0,
+        0.9428986427367149,
+        0.0,
+        0.0,
+        0.0,
+        0.24645890661698444
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "633cd7da522b4f842488edfb488b9c6cb5c04afeb156a56cc2660e42f88c1854"
+    },
+    {
+      "problem_id": "M24-hat-monotile-holographic-4d-2d",
+      "domain": "math",
+      "desk": "quasicrystal-holography",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.0,
+        0.5637991056779506,
+        0.0,
+        0.7484401402868845,
+        0.0,
+        0.0,
+        0.34923906546102734
+      ],
+      "signature_diagnosis_vector": [
+        0.1348310440462082,
+        0.5489431793271403,
+        0.0,
+        0.7566442471783131,
+        0.0,
+        0.0,
+        0.32859010734284805
+      ],
+      "signature_query_dominant_axis": "D4_HolographicProjection",
+      "signature_diagnosis_dominant_axis": "D4_HolographicProjection",
+      "drift_stored_vs_query_chordal": 0.137455,
+      "drift_diag_vs_query_chordal": 0.137455,
+      "entry_hash": "4ad074543bf13d3fee4ae94771bfba0693d2f4ee3f3dd935edfaf49ae921c695"
+    },
+    {
+      "problem_id": "M25-atg-adelic-tensor-core",
+      "domain": "math",
+      "desk": "adelic-tensor-geometry",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.7326519560159738,
+        0.0,
+        0.3203299807693105,
+        0.0,
+        0.600507963949106
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.7326519560159738,
+        0.0,
+        0.3203299807693105,
+        0.0,
+        0.600507963949106
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "bb146806b44c68a6eeae2767cab0915bd77d90cf546bca0e492369ce561d1442"
+    },
+    {
+      "problem_id": "M26-cotg-obstruction-forcing-bridge",
+      "domain": "math",
+      "desk": "group-obstruction-forcing",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.15905209355502561,
+        0.6661263918179904,
+        0.0,
+        0.0,
+        0.6170333629412905,
+        0.0,
+        0.38761822799846546
+      ],
+      "signature_diagnosis_vector": [
+        0.38782493296097564,
+        0.6970258795128139,
+        0.0,
+        0.0,
+        0.42986892569329377,
+        0.15512997318439026,
+        0.39356593196859246
+      ],
+      "signature_query_dominant_axis": "D2_CohomologyObstruction",
+      "signature_diagnosis_dominant_axis": "D2_CohomologyObstruction",
+      "drift_stored_vs_query_chordal": 0.335295,
+      "drift_diag_vs_query_chordal": 0.335295,
+      "entry_hash": "50d1a02699ce4e12780a2cc3d29cd279c7a7319eb72517e7489e3a9dd8ea0f08"
+    },
+    {
+      "problem_id": "physlib-dual-holdout-transfer-hlora-v4",
+      "domain": "physics",
+      "desk": "physlib",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.2185500200198384,
+        0.4188880383714027,
+        0.0,
+        0.0,
+        0.23676302168820407,
+        0.7555410692098318,
+        0.38713003546227426
+      ],
+      "signature_diagnosis_vector": [
+        0.34284993624826027,
+        0.31542194134839946,
+        0.0,
+        0.0,
+        0.17828196684909534,
+        0.7370028629569099,
+        0.45607591519428775
+      ],
+      "signature_query_dominant_axis": "D6_OperatorHarmonic",
+      "signature_diagnosis_dominant_axis": "D6_OperatorHarmonic",
+      "drift_stored_vs_query_chordal": 0.186207,
+      "drift_diag_vs_query_chordal": 0.186207,
+      "entry_hash": "e13dadfb4c42b5affd8c77b6cb608c0db4719b0bd5c05b873d4afb9e3651006b"
+    },
+    {
+      "problem_id": "L-brownian-buried-points-marked-closure",
+      "domain": "math",
+      "desk": "brownian-buried-points",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "LOGIC_ZFC_WALL",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.29212000102066726,
+        0.0,
+        0.389494001360892,
+        0.0,
+        0.0,
+        0.8734760030519252
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.503039,
+      "drift_diag_vs_query_chordal": 0.503039,
+      "entry_hash": "01727c36ea07d774c5d984603fddec7c6449d7f3d463251cd38fce92783a895c"
+    },
+    {
+      "problem_id": "L-ember-edison-number-theory-buchstab-k2-fine-pure-grh",
+      "domain": "math",
+      "desk": "ember-edison-number-theory",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "CI_CLOSURE_LIMIT",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.8933829641284412,
+        0.0,
+        0.0,
+        0.0,
+        0.4492959819596434
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.7854178464802791,
+        0.4511949118083232,
+        0.0,
+        0.0,
+        0.42372391717787194
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.464637,
+      "drift_diag_vs_query_chordal": 0.464637,
+      "entry_hash": "c2fccc64e948dd11fac18d109881d012c002ccc44a5ad9437397a6ab1eb0a05d"
+    },
+    {
+      "problem_id": "L-mols-ten-s3-target-triple-pair",
+      "domain": "math",
+      "desk": "mols-ten",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "COMBINATORIAL_EXPLOSION",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6459422414661738,
+        0.7633862853691146,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.53451076192308,
+        0.0,
+        0.0,
+        0.5459257568387169,
+        0.6451847126276959,
+        0.0
+      ],
+      "signature_query_dominant_axis": "D6_OperatorHarmonic",
+      "signature_diagnosis_dominant_axis": "D6_OperatorHarmonic",
+      "drift_stored_vs_query_chordal": 0.556486,
+      "drift_diag_vs_query_chordal": 0.556486,
+      "entry_hash": "fc6392af2c55936b9dc86b5a7665de6809e675fcd641a42750060e5c109cab39"
+    },
+    {
+      "problem_id": "L-quantum-problems-bmv-word-lower",
+      "domain": "physics",
+      "desk": "quantum-problems",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "NUMERICAL_LOWER_BOUND_WALL",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3602440382399067,
+        0.9328580990228925,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.44342207892182056,
+        0.7285651296725832,
+        0.5220820929220065
+      ],
+      "signature_query_dominant_axis": "D6_OperatorHarmonic",
+      "signature_diagnosis_dominant_axis": "D6_OperatorHarmonic",
+      "drift_stored_vs_query_chordal": 0.566766,
+      "drift_diag_vs_query_chordal": 0.566766,
+      "entry_hash": "6fec7ee2e28732e5cca081285fb97da3aee6feea930d8c55b1b1f55b1326fb23"
+    },
+    {
+      "problem_id": "L-log-rank-srr-cancel",
+      "domain": "math",
+      "desk": "log-rank",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "OPEN_FRONTIER_EQUIVALENCE",
+      "signature_query_vector": [
+        0.0,
+        0.6757249002153735,
+        0.0,
+        0.7371538911441243,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.5598851340628318,
+        0.0,
+        0.6107841462504491,
+        0.5598851340628318,
+        0.0,
+        0.0
+      ],
+      "signature_query_dominant_axis": "D4_HolographicProjection",
+      "signature_diagnosis_dominant_axis": "D4_HolographicProjection",
+      "drift_stored_vs_query_chordal": 0.585542,
+      "drift_diag_vs_query_chordal": 0.585542,
+      "entry_hash": "7d059d32d92a6f8d00992c97355f1ea33a34c12b71ea2c1441491898def0212a"
+    },
+    {
+      "problem_id": "L-written-on-the-wall-quartile-two-domination",
+      "domain": "math",
+      "desk": "written-on-the-wall",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9452020335546728,
+        0.0,
+        0.3264860115902536
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8625181668972814,
+        0.0,
+        0.5060260979160593
+      ],
+      "signature_query_dominant_axis": "D5_DualityForcing",
+      "signature_diagnosis_dominant_axis": "D5_DualityForcing",
+      "drift_stored_vs_query_chordal": 0.197665,
+      "drift_diag_vs_query_chordal": 0.197665,
+      "entry_hash": "a3189beb9cf4f69546f8c13a316868534eb5e7111eaf0e6f4a7c28d0f4ff67bf"
+    },
+    {
+      "problem_id": "L-oeis-a261307",
+      "domain": "math",
+      "desk": "oeis",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "OPEN_FRONTIER_EQUIVALENCE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.37524195836822044,
+        0.0,
+        0.0,
+        0.0,
+        0.9269268971607107
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.3848488396718143,
+        0.0,
+        0.0,
+        0.0,
+        0.9229796154863108
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.010386,
+      "drift_diag_vs_query_chordal": 0.010386,
+      "entry_hash": "87987c41b462effbcc74e6b91dc49ea97047caee177aac296591914aa47cfa03"
+    },
+    {
+      "problem_id": "L-oeis-a166944-goal-main",
+      "domain": "math",
+      "desk": "oeis",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "OPEN_FRONTIER_EQUIVALENCE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.37524195836822044,
+        0.0,
+        0.0,
+        0.0,
+        0.9269268971607107
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.37524195836822044,
+        0.0,
+        0.0,
+        0.0,
+        0.9269268971607107
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "1e1281a473529fbff1c12c9295f99fe61997b0b95a770d1479bc20bc462e67bf"
+    },
+    {
+      "problem_id": "L-oeis-a002326-conjecture2",
+      "domain": "math",
+      "desk": "oeis",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "OPEN_FRONTIER_EQUIVALENCE",
+      "signature_query_vector": [
+        0.18867603075023334,
+        0.0,
+        0.8880351447310917,
+        0.0,
+        0.0,
+        0.0,
+        0.4192790683336889
+      ],
+      "signature_diagnosis_vector": [
+        0.16330203306964486,
+        0.0,
+        0.7976221615232899,
+        0.0,
+        0.0,
+        0.0,
+        0.5806301175810945
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.186688,
+      "drift_diag_vs_query_chordal": 0.186688,
+      "entry_hash": "ccda344df157995c1bf40a7c0832cee31062e958924f969947c326fa6f2a871d"
+    },
+    {
+      "problem_id": "hlora-v4-red-blue-obstruction-judgment-gap",
+      "domain": "local_model",
+      "desk": "hlora_v4_blind_audit",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "MODEL_TACTIC_GAP",
+      "signature_query_vector": [
+        0.0,
+        0.39661790834557814,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9179837878631509
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.3318750079203631,
+        0.38718800924043556,
+        0.38718800924043556,
+        0.0,
+        0.0,
+        0.7681340183319026
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.571381,
+      "drift_diag_vs_query_chordal": 0.571381,
+      "entry_hash": "92cf5327baa063e7113d7d48388bb046fa27856bf3c40b2f80ecd0173bfa987a"
+    },
+    {
+      "problem_id": "hlora-v4-math-induction-char2-brahmagupta-gap",
+      "domain": "local_model",
+      "desk": "hlora_v4_blind_audit",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "MODEL_TACTIC_GAP",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.7105459509169085,
+        0.0,
+        0.0,
+        0.2894819800031645,
+        0.6413459556971056
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.8193498530053722,
+        0.0,
+        0.0,
+        0.22826195904889518,
+        0.525891905652897
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.170047,
+      "drift_diag_vs_query_chordal": 0.170047,
+      "entry_hash": "19e76070867aec02c62e76f315231946c5d5c58585721bbd0f089a45a8d82508"
+    },
+    {
+      "problem_id": "PHYS-P9-01",
+      "domain": "physics",
+      "desk": "theoreticalphysics_classical",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3855149435170532,
+        0.8481008757422055,
+        0.3634599467483967
+      ],
+      "signature_diagnosis_vector": [
+        0.2702270064850429,
+        0.0,
+        0.0,
+        0.0,
+        0.2702270064850429,
+        0.8882840213174843,
+        0.2547670061140261
+      ],
+      "signature_query_dominant_axis": "D6_OperatorHarmonic",
+      "signature_diagnosis_dominant_axis": "D6_OperatorHarmonic",
+      "drift_stored_vs_query_chordal": 0.315821,
+      "drift_diag_vs_query_chordal": 0.315821,
+      "entry_hash": "860ec1dbe5a3309d20dda34a9b561ad5f6854d6a8efee94eec77b5b1e0b6a615"
+    },
+    {
+      "problem_id": "PHYS-P9-02",
+      "domain": "physics",
+      "desk": "theoreticalphysics_highenergy",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.794725648463916,
+        0.3276588550645609,
+        0.0,
+        0.35744584188869233,
+        0.0,
+        0.0,
+        0.36507983851189774
+      ],
+      "signature_diagnosis_vector": [
+        0.794725648463916,
+        0.3276588550645609,
+        0.0,
+        0.35744584188869233,
+        0.0,
+        0.0,
+        0.36507983851189774
+      ],
+      "signature_query_dominant_axis": "D1_SymmetryGroup",
+      "signature_diagnosis_dominant_axis": "D1_SymmetryGroup",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "f3a80404ecf323a68fea0093ab0353417165cc270876b78072257fdaf20e802a"
+    },
+    {
+      "problem_id": "PHYS-P9-03",
+      "domain": "physics",
+      "desk": "theoreticalphysics_relativity_quantum",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.3725260011447724,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5195030015964327,
+        0.768987002363097
+      ],
+      "signature_diagnosis_vector": [
+        0.3725260011447724,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5195030015964327,
+        0.768987002363097
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "dc968d61fd00c069b9b8c3579a2b7efa19813fa1a4f4402437a1a05efb7deed6"
+    },
+    {
+      "problem_id": "PHYS-P9-04",
+      "domain": "physics",
+      "desk": "theoreticalphysics_condensedmatter",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.37619799174207796,
+        0.5158909886756771,
+        0.23150599491821197,
+        0.4514049900912092,
+        0.578765987295508
+      ],
+      "signature_diagnosis_vector": [
+        0.32616485261869377,
+        0.0,
+        0.35334584033665467,
+        0.48455378104885116,
+        0.24227689052442558,
+        0.4239838084180837,
+        0.5436087543641884
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.33165,
+      "drift_diag_vs_query_chordal": 0.33165,
+      "entry_hash": "59c512ba36d7c48deaff61c57e7910dab36848d06d73af5e416d311627378d19"
+    },
+    {
+      "problem_id": "PHYS-P9-05-GAP",
+      "domain": "physics",
+      "desk": "theoreticalphysics_highenergy",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.8895794976919618,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3486998031039221,
+        0.29505383339553953
+      ],
+      "signature_diagnosis_vector": [
+        0.7993579708773914,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.32410098819219096,
+        0.5059499815669777
+      ],
+      "signature_query_dominant_axis": "D1_SymmetryGroup",
+      "signature_diagnosis_dominant_axis": "D1_SymmetryGroup",
+      "drift_stored_vs_query_chordal": 0.230699,
+      "drift_diag_vs_query_chordal": 0.230699,
+      "entry_hash": "5717a3d6a58b5d348bf3990b6f88741b07cfd84776090ebc4ce5b2ed27b37079"
+    },
+    {
+      "problem_id": "L-goldbach-li-liu-central-positive-obstruction",
+      "domain": "math",
+      "desk": "goldbach",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.3564989927402546,
+        0.6017289877463909,
+        0.0,
+        0.48877399004660654,
+        0.4203229914405427,
+        0.30864099371483483
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.36766707476951926,
+        0.587391119453045,
+        0.0,
+        0.4984291013615492,
+        0.41030808344108094,
+        0.3209490652688504
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.025987,
+      "drift_diag_vs_query_chordal": 0.025987,
+      "entry_hash": "0f3b7fe521310d45b00f34b7aec47406a476c65a3f30a11813d4ddeff8cf2c6f"
+    },
+    {
+      "problem_id": "L-arxiv-problems-theta-positive",
+      "domain": "math",
+      "desk": "arxiv-problems",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.29535305899574565,
+        0.29535305899574565,
+        0.5998231198125807,
+        0.34457806882827013,
+        0.0,
+        0.2707400540793836,
+        0.5231741045022068
+      ],
+      "signature_diagnosis_vector": [
+        0.2850889569149368,
+        0.2850889569149368,
+        0.578978912499792,
+        0.33260394973406776,
+        0.2613309605054469,
+        0.2613309605054469,
+        0.5049939236810316
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.263631,
+      "drift_diag_vs_query_chordal": 0.263631,
+      "entry_hash": "adf7399077f5b63a2517b05512000f210dd45669a96f5966e31a9e0a2b537007"
+    },
+    {
+      "problem_id": "L-arxiv-problems-theta-single",
+      "domain": "math",
+      "desk": "arxiv-problems",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.8257999263696173,
+        0.4743939577018506,
+        0.0,
+        0.0,
+        0.3049669728083835
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.6730942127092474,
+        0.3866691221940353,
+        0.30381209600980236,
+        0.0,
+        0.5523851745631333
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.429572,
+      "drift_diag_vs_query_chordal": 0.429572,
+      "entry_hash": "b9b8af28fe27fc5f97b74ac7500cc183e324db0da316533a9f33411ac017b2ad"
+    },
+    {
+      "problem_id": "L-arxiv-problems-theta-double",
+      "domain": "math",
+      "desk": "arxiv-problems",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.4803529249945779,
+        0.5029699214630133,
+        0.0,
+        0.0,
+        0.7185278878043939
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.44673391842862764,
+        0.467766914588108,
+        0.36753193289051284,
+        0.0,
+        0.6682388779829332
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.374137,
+      "drift_diag_vs_query_chordal": 0.374137,
+      "entry_hash": "a7c8b4ae6ae28556a12f28505d616e6490c3a2f66d07cd19f5d9c5a3b166b071"
+    },
+    {
+      "problem_id": "L-arxiv-problems-theta-triple",
+      "domain": "math",
+      "desk": "arxiv-problems",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.4681260765933905,
+        0.49016708019967375,
+        0.0,
+        0.0,
+        0.7352511202995924
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.4681260765933905,
+        0.49016708019967375,
+        0.0,
+        0.0,
+        0.7352511202995924
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "9e8824df82cf247b155e118600f3857965b55a983dc85c4f74d7387eb9da6cbd"
+    },
+    {
+      "problem_id": "L-legendre-richert-prime-pairs-through-three-quarters",
+      "domain": "math",
+      "desk": "legendre",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.9334590389546467,
+        0.0,
+        0.0,
+        0.0,
+        0.3586840149684223
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.9334590389546467,
+        0.0,
+        0.0,
+        0.0,
+        0.3586840149684223
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "d673d8123c5923cbeee71d9cf28a2fe4f52338f64e6c99a0d5693ec2421e95b1"
+    },
+    {
+      "problem_id": "L-arxiv-problems-crystal-factors",
+      "domain": "math",
+      "desk": "arxiv-problems",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.2504679898228596,
+        0.8629209649373647,
+        0.0,
+        0.0,
+        0.0,
+        0.43889998216639686
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.2504679898228596,
+        0.8629209649373647,
+        0.0,
+        0.0,
+        0.0,
+        0.43889998216639686
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "fb2f0c35862506add417917f81cf368696cec87ff47ba989dc894be043de218a"
+    },
+    {
+      "problem_id": "L-kourovka-character-degrees-solvability",
+      "domain": "math",
+      "desk": "kourovka",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.7682787874030759,
+        0.23694893443185536,
+        0.23694893443185536,
+        0.0,
+        0.2566949289677741,
+        0.0,
+        0.48121286683951575
+      ],
+      "signature_diagnosis_vector": [
+        0.7682787874030759,
+        0.23694893443185536,
+        0.23694893443185536,
+        0.0,
+        0.2566949289677741,
+        0.0,
+        0.48121286683951575
+      ],
+      "signature_query_dominant_axis": "D1_SymmetryGroup",
+      "signature_diagnosis_dominant_axis": "D1_SymmetryGroup",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "2af1d92d9225ae48094152a9175b10947194ea81e403c7b1a632da451ecb7781"
+    },
+    {
+      "problem_id": "L-kourovka-simple-order-domination",
+      "domain": "math",
+      "desk": "kourovka",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.4920198781107007,
+        0.2303939429239396,
+        0.46789988408600636,
+        0.0,
+        0.46760588415883975,
+        0.2687929334112629,
+        0.44158789060434145
+      ],
+      "signature_diagnosis_vector": [
+        0.4920198781107007,
+        0.2303939429239396,
+        0.46789988408600636,
+        0.0,
+        0.46760588415883975,
+        0.2687929334112629,
+        0.44158789060434145
+      ],
+      "signature_query_dominant_axis": "D1_SymmetryGroup",
+      "signature_diagnosis_dominant_axis": "D1_SymmetryGroup",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "6ec95cd186314cd5f100acb8002401133336a3626ef198797d6a00f8e6aff542"
+    },
+    {
+      "problem_id": "L-quantum-problems-ame-11-by-3",
+      "domain": "math",
+      "desk": "quantum-problems",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.6563292507109302,
+        0.15483905914690607,
+        0.18299106990068062,
+        0.0,
+        0.15483905914690607,
+        0.6327842417169822,
+        0.29560111291654284
+      ],
+      "signature_diagnosis_vector": [
+        0.6199181763782148,
+        0.32401409218801663,
+        0.172839049175914,
+        0.0,
+        0.14624904161056385,
+        0.6065551725761924,
+        0.30256408608509217
+      ],
+      "signature_query_dominant_axis": "D1_SymmetryGroup",
+      "signature_diagnosis_dominant_axis": "D1_SymmetryGroup",
+      "drift_stored_vs_query_chordal": 0.175668,
+      "drift_diag_vs_query_chordal": 0.175668,
+      "entry_hash": "84e6a8bcdbaf974e26ed31d49e736e29de08fffdd5bf5cd32aa97f9b05c76eb2"
+    },
+    {
+      "problem_id": "L-quantum-problems-ppt-four-composition",
+      "domain": "math",
+      "desk": "quantum-problems",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.2796568076735076,
+        0.2796568076735076,
+        0.0,
+        0.36211075096801265,
+        0.6638275434703554,
+        0.5213376414639759
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.27634097025175797,
+        0.27634097025175797,
+        0.0,
+        0.3578169614808272,
+        0.6559569293859123,
+        0.5375489421325907
+      ],
+      "signature_query_dominant_axis": "D6_OperatorHarmonic",
+      "signature_diagnosis_dominant_axis": "D6_OperatorHarmonic",
+      "drift_stored_vs_query_chordal": 0.01911,
+      "drift_diag_vs_query_chordal": 0.01911,
+      "entry_hash": "a396834645de66bb858b7df78c7adc912d4a3975cca31d69be11506de0bd4bb0"
+    },
+    {
+      "problem_id": "L-math-encyclopedia-albert-cyclic-prime-degree",
+      "domain": "math",
+      "desk": "math-encyclopedia",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.7715541703175157,
+        0.5755141270424555,
+        0.0,
+        0.0,
+        0.27108605984117,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.7484761055123098,
+        0.5583000787032886,
+        0.0,
+        0.0,
+        0.262978037071885,
+        0.24274903422021238
+      ],
+      "signature_query_dominant_axis": "D2_CohomologyObstruction",
+      "signature_diagnosis_dominant_axis": "D2_CohomologyObstruction",
+      "drift_stored_vs_query_chordal": 0.244585,
+      "drift_diag_vs_query_chordal": 0.244585,
+      "entry_hash": "c27f5829c959011afeab87672bdd8ca05b44f68b9773e7467b4e151591c76627"
+    },
+    {
+      "problem_id": "L-math-encyclopedia-balanced-primes-middle",
+      "domain": "math",
+      "desk": "math-encyclopedia",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "OPEN_FRONTIER_EQUIVALENCE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.8823168417013438,
+        0.0,
+        0.0,
+        0.4706559155584531,
+        0.0
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.485146,
+      "drift_diag_vs_query_chordal": 0.485146,
+      "entry_hash": "616aa350957fdecdb9838da30195e410a48aca8038e7e7d26f8d1e5ced099512"
+    },
+    {
+      "problem_id": "phys-quasicrystal-hqec-hat-erasure-bridge",
+      "domain": "physics",
+      "desk": "physlib",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.1007619389488635,
+        0.462981719481776,
+        0.4030467557960598,
+        0.7569915413427489,
+        0.14554491181509235,
+        0.0,
+        0.13721791686037543
+      ],
+      "signature_diagnosis_vector": [
+        0.20291797102666395,
+        0.44164993693968074,
+        0.38447594510318284,
+        0.7221128968942007,
+        0.1388389801760859,
+        0.1388389801760859,
+        0.23653396622685485
+      ],
+      "signature_query_dominant_axis": "D4_HolographicProjection",
+      "signature_diagnosis_dominant_axis": "D4_HolographicProjection",
+      "drift_stored_vs_query_chordal": 0.204052,
+      "drift_diag_vs_query_chordal": 0.204052,
+      "entry_hash": "edc741a3de74ba2f78c7ba58d57c85513c129112a7a7d9cae9c535c77d447a01"
+    },
+    {
+      "problem_id": "L-quantum-problems-six-dimensional-mub-three",
+      "domain": "physics",
+      "desk": "quantum-problems",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2988508787882001,
+        0.393522840389923,
+        0.8693836473841499
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.48524615660060594,
+        0.37222012012438543,
+        0.791194255337416
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.20325,
+      "drift_diag_vs_query_chordal": 0.20325,
+      "entry_hash": "b66df2c331569e8874b1cb9711843fc32309129bf3d60fa7e45279ef9093765c"
+    },
+    {
+      "problem_id": "M27-arithmetic-invariant-lte-certifier",
+      "domain": "math",
+      "desk": "das-mathpy-universal-toolkit",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.6524923027274628,
+        0.0,
+        0.0,
+        0.0,
+        0.7577953515834028
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.6419437661270897,
+        0.0,
+        0.0,
+        0.0,
+        0.7667517206570641
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.013838,
+      "drift_diag_vs_query_chordal": 0.013838,
+      "entry_hash": "83c489c2d900ce38725e6c6a0f0e1f171fae8a6fb8723bcaaf1564b7aa0c2330"
+    },
+    {
+      "problem_id": "physlib-issue-2003-symplectic-canonical-transformations",
+      "domain": "physics",
+      "desk": "physlib",
+      "outcome": "PROVED",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9330845091353686,
+        0.35965719624610354
+      ],
+      "signature_diagnosis_vector": [
+        0.36524587688330584,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8686187072069241,
+        0.3348088871429742
+      ],
+      "signature_query_dominant_axis": "D6_OperatorHarmonic",
+      "signature_diagnosis_dominant_axis": "D6_OperatorHarmonic",
+      "drift_stored_vs_query_chordal": 0.371723,
+      "drift_diag_vs_query_chordal": 0.371723,
+      "entry_hash": "cd502fa0c5c81244bd63b7f46e271db42c8bb9d60ab5d6dfc4f8096593643fa6"
+    },
+    {
+      "problem_id": "L-triangle-log-saving-n05c-v2",
+      "domain": "math",
+      "desk": "triangle-log-saving",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.37796447300922725,
+        0.37796447300922725,
+        0.37796447300922725,
+        0.37796447300922725,
+        0.37796447300922725,
+        0.37796447300922725,
+        0.37796447300922725
+      ],
+      "signature_diagnosis_vector": [
+        0.5454546033057386,
+        0.0,
+        0.5454546033057386,
+        0.6363635371901495,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "signature_query_dominant_axis": "D1_SymmetryGroup",
+      "signature_diagnosis_dominant_axis": "D4_HolographicProjection",
+      "drift_stored_vs_query_chordal": 0.833249,
+      "drift_diag_vs_query_chordal": 0.833249,
+      "entry_hash": "41d96c3c998cb2c078ebd2c827f228d0ae899ea644474f9596ed41d8596098bf"
+    },
+    {
+      "problem_id": "L-five-flow-z5-connectivity-parent-bridge",
+      "domain": "math",
+      "desk": "five-flow",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "NONE",
+      "signature_query_vector": [
+        0.6177431807300602,
+        0.0,
+        0.3576411046332851,
+        0.0,
+        0.26010207609677505,
+        0.0,
+        0.6502561902422301
+      ],
+      "signature_diagnosis_vector": [
+        0.6177431807300602,
+        0.0,
+        0.3576411046332851,
+        0.0,
+        0.26010207609677505,
+        0.0,
+        0.6502561902422301
+      ],
+      "signature_query_dominant_axis": "D7_ConstructiveProofShape",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.0,
+      "drift_diag_vs_query_chordal": 0.0,
+      "entry_hash": "3217aac1244b05a9c59d081876925784c884ebeb9f6083c209302a26e95b1dd9"
+    },
+    {
+      "problem_id": "L-lonely-runner-target-mod443-quartic-moment-obstruction",
+      "domain": "math",
+      "desk": "lonely-runner",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.6507909616911912,
+        0.0,
+        0.7592569553063406,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.39649112970535394,
+        0.0,
+        0.4625731513229675,
+        0.7929822594107079,
+        0.0,
+        0.0
+      ],
+      "signature_query_dominant_axis": "D4_HolographicProjection",
+      "signature_diagnosis_dominant_axis": "D5_DualityForcing",
+      "drift_stored_vs_query_chordal": 0.884031,
+      "drift_diag_vs_query_chordal": 0.884031,
+      "entry_hash": "2bf56c96b691ccc55cb8c648e36ebab232bc0faed1add496e659b86d90dd67a0"
+    },
+    {
+      "problem_id": "L-triangle-log-saving-ar20",
+      "domain": "math",
+      "desk": "triangle-log-saving",
+      "outcome": "PARTIAL_CONTOUR",
+      "obstruction_class": "API_OR_THEORY_CUT_MISSING",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "signature_diagnosis_vector": [
+        0.0,
+        0.0,
+        0.9616912030582339,
+        0.0,
+        0.0,
+        0.0,
+        0.2741350578828012
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D3_AdelicArithmetic",
+      "drift_stored_vs_query_chordal": 0.276799,
+      "drift_diag_vs_query_chordal": 0.276799,
+      "entry_hash": "d2ec93e88df99fe6b22b2285862f16ffa641eed3f6940c2b5a23a65985683aa5"
+    },
+    {
+      "problem_id": "L-goldbach-other-third-exception",
+      "domain": "math",
+      "desk": "goldbach-other",
+      "outcome": "OBSTRUCTED_GAP",
+      "obstruction_class": "OPEN_FRONTIER_EQUIVALENCE",
+      "signature_query_vector": [
+        0.0,
+        0.0,
+        0.6780258057300399,
+        0.0,
+        0.36168089637011935,
+        0.0,
+        0.6398968166548707
+      ],
+      "signature_diagnosis_vector": [
+        0.24135790371293842,
+        0.0,
+        0.5349927865705553,
+        0.0,
+        0.42237683149744276,
+        0.0,
+        0.6907437244354442
+      ],
+      "signature_query_dominant_axis": "D3_AdelicArithmetic",
+      "signature_diagnosis_dominant_axis": "D7_ConstructiveProofShape",
+      "drift_stored_vs_query_chordal": 0.291516,
+      "drift_diag_vs_query_chordal": 0.291516,
+      "entry_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6"
+    }
+  ]
+}

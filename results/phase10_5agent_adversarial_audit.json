@@ -1,0 +1,92 @@
+{
+  "generated_utc": "2026-12-20T22:51:30Z",
+  "phase": "Phase 10 / Cycle 1 (CEV v2 Dual-Envelope Peak-Skyline Ablation)",
+  "branch": "feat/m28-dual-envelope-potential-connection",
+  "companion_formal_core": "das-mathpy-universal-toolkit v0.6.0 (M28_DualEnvelopePotentialConnection.lean, 15/15 literal [])",
+  "epistemic_disclaimer": "Automated 5-agent adversarial review uses distinct adversarial mandates on the same model family. It caught real formula errors, embedding mismatches, NaN masks, and SHA truncations, but it is NOT independent external human peer review (manhua-agi-roadmap-and-audits standard).",
+  "panel_summary": {
+    "auditors_total": 5,
+    "round_1_verdicts": {
+      "passed": 1,
+      "failed": 4,
+      "summary": "Auditor 1 PASS (0 Crit, 3 Mod, 4 Min); Auditors 2, 3, 4, 5 FAIL"
+    },
+    "final_verdicts": {
+      "passed": 5,
+      "failed": 0,
+      "overall_verdict": "PASS",
+      "remaining_critical_findings": 0,
+      "remaining_moderate_findings": 0
+    },
+    "points_weight": 0.0,
+    "points_perturbation_max_delta": 0.0,
+    "ledger_integrity": {
+      "valid": true,
+      "entries_checked": 43,
+      "head_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6"
+    },
+    "ablation_hashes": {
+      "ablation_sha256": "47d9fe93e9a11eea34cf925366b77a4b25720644602c625d9074b96895b1a164",
+      "cev_v2_receipt_sha256": "09c8197056507a7e18ec60133ec0c83d522f3682ab6fc2e25e0640ab2555faa4"
+    },
+    "cross_repo_head_shas_verified": "14/14 live exact matches via gh api"
+  },
+  "auditors": [
+    {
+      "auditor": "Auditor_1_Lean4_Kernel_And_Vacuity",
+      "rounds": {
+        "round_1": "PASS (0 Crit, 3 Mod, 4 Min)",
+        "round_2": "PASS (0 Crit, 0 Mod, 2 optional Minor)"
+      },
+      "final_verdict": "PASS",
+      "summary": "Companion formal core M28 verified 15/15 literal []; M08 35/35 and M19 121/121 (43 literal [] in M24-M28, 54 overall) pass leanchecker --fresh exit 0."
+    },
+    {
+      "auditor": "Auditor_2_Pure_Math_And_Optimization_Breaker",
+      "rounds": {
+        "round_1": "FAIL",
+        "round_2": "PASS (0 Crit, 0 Mod, 4 Minor non-blocking)"
+      },
+      "final_verdict": "PASS",
+      "summary": "Verified apples-to-apples _summarize_top_k full-field parity, vantage 45 deg peak documentation, Michaelis-Menten static cap vs M28 Theorem 12 linear barrier note, and v1 vs v2 confounding disclosure."
+    },
+    {
+      "auditor": "Auditor_3_Python_Numerical_Ablation_And_Determinism",
+      "rounds": {
+        "round_1": "FAIL",
+        "round_2": "PASS (0 Crit, 0 Mod, 4 Minor non-blocking)"
+      },
+      "final_verdict": "PASS",
+      "determinism_dict_and_text_exact": true,
+      "remediations_verified": [
+        "Independently recomputed full-field metrics across all 4 variants: cev_v1 (wd=0.364441, pd=0.271295, hits=2), no_smooth_sat (wd=0.823704, pd=0.540857, hits=0), no_smooth_wall (wd=0.677696, pd=0.635227, hits=0), cev_v2_full (wd=0.827048, pd=0.60131, hits=0).",
+        "Verified _cosine NaN/Inf/zero rejection, all 18 invalid CEVv2Config ValueError checks, _parse_valid_sig_vec malformed-vector filtering, MODEL_TACTIC_GAP fallback, closure_modules validation, and full-pool points/score_hint perturbation invariance.",
+        "Verified zero alias_self_transfers, zero reverse_alias_self_transfers, and zero unbreakable_wall_transfers across the entire 43-item queue."
+      ],
+      "remaining_optional_minor_notes": [
+        "closure_modules=1.9 truncates to 1 rather than rejecting non-integers.",
+        "Reverse-alias mapping check is absent inside transfer_pool (0 occurrences in current queue).",
+        "24 non-unbreakable OBSTRUCTED_GAP cards (API_OR_THEORY_CUT_MISSING) remain eligible transfer targets by design."
+      ]
+    },
+    {
+      "auditor": "Auditor_4_Cross_Repo_Attribution_Epistemic_And_Ledger",
+      "rounds": {
+        "round_1": "FAIL",
+        "round_2": "FAIL (truncated hyperssm-massive-qsim SHA + 2 hash-label wording notes)",
+        "round_3": "PASS (0 Crit, 0 Mod, 0 Minor)"
+      },
+      "final_verdict": "PASS",
+      "summary": "14/14 public makai891124-prog head_sha entries verified exact against gh api; hyperssm-massive-qsim corrected to fb1a2f63cd669322a2f891a1d89ad27521f9a91b; hash labels clarified; ledger chain intact (43 entries); external repos untouched."
+    },
+    {
+      "auditor": "Auditor_5_Engineering_Hygiene_Test_And_Release",
+      "rounds": {
+        "round_1": "FAIL",
+        "round_2": "PASS (0 Crit, 0 Mod, 4 Minor nits)"
+      },
+      "final_verdict": "PASS",
+      "summary": "scan_repo_hygiene clean: true on das-self-evolving-orchestrator (0 pyc, 0 secrets, 0 local path hits); 5/5 test_cev_v2_skyline.py pass; VM-only torch/sibling-repo test boundaries transparently documented."
+    }
+  ]
+}

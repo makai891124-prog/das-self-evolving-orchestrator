@@ -94,6 +94,10 @@ def compute_daemon_code_fingerprint(orchestrator_root: Path) -> str:
         orchestrator_root / "orchestrator" / "gap_contour_transfer_engine.py",
         orchestrator_root / "orchestrator" / "phase9_cognitive_core_hlora_v5.py",
         orchestrator_root / "orchestrator" / "fast_math_target_scout.py",
+        orchestrator_root / "orchestrator" / "signature_alignment_v2.py",
+        orchestrator_root / "orchestrator" / "cev_v2_skyline_engine.py",
+        orchestrator_root / "orchestrator" / "wavefront_skyline_scheduler.py",
+        orchestrator_root / "orchestrator" / "oma_guard_harness.py",
     )
     for fp in watched:
         h.update(fp.name.encode("utf-8"))
@@ -726,6 +730,16 @@ def run_autonomous_evolution_cycle(
     pool = build_dual_domain_candidate_pool(orchestrator_root)
     cev_ranked = capture_and_rank_problems(pool, ledger_cards=ledger_cards)
     _atomic_write_json(results_dir / "phase9_cev_priority_queue.json", cev_ranked)
+    # Cycle 2 additive shadow ranker (respects EvolutionGovernanceNoGo: active lease selection remains CEV v1)
+    shadow_top1 = "error"
+    try:
+        from orchestrator.signature_alignment_v2 import score_and_rank_aligned_shadow
+
+        cev_v2_shadow = score_and_rank_aligned_shadow(pool, ledger_cards=ledger_cards)
+        _atomic_write_json(results_dir / "phase11_cev_v2_shadow_queue.json", cev_v2_shadow)
+        shadow_top1 = cev_v2_shadow["ranked_queue"][0]["problem_id"] if cev_v2_shadow["ranked_queue"] else "none"
+    except Exception as exc:
+        _append_log(daemon_log_path, f"Shadow CEV v2 skipped due to error (CEV v1 unaffected): {exc}")
     exp_report = generate_cognitive_core_expansion_report(ledger_path, external_candidates=pool)
     _atomic_write_json(results_dir / "phase9_cognitive_core_expansion_report.json", exp_report)
     cev_top3 = [
@@ -734,7 +748,7 @@ def run_autonomous_evolution_cycle(
     ]
     _append_log(
         daemon_log_path,
-        f"CEV Queue refreshed (points_weight=0.0, cards={cur_contour_cards}, phys_mods={cur_physics_files}, math_mods={cur_math_verified}, top1={cev_top3[0]['problem_id'] if cev_top3 else 'none'})",
+        f"CEV Queue refreshed (points_weight=0.0, cards={cur_contour_cards}, phys_mods={cur_physics_files}, math_mods={cur_math_verified}, top1={cev_top3[0]['problem_id'] if cev_top3 else 'none'}, shadow_v2_top1={shadow_top1})",
     )
 
     # 5. Automatically discover highest-generation promoted adapter (v6 > v5 > v4 > v3 > v2) + probe Tier-2 loopback
