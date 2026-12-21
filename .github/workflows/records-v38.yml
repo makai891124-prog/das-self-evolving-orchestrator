@@ -32,6 +32,7 @@ jobs:
           python -m pip install --only-binary=:all: ioh==0.4.2
           python -B -m proofloop.review38
           python -B -m proofloop.evidence38
+          python -B -m proofloop.ceiling38
           python -B -m unittest discover -s tests -p 'test_refute*.py' -v
           python -B -m horizon10.verify38
           git diff --exit-code -- proofloop horizon10
