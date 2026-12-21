@@ -1,0 +1,83 @@
+{
+  "schema": "phase12_streaming_wavefront_benchmark.v1",
+  "dag_nodes": 100,
+  "dag_edges": 180,
+  "max_chunk_bytes": 12000,
+  "wavefront_streaming": {
+    "method": "wavefront_skyline_pack",
+    "chunk_count": 16,
+    "packing_order_valid": true,
+    "total_dag_bytes": 160935,
+    "total_loaded_bytes": 160935,
+    "peak_resident_bytes": 100918,
+    "mean_resident_bytes": 54698.75,
+    "peak_vs_full_load_ratio": 0.6271,
+    "peak_ram_saving_pct": 37.29,
+    "max_live_chunks": 9,
+    "eviction_events": 16,
+    "zero_residual_leak": true,
+    "cross_chunk_node_edges": 105,
+    "minimal_hasse_chunk_edges": 17,
+    "receipt_sha256": "addd9ca0dfe158738faac774e355bd436206cd97016f9f5fa7f89e06160be26f"
+  },
+  "naive_streaming": {
+    "method": "naive_lex_topo_pack",
+    "chunk_count": 15,
+    "packing_order_valid": true,
+    "total_dag_bytes": 160935,
+    "total_loaded_bytes": 160935,
+    "peak_resident_bytes": 68918,
+    "mean_resident_bytes": 44484.4,
+    "peak_vs_full_load_ratio": 0.4282,
+    "peak_ram_saving_pct": 57.18,
+    "max_live_chunks": 6,
+    "eviction_events": 15,
+    "zero_residual_leak": true,
+    "cross_chunk_node_edges": 87,
+    "minimal_hasse_chunk_edges": 15,
+    "receipt_sha256": "b8a2001a158405796dee6b88f4b280cf5e6a0110543cf9925d2a9bda207213c5"
+  },
+  "comparisons": {
+    "wavefront_minus_naive_peak_bytes": 32000,
+    "wavefront_minus_naive_cross_edges": 18,
+    "wavefront_minus_naive_hasse_edges": 2,
+    "honest_note": "Both streaming schedulers drastically beat naive full-load RAM; negative delta means wavefront is strictly lower, positive delta is reported honestly without distortion."
+  },
+  "atomic_budget_demo": {
+    "budget": 5,
+    "posthoc_admitted_costs": [
+      4,
+      4
+    ],
+    "posthoc_final_spent": 8,
+    "posthoc_overshot_budget": true,
+    "atomic_first_admitted_4": true,
+    "atomic_second_admitted_4": false,
+    "atomic_third_admitted_2_after_settle_3": true,
+    "atomic_final_snapshot": {
+      "budget": 5,
+      "spent": 5,
+      "reserved": 0,
+      "available": 0,
+      "invariant_ok": 1
+    },
+    "atomic_invariant_preserved": true
+  },
+  "atomic_budget_20thread_stress": {
+    "budget": 100,
+    "threads": 20,
+    "cost_per_thread": 15,
+    "settled_per_thread": 12,
+    "barrier_after_reserve": true,
+    "admitted_count": 6,
+    "final_snapshot": {
+      "budget": 100,
+      "spent": 72,
+      "reserved": 0,
+      "available": 28,
+      "invariant_ok": 1
+    },
+    "strict_invariant_ok": true
+  },
+  "receipt_sha256": "ff21c02f85f83f759a178f10158507c433dfa2ed03b2721268e83d19e569776d"
+}

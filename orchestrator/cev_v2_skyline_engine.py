@@ -102,30 +102,46 @@ class CEVv2Config:
     points_weight: float = 0.0
 
     def __post_init__(self) -> None:
-        if isinstance(self.points_weight, bool) or (not math.isfinite(self.points_weight)) or self.points_weight != 0.0:
+        def _checked_finite_real(val: Any, name: str) -> float:
+            cls = type(val)
+            if cls is int or cls is float or cls.__module__ == "numpy" and cls.__name__ in ("float16", "float32", "float64"):
+                try:
+                    fv = float(val)
+                except OverflowError as exc:
+                    raise ValueError(f"CEVv2Config.{name} overflowed float64.") from exc
+                if not math.isfinite(fv):
+                    raise ValueError(f"CEVv2Config.{name} must be finite, got {val!r}.")
+                return fv
+            raise ValueError(f"CEVv2Config.{name} must be an exact int/float/np.floating (bool/subclasses rejected), got {val!r}.")
+
+        pw = _checked_finite_real(self.points_weight, "points_weight")
+        if pw != 0.0:
             raise ValueError("CEVv2Config.points_weight MUST remain strictly 0.0.")
         pos_weights = (
-            self.skyline_weight,
-            self.connection_weight,
-            self.info_gain_weight,
-            self.model_gap_weight,
-            self.oracle_bw_weight,
+            _checked_finite_real(self.skyline_weight, "skyline_weight"),
+            _checked_finite_real(self.connection_weight, "connection_weight"),
+            _checked_finite_real(self.info_gain_weight, "info_gain_weight"),
+            _checked_finite_real(self.model_gap_weight, "model_gap_weight"),
+            _checked_finite_real(self.oracle_bw_weight, "oracle_bw_weight"),
         )
         for w in pos_weights:
-            if (not math.isfinite(w)) or w < 0.0:
+            if w < 0.0:
                 raise ValueError("CEV v2 positive axis weights must be finite and non-negative.")
         if abs(sum(pos_weights) - 1.0) > 1e-6:
             raise ValueError(f"CEV v2 positive axis weights must sum to 1.0, got {sum(pos_weights)}")
-        for kw in (
-            self.wall_kernel_weight,
-            self.exact_wall_penalty,
-            self.saturation_kernel_weight,
-            self.exact_proved_penalty,
+        for name, raw_kw in (
+            ("wall_kernel_weight", self.wall_kernel_weight),
+            ("exact_wall_penalty", self.exact_wall_penalty),
+            ("saturation_kernel_weight", self.saturation_kernel_weight),
+            ("exact_proved_penalty", self.exact_proved_penalty),
         ):
-            if (not math.isfinite(kw)) or kw < 0.0:
+            if _checked_finite_real(raw_kw, name) < 0.0:
                 raise ValueError("Penalty weights must be finite and non-negative.")
-        for sig in (self.wall_kernel_sigma, self.saturation_kernel_sigma):
-            if (not math.isfinite(sig)) or sig <= 0.0:
+        for name, raw_sig in (
+            ("wall_kernel_sigma", self.wall_kernel_sigma),
+            ("saturation_kernel_sigma", self.saturation_kernel_sigma),
+        ):
+            if _checked_finite_real(raw_sig, name) <= 0.0:
                 raise ValueError("Kernel bandwidths sigma must be finite and strictly positive.")
 
 
