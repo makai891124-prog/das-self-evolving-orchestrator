@@ -5,7 +5,7 @@ using System.IO;
 using System.Collections.Generic;
 // Finite Hamming balls in three order-ten Latin squares. Borders stay fixed.
 // Set balanced to prioritize the weakest pair before total pair coverage.
-public sealed class TradeFrontier {
+public sealed partial class TradeFrontier {
   readonly string dir;
   public TradeFrontier(string path) { dir = path; }
   static int Cover(byte[] a, byte[] b) {
@@ -128,6 +128,9 @@ public sealed class TradeFrontier {
                 .Select(s => Group(seed.Skip(100 * s).Take(100).ToArray(),
                                    radii[s] / 2, radii[s]))
                 .ToArray();
+    Explore(l, cap, round, balanced);
+  }
+  void Explore(List<byte[]>[] l, int cap, int round, bool balanced) {
     var start = Enumerable.Range(0, 3)
                     .Select(s => Cover(l[s][0], l[(s + 1) % 3][0]))
                     .ToArray();

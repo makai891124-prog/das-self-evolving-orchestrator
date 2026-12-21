@@ -1,0 +1,98 @@
+name: Replay learned future-effect audits and independent tests
+on:
+  push:
+    branches: [research/reachability-v21]
+    paths:
+      - 'proofloop/reach/**'
+      - 'proofloop/Reach.lean'
+      - 'proofloop/reach_context.py'
+      - 'proofloop/reach_spaces.py'
+      - 'combinatorics/Orbit.cs'
+      - 'combinatorics/Orbit.lean'
+      - 'tests/test_reach*.py'
+      - 'combinatorics/TradeFrontier.cs'
+      - '.github/workflows/reachability-v21.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check channel separation and suffix preservation in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/proofloop/Reach.lean" | tee kernel.log
+          test "$(grep -c 'Reach[.].*does not depend on any axioms' kernel.log)" = 5
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/combinatorics/Orbit.lean" | tee orbit.log
+          test "$(grep -c 'Orbit[.].*does not depend on any axioms' orbit.log)" = 5
+      - name: Cross-check both projection objectives with a small Latin triple
+        shell: pwsh
+        run: |
+          Add-Type -Path combinatorics/TradeFrontier.cs,combinatorics/Orbit.cs
+          $seed=[byte[]](0..299 | ForEach-Object { ([math]::Floor(($_ % 100)/10) + ($_ % 10)) % 10 })
+          [TradeFrontier]::new($env:RUNNER_TEMP).Run($seed,[int[]](0,0,0),1,0,$false)
+          [TradeFrontier]::new($env:RUNNER_TEMP).Run($seed,[int[]](0,0,0),1,1,$true)
+          [TradeFrontier]::new($env:RUNNER_TEMP).Orbit($seed,0,7,$false)
+          $rows=Get-Content "$env:RUNNER_TEMP/frontier.log"
+          if ($rows[0] -ne '0,30,1,1,1,30,1,1' -or $rows[1] -ne '1,10030,1,1,1,10030,1,1'){throw "projection check"}
+          if ($rows[2] -notmatch '^7,30,362880,1,1,'){throw "orbit"}
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Rebuild 24 archived tables and reproduce selection from local model receipts
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m unittest discover -s tests -p 'test_reach*.py' -v
+          export CACHE="$RUNNER_TEMP/previous"
+          python -B -m proofloop.horizon_plants "$CACHE/plants" &
+          one=$!
+          python -B -m proofloop.horizon.blind p "$CACHE/blind" &
+          two=$!
+          python -B -m proofloop.horizon.blind d "$CACHE/blind"
+          wait "$one"
+          wait "$two"
+          python -B -m proofloop.horizon_insurance "$CACHE/fourth"
+          for part in lab discover review induce transfer
+          do
+            python -B -m proofloop.reach.$part "$CACHE"
+          done
+          python -B -m proofloop.reach.blind seal
+      - name: Verify all dynamic certificates and independent extensions
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          export CACHE="$RUNNER_TEMP/test"
+          python -B -m proofloop.reach.blind r "$CACHE" &
+          one=$!
+          python -B -m proofloop.reach.blind s "$CACHE" &
+          two=$!
+          python -B -m proofloop.reach.blind p "$CACHE"
+          wait "$one"
+          wait "$two"
+          python -B -m proofloop.reach_context seal
+          python -B -m proofloop.reach_spaces "$CACHE/context"
+          git diff --exit-code -- proofloop/horizon proofloop/reach
