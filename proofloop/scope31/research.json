@@ -1,0 +1,42 @@
+{
+ "scope0": {
+  "sha": "b38353cf43e7d421e35915f298622d1f612b372b4fc0c458f3c9a1a072e0973b",
+  "utc": "2026-12-21T15:25:39.842033+00:00",
+  "text": "def experiment(X,Y,u,s):\n    if len(u) == 0:\n        return [1, 3]\n    if s > 0:\n        return [1, 2]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]"
+ },
+ "scope1": {
+  "sha": "0e80692beb7239c2e1bed0667ac5aeb35ce0dcbbb928c0016cd60d3073f1fef0",
+  "utc": "2026-12-21T15:25:45.861589+00:00",
+  "text": "def experiment(X,Y,u,s):\n    if len(u) == 0:\n        return [1, 3]\n    if s > 0:\n        return [1, 2]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]"
+ },
+ "scope2": {
+  "sha": "68f2ddff92c8fc9221ff408ab5bc00ecc6e2be30e9f22d30cdc753e4c4eef714",
+  "utc": "2026-12-21T15:25:52.049474+00:00",
+  "text": "def experiment(X,Y,u,s):\n    if len(u) == 0:\n        return [1, 3]\n    if s > 0:\n        return [1, 2]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]"
+ },
+ "scope3": {
+  "sha": "d1a6881a13cef2cc4a4e600435c86980c8ea828326e09c95a072a1c880a46bf6",
+  "utc": "2026-12-21T15:25:58.109458+00:00",
+  "text": "```python\ndef experiment(X,Y,u,s):\n    if len(u) == 0:\n        return [1, 3]\n    if s > 0:\n        return [1, 2]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]\n```"
+ },
+ "scope4": {
+  "sha": "3a5018dff621662445edfd3aceaa76728b08d03f38c61d1a659a5a2c5bb8e400",
+  "utc": "2026-12-21T15:26:04.182634+00:00",
+  "text": "```python\ndef experiment(X,Y,u,s):\n    if len(u) == 0:\n        return [1, 3]\n    if s > 0:\n        return [1, 2]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]\n```"
+ },
+ "scope5": {
+  "sha": "bf573e5e34ccdaa8f5246bf577a995a15040200a3cc5ad7d8986cd0e9e593900",
+  "utc": "2026-12-21T15:26:10.317404+00:00",
+  "text": "```python\ndef experiment(X,Y,u,s):\n    if s > 0:\n        return [1, 2]\n    if len(u) == 0:\n        return [1, 3]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]\n```"
+ },
+ "scope6": {
+  "sha": "3bd7cc783047c10c042e3085f844085cb05cc906a94f6a9f7c22765feca1fbce",
+  "utc": "2026-12-21T15:26:16.462086+00:00",
+  "text": "```python\ndef experiment(X,Y,u,s):\n    if s > 0:\n        return [1, 2]\n    if len(u) == 0:\n        return [1, 3]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]\n```"
+ },
+ "scope7": {
+  "sha": "2a80b8174b391116616e5192796f317ac01f405982a5433ac863328e2112f75a",
+  "utc": "2026-12-21T15:26:22.712606+00:00",
+  "text": "```python\ndef experiment(X, Y, u, s):\n    if s > 0:\n        return [1, 2]\n    if len(u) == 0:\n        return [1, 3]\n    if len(X) > 10:\n        return [2, 3]\n    return [0, 3]\n```"
+ }
+}
