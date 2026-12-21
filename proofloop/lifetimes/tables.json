@@ -1,0 +1,2210 @@
+{
+ "sources": {
+  "biomass": {
+   "skip": "not enough complete columns biomass",
+   "sha": "0661c0f284a1c034cace90b675b9cec928c988c872c25b430870052c05a0d9e3"
+  },
+  "cps3": {
+   "sha": "d6dd432434c1003b5274b3014458be016c168cba561771c661d7c99f5197365f",
+   "shape": [
+    429,
+    8
+   ],
+   "target": "re78"
+  },
+  "hurricNamed": {
+   "sha": "365cfbf5336d1253eb19b969968dbce4a7638ba6acb520b22d0d7a03e6673f94",
+   "shape": [
+    94,
+    7
+   ],
+   "target": "BaseDam2014"
+  },
+  "nsw74demo": {
+   "sha": "0670b1918f71e238036f1c4a5378a742f43e81408a965c554f56af42fc9430a5",
+   "shape": [
+    445,
+    9
+   ],
+   "target": "re78"
+  },
+  "ACLEDpopGDP": {
+   "skip": "not enough complete columns ACLEDpopGDP",
+   "sha": "b7cecb1944d11ac71b3cd210a9a57b13c0bbe53b9f4dcd1f72c7632fad34da5b"
+  },
+  "Fatality": {
+   "sha": "989b1c5e7bff990d31172a319d7ba1390d1ea7490561db67e4b773d47fc2941b",
+   "shape": [
+    336,
+    7
+   ],
+   "target": "perinc"
+  },
+  "Forward": {
+   "sha": "feb2d87229b00f587ed06cd81dadeda6830aea51b7997187a90805bc728b52d5",
+   "shape": [
+    276,
+    8
+   ],
+   "target": "eurobp3"
+  },
+  "FriendFoe": {
+   "sha": "cedb901050f176d8da930d7bb08a08f3506ba7abee782517fb396c116be93786",
+   "shape": [
+    227,
+    6
+   ],
+   "target": "win1"
+  },
+  "cars04": {
+   "sha": "25250ec384ff3c603e4eb686321e32e5a2c19526c7daf683918f03b5e0ee6ecc",
+   "shape": [
+    428,
+    4
+   ],
+   "target": "horsepwr"
+  },
+  "cia_factbook": {
+   "skip": "not enough complete columns cia_factbook",
+   "sha": "aed61a0526517a2445ccfa9f0e6ab7e9c27b04eff50bcccc79074f667aee7841"
+  },
+  "climate70": {
+   "sha": "511ecbd85de91de83f8613db940b2c5bbc6a3d5a9d90aca2ba7149c5952dc1cc",
+   "shape": [
+    197,
+    5
+   ],
+   "target": "dx90_2018"
+  },
+  "gdp_countries": {
+   "skip": "not enough complete columns gdp_countries",
+   "sha": "394956aa38e0d7804467273ee64b40ca5f463fd0b65ed68bc299605794e7d7bb"
+  }
+ },
+ "False": {
+  "total": {
+   "n": 64,
+   "mean": {
+    "original": 0.19079237,
+    "chosen": 0.17244349,
+    "near": 0.18215194,
+    "far": 0.18601466,
+    "equal": 0.19215533,
+    "unconditional": 0.17291943,
+    "v28": 0.1708202,
+    "v29": 0.18048777,
+    "revised": 0.18048777,
+    "learned": 0.18298504,
+    "fused": 0.17214079,
+    "erase": 0.19043049,
+    "reorder": 0.18298504
+   },
+   "new_vs": {
+    "original": [
+     14,
+     7
+    ],
+    "chosen": [
+     13,
+     9
+    ],
+    "near": [
+     10,
+     12
+    ],
+    "far": [
+     22,
+     4
+    ],
+    "equal": [
+     17,
+     4
+    ],
+    "unconditional": [
+     16,
+     6
+    ],
+    "v28": [
+     6,
+     14
+    ],
+    "v29": [
+     11,
+     9
+    ],
+    "revised": [
+     11,
+     9
+    ],
+    "learned": [
+     0,
+     0
+    ],
+    "fused": [
+     12,
+     5
+    ],
+    "erase": [
+     15,
+     5
+    ],
+    "reorder": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "cps3": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "chosen": 0.0,
+     "near": 0.0,
+     "far": 0.00504339,
+     "equal": 0.0,
+     "unconditional": 0.0,
+     "v28": 0.0,
+     "v29": 0.00504339,
+     "revised": 0.00504339,
+     "learned": 0.0,
+     "fused": 0.0,
+     "erase": 0.00504339,
+     "reorder": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "v29": [
+      2,
+      0
+     ],
+     "revised": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      2,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "hurricNamed": {
+    "n": 8,
+    "mean": {
+     "original": 0.14289798,
+     "chosen": 0.00030519,
+     "near": 0.14287495,
+     "far": 0.14543135,
+     "equal": 0.13096703,
+     "unconditional": 0.00260938,
+     "v28": 0.14289798,
+     "v29": 0.06078354,
+     "revised": 0.06078354,
+     "learned": 0.12127222,
+     "fused": 0.00254133,
+     "erase": 0.13232128,
+     "reorder": 0.12127222
+    },
+    "new_vs": {
+     "original": [
+      2,
+      2
+     ],
+     "chosen": [
+      0,
+      4
+     ],
+     "near": [
+      2,
+      4
+     ],
+     "far": [
+      6,
+      0
+     ],
+     "equal": [
+      1,
+      2
+     ],
+     "unconditional": [
+      2,
+      2
+     ],
+     "v28": [
+      2,
+      2
+     ],
+     "v29": [
+      1,
+      2
+     ],
+     "revised": [
+      1,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      2
+     ],
+     "erase": [
+      1,
+      2
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "nsw74demo": {
+    "n": 8,
+    "mean": {
+     "original": 0.38575155,
+     "chosen": 0.36352313,
+     "near": 0.39482838,
+     "far": 0.29510584,
+     "equal": 0.39554404,
+     "unconditional": 0.36352313,
+     "v28": 0.28135313,
+     "v29": 0.39394434,
+     "revised": 0.39394434,
+     "learned": 0.39482838,
+     "fused": 0.39554404,
+     "erase": 0.37725111,
+     "reorder": 0.39482838
+    },
+    "new_vs": {
+     "original": [
+      0,
+      1
+     ],
+     "chosen": [
+      0,
+      4
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "unconditional": [
+      0,
+      4
+     ],
+     "v28": [
+      0,
+      4
+     ],
+     "v29": [
+      0,
+      2
+     ],
+     "revised": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      2,
+      0
+     ],
+     "erase": [
+      0,
+      2
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "Fatality": {
+    "n": 8,
+    "mean": {
+     "original": 0.29314737,
+     "chosen": 0.29314737,
+     "near": 0.29314737,
+     "far": 0.30203067,
+     "equal": 0.29314737,
+     "unconditional": 0.29310103,
+     "v28": 0.24749128,
+     "v29": 0.27771754,
+     "revised": 0.27771754,
+     "learned": 0.27423965,
+     "fused": 0.29314737,
+     "erase": 0.28469595,
+     "reorder": 0.27423965
+    },
+    "new_vs": {
+     "original": [
+      4,
+      0
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "near": [
+      4,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "equal": [
+      4,
+      0
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "v28": [
+      0,
+      4
+     ],
+     "v29": [
+      2,
+      2
+     ],
+     "revised": [
+      2,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      4,
+      0
+     ],
+     "erase": [
+      3,
+      1
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "Forward": {
+    "n": 8,
+    "mean": {
+     "original": 0.29855446,
+     "chosen": 0.30341133,
+     "near": 0.27629053,
+     "far": 0.3031952,
+     "equal": 0.29842326,
+     "unconditional": 0.30496101,
+     "v28": 0.28561143,
+     "v29": 0.29398546,
+     "revised": 0.29398546,
+     "learned": 0.28775149,
+     "fused": 0.30478883,
+     "erase": 0.30497129,
+     "reorder": 0.28775149
+    },
+    "new_vs": {
+     "original": [
+      5,
+      3
+     ],
+     "chosen": [
+      5,
+      1
+     ],
+     "near": [
+      0,
+      6
+     ],
+     "far": [
+      6,
+      2
+     ],
+     "equal": [
+      6,
+      2
+     ],
+     "unconditional": [
+      6,
+      0
+     ],
+     "v28": [
+      2,
+      4
+     ],
+     "v29": [
+      3,
+      3
+     ],
+     "revised": [
+      3,
+      3
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      4,
+      1
+     ],
+     "erase": [
+      5,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "FriendFoe": {
+    "n": 8,
+    "mean": {
+     "original": 0.2195122,
+     "chosen": 0.2195122,
+     "near": 0.2195122,
+     "far": 0.2195122,
+     "equal": 0.2195122,
+     "unconditional": 0.2195122,
+     "v28": 0.2195122,
+     "v29": 0.2195122,
+     "revised": 0.2195122,
+     "learned": 0.2195122,
+     "fused": 0.2195122,
+     "erase": 0.2195122,
+     "reorder": 0.2195122
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "v29": [
+      0,
+      0
+     ],
+     "revised": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      0,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "cars04": {
+    "n": 8,
+    "mean": {
+     "original": 0.18647541,
+     "chosen": 0.19964871,
+     "near": 0.13056206,
+     "far": 0.21779859,
+     "equal": 0.19964871,
+     "unconditional": 0.19964871,
+     "v28": 0.18969555,
+     "v29": 0.19291569,
+     "revised": 0.19291569,
+     "learned": 0.16627635,
+     "fused": 0.16159251,
+     "erase": 0.19964871,
+     "reorder": 0.16627635
+    },
+    "new_vs": {
+     "original": [
+      3,
+      1
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "near": [
+      4,
+      2
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "equal": [
+      4,
+      0
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "v28": [
+      2,
+      0
+     ],
+     "v29": [
+      3,
+      0
+     ],
+     "revised": [
+      3,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      2,
+      2
+     ],
+     "erase": [
+      4,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "climate70": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "chosen": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "equal": 0.0,
+     "unconditional": 0.0,
+     "v28": 0.0,
+     "v29": 0.0,
+     "revised": 0.0,
+     "learned": 0.0,
+     "fused": 0.0,
+     "erase": 0.0,
+     "reorder": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "v29": [
+      0,
+      0
+     ],
+     "revised": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      0,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "effects": {
+   "inspection": {
+    "states": 1152,
+    "inferred_reject_good": 0,
+    "inferred_accept_bad": 0,
+    "direct_reject_good": 857,
+    "direct_accept_bad": 290,
+    "faults": 1107
+   },
+   "fused": {
+    "n": 64,
+    "path": 61,
+    "positive": 12,
+    "negative": 5
+   },
+   "erase": {
+    "n": 64,
+    "path": 61,
+    "positive": 15,
+    "negative": 5
+   },
+   "reorder": {
+    "n": 64,
+    "path": 5,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  "temporal": {
+   "total": {
+    "n": 40,
+    "mean": {
+     "learned": 0.13728766,
+     "chain": 0.14571681,
+     "pay_chain": 0.13748092,
+     "cold": 0.14775975,
+     "previous": 0.14143073,
+     "permuted": 0.1425136,
+     "pay_one": 0.13738498,
+     "one": 0.13719173,
+     "original": 0.14977426,
+     "near": 0.13395605,
+     "far": 0.15630728,
+     "equal": 0.14183665
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "chain": [
+      9,
+      1
+     ],
+     "pay_chain": [
+      1,
+      0
+     ],
+     "cold": [
+      9,
+      1
+     ],
+     "previous": [
+      9,
+      1
+     ],
+     "permuted": [
+      13,
+      1
+     ],
+     "pay_one": [
+      3,
+      1
+     ],
+     "one": [
+      2,
+      1
+     ],
+     "original": [
+      16,
+      2
+     ],
+     "near": [
+      12,
+      6
+     ],
+     "far": [
+      15,
+      2
+     ],
+     "equal": [
+      13,
+      4
+     ]
+    },
+    "pairs": {
+     "one vs pay_one": [
+      1,
+      0
+     ],
+     "previous vs cold": [
+      7,
+      5
+     ],
+     "pay_one vs cold": [
+      9,
+      2
+     ],
+     "previous vs permuted": [
+      8,
+      1
+     ],
+     "pay_chain vs cold": [
+      9,
+      2
+     ]
+    }
+   },
+   "segments": {
+    "same": {
+     "n": 24,
+     "mean": {
+      "learned": 0.10586982,
+      "chain": 0.11960463,
+      "pay_chain": 0.10586982,
+      "cold": 0.12444574,
+      "previous": 0.10998496,
+      "permuted": 0.12724673,
+      "pay_one": 0.10570993,
+      "one": 0.10570993,
+      "original": 0.12534716,
+      "near": 0.11439993,
+      "far": 0.1309677,
+      "equal": 0.11702724
+     },
+     "new_vs": {
+      "learned": [
+       0,
+       0
+      ],
+      "chain": [
+       5,
+       0
+      ],
+      "pay_chain": [
+       0,
+       0
+      ],
+      "cold": [
+       9,
+       0
+      ],
+      "previous": [
+       5,
+       1
+      ],
+      "permuted": [
+       9,
+       0
+      ],
+      "pay_one": [
+       2,
+       1
+      ],
+      "one": [
+       2,
+       1
+      ],
+      "original": [
+       10,
+       1
+      ],
+      "near": [
+       8,
+       2
+      ],
+      "far": [
+       9,
+       2
+      ],
+      "equal": [
+       9,
+       2
+      ]
+     },
+     "pairs": {
+      "one vs pay_one": [
+       0,
+       0
+      ],
+      "previous vs cold": [
+       7,
+       0
+      ],
+      "pay_one vs cold": [
+       9,
+       0
+      ],
+      "previous vs permuted": [
+       8,
+       0
+      ],
+      "pay_chain vs cold": [
+       9,
+       0
+      ]
+     }
+    },
+    "change": {
+     "n": 8,
+     "mean": {
+      "learned": 0.32126642,
+      "chain": 0.32554345,
+      "pay_chain": 0.32126642,
+      "cold": 0.31789908,
+      "previous": 0.32554345,
+      "permuted": 0.27917248,
+      "pay_one": 0.32126642,
+      "one": 0.32126642,
+      "original": 0.31747893,
+      "near": 0.30851312,
+      "far": 0.33374622,
+      "equal": 0.3040483
+     },
+     "new_vs": {
+      "learned": [
+       0,
+       0
+      ],
+      "chain": [
+       1,
+       0
+      ],
+      "pay_chain": [
+       0,
+       0
+      ],
+      "cold": [
+       0,
+       1
+      ],
+      "previous": [
+       1,
+       0
+      ],
+      "permuted": [
+       1,
+       1
+      ],
+      "pay_one": [
+       0,
+       0
+      ],
+      "one": [
+       0,
+       0
+      ],
+      "original": [
+       1,
+       1
+      ],
+      "near": [
+       1,
+       2
+      ],
+      "far": [
+       2,
+       0
+      ],
+      "equal": [
+       0,
+       2
+      ]
+     },
+     "pairs": {
+      "one vs pay_one": [
+       0,
+       0
+      ],
+      "previous vs cold": [
+       0,
+       2
+      ],
+      "pay_one vs cold": [
+       0,
+       1
+      ],
+      "previous vs permuted": [
+       0,
+       1
+      ],
+      "pay_chain vs cold": [
+       0,
+       1
+      ]
+     }
+    },
+    "return": {
+     "n": 8,
+     "mean": {
+      "learned": 0.04756243,
+      "chain": 0.04422671,
+      "pay_chain": 0.0485287,
+      "cold": 0.04756243,
+      "previous": 0.05165533,
+      "permuted": 0.05165533,
+      "pay_one": 0.0485287,
+      "one": 0.04756243,
+      "original": 0.05535086,
+      "near": 0.01806737,
+      "far": 0.05488706,
+      "equal": 0.05405323
+     },
+     "new_vs": {
+      "learned": [
+       0,
+       0
+      ],
+      "chain": [
+       3,
+       1
+      ],
+      "pay_chain": [
+       1,
+       0
+      ],
+      "cold": [
+       0,
+       0
+      ],
+      "previous": [
+       3,
+       0
+      ],
+      "permuted": [
+       3,
+       0
+      ],
+      "pay_one": [
+       1,
+       0
+      ],
+      "one": [
+       0,
+       0
+      ],
+      "original": [
+       5,
+       0
+      ],
+      "near": [
+       3,
+       2
+      ],
+      "far": [
+       4,
+       0
+      ],
+      "equal": [
+       4,
+       0
+      ]
+     },
+     "pairs": {
+      "one vs pay_one": [
+       1,
+       0
+      ],
+      "previous vs cold": [
+       0,
+       3
+      ],
+      "pay_one vs cold": [
+       0,
+       1
+      ],
+      "previous vs permuted": [
+       0,
+       0
+      ],
+      "pay_chain vs cold": [
+       0,
+       1
+      ]
+     }
+    }
+   },
+   "effects": {
+    "same": {
+     "n": 24,
+     "path": 9,
+     "positive": 7,
+     "negative": 0,
+     "recheck": 21
+    },
+    "change": {
+     "n": 8,
+     "path": 5,
+     "positive": 0,
+     "negative": 2,
+     "recheck": 8
+    },
+    "return": {
+     "n": 8,
+     "path": 3,
+     "positive": 0,
+     "negative": 3,
+     "recheck": 4
+    }
+   }
+  }
+ },
+ "True": {
+  "total": {
+   "n": 64,
+   "mean": {
+    "original": 0.16982516,
+    "chosen": 0.17309496,
+    "near": 0.18215194,
+    "far": 0.17863801,
+    "equal": 0.16914813,
+    "unconditional": 0.17186851,
+    "v28": 0.15783013,
+    "v29": 0.17023441,
+    "revised": 0.17023441,
+    "learned": 0.1641385,
+    "fused": 0.16646049,
+    "erase": 0.1722921,
+    "reorder": 0.1641385
+   },
+   "new_vs": {
+    "original": [
+     12,
+     7
+    ],
+    "chosen": [
+     14,
+     6
+    ],
+    "near": [
+     11,
+     14
+    ],
+    "far": [
+     21,
+     2
+    ],
+    "equal": [
+     14,
+     6
+    ],
+    "unconditional": [
+     16,
+     2
+    ],
+    "v28": [
+     6,
+     13
+    ],
+    "v29": [
+     14,
+     7
+    ],
+    "revised": [
+     14,
+     7
+    ],
+    "learned": [
+     0,
+     0
+    ],
+    "fused": [
+     8,
+     5
+    ],
+    "erase": [
+     14,
+     3
+    ],
+    "reorder": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "cps3": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "chosen": 0.0,
+     "near": 0.0,
+     "far": 0.00504339,
+     "equal": 0.0,
+     "unconditional": 0.0,
+     "v28": 0.0,
+     "v29": 0.00276734,
+     "revised": 0.00276734,
+     "learned": 0.0,
+     "fused": 0.0,
+     "erase": 0.00504339,
+     "reorder": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "v29": [
+      2,
+      0
+     ],
+     "revised": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      2,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "hurricNamed": {
+    "n": 8,
+    "mean": {
+     "original": 0.00030519,
+     "chosen": 0.00030519,
+     "near": 0.14287495,
+     "far": 0.00283857,
+     "equal": 0.00030519,
+     "unconditional": 0.00260938,
+     "v28": 0.00030519,
+     "v29": 0.00136232,
+     "revised": 0.00136232,
+     "learned": 0.00254133,
+     "fused": 0.00257536,
+     "erase": 0.00257536,
+     "reorder": 0.00254133
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "near": [
+      2,
+      4
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "v28": [
+      0,
+      2
+     ],
+     "v29": [
+      1,
+      2
+     ],
+     "revised": [
+      1,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      1,
+      0
+     ],
+     "erase": [
+      1,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "nsw74demo": {
+    "n": 8,
+    "mean": {
+     "original": 0.37667472,
+     "chosen": 0.36352313,
+     "near": 0.39482838,
+     "far": 0.37667472,
+     "equal": 0.37696344,
+     "unconditional": 0.3474063,
+     "v28": 0.3206182,
+     "v29": 0.35196816,
+     "revised": 0.35196816,
+     "learned": 0.36055789,
+     "fused": 0.36055789,
+     "erase": 0.35962878,
+     "reorder": 0.36055789
+    },
+    "new_vs": {
+     "original": [
+      2,
+      0
+     ],
+     "chosen": [
+      2,
+      2
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "v28": [
+      2,
+      2
+     ],
+     "v29": [
+      1,
+      2
+     ],
+     "revised": [
+      1,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      0,
+      1
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "Fatality": {
+    "n": 8,
+    "mean": {
+     "original": 0.29314737,
+     "chosen": 0.29314737,
+     "near": 0.29314737,
+     "far": 0.30649035,
+     "equal": 0.29314737,
+     "unconditional": 0.29310103,
+     "v28": 0.24749128,
+     "v29": 0.28455334,
+     "revised": 0.28455334,
+     "learned": 0.27423965,
+     "fused": 0.28978004,
+     "erase": 0.27924761,
+     "reorder": 0.27423965
+    },
+    "new_vs": {
+     "original": [
+      4,
+      0
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "near": [
+      4,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "equal": [
+      4,
+      0
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "v28": [
+      0,
+      4
+     ],
+     "v29": [
+      3,
+      1
+     ],
+     "revised": [
+      3,
+      1
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      3,
+      0
+     ],
+     "erase": [
+      2,
+      2
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "Forward": {
+    "n": 8,
+    "mean": {
+     "original": 0.29946531,
+     "chosen": 0.30657393,
+     "near": 0.27629053,
+     "far": 0.31011396,
+     "equal": 0.29961518,
+     "unconditional": 0.31062131,
+     "v28": 0.28501863,
+     "v29": 0.30674703,
+     "revised": 0.30674703,
+     "learned": 0.2879314,
+     "fused": 0.29561677,
+     "erase": 0.31063159,
+     "reorder": 0.2879314
+    },
+    "new_vs": {
+     "original": [
+      4,
+      3
+     ],
+     "chosen": [
+      4,
+      2
+     ],
+     "near": [
+      0,
+      8
+     ],
+     "far": [
+      6,
+      0
+     ],
+     "equal": [
+      6,
+      2
+     ],
+     "unconditional": [
+      6,
+      0
+     ],
+     "v28": [
+      2,
+      4
+     ],
+     "v29": [
+      4,
+      2
+     ],
+     "revised": [
+      4,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      2,
+      3
+     ],
+     "erase": [
+      5,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "FriendFoe": {
+    "n": 8,
+    "mean": {
+     "original": 0.2195122,
+     "chosen": 0.2195122,
+     "near": 0.2195122,
+     "far": 0.2195122,
+     "equal": 0.2195122,
+     "unconditional": 0.2195122,
+     "v28": 0.2195122,
+     "v29": 0.2195122,
+     "revised": 0.2195122,
+     "learned": 0.2195122,
+     "fused": 0.2195122,
+     "erase": 0.2195122,
+     "reorder": 0.2195122
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "v29": [
+      0,
+      0
+     ],
+     "revised": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      0,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "cars04": {
+    "n": 8,
+    "mean": {
+     "original": 0.16949649,
+     "chosen": 0.20169789,
+     "near": 0.13056206,
+     "far": 0.20843091,
+     "equal": 0.16364169,
+     "unconditional": 0.20169789,
+     "v28": 0.18969555,
+     "v29": 0.19496487,
+     "revised": 0.19496487,
+     "learned": 0.16832553,
+     "fused": 0.16364169,
+     "erase": 0.20169789,
+     "reorder": 0.16832553
+    },
+    "new_vs": {
+     "original": [
+      2,
+      2
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "near": [
+      3,
+      2
+     ],
+     "far": [
+      3,
+      2
+     ],
+     "equal": [
+      2,
+      2
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "v28": [
+      2,
+      1
+     ],
+     "v29": [
+      3,
+      0
+     ],
+     "revised": [
+      3,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      2,
+      2
+     ],
+     "erase": [
+      4,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   },
+   "climate70": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "chosen": 0.0,
+     "near": 0.0,
+     "far": 0.0,
+     "equal": 0.0,
+     "unconditional": 0.0,
+     "v28": 0.0,
+     "v29": 0.0,
+     "revised": 0.0,
+     "learned": 0.0,
+     "fused": 0.0,
+     "erase": 0.0,
+     "reorder": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "v28": [
+      0,
+      0
+     ],
+     "v29": [
+      0,
+      0
+     ],
+     "revised": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "fused": [
+      0,
+      0
+     ],
+     "erase": [
+      0,
+      0
+     ],
+     "reorder": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "effects": {
+   "inspection": {
+    "states": 1152,
+    "inferred_reject_good": 0,
+    "inferred_accept_bad": 0,
+    "direct_reject_good": 853,
+    "direct_accept_bad": 295,
+    "faults": 1110
+   },
+   "fused": {
+    "n": 64,
+    "path": 58,
+    "positive": 8,
+    "negative": 5
+   },
+   "erase": {
+    "n": 64,
+    "path": 59,
+    "positive": 14,
+    "negative": 3
+   },
+   "reorder": {
+    "n": 64,
+    "path": 4,
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  "temporal": {
+   "total": {
+    "n": 40,
+    "mean": {
+     "learned": 0.13700834,
+     "chain": 0.14574,
+     "pay_chain": 0.13720159,
+     "cold": 0.14826522,
+     "previous": 0.14317446,
+     "permuted": 0.14358762,
+     "pay_one": 0.13775079,
+     "one": 0.13755753,
+     "original": 0.14461548,
+     "near": 0.13395605,
+     "far": 0.14751832,
+     "equal": 0.1424917
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "chain": [
+      9,
+      1
+     ],
+     "pay_chain": [
+      1,
+      0
+     ],
+     "cold": [
+      8,
+      0
+     ],
+     "previous": [
+      9,
+      0
+     ],
+     "permuted": [
+      13,
+      1
+     ],
+     "pay_one": [
+      2,
+      0
+     ],
+     "one": [
+      1,
+      0
+     ],
+     "original": [
+      15,
+      3
+     ],
+     "near": [
+      12,
+      6
+     ],
+     "far": [
+      15,
+      2
+     ],
+     "equal": [
+      13,
+      4
+     ]
+    },
+    "pairs": {
+     "one vs pay_one": [
+      1,
+      0
+     ],
+     "previous vs cold": [
+      7,
+      5
+     ],
+     "pay_one vs cold": [
+      8,
+      1
+     ],
+     "previous vs permuted": [
+      9,
+      1
+     ],
+     "pay_chain vs cold": [
+      8,
+      1
+     ]
+    }
+   },
+   "segments": {
+    "same": {
+     "n": 24,
+     "mean": {
+      "learned": 0.10540428,
+      "chain": 0.118155,
+      "pay_chain": 0.10540428,
+      "cold": 0.12416575,
+      "previous": 0.11145977,
+      "permuted": 0.12754848,
+      "pay_one": 0.10631961,
+      "one": 0.10631961,
+      "original": 0.11537139,
+      "near": 0.11439993,
+      "far": 0.1197121,
+      "equal": 0.11663071
+     },
+     "new_vs": {
+      "learned": [
+       0,
+       0
+      ],
+      "chain": [
+       4,
+       0
+      ],
+      "pay_chain": [
+       0,
+       0
+      ],
+      "cold": [
+       8,
+       0
+      ],
+      "previous": [
+       4,
+       0
+      ],
+      "permuted": [
+       8,
+       0
+      ],
+      "pay_one": [
+       1,
+       0
+      ],
+      "one": [
+       1,
+       0
+      ],
+      "original": [
+       8,
+       2
+      ],
+      "near": [
+       8,
+       2
+      ],
+      "far": [
+       8,
+       1
+      ],
+      "equal": [
+       8,
+       2
+      ]
+     },
+     "pairs": {
+      "one vs pay_one": [
+       0,
+       0
+      ],
+      "previous vs cold": [
+       7,
+       0
+      ],
+      "pay_one vs cold": [
+       8,
+       0
+      ],
+      "previous vs permuted": [
+       8,
+       0
+      ],
+      "pay_chain vs cold": [
+       8,
+       0
+      ]
+     }
+    },
+    "change": {
+     "n": 8,
+     "mean": {
+      "learned": 0.32126642,
+      "chain": 0.33000827,
+      "pay_chain": 0.32126642,
+      "cold": 0.32126642,
+      "previous": 0.32983764,
+      "permuted": 0.2836373,
+      "pay_one": 0.32126642,
+      "one": 0.32126642,
+      "original": 0.32194375,
+      "near": 0.30851312,
+      "far": 0.32194375,
+      "equal": 0.30851312
+     },
+     "new_vs": {
+      "learned": [
+       0,
+       0
+      ],
+      "chain": [
+       2,
+       0
+      ],
+      "pay_chain": [
+       0,
+       0
+      ],
+      "cold": [
+       0,
+       0
+      ],
+      "previous": [
+       2,
+       0
+      ],
+      "permuted": [
+       2,
+       1
+      ],
+      "pay_one": [
+       0,
+       0
+      ],
+      "one": [
+       0,
+       0
+      ],
+      "original": [
+       2,
+       1
+      ],
+      "near": [
+       1,
+       2
+      ],
+      "far": [
+       2,
+       1
+      ],
+      "equal": [
+       1,
+       2
+      ]
+     },
+     "pairs": {
+      "one vs pay_one": [
+       0,
+       0
+      ],
+      "previous vs cold": [
+       0,
+       2
+      ],
+      "pay_one vs cold": [
+       0,
+       0
+      ],
+      "previous vs permuted": [
+       1,
+       1
+      ],
+      "pay_chain vs cold": [
+       0,
+       0
+      ]
+     }
+    },
+    "return": {
+     "n": 8,
+     "mean": {
+      "learned": 0.04756243,
+      "chain": 0.04422671,
+      "pay_chain": 0.0485287,
+      "cold": 0.04756243,
+      "previous": 0.05165533,
+      "permuted": 0.05165533,
+      "pay_one": 0.0485287,
+      "one": 0.04756243,
+      "original": 0.0550195,
+      "near": 0.01806737,
+      "far": 0.05651155,
+      "equal": 0.05405323
+     },
+     "new_vs": {
+      "learned": [
+       0,
+       0
+      ],
+      "chain": [
+       3,
+       1
+      ],
+      "pay_chain": [
+       1,
+       0
+      ],
+      "cold": [
+       0,
+       0
+      ],
+      "previous": [
+       3,
+       0
+      ],
+      "permuted": [
+       3,
+       0
+      ],
+      "pay_one": [
+       1,
+       0
+      ],
+      "one": [
+       0,
+       0
+      ],
+      "original": [
+       5,
+       0
+      ],
+      "near": [
+       3,
+       2
+      ],
+      "far": [
+       5,
+       0
+      ],
+      "equal": [
+       4,
+       0
+      ]
+     },
+     "pairs": {
+      "one vs pay_one": [
+       1,
+       0
+      ],
+      "previous vs cold": [
+       0,
+       3
+      ],
+      "pay_one vs cold": [
+       0,
+       1
+      ],
+      "previous vs permuted": [
+       0,
+       0
+      ],
+      "pay_chain vs cold": [
+       0,
+       1
+      ]
+     }
+    }
+   },
+   "effects": {
+    "same": {
+     "n": 24,
+     "path": 8,
+     "positive": 7,
+     "negative": 0,
+     "recheck": 20
+    },
+    "change": {
+     "n": 8,
+     "path": 5,
+     "positive": 0,
+     "negative": 2,
+     "recheck": 7
+    },
+    "return": {
+     "n": 8,
+     "path": 3,
+     "positive": 0,
+     "negative": 3,
+     "recheck": 4
+    }
+   }
+  }
+ }
+}
