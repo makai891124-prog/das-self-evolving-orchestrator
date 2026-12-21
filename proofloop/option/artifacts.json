@@ -1,0 +1,5620 @@
+{
+ "sources": {
+  "bronze": {
+   "sha": "3392c93695852b42e2469af50212a1efaacfa13c05cf57792987c05e9c423648",
+   "target": "Sb",
+   "trace": "20001f816d74fe75397227d9c33ace7ea9e91d8789891ad59b6bef54d7decee5",
+   "isolated": "6964d3185cda34761644a6272c1fd3b5243a6ba1ef9e156e6e3d0471d17d2b99",
+   "shape": [
+    369,
+    9
+   ]
+  },
+  "cities": {
+   "sha": "fde9f49a2004dceb427db2d851035b6ae90e1f3bebc6f1ac7a1f2f18bfdc4035",
+   "target": "population",
+   "trace": "e07b94e88104e055ce43b87151aae472a93eb60cffdc2afb824f706fa984dc79",
+   "isolated": "817366403abfadb1265a7032ae626c5f52700545b975b990627cb078fe699ffd",
+   "shape": [
+    125,
+    1
+   ]
+  },
+  "kommos": {
+   "sha": "7ed476b5361469739cdbc3fd2e41d1c28fdd75fef54f2025eef4cbb8a806bd1a",
+   "target": "Eu",
+   "trace": "4243def887bbe102ee74ca624bc25623d81da07de3bebd778444b0e94dbb1deb",
+   "isolated": "cb56a9306a3c2a22aa0a3f9c450c02cd90fe4fadb50bc0ee82c69aa4865be107",
+   "shape": [
+    88,
+    16
+   ]
+  },
+  "loire": {
+   "sha": "2266185e8ac8d560fc3b3369bf27a017adc811754f176ba816fff0dd0f92bbcd",
+   "target": "NA",
+   "trace": "104be987b3536e1b33a05c1dbb4ae0a23765f454ca102e579df94f693b4fc834",
+   "isolated": "040c54b9336caaced06dae8ff4d6b3b26d8a5cda90868206758928277199a896",
+   "shape": [
+    332,
+    327
+   ]
+  },
+  "verre": {
+   "sha": "a6bec59e2845a2ee65d66821d6cc34feeebb73e1c951d1c5aae1c3eaafaeeec7",
+   "target": "FeO",
+   "trace": "5f610c900a128fd536b52193e734c9f62a2addaf090895b9bb989046e86bec5e",
+   "isolated": "7bcc57d19acda32b6d53a3ca52fb543c33f16b1bd36036c91c37cf004955eb44",
+   "shape": [
+    398,
+    6
+   ]
+  },
+  "zuni": {
+   "sha": "ab7db8d3785d901fd47df288e51e46b5654882e3a9ff7642df96cc0846a75cf5",
+   "target": "KWAK",
+   "trace": "8a2718a9b58c11115190122ad9f668ccaf9fa4f38d2225f14d73f5de411dc725",
+   "isolated": "2d0244a0af5386c2b99480a3eca8278fcb9f576dce62a693fe31a829329c0964",
+   "shape": [
+    420,
+    17
+   ]
+  }
+ },
+ "telemetry": {
+  "bronze": {
+   "cpu_ns": 2875000000,
+   "wall_ns": 3013233700,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1557804534,
+     24190242
+    ],
+    "features": [
+     64,
+     126850184,
+     1932418
+    ],
+    "field0": [
+     384,
+     188333189,
+     462876
+    ],
+    "field4": [
+     384,
+     180266305,
+     457312
+    ],
+    "field10": [
+     384,
+     175811947,
+     449934
+    ],
+    "own": [
+     384,
+     1567556279,
+     4013604
+    ],
+    "random": [
+     384,
+     995899,
+     2177
+    ],
+    "both": [
+     384,
+     60830586,
+     117563
+    ],
+    "knn": [
+     384,
+     3117190397,
+     1026744
+    ]
+   }
+  },
+  "cities": {
+   "cpu_ns": 1078125000,
+   "wall_ns": 1082798700,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     784338011,
+     12166238
+    ],
+    "features": [
+     64,
+     118672267,
+     1808686
+    ],
+    "field0": [
+     384,
+     127704093,
+     313019
+    ],
+    "field4": [
+     384,
+     121779474,
+     303584
+    ],
+    "field10": [
+     384,
+     121476626,
+     302617
+    ],
+    "own": [
+     384,
+     732904048,
+     1864807
+    ],
+    "random": [
+     384,
+     968322,
+     2177
+    ],
+    "both": [
+     384,
+     49213354,
+     90350
+    ],
+    "knn": [
+     384,
+     416060734,
+     990943
+    ]
+   }
+  },
+  "kommos": {
+   "cpu_ns": 2359375000,
+   "wall_ns": 2445764800,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     2154261252,
+     33613215
+    ],
+    "features": [
+     64,
+     142172366,
+     2168271
+    ],
+    "field0": [
+     384,
+     240114046,
+     599790
+    ],
+    "field4": [
+     384,
+     231994442,
+     589389
+    ],
+    "field10": [
+     384,
+     230540383,
+     595800
+    ],
+    "own": [
+     384,
+     2174444145,
+     5617522
+    ],
+    "random": [
+     384,
+     963973,
+     2177
+    ],
+    "both": [
+     384,
+     67856813,
+     126272
+    ],
+    "knn": [
+     384,
+     446942897,
+     1042226
+    ]
+   }
+  },
+  "loire": {
+   "cpu_ns": 21718750000,
+   "wall_ns": 22435778100,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     21754389609,
+     338489945
+    ],
+    "features": [
+     64,
+     436291327,
+     6795940
+    ],
+    "field0": [
+     384,
+     1787473834,
+     4586303
+    ],
+    "field4": [
+     384,
+     1773697625,
+     4599849
+    ],
+    "field10": [
+     384,
+     1770391570,
+     4576264
+    ],
+    "own": [
+     384,
+     24365148627,
+     63318415
+    ],
+    "random": [
+     384,
+     1089027,
+     2177
+    ],
+    "both": [
+     384,
+     286680541,
+     705018
+    ],
+    "knn": [
+     384,
+     697482392,
+     1704911
+    ]
+   }
+  },
+  "verre": {
+   "cpu_ns": 1625000000,
+   "wall_ns": 1662136800,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1368234789,
+     21394845
+    ],
+    "features": [
+     64,
+     129906833,
+     1947900
+    ],
+    "field0": [
+     384,
+     176095957,
+     434694
+    ],
+    "field4": [
+     384,
+     170516515,
+     428042
+    ],
+    "field10": [
+     384,
+     165430331,
+     419938
+    ],
+    "own": [
+     384,
+     1339683567,
+     3428207
+    ],
+    "random": [
+     384,
+     1042347,
+     2419
+    ],
+    "both": [
+     384,
+     60488303,
+     103896
+    ],
+    "knn": [
+     384,
+     457124465,
+     1059280
+    ]
+   }
+  },
+  "zuni": {
+   "cpu_ns": 2468750000,
+   "wall_ns": 2509532100,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     2187505556,
+     34284605
+    ],
+    "features": [
+     64,
+     146412874,
+     2229955
+    ],
+    "field0": [
+     384,
+     232772843,
+     589873
+    ],
+    "field4": [
+     384,
+     275883565,
+     570763
+    ],
+    "field10": [
+     384,
+     223618154,
+     579713
+    ],
+    "own": [
+     384,
+     2245212498,
+     5788667
+    ],
+    "random": [
+     384,
+     1071858,
+     2177
+    ],
+    "both": [
+     384,
+     73399728,
+     140181
+    ],
+    "knn": [
+     384,
+     458933417,
+     1085405
+    ]
+   }
+  }
+ },
+ "outcomes": {
+  "(False, False)": {
+   "legacy": {
+    "original": 28001062778,
+    "v25": 27948671610,
+    "paths": 3072
+   },
+   "scores": {
+    "23": {
+     "k0": {
+      "loss": 9086299,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 930,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1600812,
+       637741,
+       295590,
+       3000000,
+       1418285,
+       2133871
+      ],
+      "allocation": "801d0c23706fe4474a675fb9c40da778688c9a7c1f9dfc8a0967f2a097e3e944"
+     },
+     "k1": {
+      "loss": 9377668,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 775,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 10,
+      "tables": [
+       1760233,
+       730083,
+       303678,
+       3000000,
+       1449803,
+       2133871
+      ],
+      "allocation": "d4e75f9fd436755c5dc5880f1724936255052e76f00ecf2f127ad2f7775660de"
+     },
+     "k2": {
+      "loss": 9369795,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 620,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 4,
+      "harm": 15,
+      "tables": [
+       1763239,
+       730034,
+       304414,
+       3000000,
+       1446301,
+       2125807
+      ],
+      "allocation": "650a59262c2c19591b9d5201acb919c95bfa9ab7a83d803cd17d7b99f605d0bf"
+     },
+     "k3": {
+      "loss": 9491936,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 465,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 21,
+      "tables": [
+       1763830,
+       862391,
+       309561,
+       3000000,
+       1430347,
+       2125807
+      ],
+      "allocation": "ff9950ff5d0ffcd8f54e3d6e30d81030e6930d34b8a8b89b0b3e5fc34bc93177"
+     },
+     "k4": {
+      "loss": 9412449,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 310,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 7,
+      "harm": 20,
+      "tables": [
+       1763503,
+       822354,
+       319855,
+       3000000,
+       1380930,
+       2125807
+      ],
+      "allocation": "508203ea9c56727edcafd840804bb1cf15a63c41d06a501ec2b337523358d426"
+     },
+     "k5": {
+      "loss": 9541748,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 155,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 9,
+      "harm": 22,
+      "tables": [
+       1807979,
+       822318,
+       312502,
+       3000000,
+       1384432,
+       2214517
+      ],
+      "allocation": "c06512ef237252d51f65b87ba79da2325afd3d7dc34ccf8d19088c9b6f6d9fb4"
+     },
+     "k6": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 10,
+      "harm": 15,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9542526,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 159,
+      "changes": 309,
+      "delayed": 155,
+      "probes": 930,
+      "decisions": 930,
+      "win": 8,
+      "harm": 22,
+      "tables": [
+       1807979,
+       822318,
+       312502,
+       3000000,
+       1385210,
+       2214517
+      ],
+      "allocation": "09ac51d3f3ee51662ec25a8f58f7f037ec15c68ee5cb9b50508480b5e365a7ca"
+     },
+     "0": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 7,
+      "changes": 5,
+      "delayed": 155,
+      "probes": 332,
+      "decisions": 487,
+      "win": 10,
+      "harm": 15,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "a37671bec2164ff363cd0cb671c7ae9a7b7dad94ba6b18222792947ef9e66b9c"
+     },
+     "1": {
+      "loss": 9413491,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 17,
+      "changes": 13,
+      "delayed": 155,
+      "probes": 342,
+      "decisions": 497,
+      "win": 10,
+      "harm": 16,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "15fde2519da011504739303a18736f4be1387c9266a56b36aca6ccd919d68c26"
+     },
+     "2": {
+      "loss": 9413491,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 17,
+      "changes": 13,
+      "delayed": 155,
+      "probes": 342,
+      "decisions": 497,
+      "win": 10,
+      "harm": 16,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "15fde2519da011504739303a18736f4be1387c9266a56b36aca6ccd919d68c26"
+     },
+     "2_silent": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 155,
+      "probes": 310,
+      "decisions": 465,
+      "win": 10,
+      "harm": 15,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0050a799c26ee9db6d758f6797eaf15c3e9d96e4f5e8e5f153bc4ee45ce1ce7e"
+     },
+     "2_shuffled": {
+      "loss": 9455069,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 17,
+      "changes": 13,
+      "delayed": 155,
+      "probes": 342,
+      "decisions": 497,
+      "win": 10,
+      "harm": 18,
+      "tables": [
+       1733415,
+       822269,
+       305884,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "312e27ab351caf89e3c15950b275f3b3044190efc40a885128fb1eb84d2f4fb1"
+     },
+     "bare": {
+      "loss": 9413491,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 17,
+      "changes": 13,
+      "delayed": 155,
+      "probes": 342,
+      "decisions": 497,
+      "win": 10,
+      "harm": 16,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "15fde2519da011504739303a18736f4be1387c9266a56b36aca6ccd919d68c26"
+     },
+     "clockless": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 155,
+      "win": 10,
+      "harm": 15,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "3b9514fce2976a33afb8e0fdbbda24a8c5ede3137d828e130a70898fccf9151a"
+     },
+     "no_feedback": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 155,
+      "win": 10,
+      "harm": 15,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "3b9514fce2976a33afb8e0fdbbda24a8c5ede3137d828e130a70898fccf9151a"
+     },
+     "balanced": {
+      "loss": 9413880,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 40,
+      "changes": 18,
+      "delayed": 155,
+      "probes": 732,
+      "decisions": 887,
+      "win": 10,
+      "harm": 16,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1379373,
+       2214517
+      ],
+      "allocation": "34bd8729318d18cc719fef1ae7bb6cb9a4d44d1341ab8754ca3208e22903449d"
+     },
+     "balanced_silent": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 155,
+      "probes": 775,
+      "decisions": 930,
+      "win": 10,
+      "harm": 15,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "77000f85b169254808f32bbf06e16d083ccc3b9fa09a36f98696c75c883461f0"
+     },
+     "balanced_shuffled": {
+      "loss": 9414923,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 40,
+      "changes": 18,
+      "delayed": 155,
+      "probes": 732,
+      "decisions": 887,
+      "win": 9,
+      "harm": 18,
+      "tables": [
+       1687821,
+       822269,
+       305884,
+       3000000,
+       1384432,
+       2214517
+      ],
+      "allocation": "6c0c38eefcd7d0334a6a82a2263a56a09f0c4e8c8b38f2226588e0612533a95f"
+     },
+     "independent": {
+      "loss": 9413880,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 40,
+      "changes": 18,
+      "delayed": 155,
+      "probes": 732,
+      "decisions": 887,
+      "win": 10,
+      "harm": 16,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1379373,
+       2214517
+      ],
+      "allocation": "34bd8729318d18cc719fef1ae7bb6cb9a4d44d1341ab8754ca3208e22903449d"
+     }
+    },
+    "pair": {
+     "k0": {
+      "loss": 9086299,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 930,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1600812,
+       637741,
+       295590,
+       3000000,
+       1418285,
+       2133871
+      ],
+      "allocation": "855a1b72a7207af221e26b72846a0d9be364a43767315cfa17df9702b0c2cdda"
+     },
+     "k1": {
+      "loss": 9434493,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 775,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 2,
+      "harm": 20,
+      "tables": [
+       1743975,
+       730083,
+       305148,
+       3000000,
+       1487546,
+       2167741
+      ],
+      "allocation": "0a0b4b0f5076b9d6b45519fc064af7212bb20e457def77ae5bb216caa25fda4a"
+     },
+     "k2": {
+      "loss": 9633647,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 620,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 35,
+      "tables": [
+       1758392,
+       785616,
+       329413,
+       3000000,
+       1507001,
+       2253225
+      ],
+      "allocation": "0a4510e38472bb85272e8db458ca306d9a6a33befdb8ead383a6d9f19afa857d"
+     },
+     "k3": {
+      "loss": 9844884,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 465,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 12,
+      "harm": 44,
+      "tables": [
+       1774593,
+       1029173,
+       313972,
+       3000000,
+       1485211,
+       2241935
+      ],
+      "allocation": "1eeb585fe190a10ee469d7de98c728f5278b837b32f7bdb39c93f678890801fc"
+     },
+     "k4": {
+      "loss": 9485363,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 310,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 19,
+      "harm": 39,
+      "tables": [
+       1768939,
+       752232,
+       285296,
+       3000000,
+       1436961,
+       2241935
+      ],
+      "allocation": "a81afd3bed0f0f62970bc6d056d1663501711db4af38322f4b7cb29544768f1e"
+     },
+     "k5": {
+      "loss": 9262142,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 155,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 22,
+      "harm": 29,
+      "tables": [
+       1744327,
+       696676,
+       254413,
+       3000000,
+       1416727,
+       2149999
+      ],
+      "allocation": "afcd0acfebf3ab735022cf4033e0bc5227de9d5ed6ea3b4d1a1ff36e898ed237"
+     },
+     "k6": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 24,
+      "harm": 18,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9262920,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 163,
+      "changes": 764,
+      "delayed": 384,
+      "probes": 2304,
+      "decisions": 2304,
+      "win": 21,
+      "harm": 29,
+      "tables": [
+       1744327,
+       696676,
+       254413,
+       3000000,
+       1417505,
+       2149999
+      ],
+      "allocation": "cf17ecab5b3b89ae668a16d5960e6222261710fe73664fb9c23c60a6f80e2f5f"
+     },
+     "0": {
+      "loss": 8959462,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 6,
+      "changes": 17,
+      "delayed": 384,
+      "probes": 795,
+      "decisions": 1179,
+      "win": 23,
+      "harm": 19,
+      "tables": [
+       1597041,
+       604383,
+       241913,
+       3000000,
+       1399996,
+       2116129
+      ],
+      "allocation": "b9317681727d444a8cd776155e8a51ded1c96b4c5b96ad00a078a243df3e7107"
+     },
+     "1": {
+      "loss": 9085834,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 12,
+      "changes": 24,
+      "delayed": 384,
+      "probes": 814,
+      "decisions": 1198,
+      "win": 23,
+      "harm": 23,
+      "tables": [
+       1676919,
+       659952,
+       250737,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "a48dd2b65ef20541e467501199ed6de1971fdea99278dec50b5bdd0c2309a2d6"
+     },
+     "2": {
+      "loss": 9085834,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 12,
+      "changes": 24,
+      "delayed": 384,
+      "probes": 814,
+      "decisions": 1198,
+      "win": 23,
+      "harm": 23,
+      "tables": [
+       1676919,
+       659952,
+       250737,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "a48dd2b65ef20541e467501199ed6de1971fdea99278dec50b5bdd0c2309a2d6"
+     },
+     "2_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 384,
+      "probes": 768,
+      "decisions": 1152,
+      "win": 24,
+      "harm": 18,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "3d40ff08a15cc9a5ee1713960661aae1848076885f70485de20ada22e0d7b806"
+     },
+     "2_shuffled": {
+      "loss": 8936295,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 12,
+      "changes": 24,
+      "delayed": 384,
+      "probes": 814,
+      "decisions": 1198,
+      "win": 24,
+      "harm": 20,
+      "tables": [
+       1598173,
+       604383,
+       238236,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "61306ab4311df198da20c3ef76a1abe6f5cd1e7cbc1c2b9900fb24d55b84ee2c"
+     },
+     "bare": {
+      "loss": 9085834,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 12,
+      "changes": 24,
+      "delayed": 384,
+      "probes": 814,
+      "decisions": 1198,
+      "win": 23,
+      "harm": 23,
+      "tables": [
+       1676919,
+       659952,
+       250737,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "a48dd2b65ef20541e467501199ed6de1971fdea99278dec50b5bdd0c2309a2d6"
+     },
+     "clockless": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 24,
+      "harm": 18,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "9d783b25c1cdb552e48108e77e419c90c9e6eca04793c3b0bc479e970f54d85c"
+     },
+     "no_feedback": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 24,
+      "harm": 18,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "9d783b25c1cdb552e48108e77e419c90c9e6eca04793c3b0bc479e970f54d85c"
+     },
+     "balanced": {
+      "loss": 9090804,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 40,
+      "changes": 40,
+      "delayed": 384,
+      "probes": 1811,
+      "decisions": 2195,
+      "win": 24,
+      "harm": 24,
+      "tables": [
+       1676919,
+       659952,
+       245590,
+       3000000,
+       1392214,
+       2116129
+      ],
+      "allocation": "ee05884cceebe28ce8db70001e70a21407266e9f0f0ffc2d9e54598ed16fd58a"
+     },
+     "balanced_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 384,
+      "probes": 1920,
+      "decisions": 2304,
+      "win": 24,
+      "harm": 18,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "c7e3b2975f5a3a980a6e88d099cdd22ce347a10f508c1086563bd2d75c47b174"
+     },
+     "balanced_shuffled": {
+      "loss": 9065285,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 40,
+      "changes": 40,
+      "delayed": 384,
+      "probes": 1811,
+      "decisions": 2195,
+      "win": 23,
+      "harm": 24,
+      "tables": [
+       1678051,
+       604383,
+       258824,
+       3000000,
+       1393382,
+       2130645
+      ],
+      "allocation": "85f20068a590a93b7c5928cdb6f61646274edfc0375a622ebf533f6bbfcdf7a7"
+     },
+     "independent": {
+      "loss": 9090804,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 40,
+      "changes": 40,
+      "delayed": 384,
+      "probes": 1811,
+      "decisions": 2195,
+      "win": 24,
+      "harm": 24,
+      "tables": [
+       1676919,
+       659952,
+       245590,
+       3000000,
+       1392214,
+       2116129
+      ],
+      "allocation": "ee05884cceebe28ce8db70001e70a21407266e9f0f0ffc2d9e54598ed16fd58a"
+     }
+    },
+    "14": {
+     "k0": {
+      "loss": 9018114,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 2304,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1673966,
+       604386,
+       225738,
+       3000000,
+       1380153,
+       2133871
+      ],
+      "allocation": "855a1b72a7207af221e26b72846a0d9be364a43767315cfa17df9702b0c2cdda"
+     },
+     "k1": {
+      "loss": 9347139,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 2220,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1842937,
+       696627,
+       237502,
+       3000000,
+       1402332,
+       2167741
+      ],
+      "allocation": "0a0b4b0f5076b9d6b45519fc064af7212bb20e457def77ae5bb216caa25fda4a"
+     },
+     "k2": {
+      "loss": 9472883,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 2136,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 14,
+      "harm": 32,
+      "tables": [
+       1786354,
+       752219,
+       263973,
+       3000000,
+       1428402,
+       2241935
+      ],
+      "allocation": "0a4510e38472bb85272e8db458ca306d9a6a33befdb8ead383a6d9f19afa857d"
+     },
+     "k3": {
+      "loss": 9746432,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 2052,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 21,
+      "harm": 46,
+      "tables": [
+       1777811,
+       1029160,
+       288973,
+       3000000,
+       1419843,
+       2230645
+      ],
+      "allocation": "1eeb585fe190a10ee469d7de98c728f5278b837b32f7bdb39c93f678890801fc"
+     },
+     "k4": {
+      "loss": 9591588,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1968,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 21,
+      "harm": 46,
+      "tables": [
+       1777365,
+       785603,
+       314708,
+       3000000,
+       1483267,
+       2230645
+      ],
+      "allocation": "a81afd3bed0f0f62970bc6d056d1663501711db4af38322f4b7cb29544768f1e"
+     },
+     "k5": {
+      "loss": 9417089,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1884,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 25,
+      "harm": 46,
+      "tables": [
+       1766666,
+       730070,
+       305148,
+       3000000,
+       1458754,
+       2156451
+      ],
+      "allocation": "afcd0acfebf3ab735022cf4033e0bc5227de9d5ed6ea3b4d1a1ff36e898ed237"
+     },
+     "k6": {
+      "loss": 9147403,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1800,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 29,
+      "harm": 41,
+      "tables": [
+       1623503,
+       637728,
+       299266,
+       3000000,
+       1438519,
+       2148387
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9424092,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1888,
+      "changes": 759,
+      "delayed": 384,
+      "probes": 2304,
+      "decisions": 2304,
+      "win": 24,
+      "harm": 45,
+      "tables": [
+       1766666,
+       730070,
+       305148,
+       3000000,
+       1465757,
+       2156451
+      ],
+      "allocation": "fd8b81e6ec89a953b212c6038178a2cac27fb5effee9dcffca9c585f2ce49864"
+     },
+     "0": {
+      "loss": 9144678,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1803,
+      "changes": 17,
+      "delayed": 384,
+      "probes": 793,
+      "decisions": 1177,
+      "win": 28,
+      "harm": 40,
+      "tables": [
+       1623503,
+       637728,
+       299266,
+       3000000,
+       1435794,
+       2148387
+      ],
+      "allocation": "a212fc28c591199cd2f8ff51daa289297ee4642bc05e34550a859aa3537ce135"
+     },
+     "1": {
+      "loss": 9204325,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1812,
+      "changes": 28,
+      "delayed": 384,
+      "probes": 813,
+      "decisions": 1197,
+      "win": 28,
+      "harm": 41,
+      "tables": [
+       1623426,
+       693297,
+       308090,
+       3000000,
+       1431125,
+       2148387
+      ],
+      "allocation": "ae37cb34523d750013359e4ac3f95bc5ea43e2464d257fa355a95d47bee91740"
+     },
+     "2": {
+      "loss": 9204325,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1812,
+      "changes": 28,
+      "delayed": 384,
+      "probes": 813,
+      "decisions": 1197,
+      "win": 28,
+      "harm": 41,
+      "tables": [
+       1623426,
+       693297,
+       308090,
+       3000000,
+       1431125,
+       2148387
+      ],
+      "allocation": "ae37cb34523d750013359e4ac3f95bc5ea43e2464d257fa355a95d47bee91740"
+     },
+     "2_silent": {
+      "loss": 9147403,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1800,
+      "changes": 0,
+      "delayed": 384,
+      "probes": 768,
+      "decisions": 1152,
+      "win": 29,
+      "harm": 41,
+      "tables": [
+       1623503,
+       637728,
+       299266,
+       3000000,
+       1438519,
+       2148387
+      ],
+      "allocation": "3d40ff08a15cc9a5ee1713960661aae1848076885f70485de20ada22e0d7b806"
+     },
+     "2_shuffled": {
+      "loss": 9150005,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1812,
+      "changes": 28,
+      "delayed": 384,
+      "probes": 813,
+      "decisions": 1197,
+      "win": 28,
+      "harm": 42,
+      "tables": [
+       1624635,
+       637728,
+       300736,
+       3000000,
+       1438519,
+       2148387
+      ],
+      "allocation": "d471ffd5629f90f5ca9c91e8b6765f32f249daeb3a024e0525d0bde5fa9f21c9"
+     },
+     "bare": {
+      "loss": 9204325,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1812,
+      "changes": 28,
+      "delayed": 384,
+      "probes": 813,
+      "decisions": 1197,
+      "win": 28,
+      "harm": 41,
+      "tables": [
+       1623426,
+       693297,
+       308090,
+       3000000,
+       1431125,
+       2148387
+      ],
+      "allocation": "ae37cb34523d750013359e4ac3f95bc5ea43e2464d257fa355a95d47bee91740"
+     },
+     "clockless": {
+      "loss": 9147403,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1800,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 29,
+      "harm": 41,
+      "tables": [
+       1623503,
+       637728,
+       299266,
+       3000000,
+       1438519,
+       2148387
+      ],
+      "allocation": "9d783b25c1cdb552e48108e77e419c90c9e6eca04793c3b0bc479e970f54d85c"
+     },
+     "no_feedback": {
+      "loss": 9147403,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1800,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 29,
+      "harm": 41,
+      "tables": [
+       1623503,
+       637728,
+       299266,
+       3000000,
+       1438519,
+       2148387
+      ],
+      "allocation": "9d783b25c1cdb552e48108e77e419c90c9e6eca04793c3b0bc479e970f54d85c"
+     },
+     "balanced": {
+      "loss": 9211815,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1825,
+      "changes": 34,
+      "delayed": 384,
+      "probes": 1832,
+      "decisions": 2216,
+      "win": 28,
+      "harm": 43,
+      "tables": [
+       1623523,
+       693297,
+       308090,
+       3000000,
+       1438518,
+       2148387
+      ],
+      "allocation": "308698778b3483b8220c667af7f2443f73577dbd0edd96f858066caa05d7ad6b"
+     },
+     "balanced_silent": {
+      "loss": 9147403,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1800,
+      "changes": 0,
+      "delayed": 384,
+      "probes": 1920,
+      "decisions": 2304,
+      "win": 29,
+      "harm": 41,
+      "tables": [
+       1623503,
+       637728,
+       299266,
+       3000000,
+       1438519,
+       2148387
+      ],
+      "allocation": "c7e3b2975f5a3a980a6e88d099cdd22ce347a10f508c1086563bd2d75c47b174"
+     },
+     "balanced_shuffled": {
+      "loss": 9257971,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1825,
+      "changes": 34,
+      "delayed": 384,
+      "probes": 1832,
+      "decisions": 2216,
+      "win": 28,
+      "harm": 45,
+      "tables": [
+       1718085,
+       637728,
+       300736,
+       3000000,
+       1438519,
+       2162903
+      ],
+      "allocation": "039abf5aaccd78cb91643d5d26404ba7a5678ed96d5e44ce52b3a2c994f38f06"
+     },
+     "independent": {
+      "loss": 9211815,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 1825,
+      "changes": 34,
+      "delayed": 384,
+      "probes": 1832,
+      "decisions": 2216,
+      "win": 28,
+      "harm": 43,
+      "tables": [
+       1623523,
+       693297,
+       308090,
+       3000000,
+       1438518,
+       2148387
+      ],
+      "allocation": "308698778b3483b8220c667af7f2443f73577dbd0edd96f858066caa05d7ad6b"
+     }
+    }
+   },
+   "direct": {
+    "field0": {
+     "loss": 9461972,
+     "cycles": 2682837120,
+     "tools": 0,
+     "calls": 2304
+    },
+    "field4": {
+     "loss": 8933693,
+     "cycles": 2668392576,
+     "tools": 0,
+     "calls": 2304
+    },
+    "field10": {
+     "loss": 8921102,
+     "cycles": 2658918144,
+     "tools": 0,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 8881294,
+     "cycles": 32267989248,
+     "tools": 0,
+     "calls": 2304
+    },
+    "random": {
+     "loss": 10714031,
+     "cycles": 5108736,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 9018114,
+     "cycles": 492779520,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "knn": {
+     "loss": 9103274,
+     "cycles": 2653251456,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  },
+  "(False, True)": {
+   "legacy": {
+    "original": 28366338781,
+    "v25": 28338073348,
+    "paths": 3072
+   },
+   "scores": {
+    "23": {
+     "k0": {
+      "loss": 9217557,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1592485,
+       822380,
+       287502,
+       3000000,
+       1381319,
+       2133871
+      ],
+      "allocation": "992f446ca7ae33eb7dda43b43755052936f6a24986c39675d7b7c33a46e2a867"
+     },
+     "k1": {
+      "loss": 9373954,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 1,
+      "harm": 4,
+      "tables": [
+       1739844,
+       822380,
+       292649,
+       3000000,
+       1385210,
+       2133871
+      ],
+      "allocation": "d3e5311281b632872f197dde334ba5e6f987f2dee0371d0a4a33b61e99a4641b"
+     },
+     "k2": {
+      "loss": 9392808,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 5,
+      "harm": 9,
+      "tables": [
+       1747231,
+       822367,
+       297796,
+       3000000,
+       1399607,
+       2125807
+      ],
+      "allocation": "03578162fb6888d31b39c2ae0c6072b2395b771e13d901137f2327306ba26897"
+     },
+     "k3": {
+      "loss": 9447650,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 5,
+      "harm": 14,
+      "tables": [
+       1747205,
+       822367,
+       304414,
+       3000000,
+       1447857,
+       2125807
+      ],
+      "allocation": "dd2b19bc2a097e404e7dc6b8210d681b296a607667f765f66fda4645c2d94199"
+     },
+     "k4": {
+      "loss": 9400536,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 14,
+      "tables": [
+       1747259,
+       822367,
+       305885,
+       3000000,
+       1399218,
+       2125807
+      ],
+      "allocation": "fff9bebf93e6de92ba07d0dd520ecfe910693197f807c3bc76f1c48200502362"
+     },
+     "k5": {
+      "loss": 9524020,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 14,
+      "tables": [
+       1791721,
+       822318,
+       311032,
+       3000000,
+       1384432,
+       2214517
+      ],
+      "allocation": "4c58c8b434fd05c21c8147f6d2a940ae7571f169028047bbe48c7d3a64b4b870"
+     },
+     "k6": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9524020,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 250,
+      "delayed": 126,
+      "probes": 756,
+      "decisions": 756,
+      "win": 6,
+      "harm": 14,
+      "tables": [
+       1791721,
+       822318,
+       311032,
+       3000000,
+       1384432,
+       2214517
+      ],
+      "allocation": "a5b94b24a376abb59f278ba78025d739d2c7bcf47668650ce37c636eb1895686"
+     },
+     "0": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "1": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "2": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "2_silent": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "2_shuffled": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "bare": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "clockless": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "no_feedback": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "0a21752270c16eb1a2252ae36047c74d67d65cf458047480e1d274a17746c59e"
+     },
+     "balanced": {
+      "loss": 9417382,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 12,
+      "delayed": 126,
+      "probes": 513,
+      "decisions": 639,
+      "win": 9,
+      "harm": 13,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1382875,
+       2214517
+      ],
+      "allocation": "585815e8ac3808b5380540f16eb43b0da50dd0e36f8b8c918b19d7e0711c4e69"
+     },
+     "balanced_silent": {
+      "loss": 9406873,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 126,
+      "probes": 504,
+      "decisions": 630,
+      "win": 9,
+      "harm": 11,
+      "tables": [
+       1686689,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "fc98b0e37cb1fba4d3d57b14e7dbaa231783ee8fd472a9ee6f2a1469420c4030"
+     },
+     "balanced_shuffled": {
+      "loss": 9452467,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 12,
+      "delayed": 126,
+      "probes": 513,
+      "decisions": 639,
+      "win": 9,
+      "harm": 12,
+      "tables": [
+       1732283,
+       822269,
+       304414,
+       3000000,
+       1378984,
+       2214517
+      ],
+      "allocation": "89a4afe7a6be3f62c6b9644849267d1c37d991830ecb5a22c213720058946cd5"
+     },
+     "independent": {
+      "loss": 9417382,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 12,
+      "delayed": 126,
+      "probes": 513,
+      "decisions": 639,
+      "win": 9,
+      "harm": 13,
+      "tables": [
+       1686689,
+       822269,
+       311032,
+       3000000,
+       1382875,
+       2214517
+      ],
+      "allocation": "585815e8ac3808b5380540f16eb43b0da50dd0e36f8b8c918b19d7e0711c4e69"
+     }
+    },
+    "pair": {
+     "k0": {
+      "loss": 9217557,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1592485,
+       822380,
+       287502,
+       3000000,
+       1381319,
+       2133871
+      ],
+      "allocation": "e9b755475ade2cf5d33cd0d78fa8f45dc13ab540f8712f2391e839b75cc845bb"
+     },
+     "k1": {
+      "loss": 9292110,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 1,
+      "harm": 11,
+      "tables": [
+       1592485,
+       822380,
+       290442,
+       3000000,
+       1419062,
+       2167741
+      ],
+      "allocation": "03c0a05c4af0ea3e37b16b890de5f3ae99d0cf8226fee0b7101bd02e82e93f99"
+     },
+     "k2": {
+      "loss": 9491809,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 3,
+      "harm": 23,
+      "tables": [
+       1603896,
+       877962,
+       314707,
+       3000000,
+       1442019,
+       2253225
+      ],
+      "allocation": "1dfdfbde5a828d8aad606356cc5270c8a569909a7e3b542ca6893635c61fc173"
+     },
+     "k3": {
+      "loss": 9622101,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 7,
+      "harm": 28,
+      "tables": [
+       1619887,
+       1029199,
+       294119,
+       3000000,
+       1436961,
+       2241935
+      ],
+      "allocation": "3bd09c455d37ac90b523a0cd066fd90adec33ec45cde5a7d5608efd747829329"
+     },
+     "k4": {
+      "loss": 9318892,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 11,
+      "harm": 24,
+      "tables": [
+       1614207,
+       752258,
+       273531,
+       3000000,
+       1436961,
+       2241935
+      ],
+      "allocation": "5d87cc76cf2a58249726919a15f6bfde4ee00fbaacd98fe834fc1d7b4db5ef14"
+     },
+     "k5": {
+      "loss": 9105745,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 12,
+      "harm": 12,
+      "tables": [
+       1596968,
+       696676,
+       249266,
+       3000000,
+       1412836,
+       2149999
+      ],
+      "allocation": "c9f69bed8b3f94d0d294a6855132fef1cbefcd15c7088e1405306d7d754c13f8"
+     },
+     "k6": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9105745,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 513,
+      "delayed": 258,
+      "probes": 1548,
+      "decisions": 1548,
+      "win": 12,
+      "harm": 12,
+      "tables": [
+       1596968,
+       696676,
+       249266,
+       3000000,
+       1412836,
+       2149999
+      ],
+      "allocation": "d3bee324540e11aad89c0ce07861d2d56611a8900c4b07aed137906a17df0543"
+     },
+     "0": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "1": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "2": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "2_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "2_shuffled": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "bare": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "clockless": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "no_feedback": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "balanced": {
+      "loss": 8936416,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 9,
+      "delayed": 258,
+      "probes": 1029,
+      "decisions": 1287,
+      "win": 14,
+      "harm": 5,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "9e42ab92234d73ac62069bf32bef078295665cbbedfa3748a7203a060052502c"
+     },
+     "balanced_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 258,
+      "probes": 1032,
+      "decisions": 1290,
+      "win": 14,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "fc9c3ed68a1872903b5c675a771e4887d8b51d801fdf21007f6dd49ae1b17a0b"
+     },
+     "balanced_shuffled": {
+      "loss": 8935899,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 9,
+      "delayed": 258,
+      "probes": 1029,
+      "decisions": 1287,
+      "win": 14,
+      "harm": 5,
+      "tables": [
+       1597041,
+       604383,
+       238972,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "9f2318220c8417bd4fa1bd760feb48ab6a3b41b4d3172fdfdb7bb5ad03abb789"
+     },
+     "independent": {
+      "loss": 8936416,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 9,
+      "delayed": 258,
+      "probes": 1029,
+      "decisions": 1287,
+      "win": 14,
+      "harm": 5,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "9e42ab92234d73ac62069bf32bef078295665cbbedfa3748a7203a060052502c"
+     }
+    },
+    "14": {
+     "k0": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "k1": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "k2": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "k3": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "k4": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "k5": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "k6": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "0": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "1": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "2": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "2_silent": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "2_shuffled": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "bare": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "clockless": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "no_feedback": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "balanced": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "balanced_silent": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "balanced_shuffled": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "independent": {
+      "loss": 9216975,
+      "calls": 2304,
+      "work": 2304,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       291178,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     }
+    }
+   },
+   "direct": {
+    "field0": {
+     "loss": 9461972,
+     "cycles": 2682837120,
+     "tools": 0,
+     "calls": 2304
+    },
+    "field4": {
+     "loss": 8933693,
+     "cycles": 2668392576,
+     "tools": 0,
+     "calls": 2304
+    },
+    "field10": {
+     "loss": 8921102,
+     "cycles": 2658918144,
+     "tools": 0,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 8881294,
+     "cycles": 32267989248,
+     "tools": 0,
+     "calls": 2304
+    }
+   }
+  },
+  "(True, False)": {
+   "legacy": {
+    "original": 30383453092,
+    "v25": 30372168233,
+    "paths": 3072
+   },
+   "scores": {
+    "23": {
+     "k0": {
+      "loss": 9883216,
+      "calls": 1575,
+      "work": 2517010649,
+      "tools": 330,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1804062,
+       1139464,
+       320590,
+       3000000,
+       1451359,
+       2167741
+      ],
+      "allocation": "ae2192a38339b0c4e7eaca2733c944d425cecc300fbe45a86a4fa261f2df28b8"
+     },
+     "k1": {
+      "loss": 9990084,
+      "calls": 1646,
+      "work": 2524813347,
+      "tools": 278,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 1,
+      "harm": 4,
+      "tables": [
+       1800138,
+       1139464,
+       350737,
+       3000000,
+       1451359,
+       2248386
+      ],
+      "allocation": "03988c122a694e115a0270a58cdd4764332c253bfceec7bfd5af99bdce8868af"
+     },
+     "k2": {
+      "loss": 9990084,
+      "calls": 1678,
+      "work": 2534829955,
+      "tools": 278,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 1,
+      "harm": 4,
+      "tables": [
+       1800138,
+       1139464,
+       350737,
+       3000000,
+       1451359,
+       2248386
+      ],
+      "allocation": "b390787f254782231d8374afa61a11eacfe43148d393e34c19ca1b5518635e1f"
+     },
+     "k3": {
+      "loss": 9767224,
+      "calls": 1762,
+      "work": 2533454507,
+      "tools": 207,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 12,
+      "harm": 7,
+      "tables": [
+       1851308,
+       862431,
+       347796,
+       3000000,
+       1465367,
+       2240322
+      ],
+      "allocation": "cd87c7d5f2b1308f4b7b57ecf41ee59ddc25e73609d09d6105c804bcaca470af"
+     },
+     "k4": {
+      "loss": 9708632,
+      "calls": 1833,
+      "work": 2541257205,
+      "tools": 155,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 18,
+      "harm": 6,
+      "tables": [
+       1811559,
+       862431,
+       327943,
+       3000000,
+       1448635,
+       2258064
+      ],
+      "allocation": "c8e35f4a56e33b78e63997c071e3ad9488f336195d87db29c3f0c8f36ff266b1"
+     },
+     "k5": {
+      "loss": 9708605,
+      "calls": 1867,
+      "work": 2539956497,
+      "tools": 123,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 19,
+      "harm": 6,
+      "tables": [
+       1811559,
+       862404,
+       327943,
+       3000000,
+       1448635,
+       2258064
+      ],
+      "allocation": "0751ca338b8b02e87e103b24290af9e48673f51309aa8077864e84b30bf709de"
+     },
+     "k6": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "acccbcf75d022c6fd617871ceb4fabd4fc81dd8356d51bd765f06d0b0e716cde"
+     },
+     "greedy": {
+      "loss": 9710188,
+      "calls": 1866,
+      "work": 2561839957,
+      "tools": 156,
+      "changes": 309,
+      "delayed": 155,
+      "probes": 621,
+      "decisions": 621,
+      "win": 17,
+      "harm": 6,
+      "tables": [
+       1811559,
+       862431,
+       327943,
+       3000000,
+       1450191,
+       2258064
+      ],
+      "allocation": "2681044610567cdc07f03b101f303dae80249213faf48b7f6d38cfee6f682292"
+     },
+     "0": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536449931,
+      "tools": 1,
+      "changes": 2,
+      "delayed": 155,
+      "probes": 323,
+      "decisions": 478,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "ebdf0d9360573b5264d806e1b7c3f955a89a46c2e267b1ae01acac1856bd82a3"
+     },
+     "1": {
+      "loss": 9583706,
+      "calls": 2013,
+      "work": 2537223289,
+      "tools": 10,
+      "changes": 11,
+      "delayed": 155,
+      "probes": 327,
+      "decisions": 480,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "d4c809339f06a92e2409f91daa2332d6aa29aa0cf3e2aaf9c5437962c1a2f576"
+     },
+     "2": {
+      "loss": 9583706,
+      "calls": 2013,
+      "work": 2537223289,
+      "tools": 10,
+      "changes": 11,
+      "delayed": 155,
+      "probes": 327,
+      "decisions": 480,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "d4c809339f06a92e2409f91daa2332d6aa29aa0cf3e2aaf9c5437962c1a2f576"
+     },
+     "2_silent": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 155,
+      "probes": 310,
+      "decisions": 465,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "25a3ec44da8c9ffa644203373d52a01d1aadcb6b9ac6de15d2ac0e686a6c26b6"
+     },
+     "2_shuffled": {
+      "loss": 9586959,
+      "calls": 2013,
+      "work": 2537223289,
+      "tools": 10,
+      "changes": 11,
+      "delayed": 155,
+      "probes": 327,
+      "decisions": 480,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1811232,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "5d719bcb96e7786bd522656f292e14bad0782a1fdc56fcf3ce6c079b3231c5f4"
+     },
+     "bare": {
+      "loss": 9583706,
+      "calls": 2013,
+      "work": 2537223289,
+      "tools": 10,
+      "changes": 11,
+      "delayed": 155,
+      "probes": 327,
+      "decisions": 480,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "d4c809339f06a92e2409f91daa2332d6aa29aa0cf3e2aaf9c5437962c1a2f576"
+     },
+     "clockless": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 155,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "f4b6bf272477abcf886bc6eb2df97a7587adffdeefbf68f330bb52cda5ed915e"
+     },
+     "no_feedback": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 155,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "f4b6bf272477abcf886bc6eb2df97a7587adffdeefbf68f330bb52cda5ed915e"
+     },
+     "balanced": {
+      "loss": 9584095,
+      "calls": 2009,
+      "work": 2535406377,
+      "tools": 9,
+      "changes": 10,
+      "delayed": 155,
+      "probes": 598,
+      "decisions": 722,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384821,
+       2248387
+      ],
+      "allocation": "351110ea047ceee7df0b4c2dbbf40d8bb7bf375d0dfdb9dc1f0508671f8b9583"
+     },
+     "balanced_silent": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 155,
+      "probes": 622,
+      "decisions": 743,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "1e6cc55aed84ae94a6453e83d7972e7d2f705714889dffe73cea4bcd9a6f2260"
+     },
+     "balanced_shuffled": {
+      "loss": 9586959,
+      "calls": 2009,
+      "work": 2535406377,
+      "tools": 9,
+      "changes": 10,
+      "delayed": 155,
+      "probes": 598,
+      "decisions": 722,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1811232,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "bfbf28c480b8650027bca2dc07bdc25a022975bf58f7da5f14d200c66c9e2547"
+     },
+     "independent": {
+      "loss": 9584095,
+      "calls": 2009,
+      "work": 2535406377,
+      "tools": 9,
+      "changes": 10,
+      "delayed": 155,
+      "probes": 598,
+      "decisions": 722,
+      "win": 28,
+      "harm": 5,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384821,
+       2248387
+      ],
+      "allocation": "351110ea047ceee7df0b4c2dbbf40d8bb7bf375d0dfdb9dc1f0508671f8b9583"
+     }
+    },
+    "pair": {
+     "k0": {
+      "loss": 9883216,
+      "calls": 1575,
+      "work": 2517010649,
+      "tools": 330,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1804062,
+       1139464,
+       320590,
+       3000000,
+       1451359,
+       2167741
+      ],
+      "allocation": "0d90f913e830821c1ae8054dc5d01d38110e7d2fa5c91b7fac95522b6074875b"
+     },
+     "k1": {
+      "loss": 10169407,
+      "calls": 1646,
+      "work": 2524294123,
+      "tools": 278,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 4,
+      "harm": 15,
+      "tables": [
+       1783906,
+       1195046,
+       361031,
+       3000000,
+       1489102,
+       2340322
+      ],
+      "allocation": "4a0cbc4a7f2f89b88f107f1ac5f3393d005da0e89834e78cd1fc8f6b51d7bc79"
+     },
+     "k2": {
+      "loss": 10308497,
+      "calls": 1678,
+      "work": 2534624677,
+      "tools": 278,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 21,
+      "tables": [
+       1795291,
+       1306246,
+       361031,
+       3000000,
+       1512059,
+       2333870
+      ],
+      "allocation": "0a194340a696aa978594d6270a702529bf82fadb1c930709812c4623789f2338"
+     },
+     "k3": {
+      "loss": 10022938,
+      "calls": 1762,
+      "work": 2532428085,
+      "tools": 207,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 16,
+      "harm": 24,
+      "tables": [
+       1807421,
+       1029239,
+       335296,
+       3000000,
+       1528402,
+       2322580
+      ],
+      "allocation": "550c6e01f0456cba04eea7184a8015de445bee90b80128f91769a6942a766342"
+     },
+     "k4": {
+      "loss": 9860214,
+      "calls": 1833,
+      "work": 2540881028,
+      "tools": 155,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 24,
+      "harm": 22,
+      "tables": [
+       1769234,
+       1029239,
+       313972,
+       3000000,
+       1505834,
+       2241935
+      ],
+      "allocation": "e49d5212ef79338168bc8b08faf57502844e02b11b5d3ff7435a6b0b37274bfb"
+     },
+     "k5": {
+      "loss": 9684734,
+      "calls": 1885,
+      "work": 2549814366,
+      "tools": 123,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 28,
+      "harm": 16,
+      "tables": [
+       1757782,
+       918012,
+       285296,
+       3000000,
+       1481709,
+       2241935
+      ],
+      "allocation": "e3a0f7ebfb3d6556576fdcd24a38513ca4e46dc660a7ee9b2e9052c89542869e"
+     },
+     "k6": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 53,
+      "harm": 7,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9686317,
+      "calls": 1883,
+      "work": 2572111987,
+      "tools": 157,
+      "changes": 764,
+      "delayed": 384,
+      "probes": 1883,
+      "decisions": 1883,
+      "win": 26,
+      "harm": 16,
+      "tables": [
+       1757782,
+       918039,
+       285296,
+       3000000,
+       1483265,
+       2241935
+      ],
+      "allocation": "4611423dbcc73969aa2021e57572ed92ec5e5cb39121040ae3f6ff34c6c86b6d"
+     },
+     "0": {
+      "loss": 8959462,
+      "calls": 2296,
+      "work": 2665425306,
+      "tools": 3,
+      "changes": 16,
+      "delayed": 384,
+      "probes": 787,
+      "decisions": 1171,
+      "win": 52,
+      "harm": 8,
+      "tables": [
+       1597041,
+       604383,
+       241913,
+       3000000,
+       1399996,
+       2116129
+      ],
+      "allocation": "e60b458dc3f8b9f1d5dbd954de159616aa3a88d8ae9418d9784e8cdd8d88e749"
+     },
+     "1": {
+      "loss": 9085834,
+      "calls": 2288,
+      "work": 2663194988,
+      "tools": 6,
+      "changes": 21,
+      "delayed": 384,
+      "probes": 803,
+      "decisions": 1184,
+      "win": 51,
+      "harm": 10,
+      "tables": [
+       1676919,
+       659952,
+       250737,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "63fa14571f5d733bbe57d7c1133faad145f85896ffa8aed97fbf1ef046b2f5a3"
+     },
+     "2": {
+      "loss": 9085834,
+      "calls": 2288,
+      "work": 2663194988,
+      "tools": 6,
+      "changes": 21,
+      "delayed": 384,
+      "probes": 803,
+      "decisions": 1184,
+      "win": 51,
+      "harm": 10,
+      "tables": [
+       1676919,
+       659952,
+       250737,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "63fa14571f5d733bbe57d7c1133faad145f85896ffa8aed97fbf1ef046b2f5a3"
+     },
+     "2_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 384,
+      "probes": 768,
+      "decisions": 1152,
+      "win": 53,
+      "harm": 7,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "3d40ff08a15cc9a5ee1713960661aae1848076885f70485de20ada22e0d7b806"
+     },
+     "2_shuffled": {
+      "loss": 8957130,
+      "calls": 2288,
+      "work": 2663194988,
+      "tools": 6,
+      "changes": 21,
+      "delayed": 384,
+      "probes": 803,
+      "decisions": 1184,
+      "win": 50,
+      "harm": 7,
+      "tables": [
+       1598420,
+       604383,
+       258824,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "5a08069c8e79ca8b285fb21f5797c15e7e74203600260057c73debe0faff791e"
+     },
+     "bare": {
+      "loss": 9085834,
+      "calls": 2288,
+      "work": 2663194988,
+      "tools": 6,
+      "changes": 21,
+      "delayed": 384,
+      "probes": 803,
+      "decisions": 1184,
+      "win": 51,
+      "harm": 10,
+      "tables": [
+       1676919,
+       659952,
+       250737,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "63fa14571f5d733bbe57d7c1133faad145f85896ffa8aed97fbf1ef046b2f5a3"
+     },
+     "clockless": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 53,
+      "harm": 7,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "9d783b25c1cdb552e48108e77e419c90c9e6eca04793c3b0bc479e970f54d85c"
+     },
+     "no_feedback": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 53,
+      "harm": 7,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "9d783b25c1cdb552e48108e77e419c90c9e6eca04793c3b0bc479e970f54d85c"
+     },
+     "balanced": {
+      "loss": 9092275,
+      "calls": 2272,
+      "work": 2657906699,
+      "tools": 9,
+      "changes": 29,
+      "delayed": 384,
+      "probes": 1692,
+      "decisions": 2075,
+      "win": 52,
+      "harm": 12,
+      "tables": [
+       1676919,
+       659952,
+       247061,
+       3000000,
+       1392214,
+       2116129
+      ],
+      "allocation": "a4c126356529e3cda20a4bb2394c969ceff141a7947c409db89d2dda20708bcb"
+     },
+     "balanced_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 384,
+      "probes": 1785,
+      "decisions": 2169,
+      "win": 53,
+      "harm": 7,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "10ac9d8bc48f515c9c633cabf6470d278cb6f4953a2f158edf187d8886103ef5"
+     },
+     "balanced_shuffled": {
+      "loss": 8981763,
+      "calls": 2272,
+      "work": 2657906699,
+      "tools": 9,
+      "changes": 29,
+      "delayed": 384,
+      "probes": 1692,
+      "decisions": 2075,
+      "win": 49,
+      "harm": 8,
+      "tables": [
+       1598420,
+       604383,
+       258824,
+       3000000,
+       1389491,
+       2130645
+      ],
+      "allocation": "67fe4d9fd508bc668d22ae859850dd475e0c087c67ecae8ebf05fc6a3607435a"
+     },
+     "independent": {
+      "loss": 9092275,
+      "calls": 2272,
+      "work": 2657906699,
+      "tools": 9,
+      "changes": 29,
+      "delayed": 384,
+      "probes": 1692,
+      "decisions": 2075,
+      "win": 52,
+      "harm": 12,
+      "tables": [
+       1676919,
+       659952,
+       247061,
+       3000000,
+       1392214,
+       2116129
+      ],
+      "allocation": "a4c126356529e3cda20a4bb2394c969ceff141a7947c409db89d2dda20708bcb"
+     }
+    },
+    "14": {
+     "k0": {
+      "loss": 9018114,
+      "calls": 2304,
+      "work": 492779520,
+      "tools": 2304,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1673966,
+       604386,
+       225738,
+       3000000,
+       1380153,
+       2133871
+      ],
+      "allocation": "855a1b72a7207af221e26b72846a0d9be364a43767315cfa17df9702b0c2cdda"
+     },
+     "k1": {
+      "loss": 9347139,
+      "calls": 2304,
+      "work": 805388100,
+      "tools": 2220,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1842937,
+       696627,
+       237502,
+       3000000,
+       1402332,
+       2167741
+      ],
+      "allocation": "0a0b4b0f5076b9d6b45519fc064af7212bb20e457def77ae5bb216caa25fda4a"
+     },
+     "k2": {
+      "loss": 9638676,
+      "calls": 2238,
+      "work": 1082314011,
+      "tools": 2070,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 13,
+      "harm": 36,
+      "tables": [
+       1786354,
+       918012,
+       263973,
+       3000000,
+       1428402,
+       2241935
+      ],
+      "allocation": "54801bb17e899865bf2c862ffc74aad675c8d5e3e374805f8e23f7fe1da07d55"
+     },
+     "k3": {
+      "loss": 10253578,
+      "calls": 1840,
+      "work": 1163238342,
+      "tools": 1588,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 15,
+      "harm": 64,
+      "tables": [
+       1820712,
+       1306246,
+       288973,
+       3000000,
+       1507002,
+       2330645
+      ],
+      "allocation": "32dd38a649ce6fa788ae7386e066e158be4f19be4b4eb803747a558c2e9eca00"
+     },
+     "k4": {
+      "loss": 10089029,
+      "calls": 1697,
+      "work": 1296712895,
+      "tools": 1361,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 16,
+      "harm": 64,
+      "tables": [
+       1821500,
+       1195046,
+       314708,
+       3000000,
+       1519065,
+       2238710
+      ],
+      "allocation": "dbe5fd90ad0f552443380adb9aea4e7af004fd2b4662e2266b65102faea5bcce"
+     },
+     "k5": {
+      "loss": 10070495,
+      "calls": 1521,
+      "work": 1370492458,
+      "tools": 1101,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 18,
+      "harm": 70,
+      "tables": [
+       1837799,
+       1139464,
+       312501,
+       3000000,
+       1542021,
+       2238710
+      ],
+      "allocation": "075789fabb2b2c3e2f6fb9a13804fd6a5477407fbb12066ea3ac0d4a2209a5ec"
+     },
+     "k6": {
+      "loss": 10085344,
+      "calls": 1340,
+      "work": 1412072716,
+      "tools": 920,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 18,
+      "harm": 74,
+      "tables": [
+       1837799,
+       1139464,
+       325737,
+       3000000,
+       1542021,
+       2240323
+      ],
+      "allocation": "b43e3222a60a17802ac415cfafcb17e3c41c11650129c687ba14bf05c27398e4"
+     },
+     "greedy": {
+      "loss": 9436755,
+      "calls": 2186,
+      "work": 1429302941,
+      "tools": 1770,
+      "changes": 862,
+      "delayed": 384,
+      "probes": 2186,
+      "decisions": 2186,
+      "win": 18,
+      "harm": 40,
+      "tables": [
+       1772292,
+       696614,
+       300737,
+       3000000,
+       1428402,
+       2238710
+      ],
+      "allocation": "76906c5a65263cd43c71bbd5a9f436571b78a57a9bd1277a7ea7e72213b02b99"
+     },
+     "0": {
+      "loss": 9480488,
+      "calls": 1912,
+      "work": 1469591557,
+      "tools": 1493,
+      "changes": 148,
+      "delayed": 384,
+      "probes": 736,
+      "decisions": 1120,
+      "win": 17,
+      "harm": 47,
+      "tables": [
+       1772292,
+       696614,
+       325737,
+       3000000,
+       1445522,
+       2240323
+      ],
+      "allocation": "6c9c37367c8cc059adbf2a2c408457f942bea5b542e5f7abf4ad16687e9bdfdc"
+     },
+     "1": {
+      "loss": 9537874,
+      "calls": 1926,
+      "work": 1469069420,
+      "tools": 1513,
+      "changes": 153,
+      "delayed": 384,
+      "probes": 746,
+      "decisions": 1130,
+      "win": 17,
+      "harm": 49,
+      "tables": [
+       1772292,
+       752183,
+       327943,
+       3000000,
+       1445133,
+       2240323
+      ],
+      "allocation": "5b710cb0846a70019bc5614a1b5300ebe408f8367cfeedd52ecbe7e2f3b3fb64"
+     },
+     "2": {
+      "loss": 9537874,
+      "calls": 1926,
+      "work": 1469069420,
+      "tools": 1513,
+      "changes": 153,
+      "delayed": 384,
+      "probes": 746,
+      "decisions": 1130,
+      "win": 17,
+      "harm": 49,
+      "tables": [
+       1772292,
+       752183,
+       327943,
+       3000000,
+       1445133,
+       2240323
+      ],
+      "allocation": "5b710cb0846a70019bc5614a1b5300ebe408f8367cfeedd52ecbe7e2f3b3fb64"
+     },
+     "2_silent": {
+      "loss": 9463368,
+      "calls": 1929,
+      "work": 1473437762,
+      "tools": 1509,
+      "changes": 139,
+      "delayed": 384,
+      "probes": 735,
+      "decisions": 1119,
+      "win": 18,
+      "harm": 46,
+      "tables": [
+       1772292,
+       696614,
+       325737,
+       3000000,
+       1428402,
+       2240323
+      ],
+      "allocation": "612d12ac346b4cd353ab4a35ade30eeab7f303071e89f8e560613a0dae4430d7"
+     },
+     "2_shuffled": {
+      "loss": 9461766,
+      "calls": 1926,
+      "work": 1469069420,
+      "tools": 1513,
+      "changes": 153,
+      "delayed": 384,
+      "probes": 746,
+      "decisions": 1130,
+      "win": 18,
+      "harm": 46,
+      "tables": [
+       1772303,
+       696614,
+       325737,
+       3000000,
+       1428402,
+       2238710
+      ],
+      "allocation": "c70a1b698942f02b0dbdd237b282de0887737213709c4b44f08f82a05e781230"
+     },
+     "bare": {
+      "loss": 9537874,
+      "calls": 1926,
+      "work": 1469069420,
+      "tools": 1513,
+      "changes": 153,
+      "delayed": 384,
+      "probes": 746,
+      "decisions": 1130,
+      "win": 17,
+      "harm": 49,
+      "tables": [
+       1772292,
+       752183,
+       327943,
+       3000000,
+       1445133,
+       2240323
+      ],
+      "allocation": "5b710cb0846a70019bc5614a1b5300ebe408f8367cfeedd52ecbe7e2f3b3fb64"
+     },
+     "clockless": {
+      "loss": 10085344,
+      "calls": 1340,
+      "work": 1412072716,
+      "tools": 920,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 18,
+      "harm": 74,
+      "tables": [
+       1837799,
+       1139464,
+       325737,
+       3000000,
+       1542021,
+       2240323
+      ],
+      "allocation": "2c0f88fe325b0f7e1a6bc55c38739196088ea23666bc8de782a008f79d272fc0"
+     },
+     "no_feedback": {
+      "loss": 10085344,
+      "calls": 1340,
+      "work": 1412072716,
+      "tools": 920,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 384,
+      "win": 18,
+      "harm": 74,
+      "tables": [
+       1837799,
+       1139464,
+       325737,
+       3000000,
+       1542021,
+       2240323
+      ],
+      "allocation": "2c0f88fe325b0f7e1a6bc55c38739196088ea23666bc8de782a008f79d272fc0"
+     },
+     "balanced": {
+      "loss": 9494530,
+      "calls": 2174,
+      "work": 1499474332,
+      "tools": 1769,
+      "changes": 315,
+      "delayed": 384,
+      "probes": 1248,
+      "decisions": 1632,
+      "win": 18,
+      "harm": 42,
+      "tables": [
+       1772292,
+       752183,
+       302943,
+       3000000,
+       1428402,
+       2238710
+      ],
+      "allocation": "8124e39a757f426f0ba147232fde0d443efa5e2f554896ad3fdeed99161183d0"
+     },
+     "balanced_silent": {
+      "loss": 9436755,
+      "calls": 2184,
+      "work": 1505194784,
+      "tools": 1764,
+      "changes": 320,
+      "delayed": 384,
+      "probes": 1276,
+      "decisions": 1660,
+      "win": 18,
+      "harm": 40,
+      "tables": [
+       1772292,
+       696614,
+       300737,
+       3000000,
+       1428402,
+       2238710
+      ],
+      "allocation": "a9344bef1398889d4975b8a529c53606eadac2197952385b901561bdda1ad4b4"
+     },
+     "balanced_shuffled": {
+      "loss": 9436755,
+      "calls": 2174,
+      "work": 1499474332,
+      "tools": 1769,
+      "changes": 315,
+      "delayed": 384,
+      "probes": 1248,
+      "decisions": 1632,
+      "win": 18,
+      "harm": 40,
+      "tables": [
+       1772292,
+       696614,
+       300737,
+       3000000,
+       1428402,
+       2238710
+      ],
+      "allocation": "dec4e1aae1faefc859cd6e1d68184399687985fc2e1162773db2754db671d29d"
+     },
+     "independent": {
+      "loss": 9494530,
+      "calls": 2174,
+      "work": 1499474332,
+      "tools": 1769,
+      "changes": 315,
+      "delayed": 384,
+      "probes": 1248,
+      "decisions": 1632,
+      "win": 18,
+      "harm": 42,
+      "tables": [
+       1772292,
+       752183,
+       302943,
+       3000000,
+       1428402,
+       2238710
+      ],
+      "allocation": "8124e39a757f426f0ba147232fde0d443efa5e2f554896ad3fdeed99161183d0"
+     }
+    }
+   },
+   "direct": {
+    "field0": {
+     "loss": 9653013,
+     "cycles": 2529220992,
+     "tools": 0,
+     "calls": 1984
+    },
+    "field4": {
+     "loss": 8933693,
+     "cycles": 2668392576,
+     "tools": 0,
+     "calls": 2304
+    },
+    "field10": {
+     "loss": 8968207,
+     "cycles": 2583685312,
+     "tools": 0,
+     "calls": 2176
+    },
+    "own": {
+     "loss": 11189064,
+     "cycles": 0,
+     "tools": 0,
+     "calls": 0
+    },
+    "random": {
+     "loss": 10714031,
+     "cycles": 5108736,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 9018114,
+     "cycles": 492779520,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "knn": {
+     "loss": 10438236,
+     "cycles": 1393622400,
+     "tools": 1088,
+     "calls": 1088
+    }
+   }
+  },
+  "(True, True)": {
+   "legacy": {
+    "original": 28516662063,
+    "v25": 28478684878,
+    "paths": 3072
+   },
+   "scores": {
+    "23": {
+     "k0": {
+      "loss": 9260985,
+      "calls": 2146,
+      "work": 2589180020,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1592485,
+       822380,
+       297060,
+       3000000,
+       1381319,
+       2167741
+      ],
+      "allocation": "420fad34f9a43c9b058a3f84cc4465f37a502227bf1f39eb811a0d39d99fad2c"
+     },
+     "k1": {
+      "loss": 9448119,
+      "calls": 2020,
+      "work": 2531443343,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 1,
+      "harm": 9,
+      "tables": [
+       1747231,
+       822380,
+       308825,
+       3000000,
+       1401942,
+       2167741
+      ],
+      "allocation": "fd22aeaf6e0b200e48312c7d5c3214c5c96bf09424be0ddf50da3b88b28e3357"
+     },
+     "k2": {
+      "loss": 9491325,
+      "calls": 2020,
+      "work": 2532584381,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 5,
+      "harm": 14,
+      "tables": [
+       1747452,
+       822367,
+       313972,
+       3000000,
+       1447857,
+       2159677
+      ],
+      "allocation": "2d436699d9daab6ffc8c27cbb54814a8bacc79d6db052cf578420cb8b18eded7"
+     },
+     "k3": {
+      "loss": 9493708,
+      "calls": 2020,
+      "work": 2533725419,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 5,
+      "harm": 16,
+      "tables": [
+       1747586,
+       822367,
+       315443,
+       3000000,
+       1448635,
+       2159677
+      ],
+      "allocation": "1d8144b77cc385811c677a4a7a718d4f552449e1d27e8c8cef2a1ee65eee65dd"
+     },
+     "k4": {
+      "loss": 9493708,
+      "calls": 2020,
+      "work": 2533725419,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 5,
+      "harm": 16,
+      "tables": [
+       1747586,
+       822367,
+       315443,
+       3000000,
+       1448635,
+       2159677
+      ],
+      "allocation": "1d8144b77cc385811c677a4a7a718d4f552449e1d27e8c8cef2a1ee65eee65dd"
+     },
+     "k5": {
+      "loss": 9593092,
+      "calls": 2020,
+      "work": 2534866457,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 16,
+      "tables": [
+       1792853,
+       822367,
+       320590,
+       3000000,
+       1399218,
+       2258064
+      ],
+      "allocation": "61a932836b30c9ce5016c3b3641bfb78d533c9d7380623f5f383b7b4f566c3b6"
+     },
+     "k6": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "acccbcf75d022c6fd617871ceb4fabd4fc81dd8356d51bd765f06d0b0e716cde"
+     },
+     "greedy": {
+      "loss": 9593092,
+      "calls": 2020,
+      "work": 2534818562,
+      "tools": 0,
+      "changes": 250,
+      "delayed": 126,
+      "probes": 630,
+      "decisions": 630,
+      "win": 6,
+      "harm": 16,
+      "tables": [
+       1792853,
+       822367,
+       320590,
+       3000000,
+       1399218,
+       2258064
+      ],
+      "allocation": "98959c724e4f01702da04bf90aa433aa1aceb547083ec44de189013ab4697819"
+     },
+     "0": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "1": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "2": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "2_silent": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "2_shuffled": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "bare": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "clockless": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "no_feedback": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 126,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "6b9c4e01e2e6137846a6dee33b25899677633be24e60aa60c4ae055afd9911cc"
+     },
+     "balanced": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2535983063,
+      "tools": 0,
+      "changes": 4,
+      "delayed": 126,
+      "probes": 513,
+      "decisions": 620,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "3481ae85c3a07a9ce2157a7887069ca02857799685ba4a88f8fa6cd5ac20849d"
+     },
+     "balanced_silent": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2536007495,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 126,
+      "probes": 504,
+      "decisions": 630,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "c8e1e9a472a38543af758909badf3cebc7d018b84b615210f78a346eb82e340f"
+     },
+     "balanced_shuffled": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2535983063,
+      "tools": 0,
+      "changes": 4,
+      "delayed": 126,
+      "probes": 513,
+      "decisions": 620,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "e69d3b6a208b63294d432bf9262eae57f739c27a64e5e99e4fef32034a8cc0fd"
+     },
+     "independent": {
+      "loss": 9583706,
+      "calls": 2020,
+      "work": 2535983063,
+      "tools": 0,
+      "changes": 4,
+      "delayed": 126,
+      "probes": 513,
+      "decisions": 620,
+      "win": 6,
+      "harm": 15,
+      "tables": [
+       1807979,
+       822318,
+       320590,
+       3000000,
+       1384432,
+       2248387
+      ],
+      "allocation": "3481ae85c3a07a9ce2157a7887069ca02857799685ba4a88f8fa6cd5ac20849d"
+     }
+    },
+    "pair": {
+     "k0": {
+      "loss": 9260985,
+      "calls": 2146,
+      "work": 2589180020,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1592485,
+       822380,
+       297060,
+       3000000,
+       1381319,
+       2167741
+      ],
+      "allocation": "3b96e2690ee49fec19df056fa2100f5e1a52e93b818d810dae53e9de6741d79f"
+     },
+     "k1": {
+      "loss": 9463919,
+      "calls": 2146,
+      "work": 2589499914,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 1,
+      "harm": 13,
+      "tables": [
+       1592511,
+       877962,
+       314707,
+       3000000,
+       1419062,
+       2259677
+      ],
+      "allocation": "5f9b3aef22a6cbee25b0341911d83f63f65ebba7b358225357b4c5a9609bf6a6"
+     },
+     "k2": {
+      "loss": 9643046,
+      "calls": 2146,
+      "work": 2589819808,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 3,
+      "harm": 21,
+      "tables": [
+       1603896,
+       1029199,
+       314707,
+       3000000,
+       1442019,
+       2253225
+      ],
+      "allocation": "6ae8bec7a75ee752a1616f072eb19bd73b44ccf289bc4fc6e39ff06f0330168b"
+     },
+     "k3": {
+      "loss": 9622101,
+      "calls": 2146,
+      "work": 2590139702,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 7,
+      "harm": 21,
+      "tables": [
+       1619887,
+       1029199,
+       294119,
+       3000000,
+       1436961,
+       2241935
+      ],
+      "allocation": "e10ebdc3ddecd49fae79ca20adde25923dd28a3381c20ca7da23bcc1a29d78c6"
+     },
+     "k4": {
+      "loss": 9616481,
+      "calls": 2146,
+      "work": 2591925037,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 7,
+      "harm": 22,
+      "tables": [
+       1614267,
+       1029199,
+       294119,
+       3000000,
+       1436961,
+       2241935
+      ],
+      "allocation": "6b2d433e723b6b7ac074ae2c9f315b1b4983554b06aa3630160bcbed4158cbca"
+     },
+     "k5": {
+      "loss": 9283315,
+      "calls": 2146,
+      "work": 2592244931,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 11,
+      "harm": 14,
+      "tables": [
+       1602755,
+       752258,
+       273531,
+       3000000,
+       1412836,
+       2241935
+      ],
+      "allocation": "fcc3612c373e3009256f58529af09f227d38d0209d9a3bfe056b1311896f717c"
+     },
+     "k6": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "be835caf9a5030bc287309eb9c046d515d58e1ec70be689055d9a106891fcd09"
+     },
+     "greedy": {
+      "loss": 9283315,
+      "calls": 2146,
+      "work": 2592248440,
+      "tools": 0,
+      "changes": 513,
+      "delayed": 258,
+      "probes": 1390,
+      "decisions": 1390,
+      "win": 11,
+      "harm": 14,
+      "tables": [
+       1602755,
+       752258,
+       273531,
+       3000000,
+       1412836,
+       2241935
+      ],
+      "allocation": "dd76d2e85f39ea43bccaaeaf63b5dabb00dc1479bec09cc6cef5005bbf97c549"
+     },
+     "0": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "1": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "2": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "2_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "2_shuffled": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "bare": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "clockless": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "no_feedback": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 258,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "f587ee64392c4c58969f28577c9fe296cd964fa3ff66b9f869702bcf69944b71"
+     },
+     "balanced": {
+      "loss": 8936416,
+      "calls": 2298,
+      "work": 2665353948,
+      "tools": 0,
+      "changes": 8,
+      "delayed": 258,
+      "probes": 1029,
+      "decisions": 1287,
+      "win": 20,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "fd3e357e09d1b592db1f7cbda4d79b7eadefa1effb4bf844746787e914ad6178"
+     },
+     "balanced_silent": {
+      "loss": 8933693,
+      "calls": 2304,
+      "work": 2668392576,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 258,
+      "probes": 1032,
+      "decisions": 1290,
+      "win": 20,
+      "harm": 3,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "fc9c3ed68a1872903b5c675a771e4887d8b51d801fdf21007f6dd49ae1b17a0b"
+     },
+     "balanced_shuffled": {
+      "loss": 8935899,
+      "calls": 2298,
+      "work": 2665353948,
+      "tools": 0,
+      "changes": 8,
+      "delayed": 258,
+      "probes": 1029,
+      "decisions": 1287,
+      "win": 20,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       238972,
+       3000000,
+       1379374,
+       2116129
+      ],
+      "allocation": "90282f89ae7cd559bf4dffc39e086d536eadf8aa55cb4c66f16f7e99fa22ba63"
+     },
+     "independent": {
+      "loss": 8936416,
+      "calls": 2298,
+      "work": 2665353948,
+      "tools": 0,
+      "changes": 8,
+      "delayed": 258,
+      "probes": 1029,
+      "decisions": 1287,
+      "win": 20,
+      "harm": 4,
+      "tables": [
+       1597041,
+       604383,
+       236766,
+       3000000,
+       1382097,
+       2116129
+      ],
+      "allocation": "fd3e357e09d1b592db1f7cbda4d79b7eadefa1effb4bf844746787e914ad6178"
+     }
+    },
+    "14": {
+     "k0": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "k1": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "k2": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "k3": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "k4": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "k5": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "k6": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "greedy": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "0": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "1": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "2": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "2_silent": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "2_shuffled": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "bare": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "clockless": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "no_feedback": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "balanced": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "balanced_silent": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "balanced_shuffled": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     },
+     "independent": {
+      "loss": 9222857,
+      "calls": 2191,
+      "work": 2623656578,
+      "tools": 0,
+      "changes": 0,
+      "delayed": 0,
+      "probes": 0,
+      "decisions": 0,
+      "win": 0,
+      "harm": 0,
+      "tables": [
+       1602856,
+       822380,
+       297060,
+       3000000,
+       1384432,
+       2116129
+      ],
+      "allocation": "3706e8e0fe3d06d99b1ee45e002b805043cb8355c96a684bb9f9fcbd34b644d9"
+     }
+    }
+   },
+   "direct": {
+    "field0": {
+     "loss": 9653013,
+     "cycles": 2529220992,
+     "tools": 0,
+     "calls": 1984
+    },
+    "field4": {
+     "loss": 8933693,
+     "cycles": 2668392576,
+     "tools": 0,
+     "calls": 2304
+    },
+    "field10": {
+     "loss": 8968207,
+     "cycles": 2583685312,
+     "tools": 0,
+     "calls": 2176
+    },
+    "own": {
+     "loss": 11189064,
+     "cycles": 0,
+     "tools": 0,
+     "calls": 0
+    }
+   }
+  }
+ }
+}
