@@ -1,0 +1,33 @@
+name: Verify removal of redundant reviews
+on:
+  push:
+    branches: [research/option-v26]
+    paths:
+      - 'proofloop/compile_options.py'
+      - 'proofloop/compile_options.json'
+      - 'tests/test_option_compiler.py'
+      - '.github/workflows/compile-v26.yml'
+permissions:
+  contents: read
+jobs:
+  semantic_check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Recheck every query and final error
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m unittest discover -s tests -p 'test_option_compiler.py' -v
+          python -B -m proofloop.compile_options
+          git diff --exit-code -- proofloop

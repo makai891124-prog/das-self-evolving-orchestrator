@@ -1,0 +1,50 @@
+{
+ "(False, 'rule', (2, 5, 10))": {
+  "n": 1440,
+  "before": 1440,
+  "after": 1440,
+  "reduced": 0
+ },
+ "(False, 'rule', (3, 20))": {
+  "n": 960,
+  "before": 960,
+  "after": 960,
+  "reduced": 0
+ },
+ "(False, 'redacted', (2, 5, 10))": {
+  "n": 1440,
+  "before": 1440,
+  "after": 1440,
+  "reduced": 0
+ },
+ "(False, 'redacted', (3, 20))": {
+  "n": 960,
+  "before": 960,
+  "after": 960,
+  "reduced": 0
+ },
+ "(True, 'rule', (2, 5, 10))": {
+  "n": 1440,
+  "before": 1440,
+  "after": 1440,
+  "reduced": 0
+ },
+ "(True, 'rule', (3, 20))": {
+  "n": 960,
+  "before": 5760,
+  "after": 960,
+  "reduced": 960
+ },
+ "(True, 'redacted', (2, 5, 10))": {
+  "n": 1440,
+  "before": 3918,
+  "after": 3918,
+  "reduced": 0
+ },
+ "(True, 'redacted', (3, 20))": {
+  "n": 960,
+  "before": 2604,
+  "after": 2604,
+  "reduced": 0
+ }
+}
