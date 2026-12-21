@@ -1,0 +1,82 @@
+{
+ "a0_0": {
+  "sha": "f4c473dee9a19c0ffcd640786d49419c455e929971794502f049758dd3076592",
+  "utc": "2026-12-21T11:36:09.697311+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if not m:\n        m = [x]\n    else:\n        m.append(x)\n        if len(m) > 2 * len(x) + 8:\n            m = m[-(2 * len(x) + 8):]\n    if t < 13:\n        return [x, m]\n    else:\n        if y > 0:\n            m = [x]\n        return [x, m]\n```"
+ },
+ "a0_1": {
+  "sha": "32948941c5713317c37ffec752501862463d4b6fc89ba43611f0b09960f899a2",
+  "utc": "2026-12-21T11:36:15.473179+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t < 14:\n        m.append(x)\n        return [x, m]\n    else:\n        m.sort(key=lambda p: sum(abs(p[i] - x[i]) for i in range(len(x))))\n        return [m[0], m]\n```"
+ },
+ "a0_2": {
+  "sha": "f606684dd4de60258ef1feecb1d73227bd171a4173e9b23958bc568ca8cd7723",
+  "utc": "2026-12-21T11:36:21.477074+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t == 0:\n        return [x, m]\n    if len(m) < 2:\n        m.append(x)\n        return [x, m]\n    if y > 0:\n        m.append(x)\n    if len(m) > 2 * len(x) + 8:\n        m = m[-2 * len(x) - 8:]\n    return [x, m]\n```"
+ },
+ "p0": {
+  "sha": "cab4cf1c025b09b18ca5b664a0bc527c20162f4abc2eb2a34d49726da5e17342",
+  "utc": "2026-12-21T11:36:27.062165+00:00",
+  "text": "```python\ndef probe(y):\n    return [i for i in range(1, len(y)) if y[i] > y[0]]\n```"
+ },
+ "a1_0": {
+  "sha": "c969f817dfdea712081a728dfc912e0a46c9ed504e3ac5b8be915f2ec68ace69",
+  "utc": "2026-12-21T11:36:33.734922+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    d = len(x)\n    if t < 14:\n        return [x, m]\n    if not m:\n        m = [x]\n    else:\n        m.append(x)\n    m = m[-2*d-8:]\n    distinct = [p for p in m if p not in m[:-1]]\n    if len(distinct) > 4*d:\n        distinct = distinct[:4*d]\n    if len(distinct) < d:\n        return [x, m]\n    next_point = [x[i] + (y > 0) * 2 - 1 for i in range(d)]\n    next_point = [min(max(p, -1000), 1000) for p in next_point]\n    return [next_point, m]\n```"
+ },
+ "a1_1": {
+  "sha": "649298e3dc380d29a2e0ecac8c76fcde98bda0a20979191d70d39f4253df3b05",
+  "utc": "2026-12-21T11:36:40.999299+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t == 0:\n        m = [x]\n    elif t == 1:\n        m.append(x)\n    elif t == 2:\n        m.append(x)\n    elif t == 3:\n        m.append(x)\n    elif t == 4:\n        m.append(x)\n    elif t == 5:\n        m.append(x)\n    elif t == 6:\n        m.append(x)\n    elif t == 7:\n        m.append(x)\n    elif t == 8:\n        m.append(x)\n    elif t == 9:\n        m.append(x)\n    elif t == 10:\n        m.append(x)\n    elif t == 11:\n        m.append(x)\n    elif t == 12:\n        m.append(x)\n    elif t == 13:\n        m.append(x)\n    elif t == 14:\n        m.append(x)\n    elif t == 15:\n        m.append(x)\n    elif t == 16:\n        m.append(x)\n    else:\n        m = [x]\n    return [x, m]\n```"
+ },
+ "a1_2": {
+  "sha": "e28ca724481a25a93272be43f386cd439f820c6ab344428f73c864c115b2003a",
+  "utc": "2026-12-21T11:36:47.021084+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t == 0:\n        return [x, m]\n    if y > 0:\n        m = [x]\n    elif len(m) > 0 and abs(x[0] - m[0][0]) > 1:\n        m = [x]\n    else:\n        m = [x] + m[:2*d+7]\n    return [x, m]\n```"
+ },
+ "p1": {
+  "sha": "7cbab1d2e0250b168c15d90a1cc74b76a72ba2f739a43356e0673cc6e0f55cc8",
+  "utc": "2026-12-21T11:36:52.492838+00:00",
+  "text": "```python\ndef probe(y):\n    return sorted(range(1, len(y)), key=lambda i: y[i])[:11]\n```"
+ },
+ "a2_0": {
+  "sha": "1d72842e7dcadccc86afbe7e49b82ad7f6a0550a97e8aa9872c15dc72c391912",
+  "utc": "2026-12-21T11:36:58.581469+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    d = len(x)\n    if t < 14:\n        m.append([x, y])\n        return [x, m]\n    m.sort(key=lambda p: p[1], reverse=True)\n    distinct = [p[0] for p in m if p[0] not in m[:t-13]]\n    if len(distinct) > d:\n        distinct = distinct[:d]\n    return [distinct[0], m]\n```"
+ },
+ "a2_1": {
+  "sha": "4ae0e9ed4852a59086e325bf725127c37022be3c06cd8d6568c0a6dd6543a2fd",
+  "utc": "2026-12-21T11:37:04.659636+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    d = len(x)\n    if t < 14:\n        m.append(x)\n        return [x, m]\n    if len(m) > 2*d + 8:\n        m = m[-2*d-8:]\n    if y > 0:\n        m = [x]\n    else:\n        m = [m[0]]\n    return [x, m]\n```"
+ },
+ "a2_2": {
+  "sha": "f444bb3e08de0594f6f0b677f263ce5674fde192d394db0e483056616e5e60dd",
+  "utc": "2026-12-21T11:37:11.184821+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t < 13:\n        m.append([x, y])\n        return [x, m]\n    \n    m.append([x, y])\n    if len(m) > 2*len(x) + 8:\n        m = m[-2*len(x) - 8:]\n    \n    distinct = [x for x, y in m if m.count(x) == 1]\n    changed = [x for x, y in m if m.count(x) > 1]\n    \n    if len(distinct) > 0:\n        next_point = distinct[0]\n    else:\n        next_point = changed[0] if changed else x\n    \n    return [next_point, m]\n```"
+ },
+ "p2": {
+  "sha": "8e7a087a83e72318ba577e55348b2933d27a1e186a5c264c8eec7763b1e2d3a8",
+  "utc": "2026-12-21T11:37:16.846171+00:00",
+  "text": "```python\ndef probe(y):\n    if y[0] > y[12]: return [1]\n    if y[1] > y[12]: return [0]\n    return list(range(1, 12))\n```"
+ },
+ "a3_0": {
+  "sha": "45de862d948fc24387accaba3429b50add7cf7e38d729a36bc3b0f9220b80e07",
+  "utc": "2026-12-21T11:37:25.318306+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t == 0:\n        return [x, m]\n    if t == 1:\n        return [x, m]\n    if t == 2:\n        return [x, m]\n    if t == 3:\n        return [x, m]\n    if t == 4:\n        return [x, m]\n    if t == 5:\n        return [x, m]\n    if t == 6:\n        return [x, m]\n    if t == 7:\n        return [x, m]\n    if t == 8:\n        return [x, m]\n    if t == 9:\n        return [x, m]\n    if t == 10:\n        return [x, m]\n    if t == 11:\n        return [x, m]\n    if t == 12:\n        return [x, m]\n    if t == 13:\n        return [x, m]\n    if t == 14:\n        return [x, m]\n    if t == 15:\n        return [x, m]\n    if t == 16:\n        return [x, m]\n    if t == 17:\n        return [x, m]\n    if t == 18:\n        return [x, m]\n    if t == 19:\n        return [x, m]\n    if t == 20:\n        return [x, m]\n    if t == 21:\n        return [x, m]\n    if t == 22:\n        return [x, m]\n    if t == 23:\n        return [x, m]\n    if t == 24:\n        return [x, m]\n    if t == 25:\n        return [x, m]\n    if"
+ },
+ "a3_1": {
+  "sha": "52747a8824dcf9d5b04f976990088f96ac5c370f03b2605390d83971cf892a99",
+  "utc": "2026-12-21T11:37:32.880511+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t == 0:\n        m = [x]\n    elif t == 1:\n        m.append(x)\n    elif t == 2:\n        m.append(x)\n    elif t == 3:\n        m.append(x)\n    elif t == 4:\n        m.append(x)\n    elif t == 5:\n        m.append(x)\n    elif t == 6:\n        m.append(x)\n    elif t == 7:\n        m.append(x)\n    elif t == 8:\n        m.append(x)\n    elif t == 9:\n        m.append(x)\n    elif t == 10:\n        m.append(x)\n    elif t == 11:\n        m.append(x)\n    elif t == 12:\n        m.append(x)\n    elif t == 13:\n        m.append(x)\n    elif t == 14:\n        m.append(x)\n    elif t == 15:\n        m.append(x)\n    elif t == 16:\n        m.append(x)\n    else:\n        m = []\n    next_point = [x[0] + 1 if x[0] < 1000 else x[0] - 1] + x[1:]\n    return [next_point, m]\n```"
+ },
+ "a3_2": {
+  "sha": "d07e954d7b6fe6f654029b8e2ccc362486f606c61feca18c8f4b120c45e898c7",
+  "utc": "2026-12-21T11:37:40.072554+00:00",
+  "text": "```python\ndef stream(x, y, t, m):\n    if t == 0:\n        m = [x]\n    elif t == 1:\n        m.append(x)\n    elif t == 2:\n        m.append(x)\n    elif t == 3:\n        m.append(x)\n    elif t == 4:\n        m.append(x)\n    elif t == 5:\n        m.append(x)\n    elif t == 6:\n        m.append(x)\n    elif t == 7:\n        m.append(x)\n    elif t == 8:\n        m.append(x)\n    elif t == 9:\n        m.append(x)\n    elif t == 10:\n        m.append(x)\n    elif t == 11:\n        m.append(x)\n    elif t == 12:\n        m.append(x)\n    elif t == 13:\n        m.append(x)\n    elif t == 14:\n        m.append(x)\n    elif t == 15:\n        m.append(x)\n    elif t == 16:\n        m.append(x)\n    else:\n        m.append(x)\n    return [x, m]\n```"
+ },
+ "p3": {
+  "sha": "0e1c50802519deb35d8048afaad3a577da2a54f8fe80332322c03e7fccc6ce4c",
+  "utc": "2026-12-21T11:37:45.470292+00:00",
+  "text": "```python\ndef probe(y):\n    return [i for i in range(len(y)-1) if y[i] < y[-1]]\n```"
+ }
+}

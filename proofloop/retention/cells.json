@@ -1,0 +1,62 @@
+{
+ "c00": {
+  "sha": "0d5ed52144757990c1f9168d6fb6645b9edb4780005b7c54f3c6ca8b00c49c17",
+  "utc": "2026-12-21T11:38:54.862001+00:00",
+  "text": "```python\ndef cell(x, y, a, b, t, i):\n    if t < 14:\n        return 0, 0, x  # Explore by repeating the last point\n    else:\n        # Update registers based on reward\n        a += y\n        b += y * x\n        \n        # Calculate new query based on registers\n        query = (a + b) // 2\n        \n        # Clamp query to valid range\n        query = max(-1000, min(1000, query))\n        \n        return a, b, query\n```"
+ },
+ "c01": {
+  "sha": "2e9999a225624b834ac7e09ed8211902e5489432f1c8463b17e3d1e21ab62084",
+  "utc": "2026-12-21T11:39:01.095870+00:00",
+  "text": "```python\ndef cell(x, y, a, b, t, i):\n    new_a = a + x * (t // 8)\n    new_b = b + y * (t // 4)\n    query = max(-1000, min(1000, x + (t % 2) * 200 - 100))\n    return new_a, new_b, query\n```"
+ },
+ "c02": {
+  "sha": "97561ccd3931623187e32e0a6df1abd5b51838e11f368fa9a26975bc02711ae5",
+  "utc": "2026-12-21T11:39:07.115423+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    query = x + (t // 8) * ((-1) ** (t % 4))\n    new_a = a + (x * y) % 1000000\n    new_b = b + (y * x) % 1000000\n    return new_a, new_b, query\n```"
+ },
+ "c10": {
+  "sha": "e857b6663984583b136d2ce6b271bdc7c7db6f31ea4ae38ab23a271255f14e1f",
+  "utc": "2026-12-21T11:39:13.128155+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = a + x * (t // 8)\n    new_b = b + y * (t // 4)\n    query = max(-1000, min(1000, x + t % 2 * 100 - 100))\n    return new_a, new_b, query\n```"
+ },
+ "c11": {
+  "sha": "d58d66b6c6eeb6895b1a1b69cfc1d854fa13910bfda33fca3c317a607b9734e6",
+  "utc": "2026-12-21T11:39:19.096908+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = a + x * (t // 8)\n    new_b = b + y * (t // 4)\n    query = max(-1000, min(1000, x + t % 2 * 100 - 100))\n    return new_a, new_b, query\n```"
+ },
+ "c12": {
+  "sha": "7fcd9028b2fbf084b22812e97678317206c3b1d27e5cb2672e39c2bec63348ce",
+  "utc": "2026-12-21T11:39:25.214105+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = a + x * (t // 8)\n    new_b = b + y * (t // 4)\n    query = max(-1000, min(1000, x + t % 2 * 100 - 100))\n    return new_a, new_b, query\n```"
+ },
+ "c20": {
+  "sha": "6e30eaf546bdd4cb49331c7eb2e2200672257cf54914aacee67870abf3a43da4",
+  "utc": "2026-12-21T11:39:31.257660+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = a + (x // 4)\n    new_b = b + y * (t // 4)\n    query = x + (y * (t // 4)) % 2000 - 1000\n    return new_a, new_b, query\n```"
+ },
+ "c21": {
+  "sha": "d1adc5c85e1c678d838888b1dac2a0382f2a36f689d20309e891976e77a99e2a",
+  "utc": "2026-12-21T11:39:36.965560+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = a + (x * y) // (t + 1)\n    new_b = b + y * (t // 4)\n    query = (x + y) // 2\n    return new_a, new_b, query\n```"
+ },
+ "c22": {
+  "sha": "a711ba5a4d3ac1f0eafa12fe813603acff0367c291e7958fd885d68d7aaa1452",
+  "utc": "2026-12-21T11:39:42.987229+00:00",
+  "text": "```python\ndef cell(x, y, a, b, t, i):\n    new_a = a + (x * y) % 1000000\n    new_b = b + (t % 16) * y\n    query = x + (y * (t // 4)) % 2001 - 1000\n    return new_a, new_b, query\n```"
+ },
+ "c30": {
+  "sha": "5819a2fad5a8e037d23c0312164722aeb8f02966ef5eef5e56f50e6acf66955d",
+  "utc": "2026-12-21T11:39:49.049244+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = a + y * (t // 4)\n    new_b = b + x * (t // 4)\n    query = x + (y * (t // 4)) % 2000 - 1000\n    return new_a, new_b, query\n```"
+ },
+ "c31": {
+  "sha": "8a1670190f7b86e294d192dd1f67ab383272ce033906287628d2d86bb940ee3d",
+  "utc": "2026-12-21T11:39:55.006053+00:00",
+  "text": "```python\ndef cell(x, y, a, b, t, i):\n    new_a = a + (x * t) % 1000000\n    new_b = b + (y * t) % 1000000\n    query = x + (y * (t + 1)) % 1000\n    return new_a, new_b, query\n```"
+ },
+ "c32": {
+  "sha": "2a7b71ee828fb3cf1b4c12cd33d504d726a5340a50560c47e965e7931d595068",
+  "utc": "2026-12-21T11:40:01.212832+00:00",
+  "text": "```python\ndef cell(x,y,a,b,t,i):\n    new_a = (a + x) % 2000000 - 1000000\n    new_b = (b + y * (t + 1)) % 2000000 - 1000000\n    query = (x + y) % 2000 - 1000\n    return new_a, new_b, query\n```"
+ }
+}

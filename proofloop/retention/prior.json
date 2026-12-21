@@ -1,0 +1,116 @@
+{
+ "reads": [
+  [
+   0,
+   8,
+   19
+  ],
+  [
+   1,
+   14,
+   18
+  ],
+  [
+   2,
+   15,
+   22
+  ],
+  [
+   3,
+   15,
+   19
+  ]
+ ],
+ "counts": {
+  "('bits', False)": {
+   "totals": {
+    "duplicates": 610,
+    "novel": 206,
+    "gain": 4,
+    "runs": 204
+   },
+   "operations": {
+    "6": 612,
+    "0": 204
+   },
+   "net_vs_near": 0.0528694
+  },
+  "('bits', True)": {
+   "totals": {
+    "duplicates": 608,
+    "novel": 208,
+    "gain": 4,
+    "runs": 204
+   },
+   "operations": {
+    "6": 612,
+    "0": 204
+   },
+   "net_vs_near": 0.0549151
+  },
+  "('bbob', False)": {
+   "totals": {
+    "duplicates": 48,
+    "novel": 1104,
+    "gain": 494,
+    "runs": 288
+   },
+   "operations": {
+    "5": 272,
+    "3": 132,
+    "6": 446,
+    "1": 200,
+    "0": 102
+   },
+   "net_vs_near": -0.2256668
+  },
+  "('bbob', True)": {
+   "totals": {
+    "duplicates": 44,
+    "novel": 1108,
+    "gain": 522,
+    "runs": 288
+   },
+   "operations": {
+    "5": 270,
+    "3": 138,
+    "6": 460,
+    "1": 196,
+    "0": 88
+   },
+   "net_vs_near": -0.1963289
+  },
+  "('tables', False)": {
+   "totals": {
+    "duplicates": 22,
+    "novel": 362,
+    "gain": 18,
+    "runs": 96
+   },
+   "operations": {
+    "6": 266,
+    "0": 6,
+    "5": 54,
+    "3": 32,
+    "1": 26
+   },
+   "net_vs_near": -0.0125991
+  },
+  "('tables', True)": {
+   "totals": {
+    "duplicates": 28,
+    "novel": 356,
+    "gain": 20,
+    "runs": 96
+   },
+   "operations": {
+    "6": 282,
+    "0": 8,
+    "5": 54,
+    "1": 22,
+    "3": 18
+   },
+   "net_vs_near": -0.0133898
+  }
+ }
+}

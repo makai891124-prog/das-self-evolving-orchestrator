@@ -1,0 +1,105 @@
+{
+ "traces": {
+  "a0_0": {
+   "error": "ValueError integer vectors required",
+   "completed": 0
+  },
+  "a0_1": {
+   "error": "ValueError non-scalar",
+   "completed": 0
+  },
+  "a0_2": {
+   "error": "ValueError non-scalar",
+   "completed": 0
+  },
+  "a1_0": {
+   "error": "ValueError integer vectors required",
+   "completed": 0
+  },
+  "a1_1": {
+   "error": "ValueError integer vectors required",
+   "completed": 0
+  },
+  "a1_2": {
+   "error": "ValueError integer vectors required",
+   "completed": 0
+  },
+  "a2_0": {
+   "error": "ValueError non-scalar",
+   "completed": 0
+  },
+  "a2_1": {
+   "error": "ValueError non-scalar",
+   "completed": 0
+  },
+  "a2_2": {
+   "error": "ValueError non-scalar",
+   "completed": 0
+  },
+  "a3_0": {
+   "error": "SyntaxError invalid syntax (<unknown>, line 54)",
+   "completed": 0
+  },
+  "a3_1": {
+   "error": "ValueError integer vectors required",
+   "completed": 0
+  },
+  "a3_2": {
+   "error": "ValueError integer vectors required",
+   "completed": 0
+  }
+ },
+ "rounds": [
+  {
+   "ids": [
+    "a0_0",
+    "a0_1",
+    "a0_2"
+   ],
+   "choice": null,
+   "probe": "p0"
+  },
+  {
+   "ids": [
+    "a1_0",
+    "a1_1",
+    "a1_2"
+   ],
+   "choice": null,
+   "probe": "p1"
+  },
+  {
+   "ids": [
+    "a2_0",
+    "a2_1",
+    "a2_2"
+   ],
+   "choice": null,
+   "probe": "p2"
+  },
+  {
+   "ids": [
+    "a3_0",
+    "a3_1",
+    "a3_2"
+   ],
+   "choice": null,
+   "probe": "p3"
+  }
+ ],
+ "probes": {
+  "p0": {
+   "error": "no actor"
+  },
+  "p1": {
+   "error": "no actor"
+  },
+  "p2": {
+   "error": "no actor"
+  },
+  "p3": {
+   "error": "no actor"
+  }
+ },
+ "selected": null
+}

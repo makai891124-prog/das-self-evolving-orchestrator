@@ -1,0 +1,14 @@
+{
+ "program": [
+  "x if y > b else a - x",
+  "y if t == 0 else y",
+  "x if y > b else a - x"
+ ],
+ "rules": {
+  "y": {
+   "lt": true,
+   "eq": false,
+   "gt": false
+  }
+ }
+}

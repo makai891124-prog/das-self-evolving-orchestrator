@@ -1,0 +1,1661 @@
+{
+ "selected": [
+  "x if y > b else a - x",
+  "y if t == 0 else y",
+  "x if y > b else a - x"
+ ],
+ "previous": [
+  "x if 0 > b else a - x",
+  "y if b + y * (t // 4) else y",
+  "x if y > b else a - x"
+ ],
+ "changes": [
+  -83021,
+  210931
+ ],
+ "tests": [
+  {
+   "program": [
+    "(a + x if y > b else a - x) if t else (a + x)",
+    "y if t == 0 else max(b, y)",
+    "a + x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     64
+    ],
+    "tables": [
+     -3,
+     1,
+     -1,
+     47
+    ],
+    "bbob": [
+     -4,
+     8,
+     1,
+     90
+    ]
+   },
+   "worst": -0.0833333,
+   "quality": 0.0345861,
+   "trajectory": "0a776ca03e4a44dccda16a12ffce5273fcd2112ba353e1187bd56d9f678bb031",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "(a + x if y > b else a - x) if t else (a - x)",
+    "y if t == 0 else max(b, y)",
+    "a + x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     0,
+     5,
+     5,
+     64
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -4,
+     8,
+     1,
+     93
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0885076,
+   "trajectory": "6faf6d68047782d2bf897702ab82f07a9be7fbb92cbe77d7f61caf3a55644b17",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "(a if y > b else a - x) if t else (a - x)",
+    "y if t == 0 else max(b, y)",
+    "a if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     65
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -4,
+     5,
+     -2,
+     83
+    ]
+   },
+   "worst": -0.0138889,
+   "quality": 0.0345861,
+   "trajectory": "2d2caf3b3e4c1e7493eca6fbf212fe6cafad0c2356b9bd340b3a597bab076584",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "(a if y > b else a - x) if t else (a)",
+    "y if t == 0 else max(b, y)",
+    "a if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     66
+    ],
+    "tables": [
+     -3,
+     1,
+     -1,
+     47
+    ],
+    "bbob": [
+     0,
+     8,
+     3,
+     82
+    ]
+   },
+   "worst": -0.0833333,
+   "quality": 0.0623638,
+   "trajectory": "04d6047bd8208827c52d0f9c2d48486b191d7219f674d831f730b97009d7ca70",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "(x if 0 > b else a - x) if t else (a - x)",
+    "y if b + y * (t // 4) else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -2,
+     3,
+     2,
+     51
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     62
+    ]
+   },
+   "worst": 0.0138889,
+   "quality": 0.079793,
+   "trajectory": "8d944ef132d4d4939ad77e45d5f1edac28d0b00af600b08aefedad9180dd9342",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 2,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "(x if 0 > b else a - x) if t else (x)",
+    "y if b + y * (t // 4) else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     54
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     62
+    ]
+   },
+   "worst": 0.0138889,
+   "quality": 0.0994009,
+   "trajectory": "30ff4221fdc4761cbb1fa62b8d1cf6c8d4a365ae57f698dbb7b2cb9c101c4b30",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 3,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 8,
+     "negative": 4
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "(x if y > b + y * (t // 4) else a - x) if t else (a - x)",
+    "y if b + y * (t // 4) else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -3,
+     2,
+     1,
+     48
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     64
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0601852,
+   "trajectory": "a68db15b261c733fef4e603bc6d2983c333731f76e5b069997596333dcbe70ca",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "(x if y > b + y * (t // 4) else a - x) if t else (x)",
+    "y if b + y * (t // 4) else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -3,
+     2,
+     1,
+     50
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     64
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0601852,
+   "trajectory": "5ba47c704695af1bf4461bd38a99fff2dc3fd85fa42ac3963f83380392617237",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (a - x)",
+    "y if t == 0 else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     6,
+     5,
+     50
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -3,
+     11,
+     1,
+     54
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.1070261,
+   "trajectory": "c29833e7925b561f9a154d1ef4f7898a6915af9ef3abc799a96a8025f1533991",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "(x if y > b else a - x) if t else (x)",
+    "y if t == 0 else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     6,
+     5,
+     50
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -3,
+     11,
+     1,
+     54
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.1070261,
+   "trajectory": "c29833e7925b561f9a154d1ef4f7898a6915af9ef3abc799a96a8025f1533991",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "a + x if y > b else a - x",
+    "(y if t == 0 else max(b, y)) if t else (max(b, y))",
+    "a + x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     64
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -4,
+     8,
+     1,
+     91
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0623638,
+   "trajectory": "097245b7d1ec8abb9ae5b28bc69db07a80dfc1193d6a376c540776d33c4f00a0",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 3,
+     "negative": 2
+    },
+    {
+     "n": 53,
+     "path": 31,
+     "positive": 4,
+     "negative": 8
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a + x if y > b else a - x",
+    "(y if t == 0 else max(b, y)) if t else (y)",
+    "a + x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     64
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -3,
+     8,
+     2,
+     93
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0716231,
+   "trajectory": "549080cf8d2aff1818fef435722e7a9df3a3c480db88cba12ba92c04773db148",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 2,
+     "negative": 5
+    },
+    {
+     "n": 53,
+     "path": 30,
+     "positive": 7,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a + x if y > b else a - x",
+    "y if t == 0 else max(b, y)",
+    "(a + x if y > b else a - x) if t else (a + x)"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     64
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -3,
+     8,
+     2,
+     93
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0716231,
+   "trajectory": "549080cf8d2aff1818fef435722e7a9df3a3c480db88cba12ba92c04773db148",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 2,
+     "negative": 5
+    },
+    {
+     "n": 53,
+     "path": 30,
+     "positive": 7,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a + x if y > b else a - x",
+    "y if t == 0 else max(b, y)",
+    "(a + x if y > b else a - x) if t else (a - x)"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     64
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -3,
+     8,
+     2,
+     93
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0716231,
+   "trajectory": "549080cf8d2aff1818fef435722e7a9df3a3c480db88cba12ba92c04773db148",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 2,
+     "negative": 5
+    },
+    {
+     "n": 53,
+     "path": 30,
+     "positive": 7,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a + x if y > b else a - x",
+    "y if t == 0 else max(b, y)",
+    "a + x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     64
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -3,
+     8,
+     2,
+     93
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0716231,
+   "trajectory": "549080cf8d2aff1818fef435722e7a9df3a3c480db88cba12ba92c04773db148",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 2,
+     "negative": 5
+    },
+    {
+     "n": 53,
+     "path": 30,
+     "positive": 7,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a - x",
+    "t // 4",
+    "a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     68
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -7,
+     8,
+     0,
+     91
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0438453,
+   "trajectory": "31b749c161773613caffad90ad1f02e3e974ff913b67723be430b3010826c42b",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "a if y > b else a - x",
+    "(y if t == 0 else max(b, y)) if t else (max(b, y))",
+    "a if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     66
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -5,
+     8,
+     0,
+     89
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0531046,
+   "trajectory": "87205b808809cc32bdcd51d38c5a4410b01991ac57a4d3b3bfae1676919ac5c6",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 30,
+     "positive": 2,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a if y > b else a - x",
+    "(y if t == 0 else max(b, y)) if t else (y)",
+    "a if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     66
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -4,
+     5,
+     -2,
+     83
+    ]
+   },
+   "worst": -0.0138889,
+   "quality": 0.0345861,
+   "trajectory": "54c2d3daa7e4e24f52e40b478ab95cc30209d6e184a4447c2a5c0d8d31b84d4f",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 0,
+     "negative": 1
+    },
+    {
+     "n": 53,
+     "path": 29,
+     "positive": 4,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a if y > b else a - x",
+    "y if t == 0 else max(b, y)",
+    "(a if y > b else a - x) if t else (a - x)"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     66
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -4,
+     5,
+     -2,
+     83
+    ]
+   },
+   "worst": -0.0138889,
+   "quality": 0.0345861,
+   "trajectory": "54c2d3daa7e4e24f52e40b478ab95cc30209d6e184a4447c2a5c0d8d31b84d4f",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 0,
+     "negative": 1
+    },
+    {
+     "n": 53,
+     "path": 29,
+     "positive": 4,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a if y > b else a - x",
+    "y if t == 0 else max(b, y)",
+    "(a if y > b else a - x) if t else (a)"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     66
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -4,
+     5,
+     -2,
+     83
+    ]
+   },
+   "worst": -0.0138889,
+   "quality": 0.0345861,
+   "trajectory": "54c2d3daa7e4e24f52e40b478ab95cc30209d6e184a4447c2a5c0d8d31b84d4f",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 0,
+     "negative": 1
+    },
+    {
+     "n": 53,
+     "path": 29,
+     "positive": 4,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "a if y > b else a - x",
+    "y if t == 0 else max(b, y)",
+    "a if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     4,
+     3,
+     66
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     48
+    ],
+    "bbob": [
+     -4,
+     5,
+     -2,
+     83
+    ]
+   },
+   "worst": -0.0138889,
+   "quality": 0.0345861,
+   "trajectory": "54c2d3daa7e4e24f52e40b478ab95cc30209d6e184a4447c2a5c0d8d31b84d4f",
+   "shift": [
+    {
+     "n": 53,
+     "path": 22,
+     "positive": 0,
+     "negative": 1
+    },
+    {
+     "n": 53,
+     "path": 29,
+     "positive": 4,
+     "negative": 6
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if 0 > b else a - x",
+    "(y if b + y * (t // 4) else y) if t else (y)",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -2,
+     3,
+     2,
+     51
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     62
+    ]
+   },
+   "worst": 0.0138889,
+   "quality": 0.079793,
+   "trajectory": "8d944ef132d4d4939ad77e45d5f1edac28d0b00af600b08aefedad9180dd9342",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 2,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if 0 > b else a - x",
+    "y if b + y * (t // 4) else y",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "summary": {
+    "bits": [
+     -2,
+     3,
+     2,
+     51
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     62
+    ]
+   },
+   "worst": 0.0138889,
+   "quality": 0.079793,
+   "trajectory": "8d944ef132d4d4939ad77e45d5f1edac28d0b00af600b08aefedad9180dd9342",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 2,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if 0 > b else a - x",
+    "y if b + y * (t // 4) else y",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "summary": {
+    "bits": [
+     -2,
+     3,
+     2,
+     51
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     62
+    ]
+   },
+   "worst": 0.0138889,
+   "quality": 0.079793,
+   "trajectory": "8d944ef132d4d4939ad77e45d5f1edac28d0b00af600b08aefedad9180dd9342",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 2,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if 0 > b else a - x",
+    "y if b + y * (t // 4) else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -2,
+     3,
+     2,
+     51
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     62
+    ]
+   },
+   "worst": 0.0138889,
+   "quality": 0.079793,
+   "trajectory": "8d944ef132d4d4939ad77e45d5f1edac28d0b00af600b08aefedad9180dd9342",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 2,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if y > b + y * (t // 4) else a - x",
+    "(y if b + y * (t // 4) else y) if t else (y)",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -3,
+     2,
+     1,
+     50
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     64
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0601852,
+   "trajectory": "5ba47c704695af1bf4461bd38a99fff2dc3fd85fa42ac3963f83380392617237",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if y > b + y * (t // 4) else a - x",
+    "y if b + y * (t // 4) else y",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "summary": {
+    "bits": [
+     -3,
+     2,
+     1,
+     50
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     64
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0601852,
+   "trajectory": "5ba47c704695af1bf4461bd38a99fff2dc3fd85fa42ac3963f83380392617237",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if y > b + y * (t // 4) else a - x",
+    "y if b + y * (t // 4) else y",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "summary": {
+    "bits": [
+     -3,
+     2,
+     1,
+     50
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     64
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0601852,
+   "trajectory": "5ba47c704695af1bf4461bd38a99fff2dc3fd85fa42ac3963f83380392617237",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if y > b + y * (t // 4) else a - x",
+    "y if b + y * (t // 4) else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -3,
+     2,
+     1,
+     50
+    ],
+    "tables": [
+     1,
+     3,
+     2,
+     47
+    ],
+    "bbob": [
+     -6,
+     9,
+     -2,
+     64
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.0601852,
+   "trajectory": "5ba47c704695af1bf4461bd38a99fff2dc3fd85fa42ac3963f83380392617237",
+   "shift": [
+    {
+     "n": 53,
+     "path": 23,
+     "positive": 1,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 35,
+     "positive": 7,
+     "negative": 1
+    }
+   ],
+   "stable": false
+  },
+  {
+   "program": [
+    "x if y > b else a - x",
+    "(y if t == 0 else y) if t else (y)",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     6,
+     5,
+     50
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -3,
+     11,
+     1,
+     54
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.1070261,
+   "trajectory": "c29833e7925b561f9a154d1ef4f7898a6915af9ef3abc799a96a8025f1533991",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "x if y > b else a - x",
+    "y if t == 0 else y",
+    "(x if y > b else a - x) if t else (a - x)"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     6,
+     5,
+     50
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -3,
+     11,
+     1,
+     54
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.1070261,
+   "trajectory": "c29833e7925b561f9a154d1ef4f7898a6915af9ef3abc799a96a8025f1533991",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "x if y > b else a - x",
+    "y if t == 0 else y",
+    "(x if y > b else a - x) if t else (x)"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     6,
+     5,
+     50
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -3,
+     11,
+     1,
+     54
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.1070261,
+   "trajectory": "c29833e7925b561f9a154d1ef4f7898a6915af9ef3abc799a96a8025f1533991",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  },
+  {
+   "program": [
+    "x if y > b else a - x",
+    "y if t == 0 else y",
+    "x if y > b else a - x"
+   ],
+   "summary": {
+    "bits": [
+     -1,
+     6,
+     5,
+     50
+    ],
+    "tables": [
+     -2,
+     2,
+     0,
+     47
+    ],
+    "bbob": [
+     -3,
+     11,
+     1,
+     54
+    ]
+   },
+   "worst": 0.0,
+   "quality": 0.1070261,
+   "trajectory": "c29833e7925b561f9a154d1ef4f7898a6915af9ef3abc799a96a8025f1533991",
+   "shift": [
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    },
+    {
+     "n": 53,
+     "path": 0,
+     "positive": 0,
+     "negative": 0
+    }
+   ],
+   "stable": true
+  }
+ ],
+ "accepted": 11,
+ "erase": {
+  "wipe": {
+   "n": 53,
+   "path": 49,
+   "positive": 4,
+   "negative": 3
+  },
+  "drop_a": {
+   "n": 53,
+   "path": 39,
+   "positive": 1,
+   "negative": 3
+  },
+  "drop_b": {
+   "n": 53,
+   "path": 27,
+   "positive": 4,
+   "negative": 3
+  },
+  "hide_x": {
+   "n": 53,
+   "path": 39,
+   "positive": 1,
+   "negative": 3
+  },
+  "hide_y": {
+   "n": 53,
+   "path": 49,
+   "positive": 5,
+   "negative": 3
+  },
+  "shuffle_y": {
+   "n": 53,
+   "path": 39,
+   "positive": 4,
+   "negative": 1
+  },
+  "stateless": {
+   "n": 53,
+   "path": 53,
+   "positive": 15,
+   "negative": 0
+  }
+ },
+ "ablation": {
+  "0": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "1": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "2": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "3": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "4": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "5": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "6": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "7": {
+   "n": 53,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "8": {
+   "n": 53,
+   "path": 1,
+   "positive": 1,
+   "negative": 0
+  },
+  "9": {
+   "n": 53,
+   "path": 2,
+   "positive": 1,
+   "negative": 1
+  },
+  "10": {
+   "n": 53,
+   "path": 2,
+   "positive": 1,
+   "negative": 1
+  },
+  "11": {
+   "n": 53,
+   "path": 9,
+   "positive": 1,
+   "negative": 1
+  },
+  "12": {
+   "n": 53,
+   "path": 42,
+   "positive": 3,
+   "negative": 4
+  }
+ },
+ "probes": {
+  "p0": {
+   "n": 53,
+   "path": 35,
+   "positive": 1,
+   "negative": 3,
+   "skips": 2,
+   "cost": 280
+  },
+  "p1": {
+   "error": "ValueError"
+  },
+  "p2": {
+   "n": 53,
+   "path": 5,
+   "positive": 1,
+   "negative": 1,
+   "skips": 0,
+   "cost": 473
+  },
+  "p3": {
+   "n": 53,
+   "path": 34,
+   "positive": 3,
+   "negative": 3,
+   "skips": 2,
+   "cost": 502
+  }
+ },
+ "cover": [
+  12
+ ],
+ "examples": 7
+}
