@@ -1,0 +1,2030 @@
+{
+ "sources": {
+  "alwan.lamb": {
+   "sha": "eed8ff98368a6bfa1cde50d5f69f9ba7682bb24f605242ec1bc47bc5ef745a38",
+   "shape": [
+    340,
+    5
+   ],
+   "target": "b3"
+  },
+  "ars.earlywhitecorn96": {
+   "sha": "3343ccccfcde6c4f10ad3e15586b9cabcad560b5d6620153fd224e2e4afb790e",
+   "shape": [
+    540,
+    1
+   ],
+   "target": "moisture"
+  },
+  "australia.soybean": {
+   "sha": "712de8f79e31d420bab06462faccada1646227d9f30ceb4dda009a5338b18fc8",
+   "shape": [
+    464,
+    6
+   ],
+   "target": "oil"
+  },
+  "beckett.maize.uniformity": {
+   "sha": "0d123e2c254df4c8d593753c544bc80e97d959c4d04e2663d8a62402a506d60e",
+   "shape": [
+    83,
+    4
+   ],
+   "target": "stalks"
+  },
+  "CigarettesSW": {
+   "sha": "629e887a8104d483d450a9bbe487cb5613e62d116c4ecc84d6c8893b7393fcd2",
+   "shape": [
+    96,
+    7
+   ],
+   "target": "taxs"
+  },
+  "Electricity1970": {
+   "sha": "94d365a418d29a02791133bfb2304f8774ed9a7d162c857fccd25d5ef2f73dc6",
+   "shape": [
+    158,
+    7
+   ],
+   "target": "fuelshare"
+  },
+  "EquationCitations": {
+   "sha": "cb4a8d87a0e156e8ab377fd776f1c9f367ef0552a8d9ac349ccc0bdf825a8da6",
+   "shape": [
+    649,
+    10
+   ],
+   "target": "nontheocites"
+  },
+  "HousePrices": {
+   "sha": "4c7f6df4c6264cf6f57ea6ec5157958c4033efe1f51b2855efb18e297274bfe3",
+   "shape": [
+    546,
+    5
+   ],
+   "target": "garage"
+  },
+  "Backpack": {
+   "sha": "cb39c3ca4abd61a813a823bdfeff215b1aaa81d5cf803f1d07ed089636853d29",
+   "shape": [
+    100,
+    5
+   ],
+   "target": "Units"
+  },
+  "FlightResponse": {
+   "sha": "c896a1b207e99070bcef6944fdf51f4a8f43b2318b08e5afed00e8bbd509b0c2",
+   "shape": [
+    464,
+    4
+   ],
+   "target": "LatCat"
+  },
+  "FruitFlies": {
+   "sha": "66b48688fd96cad4d471c1f771ea974a69f81c3aaeecfbb30960d2f7fa587988",
+   "shape": [
+    125,
+    4
+   ],
+   "target": "Sleep"
+  },
+  "GrinnellHouses": {
+   "sha": "e13dc8c17b647f9d9ea5a043da4fada53f6a092f2f0aaed0c680d5e3de809a62",
+   "shape": [
+    929,
+    11
+   ],
+   "target": "SPLPPct"
+  }
+ },
+ "False": {
+  "total": {
+   "n": 96,
+   "mean": {
+    "original": 0.15855498,
+    "near": 0.16777802,
+    "equal": 0.15857044,
+    "chosen": 0.16168711,
+    "unconditional": 0.16452034,
+    "far": 0.16053294,
+    "model": 0.1576326,
+    "model_only_live": 0.15697185,
+    "model_only_clear": 0.1576439,
+    "learned": 0.15517891,
+    "static": 0.15764255,
+    "no_feedback": 0.1551099,
+    "no_state": 0.15517891
+   },
+   "new_vs": {
+    "original": [
+     12,
+     10
+    ],
+    "near": [
+     14,
+     18
+    ],
+    "equal": [
+     12,
+     12
+    ],
+    "chosen": [
+     9,
+     9
+    ],
+    "unconditional": [
+     10,
+     8
+    ],
+    "far": [
+     24,
+     10
+    ],
+    "model": [
+     13,
+     11
+    ],
+    "model_only_live": [
+     10,
+     14
+    ],
+    "model_only_clear": [
+     12,
+     12
+    ],
+    "learned": [
+     0,
+     0
+    ],
+    "static": [
+     2,
+     0
+    ],
+    "no_feedback": [
+     4,
+     4
+    ],
+    "no_state": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "alwan.lamb": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "near": 0.0,
+     "equal": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "far": 0.0,
+     "model": 0.0,
+     "model_only_live": 0.0,
+     "model_only_clear": 0.0,
+     "learned": 0.0,
+     "static": 0.0,
+     "no_feedback": 0.0,
+     "no_state": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "ars.earlywhitecorn96": {
+    "n": 8,
+    "mean": {
+     "original": 0.09696262,
+     "near": 0.08411215,
+     "equal": 0.09345794,
+     "chosen": 0.0911215,
+     "unconditional": 0.09579439,
+     "far": 0.10630841,
+     "model": 0.09462617,
+     "model_only_live": 0.08878505,
+     "model_only_clear": 0.08878505,
+     "learned": 0.10981308,
+     "static": 0.10981308,
+     "no_feedback": 0.09345794,
+     "no_state": 0.10981308
+    },
+    "new_vs": {
+     "original": [
+      0,
+      3
+     ],
+     "near": [
+      0,
+      6
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      5
+     ],
+     "unconditional": [
+      0,
+      4
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      0,
+      3
+     ],
+     "model_only_live": [
+      0,
+      4
+     ],
+     "model_only_clear": [
+      0,
+      4
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      2
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "australia.soybean": {
+    "n": 8,
+    "mean": {
+     "original": 0.18652733,
+     "near": 0.1810532,
+     "equal": 0.1810532,
+     "chosen": 0.19105139,
+     "unconditional": 0.19200145,
+     "far": 0.19969236,
+     "model": 0.19105139,
+     "model_only_live": 0.19308722,
+     "model_only_clear": 0.19308722,
+     "learned": 0.19308722,
+     "static": 0.19308722,
+     "no_feedback": 0.19254434,
+     "no_state": 0.19308722
+    },
+    "new_vs": {
+     "original": [
+      0,
+      4
+     ],
+     "near": [
+      0,
+      6
+     ],
+     "equal": [
+      0,
+      6
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      1
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "beckett.maize.uniformity": {
+    "n": 8,
+    "mean": {
+     "original": 0.08528428,
+     "near": 0.08528428,
+     "equal": 0.08528428,
+     "chosen": 0.08528428,
+     "unconditional": 0.08528428,
+     "far": 0.08528428,
+     "model": 0.08528428,
+     "model_only_live": 0.08528428,
+     "model_only_clear": 0.08528428,
+     "learned": 0.08528428,
+     "static": 0.08528428,
+     "no_feedback": 0.08528428,
+     "no_state": 0.08528428
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "CigarettesSW": {
+    "n": 8,
+    "mean": {
+     "original": 0.17373864,
+     "near": 0.19878008,
+     "equal": 0.17373864,
+     "chosen": 0.17373864,
+     "unconditional": 0.1991819,
+     "far": 0.19118921,
+     "model": 0.17373864,
+     "model_only_live": 0.1991819,
+     "model_only_clear": 0.1991819,
+     "learned": 0.08697216,
+     "static": 0.11653582,
+     "no_feedback": 0.11358884,
+     "no_state": 0.08697216
+    },
+    "new_vs": {
+     "original": [
+      4,
+      0
+     ],
+     "near": [
+      4,
+      4
+     ],
+     "equal": [
+      4,
+      0
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "far": [
+      8,
+      0
+     ],
+     "model": [
+      4,
+      0
+     ],
+     "model_only_live": [
+      4,
+      0
+     ],
+     "model_only_clear": [
+      4,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      2,
+      0
+     ],
+     "no_feedback": [
+      2,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "Electricity1970": {
+    "n": 8,
+    "mean": {
+     "original": 0.14957902,
+     "near": 0.14957902,
+     "equal": 0.14957902,
+     "chosen": 0.14957902,
+     "unconditional": 0.14957902,
+     "far": 0.18737941,
+     "model": 0.14957902,
+     "model_only_live": 0.14957902,
+     "model_only_clear": 0.14957902,
+     "learned": 0.13751973,
+     "static": 0.13751973,
+     "no_feedback": 0.14076478,
+     "no_state": 0.13751973
+    },
+    "new_vs": {
+     "original": [
+      4,
+      0
+     ],
+     "near": [
+      4,
+      0
+     ],
+     "equal": [
+      4,
+      0
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "far": [
+      6,
+      0
+     ],
+     "model": [
+      4,
+      0
+     ],
+     "model_only_live": [
+      4,
+      0
+     ],
+     "model_only_clear": [
+      4,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      1,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "EquationCitations": {
+    "n": 8,
+    "mean": {
+     "original": 0.14406158,
+     "near": 0.15249267,
+     "equal": 0.15322581,
+     "chosen": 0.19501466,
+     "unconditional": 0.19794721,
+     "far": 0.10777126,
+     "model": 0.15615836,
+     "model_only_live": 0.19061584,
+     "model_only_clear": 0.19868035,
+     "learned": 0.19501466,
+     "static": 0.19501466,
+     "no_feedback": 0.19501466,
+     "no_state": 0.19501466
+    },
+    "new_vs": {
+     "original": [
+      2,
+      3
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      2,
+      2
+     ],
+     "chosen": [
+      1,
+      2
+     ],
+     "unconditional": [
+      2,
+      2
+     ],
+     "far": [
+      4,
+      4
+     ],
+     "model": [
+      3,
+      2
+     ],
+     "model_only_live": [
+      0,
+      4
+     ],
+     "model_only_clear": [
+      2,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "HousePrices": {
+    "n": 8,
+    "mean": {
+     "original": 0.08333333,
+     "near": 0.16666667,
+     "equal": 0.08333333,
+     "chosen": 0.08333333,
+     "unconditional": 0.08333333,
+     "far": 0.08333333,
+     "model": 0.08333333,
+     "model_only_live": 0.08333333,
+     "model_only_clear": 0.08333333,
+     "learned": 0.08333333,
+     "static": 0.08333333,
+     "no_feedback": 0.08333333,
+     "no_state": 0.08333333
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "Backpack": {
+    "n": 8,
+    "mean": {
+     "original": 0.35526316,
+     "near": 0.35526316,
+     "equal": 0.35526316,
+     "chosen": 0.35526316,
+     "unconditional": 0.35526316,
+     "far": 0.35526316,
+     "model": 0.34210526,
+     "model_only_live": 0.34210526,
+     "model_only_clear": 0.34210526,
+     "learned": 0.35526316,
+     "static": 0.35526316,
+     "no_feedback": 0.35526316,
+     "no_state": 0.35526316
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "FlightResponse": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "near": 0.0,
+     "equal": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "far": 0.0,
+     "model": 0.0,
+     "model_only_live": 0.0,
+     "model_only_clear": 0.0,
+     "learned": 0.0,
+     "static": 0.0,
+     "no_feedback": 0.0,
+     "no_state": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "FruitFlies": {
+    "n": 8,
+    "mean": {
+     "original": 0.26829268,
+     "near": 0.2804878,
+     "equal": 0.26829268,
+     "chosen": 0.26829268,
+     "unconditional": 0.26829268,
+     "far": 0.25609756,
+     "model": 0.25609756,
+     "model_only_live": 0.19207317,
+     "model_only_clear": 0.19207317,
+     "learned": 0.26829268,
+     "static": 0.26829268,
+     "no_feedback": 0.24847561,
+     "no_state": 0.26829268
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      4
+     ],
+     "model_only_clear": [
+      0,
+      4
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      1
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "GrinnellHouses": {
+    "n": 8,
+    "mean": {
+     "original": 0.35961717,
+     "near": 0.35961717,
+     "equal": 0.35961717,
+     "chosen": 0.34756665,
+     "unconditional": 0.34756665,
+     "far": 0.35407626,
+     "model": 0.35961717,
+     "model_only_live": 0.35961717,
+     "model_only_clear": 0.35961717,
+     "learned": 0.34756665,
+     "static": 0.34756665,
+     "no_feedback": 0.35359191,
+     "no_state": 0.34756665
+    },
+    "new_vs": {
+     "original": [
+      2,
+      0
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      2
+     ],
+     "model": [
+      2,
+      0
+     ],
+     "model_only_live": [
+      2,
+      0
+     ],
+     "model_only_clear": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      1,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "effects": {
+   "fallback_live": 0,
+   "fallback_clear": 0,
+   "learned_changed_program": 0,
+   "learned_changed_points": 0,
+   "static_changed_program": 86,
+   "static_changed_points": 72,
+   "no_feedback_changed_program": 51,
+   "no_feedback_changed_points": 75,
+   "no_state_changed_program": 0,
+   "no_state_changed_points": 0
+  },
+  "paths": {
+   "(6, 6, 6, 6)": 26,
+   "(6, 6, 0, 6)": 2,
+   "(5, 6, 6, 6)": 20,
+   "(5, 3, 6, 1)": 10,
+   "(6, 6, 6, 1)": 2,
+   "(5, 6, 6, 1)": 10,
+   "(5, 3, 6, 6)": 10,
+   "(6, 3, 6, 6)": 10,
+   "(5, 6, 0, 6)": 2,
+   "(5, 6, 0, 1)": 2,
+   "(6, 3, 6, 1)": 2
+  }
+ },
+ "True": {
+  "total": {
+   "n": 96,
+   "mean": {
+    "original": 0.16377231,
+    "near": 0.16777802,
+    "equal": 0.1626485,
+    "chosen": 0.16790465,
+    "unconditional": 0.16798248,
+    "far": 0.18215407,
+    "model": 0.16168834,
+    "model_only_live": 0.16717093,
+    "model_only_clear": 0.16691686,
+    "learned": 0.15438822,
+    "static": 0.15763334,
+    "no_feedback": 0.16063687,
+    "no_state": 0.15438822
+   },
+   "new_vs": {
+    "original": [
+     11,
+     12
+    ],
+    "near": [
+     12,
+     16
+    ],
+    "equal": [
+     12,
+     14
+    ],
+    "chosen": [
+     10,
+     8
+    ],
+    "unconditional": [
+     12,
+     6
+    ],
+    "far": [
+     22,
+     6
+    ],
+    "model": [
+     10,
+     12
+    ],
+    "model_only_live": [
+     12,
+     8
+    ],
+    "model_only_clear": [
+     12,
+     10
+    ],
+    "learned": [
+     0,
+     0
+    ],
+    "static": [
+     2,
+     4
+    ],
+    "no_feedback": [
+     3,
+     0
+    ],
+    "no_state": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "alwan.lamb": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "near": 0.0,
+     "equal": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "far": 0.0,
+     "model": 0.0,
+     "model_only_live": 0.0,
+     "model_only_clear": 0.0,
+     "learned": 0.0,
+     "static": 0.0,
+     "no_feedback": 0.0,
+     "no_state": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "ars.earlywhitecorn96": {
+    "n": 8,
+    "mean": {
+     "original": 0.0911215,
+     "near": 0.08411215,
+     "equal": 0.0911215,
+     "chosen": 0.09696262,
+     "unconditional": 0.09696262,
+     "far": 0.10163551,
+     "model": 0.10046729,
+     "model_only_live": 0.07359813,
+     "model_only_clear": 0.07359813,
+     "learned": 0.11098131,
+     "static": 0.11098131,
+     "no_feedback": 0.11098131,
+     "no_state": 0.11098131
+    },
+    "new_vs": {
+     "original": [
+      0,
+      6
+     ],
+     "near": [
+      0,
+      6
+     ],
+     "equal": [
+      0,
+      6
+     ],
+     "chosen": [
+      0,
+      4
+     ],
+     "unconditional": [
+      0,
+      4
+     ],
+     "far": [
+      0,
+      4
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      4
+     ],
+     "model_only_clear": [
+      0,
+      4
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "australia.soybean": {
+    "n": 8,
+    "mean": {
+     "original": 0.14296055,
+     "near": 0.1810532,
+     "equal": 0.13843648,
+     "chosen": 0.14748462,
+     "unconditional": 0.14748462,
+     "far": 0.14549403,
+     "model": 0.14748462,
+     "model_only_live": 0.14748462,
+     "model_only_clear": 0.14748462,
+     "learned": 0.14748462,
+     "static": 0.14350344,
+     "no_feedback": 0.14748462,
+     "no_state": 0.14748462
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      2,
+      4
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      2
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "beckett.maize.uniformity": {
+    "n": 8,
+    "mean": {
+     "original": 0.08528428,
+     "near": 0.08528428,
+     "equal": 0.08528428,
+     "chosen": 0.08528428,
+     "unconditional": 0.08528428,
+     "far": 0.08528428,
+     "model": 0.08528428,
+     "model_only_live": 0.08528428,
+     "model_only_clear": 0.08528428,
+     "learned": 0.08528428,
+     "static": 0.08528428,
+     "no_feedback": 0.08528428,
+     "no_state": 0.08528428
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "CigarettesSW": {
+    "n": 8,
+    "mean": {
+     "original": 0.19898099,
+     "near": 0.19878008,
+     "equal": 0.18965279,
+     "chosen": 0.19898099,
+     "unconditional": 0.1991819,
+     "far": 0.20790718,
+     "model": 0.19898099,
+     "model_only_live": 0.22010052,
+     "model_only_clear": 0.22010052,
+     "learned": 0.04185003,
+     "static": 0.08697216,
+     "no_feedback": 0.11358884,
+     "no_state": 0.04185003
+    },
+    "new_vs": {
+     "original": [
+      4,
+      2
+     ],
+     "near": [
+      4,
+      4
+     ],
+     "equal": [
+      4,
+      2
+     ],
+     "chosen": [
+      4,
+      2
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "far": [
+      6,
+      0
+     ],
+     "model": [
+      4,
+      2
+     ],
+     "model_only_live": [
+      4,
+      0
+     ],
+     "model_only_clear": [
+      4,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      2,
+      0
+     ],
+     "no_feedback": [
+      2,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "Electricity1970": {
+    "n": 8,
+    "mean": {
+     "original": 0.14957902,
+     "near": 0.14957902,
+     "equal": 0.14957902,
+     "chosen": 0.14957902,
+     "unconditional": 0.14957902,
+     "far": 0.202903,
+     "model": 0.14957902,
+     "model_only_live": 0.14957902,
+     "model_only_clear": 0.14957902,
+     "learned": 0.13751973,
+     "static": 0.13751973,
+     "no_feedback": 0.14076478,
+     "no_state": 0.13751973
+    },
+    "new_vs": {
+     "original": [
+      4,
+      0
+     ],
+     "near": [
+      4,
+      0
+     ],
+     "equal": [
+      4,
+      0
+     ],
+     "chosen": [
+      4,
+      0
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "far": [
+      6,
+      0
+     ],
+     "model": [
+      4,
+      0
+     ],
+     "model_only_live": [
+      4,
+      0
+     ],
+     "model_only_clear": [
+      4,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      1,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "EquationCitations": {
+    "n": 8,
+    "mean": {
+     "original": 0.15285924,
+     "near": 0.15249267,
+     "equal": 0.15322581,
+     "chosen": 0.19208211,
+     "unconditional": 0.19281525,
+     "far": 0.21480938,
+     "model": 0.15249267,
+     "model_only_live": 0.19868035,
+     "model_only_clear": 0.19868035,
+     "learned": 0.19501466,
+     "static": 0.19281525,
+     "no_feedback": 0.19501466,
+     "no_state": 0.19501466
+    },
+    "new_vs": {
+     "original": [
+      1,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      2,
+      2
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      2,
+      2
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      2,
+      2
+     ],
+     "model_only_clear": [
+      2,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "HousePrices": {
+    "n": 8,
+    "mean": {
+     "original": 0.16666667,
+     "near": 0.16666667,
+     "equal": 0.16666667,
+     "chosen": 0.16666667,
+     "unconditional": 0.16666667,
+     "far": 0.16666667,
+     "model": 0.16666667,
+     "model_only_live": 0.16666667,
+     "model_only_clear": 0.16666667,
+     "learned": 0.16666667,
+     "static": 0.16666667,
+     "no_feedback": 0.16666667,
+     "no_state": 0.16666667
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "Backpack": {
+    "n": 8,
+    "mean": {
+     "original": 0.35526316,
+     "near": 0.35526316,
+     "equal": 0.35526316,
+     "chosen": 0.35526316,
+     "unconditional": 0.35526316,
+     "far": 0.35526316,
+     "model": 0.32894737,
+     "model_only_live": 0.34210526,
+     "model_only_clear": 0.34210526,
+     "learned": 0.35526316,
+     "static": 0.35526316,
+     "no_feedback": 0.35526316,
+     "no_state": 0.35526316
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      4
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "FlightResponse": {
+    "n": 8,
+    "mean": {
+     "original": 0.0,
+     "near": 0.0,
+     "equal": 0.0,
+     "chosen": 0.0,
+     "unconditional": 0.0,
+     "far": 0.08333333,
+     "model": 0.0,
+     "model_only_live": 0.0,
+     "model_only_clear": 0.0,
+     "learned": 0.0,
+     "static": 0.0,
+     "no_feedback": 0.0,
+     "no_state": 0.0
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "FruitFlies": {
+    "n": 8,
+    "mean": {
+     "original": 0.2804878,
+     "near": 0.2804878,
+     "equal": 0.2804878,
+     "chosen": 0.2804878,
+     "unconditional": 0.2804878,
+     "far": 0.2804878,
+     "model": 0.26829268,
+     "model_only_live": 0.2804878,
+     "model_only_clear": 0.27743902,
+     "learned": 0.2804878,
+     "static": 0.2804878,
+     "no_feedback": 0.2804878,
+     "no_state": 0.2804878
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "GrinnellHouses": {
+    "n": 8,
+    "mean": {
+     "original": 0.34206448,
+     "near": 0.35961717,
+     "equal": 0.34206448,
+     "chosen": 0.34206448,
+     "unconditional": 0.34206448,
+     "far": 0.34206448,
+     "model": 0.34206448,
+     "model_only_live": 0.34206448,
+     "model_only_clear": 0.34206448,
+     "learned": 0.33210632,
+     "static": 0.33210632,
+     "no_feedback": 0.33210632,
+     "no_state": 0.33210632
+    },
+    "new_vs": {
+     "original": [
+      2,
+      0
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "chosen": [
+      2,
+      0
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "model": [
+      2,
+      0
+     ],
+     "model_only_live": [
+      2,
+      0
+     ],
+     "model_only_clear": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "effects": {
+   "fallback_live": 0,
+   "fallback_clear": 0,
+   "learned_changed_program": 0,
+   "learned_changed_points": 0,
+   "static_changed_program": 86,
+   "static_changed_points": 76,
+   "no_feedback_changed_program": 54,
+   "no_feedback_changed_points": 72,
+   "no_state_changed_program": 0,
+   "no_state_changed_points": 0
+  },
+  "paths": {
+   "(6, 6, 6, 6)": 30,
+   "(6, 6, 0, 6)": 4,
+   "(5, 6, 6, 6)": 28,
+   "(5, 6, 6, 1)": 10,
+   "(6, 6, 6, 1)": 2,
+   "(5, 3, 6, 1)": 6,
+   "(5, 3, 6, 6)": 6,
+   "(6, 3, 6, 6)": 4,
+   "(5, 6, 0, 6)": 2,
+   "(5, 6, 0, 1)": 2,
+   "(6, 3, 6, 1)": 2
+  }
+ }
+}

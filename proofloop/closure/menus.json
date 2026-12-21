@@ -1,0 +1,882 @@
+{
+ "('alwan.lamb', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('alwan.lamb', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('alwan.lamb', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('australia.soybean', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 17,
+   "smaller_regret": 15,
+   "positive": 34,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 13,
+   "old": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "after": [
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('australia.soybean', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 22,
+   "smaller_regret": 19,
+   "positive": 44,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 16,
+   "old": [
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   "after": [
+    [
+     2,
+     4,
+     2
+    ],
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     1,
+     4,
+     3
+    ]
+   ],
+   "grid_additions": 2
+  }
+ },
+ "('australia.soybean', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 32,
+   "smaller_regret": 22,
+   "positive": 64,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 3,
+   "old": [
+    [
+     5,
+     2,
+     3,
+     3
+    ],
+    [
+     5,
+     2,
+     2,
+     4
+    ]
+   ],
+   "after": [
+    [
+     5,
+     2,
+     3,
+     3
+    ],
+    [
+     5,
+     2,
+     2,
+     4
+    ],
+    [
+     4,
+     2,
+     3,
+     4
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('beckett.maize.uniformity', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 12,
+   "smaller_regret": 12,
+   "positive": 24,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('beckett.maize.uniformity', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 16,
+   "smaller_regret": 13,
+   "positive": 32,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 13,
+   "old": [
+    [
+     6,
+     5,
+     4
+    ],
+    [
+     6,
+     3,
+     5
+    ]
+   ],
+   "after": [
+    [
+     6,
+     5,
+     4
+    ],
+    [
+     6,
+     4,
+     5
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('beckett.maize.uniformity', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 22,
+   "smaller_regret": 22,
+   "positive": 44,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('CigarettesSW', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('CigarettesSW', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('CigarettesSW', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 11,
+   "smaller_regret": 8,
+   "positive": 22,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 0,
+   "old": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "after": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('Electricity1970', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 18,
+   "smaller_regret": 17,
+   "positive": 36,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 11,
+   "old": [
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "after": [
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('Electricity1970', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 32,
+   "smaller_regret": 24,
+   "positive": 64,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 0,
+   "old": [
+    [
+     5,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     3
+    ]
+   ],
+   "after": [
+    [
+     5,
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     3
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('Electricity1970', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 32,
+   "smaller_regret": 30,
+   "positive": 64,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 16,
+   "old": [
+    [
+     5,
+     0,
+     2,
+     5
+    ],
+    [
+     4,
+     2,
+     4,
+     4
+    ],
+    [
+     3,
+     3,
+     3,
+     4
+    ]
+   ],
+   "after": [
+    [
+     5,
+     2,
+     2,
+     5
+    ],
+    [
+     4,
+     3,
+     4,
+     4
+    ]
+   ],
+   "grid_additions": 8
+  }
+ },
+ "('EquationCitations', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 8,
+   "smaller_regret": 8,
+   "positive": 16,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('EquationCitations', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 7,
+   "smaller_regret": 7,
+   "positive": 14,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('EquationCitations', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 12,
+   "smaller_regret": 6,
+   "positive": 24,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 1,
+   "old": [
+    [
+     3,
+     1,
+     0,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     2
+    ],
+    [
+     1,
+     3,
+     1,
+     3
+    ],
+    [
+     0,
+     3,
+     2,
+     3
+    ]
+   ],
+   "after": [
+    [
+     3,
+     3,
+     0,
+     3
+    ],
+    [
+     2,
+     3,
+     2,
+     3
+    ]
+   ],
+   "grid_additions": 36
+  }
+ },
+ "('HousePrices', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 10,
+   "smaller_regret": 10,
+   "positive": 20,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('HousePrices', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 9,
+   "smaller_regret": 8,
+   "positive": 18,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 7,
+   "old": [
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     2,
+     2,
+     4
+    ]
+   ],
+   "after": [
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     2,
+     4,
+     4
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('HousePrices', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 17,
+   "smaller_regret": 10,
+   "positive": 34,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 3,
+   "old": [
+    [
+     4,
+     2,
+     2,
+     0
+    ],
+    [
+     4,
+     0,
+     4,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     2
+    ]
+   ],
+   "after": [
+    [
+     4,
+     2,
+     2,
+     0
+    ],
+    [
+     4,
+     0,
+     4,
+     0
+    ],
+    [
+     4,
+     0,
+     2,
+     2
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('Backpack', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 20,
+   "smaller_regret": 20,
+   "positive": 40,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('Backpack', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 28,
+   "smaller_regret": 25,
+   "positive": 56,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 1,
+   "old": [
+    [
+     6,
+     5,
+     6
+    ],
+    [
+     0,
+     6,
+     0
+    ]
+   ],
+   "after": [
+    [
+     6,
+     6,
+     5
+    ],
+    [
+     6,
+     5,
+     6
+    ]
+   ],
+   "grid_additions": 3
+  }
+ },
+ "('Backpack', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 30,
+   "smaller_regret": 23,
+   "positive": 60,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 2,
+   "old": [
+    [
+     4,
+     6,
+     2,
+     4
+    ],
+    [
+     3,
+     6,
+     3,
+     4
+    ],
+    [
+     2,
+     6,
+     4,
+     4
+    ],
+    [
+     2,
+     6,
+     3,
+     5
+    ]
+   ],
+   "after": [
+    [
+     4,
+     6,
+     2,
+     5
+    ],
+    [
+     3,
+     6,
+     4,
+     5
+    ]
+   ],
+   "grid_additions": 6
+  }
+ },
+ "('FlightResponse', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('FlightResponse', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 6,
+   "smaller_regret": 6,
+   "positive": 12,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('FlightResponse', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 17,
+   "smaller_regret": 17,
+   "positive": 34,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('FruitFlies', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 13,
+   "smaller_regret": 10,
+   "positive": 26,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 2,
+   "old": [
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "after": [
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "grid_additions": 1
+  }
+ },
+ "('FruitFlies', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 23,
+   "smaller_regret": 21,
+   "positive": 46,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 4,
+   "old": [
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     2,
+     1,
+     4
+    ]
+   ],
+   "after": [
+    [
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     1,
+     4
+    ],
+    [
+     2,
+     2,
+     4
+    ]
+   ],
+   "grid_additions": 2
+  }
+ },
+ "('FruitFlies', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 23,
+   "smaller_regret": 21,
+   "positive": 46,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": {
+   "i": 4,
+   "old": [
+    [
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     1,
+     4
+    ]
+   ],
+   "after": [
+    [
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     2,
+     4
+    ]
+   ],
+   "grid_additions": 2
+  }
+ },
+ "('GrinnellHouses', 2)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('GrinnellHouses', 3)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ },
+ "('GrinnellHouses', 4)": {
+  "stats": {
+   "states": 32,
+   "gain": 0,
+   "smaller_regret": 0,
+   "positive": 0,
+   "checks": 128,
+   "errors": 0
+  },
+  "witness": null
+ }
+}

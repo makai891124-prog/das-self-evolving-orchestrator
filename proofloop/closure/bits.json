@@ -1,0 +1,2633 @@
+{
+ "sources": {},
+ "False": {
+  "total": {
+   "n": 204,
+   "mean": {
+    "original": -9.58254589,
+    "near": -9.58244332,
+    "equal": -9.57402638,
+    "chosen": -9.53753259,
+    "unconditional": -9.53222529,
+    "far": -9.68378272,
+    "model": -9.53724771,
+    "model_only_live": -9.53427559,
+    "model_only_clear": -9.53276475,
+    "learned": -9.52957388,
+    "static": -9.53261248,
+    "no_feedback": -9.52957388,
+    "no_state": -9.52957388
+   },
+   "new_vs": {
+    "original": [
+     4,
+     32
+    ],
+    "near": [
+     18,
+     48
+    ],
+    "equal": [
+     4,
+     32
+    ],
+    "chosen": [
+     2,
+     15
+    ],
+    "unconditional": [
+     2,
+     10
+    ],
+    "far": [
+     30,
+     36
+    ],
+    "model": [
+     4,
+     11
+    ],
+    "model_only_live": [
+     2,
+     10
+    ],
+    "model_only_clear": [
+     4,
+     6
+    ],
+    "learned": [
+     0,
+     0
+    ],
+    "static": [
+     0,
+     8
+    ],
+    "no_feedback": [
+     0,
+     0
+    ],
+    "no_state": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "1": {
+    "n": 12,
+    "mean": {
+     "original": -6.69550682,
+     "near": -6.70799661,
+     "equal": -6.69951098,
+     "chosen": -6.69150266,
+     "unconditional": -6.69150266,
+     "far": -6.67388989,
+     "model": -6.69150266,
+     "model_only_live": -6.69150266,
+     "model_only_clear": -6.69150266,
+     "learned": -6.69150266,
+     "static": -6.69150266,
+     "no_feedback": -6.69150266,
+     "no_state": -6.69150266
+    },
+    "new_vs": {
+     "original": [
+      0,
+      1
+     ],
+     "near": [
+      0,
+      4
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "2": {
+    "n": 12,
+    "mean": {
+     "original": -4.9201265,
+     "near": -4.87861516,
+     "equal": -4.9201265,
+     "chosen": -4.9201265,
+     "unconditional": -4.9201265,
+     "far": -4.92819801,
+     "model": -4.9201265,
+     "model_only_live": -4.93223376,
+     "model_only_clear": -4.9201265,
+     "learned": -4.92416225,
+     "static": -4.92416225,
+     "no_feedback": -4.92416225,
+     "no_state": -4.92416225
+    },
+    "new_vs": {
+     "original": [
+      2,
+      0
+     ],
+     "near": [
+      4,
+      2
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "chosen": [
+      2,
+      0
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      2,
+      0
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "3": {
+    "n": 12,
+    "mean": {
+     "original": -73.71971088,
+     "near": -73.83684959,
+     "equal": -73.58104553,
+     "chosen": -73.01647466,
+     "unconditional": -72.97813499,
+     "far": -75.48766137,
+     "model": -73.01647466,
+     "model_only_live": -72.97813499,
+     "model_only_clear": -72.97813499,
+     "learned": -72.97813499,
+     "static": -72.97813499,
+     "no_feedback": -72.97813499,
+     "no_state": -72.97813499
+    },
+    "new_vs": {
+     "original": [
+      0,
+      8
+     ],
+     "near": [
+      0,
+      10
+     ],
+     "equal": [
+      0,
+      8
+     ],
+     "chosen": [
+      0,
+      1
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      8
+     ],
+     "model": [
+      0,
+      1
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "4": {
+    "n": 12,
+    "mean": {
+     "original": -5.7310452,
+     "near": -5.74113249,
+     "equal": -5.72463854,
+     "chosen": -5.7310452,
+     "unconditional": -5.72463854,
+     "far": -5.74393016,
+     "model": -5.7310452,
+     "model_only_live": -5.72463854,
+     "model_only_clear": -5.72463854,
+     "learned": -5.72463854,
+     "static": -5.72463854,
+     "no_feedback": -5.72463854,
+     "no_state": -5.72463854
+    },
+    "new_vs": {
+     "original": [
+      0,
+      1
+     ],
+     "near": [
+      0,
+      4
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      1
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      4
+     ],
+     "model": [
+      0,
+      1
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "5": {
+    "n": 12,
+    "mean": {
+     "original": -6.4848826,
+     "near": -6.47398606,
+     "equal": -6.48286472,
+     "chosen": -6.45637329,
+     "unconditional": -6.45637329,
+     "far": -6.45682951,
+     "model": -6.45637329,
+     "model_only_live": -6.45637329,
+     "model_only_clear": -6.45637329,
+     "learned": -6.45637329,
+     "static": -6.45637329,
+     "no_feedback": -6.45637329,
+     "no_state": -6.45637329
+    },
+    "new_vs": {
+     "original": [
+      0,
+      5
+     ],
+     "near": [
+      0,
+      4
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      4
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "6": {
+    "n": 12,
+    "mean": {
+     "original": -5.41205994,
+     "near": -5.412434,
+     "equal": -5.40164912,
+     "chosen": -5.38006379,
+     "unconditional": -5.38006379,
+     "far": -5.40562169,
+     "model": -5.39608043,
+     "model_only_live": -5.38006379,
+     "model_only_clear": -5.38006379,
+     "learned": -5.38006379,
+     "static": -5.38854943,
+     "no_feedback": -5.38006379,
+     "no_state": -5.38006379
+    },
+    "new_vs": {
+     "original": [
+      0,
+      5
+     ],
+     "near": [
+      2,
+      8
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      4
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "7": {
+    "n": 12,
+    "mean": {
+     "original": -6.67971473,
+     "near": -6.64675843,
+     "equal": -6.67666521,
+     "chosen": -6.67971473,
+     "unconditional": -6.64272267,
+     "far": -6.68385926,
+     "model": -6.67971473,
+     "model_only_live": -6.68345372,
+     "model_only_clear": -6.68345372,
+     "learned": -6.64272267,
+     "static": -6.6698767,
+     "no_feedback": -6.64272267,
+     "no_state": -6.64272267
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      6,
+      4
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "8": {
+    "n": 12,
+    "mean": {
+     "original": -5.70104588,
+     "near": -5.67541927,
+     "equal": -5.70104588,
+     "chosen": -5.69701013,
+     "unconditional": -5.69701013,
+     "far": -5.69701013,
+     "model": -5.69701013,
+     "model_only_live": -5.69701013,
+     "model_only_clear": -5.69701013,
+     "learned": -5.69701013,
+     "static": -5.70501845,
+     "no_feedback": -5.69701013,
+     "no_state": -5.69701013
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      2,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "9": {
+    "n": 12,
+    "mean": {
+     "original": -6.8306191,
+     "near": -6.83910474,
+     "equal": -6.83910474,
+     "chosen": -6.8306191,
+     "unconditional": -6.82213347,
+     "far": -6.79427621,
+     "model": -6.8306191,
+     "model_only_live": -6.82213347,
+     "model_only_clear": -6.82213347,
+     "learned": -6.82213347,
+     "static": -6.82213347,
+     "no_feedback": -6.82213347,
+     "no_state": -6.82213347
+    },
+    "new_vs": {
+     "original": [
+      0,
+      1
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      1
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      1
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "10": {
+    "n": 12,
+    "mean": {
+     "original": -6.78457641,
+     "near": -6.78457641,
+     "equal": -6.78457641,
+     "chosen": -6.7709994,
+     "unconditional": -6.7709994,
+     "far": -6.76251376,
+     "model": -6.7709994,
+     "model_only_live": -6.78457641,
+     "model_only_clear": -6.7709994,
+     "learned": -6.7709994,
+     "static": -6.7709994,
+     "no_feedback": -6.7709994,
+     "no_state": -6.7709994
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "11": {
+    "n": 12,
+    "mean": {
+     "original": -4.85170543,
+     "near": -4.83040649,
+     "equal": -4.85170543,
+     "chosen": -4.87430566,
+     "unconditional": -4.87430566,
+     "far": -4.88218759,
+     "model": -4.85170543,
+     "model_only_live": -4.85170543,
+     "model_only_clear": -4.85170543,
+     "learned": -4.85574118,
+     "static": -4.85574118,
+     "no_feedback": -4.85574118,
+     "no_state": -4.85574118
+    },
+    "new_vs": {
+     "original": [
+      2,
+      0
+     ],
+     "near": [
+      6,
+      0
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "chosen": [
+      0,
+      4
+     ],
+     "unconditional": [
+      0,
+      4
+     ],
+     "far": [
+      2,
+      4
+     ],
+     "model": [
+      2,
+      0
+     ],
+     "model_only_live": [
+      2,
+      0
+     ],
+     "model_only_clear": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "12": {
+    "n": 12,
+    "mean": {
+     "original": -4.8316447,
+     "near": -4.82825044,
+     "equal": -4.8316447,
+     "chosen": -4.81467343,
+     "unconditional": -4.81467343,
+     "far": -4.8316447,
+     "model": -4.81467343,
+     "model_only_live": -4.81467343,
+     "model_only_clear": -4.81467343,
+     "learned": -4.81467343,
+     "static": -4.81467343,
+     "no_feedback": -4.81467343,
+     "no_state": -4.81467343
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "13": {
+    "n": 12,
+    "mean": {
+     "original": -4.85185867,
+     "near": -4.86543569,
+     "equal": -4.85185867,
+     "chosen": -4.85185867,
+     "unconditional": -4.85185867,
+     "far": -4.87748529,
+     "model": -4.85185867,
+     "model_only_live": -4.85185867,
+     "model_only_clear": -4.85185867,
+     "learned": -4.85185867,
+     "static": -4.85185867,
+     "no_feedback": -4.85185867,
+     "no_state": -4.85185867
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "14": {
+    "n": 12,
+    "mean": {
+     "original": -4.82996449,
+     "near": -4.82673588,
+     "equal": -4.83319309,
+     "chosen": -4.83319309,
+     "unconditional": -4.83319309,
+     "far": -4.83319309,
+     "model": -4.83319309,
+     "model_only_live": -4.84832122,
+     "model_only_clear": -4.84832122,
+     "learned": -4.82673588,
+     "static": -4.8347442,
+     "no_feedback": -4.82673588,
+     "no_state": -4.82673588
+    },
+    "new_vs": {
+     "original": [
+      0,
+      1
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      4
+     ],
+     "model_only_clear": [
+      0,
+      4
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "15": {
+    "n": 12,
+    "mean": {
+     "original": -4.78847132,
+     "near": -4.77565801,
+     "equal": -4.78847132,
+     "chosen": -4.80448795,
+     "unconditional": -4.80448795,
+     "far": -4.78847132,
+     "model": -4.78847132,
+     "model_only_live": -4.78847132,
+     "model_only_clear": -4.78847132,
+     "learned": -4.78847132,
+     "static": -4.78847132,
+     "no_feedback": -4.78847132,
+     "no_state": -4.78847132
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "16": {
+    "n": 12,
+    "mean": {
+     "original": -4.89468528,
+     "near": -4.9026936,
+     "equal": -4.89468528,
+     "chosen": -4.90275679,
+     "unconditional": -4.90275679,
+     "far": -4.89468528,
+     "model": -4.89468528,
+     "model_only_live": -4.89468528,
+     "model_only_clear": -4.89468528,
+     "learned": -4.89468528,
+     "static": -4.89468528,
+     "no_feedback": -4.89468528,
+     "no_state": -4.89468528
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "17": {
+    "n": 12,
+    "mean": {
+     "original": -4.89566226,
+     "near": -4.87548349,
+     "equal": -4.89566226,
+     "chosen": -4.88284895,
+     "unconditional": -4.88284895,
+     "far": -4.88284895,
+     "model": -4.90867779,
+     "model_only_live": -4.88284895,
+     "model_only_clear": -4.88284895,
+     "learned": -4.88284895,
+     "static": -4.88284895,
+     "no_feedback": -4.88284895,
+     "no_state": -4.88284895
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      2,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "effects": {
+   "fallback_live": 0,
+   "fallback_clear": 0,
+   "learned_changed_program": 0,
+   "learned_changed_points": 0,
+   "static_changed_program": 204,
+   "static_changed_points": 204,
+   "no_feedback_changed_program": 0,
+   "no_feedback_changed_points": 2,
+   "no_state_changed_program": 0,
+   "no_state_changed_points": 0
+  },
+  "paths": {
+   "(6, 6, 0, 6)": 204
+  }
+ },
+ "True": {
+  "total": {
+   "n": 204,
+   "mean": {
+    "original": -9.65749704,
+    "near": -9.58244332,
+    "equal": -9.68054012,
+    "chosen": -9.60012559,
+    "unconditional": -9.52970858,
+    "far": -9.62356797,
+    "model": -9.60310019,
+    "model_only_live": -9.53342792,
+    "model_only_clear": -9.53071911,
+    "learned": -9.52752824,
+    "static": -9.53039526,
+    "no_feedback": -9.52752824,
+    "no_state": -9.52752824
+   },
+   "new_vs": {
+    "original": [
+     4,
+     36
+    ],
+    "near": [
+     8,
+     54
+    ],
+    "equal": [
+     4,
+     42
+    ],
+    "chosen": [
+     2,
+     12
+    ],
+    "unconditional": [
+     2,
+     10
+    ],
+    "far": [
+     36,
+     36
+    ],
+    "model": [
+     4,
+     12
+    ],
+    "model_only_live": [
+     2,
+     10
+    ],
+    "model_only_clear": [
+     4,
+     6
+    ],
+    "learned": [
+     0,
+     0
+    ],
+    "static": [
+     0,
+     6
+    ],
+    "no_feedback": [
+     0,
+     0
+    ],
+    "no_state": [
+     0,
+     0
+    ]
+   }
+  },
+  "units": {
+   "1": {
+    "n": 12,
+    "mean": {
+     "original": -6.74658627,
+     "near": -6.70799661,
+     "equal": -6.75381904,
+     "chosen": -6.73935351,
+     "unconditional": -6.73935351,
+     "far": -6.72896166,
+     "model": -6.73935351,
+     "model_only_live": -6.73935351,
+     "model_only_clear": -6.73935351,
+     "learned": -6.73935351,
+     "static": -6.73935351,
+     "no_feedback": -6.73935351,
+     "no_state": -6.73935351
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      2,
+      6
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      2
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "2": {
+    "n": 12,
+    "mean": {
+     "original": -4.87451621,
+     "near": -4.87861516,
+     "equal": -4.87451621,
+     "chosen": -4.87451621,
+     "unconditional": -4.88252453,
+     "far": -4.87451621,
+     "model": -4.87451621,
+     "model_only_live": -4.88662348,
+     "model_only_clear": -4.87451621,
+     "learned": -4.87855197,
+     "static": -4.87855197,
+     "no_feedback": -4.87855197,
+     "no_state": -4.87855197
+    },
+    "new_vs": {
+     "original": [
+      2,
+      0
+     ],
+     "near": [
+      2,
+      2
+     ],
+     "equal": [
+      2,
+      0
+     ],
+     "chosen": [
+      2,
+      0
+     ],
+     "unconditional": [
+      2,
+      2
+     ],
+     "far": [
+      2,
+      0
+     ],
+     "model": [
+      2,
+      0
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "3": {
+    "n": 12,
+    "mean": {
+     "original": -75.01477261,
+     "near": -73.83684959,
+     "equal": -75.35512607,
+     "chosen": -74.20500447,
+     "unconditional": -73.01687823,
+     "far": -74.54084824,
+     "model": -74.20500447,
+     "model_only_live": -73.01687823,
+     "model_only_clear": -73.01687823,
+     "learned": -73.01687823,
+     "static": -73.01687823,
+     "no_feedback": -73.01687823,
+     "no_state": -73.01687823
+    },
+    "new_vs": {
+     "original": [
+      0,
+      8
+     ],
+     "near": [
+      0,
+      10
+     ],
+     "equal": [
+      0,
+      8
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      4
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "4": {
+    "n": 12,
+    "mean": {
+     "original": -5.74561397,
+     "near": -5.74113249,
+     "equal": -5.7665894,
+     "chosen": -5.72463854,
+     "unconditional": -5.72463854,
+     "far": -5.7618476,
+     "model": -5.72463854,
+     "model_only_live": -5.72463854,
+     "model_only_clear": -5.72463854,
+     "learned": -5.72463854,
+     "static": -5.72463854,
+     "no_feedback": -5.72463854,
+     "no_state": -5.72463854
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      4
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      6
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "5": {
+    "n": 12,
+    "mean": {
+     "original": -6.4699503,
+     "near": -6.47398606,
+     "equal": -6.4699503,
+     "chosen": -6.45637329,
+     "unconditional": -6.45637329,
+     "far": -6.43987934,
+     "model": -6.45637329,
+     "model_only_live": -6.45637329,
+     "model_only_clear": -6.45637329,
+     "learned": -6.45637329,
+     "static": -6.45637329,
+     "no_feedback": -6.45637329,
+     "no_state": -6.45637329
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      4
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "6": {
+    "n": 12,
+    "mean": {
+     "original": -5.41256377,
+     "near": -5.412434,
+     "equal": -5.41718844,
+     "chosen": -5.36309252,
+     "unconditional": -5.36309252,
+     "far": -5.39957567,
+     "model": -5.36309252,
+     "model_only_live": -5.36309252,
+     "model_only_clear": -5.36309252,
+     "learned": -5.36309252,
+     "static": -5.36309252,
+     "no_feedback": -5.36309252,
+     "no_state": -5.36309252
+    },
+    "new_vs": {
+     "original": [
+      0,
+      5
+     ],
+     "near": [
+      0,
+      10
+     ],
+     "equal": [
+      0,
+      6
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      2,
+      4
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "7": {
+    "n": 12,
+    "mean": {
+     "original": -6.64272267,
+     "near": -6.64675843,
+     "equal": -6.64272267,
+     "chosen": -6.64272267,
+     "unconditional": -6.64272267,
+     "far": -6.58692398,
+     "model": -6.64272267,
+     "model_only_live": -6.68345372,
+     "model_only_clear": -6.68345372,
+     "learned": -6.64272267,
+     "static": -6.6698767,
+     "no_feedback": -6.64272267,
+     "no_state": -6.64272267
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      10,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "8": {
+    "n": 12,
+    "mean": {
+     "original": -5.70104588,
+     "near": -5.67541927,
+     "equal": -5.70508164,
+     "chosen": -5.65857021,
+     "unconditional": -5.65857021,
+     "far": -5.70508164,
+     "model": -5.65857021,
+     "model_only_live": -5.67214722,
+     "model_only_clear": -5.67214722,
+     "learned": -5.65857021,
+     "static": -5.67214722,
+     "no_feedback": -5.65857021,
+     "no_state": -5.65857021
+    },
+    "new_vs": {
+     "original": [
+      0,
+      4
+     ],
+     "near": [
+      0,
+      4
+     ],
+     "equal": [
+      0,
+      4
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      4
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "9": {
+    "n": 12,
+    "mean": {
+     "original": -6.83910474,
+     "near": -6.83910474,
+     "equal": -6.83910474,
+     "chosen": -6.83910474,
+     "unconditional": -6.82213347,
+     "far": -6.80073342,
+     "model": -6.83910474,
+     "model_only_live": -6.82213347,
+     "model_only_clear": -6.82213347,
+     "learned": -6.82213347,
+     "static": -6.82213347,
+     "no_feedback": -6.82213347,
+     "no_state": -6.82213347
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "10": {
+    "n": 12,
+    "mean": {
+     "original": -6.78457641,
+     "near": -6.78457641,
+     "equal": -6.78457641,
+     "chosen": -6.7709994,
+     "unconditional": -6.7709994,
+     "far": -6.75450545,
+     "model": -6.7709994,
+     "model_only_live": -6.7709994,
+     "model_only_clear": -6.7709994,
+     "learned": -6.7709994,
+     "static": -6.7709994,
+     "no_feedback": -6.7709994,
+     "no_state": -6.7709994
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      4,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "11": {
+    "n": 12,
+    "mean": {
+     "original": -4.83889212,
+     "near": -4.83040649,
+     "equal": -4.84737775,
+     "chosen": -4.85300671,
+     "unconditional": -4.85300671,
+     "far": -4.85544926,
+     "model": -4.83040649,
+     "model_only_live": -4.83040649,
+     "model_only_clear": -4.83040649,
+     "learned": -4.83444224,
+     "static": -4.83444224,
+     "no_feedback": -4.83444224,
+     "no_state": -4.83444224
+    },
+    "new_vs": {
+     "original": [
+      2,
+      1
+     ],
+     "near": [
+      2,
+      0
+     ],
+     "equal": [
+      2,
+      2
+     ],
+     "chosen": [
+      0,
+      4
+     ],
+     "unconditional": [
+      0,
+      4
+     ],
+     "far": [
+      0,
+      4
+     ],
+     "model": [
+      2,
+      0
+     ],
+     "model_only_live": [
+      2,
+      0
+     ],
+     "model_only_clear": [
+      2,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "12": {
+    "n": 12,
+    "mean": {
+     "original": -4.86341279,
+     "near": -4.82825044,
+     "equal": -4.85662428,
+     "chosen": -4.84861597,
+     "unconditional": -4.84861597,
+     "far": -4.89582791,
+     "model": -4.84861597,
+     "model_only_live": -4.84861597,
+     "model_only_clear": -4.84861597,
+     "learned": -4.84861597,
+     "static": -4.84861597,
+     "no_feedback": -4.84861597,
+     "no_state": -4.84861597
+    },
+    "new_vs": {
+     "original": [
+      0,
+      3
+     ],
+     "near": [
+      2,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      6
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "13": {
+    "n": 12,
+    "mean": {
+     "original": -4.86467198,
+     "near": -4.86543569,
+     "equal": -4.87748529,
+     "chosen": -4.85185867,
+     "unconditional": -4.85185867,
+     "far": -4.87748529,
+     "model": -4.85185867,
+     "model_only_live": -4.88580121,
+     "model_only_clear": -4.85185867,
+     "learned": -4.85185867,
+     "static": -4.85185867,
+     "no_feedback": -4.85185867,
+     "no_state": -4.85185867
+    },
+    "new_vs": {
+     "original": [
+      0,
+      1
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      2
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "14": {
+    "n": 12,
+    "mean": {
+     "original": -4.83319309,
+     "near": -4.82673588,
+     "equal": -4.83319309,
+     "chosen": -4.83319309,
+     "unconditional": -4.83319309,
+     "far": -4.8460064,
+     "model": -4.88860428,
+     "model_only_live": -4.8347442,
+     "model_only_clear": -4.8347442,
+     "learned": -4.82673588,
+     "static": -4.8347442,
+     "no_feedback": -4.82673588,
+     "no_state": -4.82673588
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "far": [
+      0,
+      4
+     ],
+     "model": [
+      0,
+      6
+     ],
+     "model_only_live": [
+      0,
+      2
+     ],
+     "model_only_clear": [
+      0,
+      2
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      2
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "15": {
+    "n": 12,
+    "mean": {
+     "original": -4.77565801,
+     "near": -4.77565801,
+     "equal": -4.77565801,
+     "chosen": -4.77565801,
+     "unconditional": -4.77565801,
+     "far": -4.77565801,
+     "model": -4.77565801,
+     "model_only_live": -4.77565801,
+     "model_only_clear": -4.77565801,
+     "learned": -4.77565801,
+     "static": -4.77565801,
+     "no_feedback": -4.77565801,
+     "no_state": -4.77565801
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      0
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "16": {
+    "n": 12,
+    "mean": {
+     "original": -4.89468528,
+     "near": -4.9026936,
+     "equal": -4.89468528,
+     "chosen": -4.90275679,
+     "unconditional": -4.90275679,
+     "far": -4.89468528,
+     "model": -4.89468528,
+     "model_only_live": -4.89468528,
+     "model_only_clear": -4.89468528,
+     "learned": -4.89468528,
+     "static": -4.89468528,
+     "no_feedback": -4.89468528,
+     "no_state": -4.89468528
+    },
+    "new_vs": {
+     "original": [
+      0,
+      0
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      2
+     ],
+     "unconditional": [
+      0,
+      2
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      0
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   },
+   "17": {
+    "n": 12,
+    "mean": {
+     "original": -4.87548349,
+     "near": -4.87548349,
+     "equal": -4.87548349,
+     "chosen": -4.86267018,
+     "unconditional": -4.86267018,
+     "far": -4.86267018,
+     "model": -4.88849901,
+     "model_only_live": -4.86267018,
+     "model_only_clear": -4.86267018,
+     "learned": -4.86267018,
+     "static": -4.86267018,
+     "no_feedback": -4.86267018,
+     "no_state": -4.86267018
+    },
+    "new_vs": {
+     "original": [
+      0,
+      2
+     ],
+     "near": [
+      0,
+      2
+     ],
+     "equal": [
+      0,
+      2
+     ],
+     "chosen": [
+      0,
+      0
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "far": [
+      0,
+      0
+     ],
+     "model": [
+      0,
+      2
+     ],
+     "model_only_live": [
+      0,
+      0
+     ],
+     "model_only_clear": [
+      0,
+      0
+     ],
+     "learned": [
+      0,
+      0
+     ],
+     "static": [
+      0,
+      0
+     ],
+     "no_feedback": [
+      0,
+      0
+     ],
+     "no_state": [
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "effects": {
+   "fallback_live": 0,
+   "fallback_clear": 0,
+   "learned_changed_program": 0,
+   "learned_changed_points": 0,
+   "static_changed_program": 204,
+   "static_changed_points": 204,
+   "no_feedback_changed_program": 0,
+   "no_feedback_changed_points": 4,
+   "no_state_changed_program": 0,
+   "no_state_changed_points": 0
+  },
+  "paths": {
+   "(6, 6, 0, 6)": 204
+  }
+ }
+}
