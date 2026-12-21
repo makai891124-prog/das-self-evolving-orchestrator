@@ -1,0 +1,776 @@
+{
+ "cases": [
+  [
+   387608,
+   1,
+   "field10",
+   [
+    26506,
+    20629,
+    321710,
+    -18763,
+    52509
+   ]
+  ],
+  [
+   322831,
+   1,
+   "on",
+   [
+    65987,
+    55495,
+    81842,
+    -119507,
+    44236
+   ]
+  ],
+  [
+   302547,
+   12,
+   "field10",
+   [
+    -21488,
+    21036,
+    270729,
+    -32270,
+    37372
+   ]
+  ],
+  [
+   237770,
+   11,
+   "on",
+   [
+    17993,
+    55902,
+    30861,
+    -133014,
+    29099
+   ]
+  ],
+  [
+   152906,
+   2,
+   "knn",
+   [
+    117734,
+    12361,
+    578,
+    -8420,
+    -22233
+   ]
+  ],
+  [
+   111879,
+   4,
+   "knn",
+   [
+    45897,
+    -8630,
+    41516,
+    -16824,
+    -33096
+   ]
+  ],
+  [
+   36129,
+   2,
+   "on",
+   [
+    48891,
+    16225,
+    -56862,
+    -27875,
+    28863
+   ]
+  ],
+  [
+   28932,
+   1,
+   "off",
+   [
+    17306,
+    10912,
+    -13858,
+    -14572,
+    22349
+   ]
+  ],
+  [
+   7722,
+   6,
+   "field0",
+   [
+    -23422,
+    36560,
+    -9340,
+    128299,
+    -3924
+   ]
+  ]
+ ],
+ "programs": [
+  {
+   "status": [
+    8,
+    23,
+    15,
+    117
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    total = sum(sum(batch) for batch in x[:3])\n    if total <= 0:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  },
+  {
+   "status": [
+    8,
+    23,
+    15,
+    117
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    total = sum(sum(batch) for batch in x[:3])\n    if total <= 0:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  },
+  {
+   "status": [
+    8,
+    23,
+    15,
+    117
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    total = sum(sum(batch) for batch in x[:3])\n    if total <= 0:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  },
+  {
+   "status": [
+    -4,
+    36,
+    40,
+    79
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  },
+  {
+   "status": [
+    -4,
+    36,
+    40,
+    79
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  },
+  {
+   "status": [
+    -4,
+    36,
+    40,
+    79
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  },
+  {
+   "status": [
+    -4,
+    36,
+    40,
+    79
+   ],
+   "code": "```python\ndef predict(x):\n    if len(x) < 4 or len(x) > 5:\n        return False\n    next_batch = x[-1]\n    if sum(next_batch) > 0:\n        return True\n    return False\n```"
+  }
+ ],
+ "scores": {
+  "pooled": [
+   9,
+   32,
+   23,
+   100
+  ],
+  "vote": [
+   13,
+   35,
+   22,
+   98
+  ],
+  "last": [
+   -4,
+   36,
+   40,
+   79
+  ],
+  "none": [
+   0,
+   0,
+   0,
+   155
+  ],
+  "0": [
+   8,
+   23,
+   15,
+   117
+  ],
+  "1": [
+   8,
+   23,
+   15,
+   117
+  ],
+  "2": [
+   8,
+   23,
+   15,
+   117
+  ],
+  "3": [
+   -4,
+   36,
+   40,
+   79
+  ],
+  "4": [
+   -4,
+   36,
+   40,
+   79
+  ],
+  "5": [
+   -4,
+   36,
+   40,
+   79
+  ],
+  "6": [
+   -4,
+   36,
+   40,
+   79
+  ]
+ },
+ "selected": "vote",
+ "local": "0",
+ "predictions": [
+  {
+   "row": 0,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 0,
+   "control": "off",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": true,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 0,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": true,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 1,
+   "control": "field10",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 1,
+   "control": "off",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 1,
+   "control": "on",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 2,
+   "control": "knn",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 2,
+   "control": "own",
+   "decisions": {
+    "pooled": true,
+    "vote": false,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 2,
+   "control": "on",
+   "decisions": {
+    "pooled": true,
+    "vote": false,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 3,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 3,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": true,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 4,
+   "control": "knn",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 4,
+   "control": "off",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 4,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 5,
+   "control": "both",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 5,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 5,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 6,
+   "control": "field0",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 7,
+   "control": "field10",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 7,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 7,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 8,
+   "control": "both",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 8,
+   "control": "off",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 8,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": true,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 9,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 10,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 10,
+   "control": "on",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 11,
+   "control": "both",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 11,
+   "control": "field4",
+   "decisions": {
+    "pooled": false,
+    "vote": false,
+    "last": false,
+    "none": false,
+    "0": false,
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false
+   }
+  },
+  {
+   "row": 11,
+   "control": "on",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  },
+  {
+   "row": 12,
+   "control": "field10",
+   "decisions": {
+    "pooled": true,
+    "vote": true,
+    "last": true,
+    "none": false,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   }
+  }
+ ]
+}
