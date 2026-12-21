@@ -37,7 +37,7 @@
       "round1_verdict": "PASS (0 Critical, 0 Moderate, 5 Minor)",
       "round2_critical": 0,
       "round2_moderate": 0,
-      "key_checks": "Exact int/bool/tuple/list guards in M33 engine (plus post-R1 length caps weights<=256, swaps<=1024), strict validation & sorted deps in relabel_dag_shuffled_names, 65/65 toolkit tests OK post-fix, Phase 15 cycle tests OK",
+      "key_checks": "Exact int/bool/tuple/list guards in M33 engine (plus pre-copy length & magnitude caps, f_map<=256, weights<=256, swaps<=1024), strict validation & sorted deps in relabel_dag_shuffled_names, 67/67 toolkit tests & 41/41 orchestrator (Phases 10-15) tests OK post-Wave-6",
       "final_verdict": "PASS (R1; 0 Critical, 0 Moderate; minors fixed post-R1 where noted)"
     },
     {
@@ -62,5 +62,11 @@
     }
   ],
   "final_summary": "5/5 PASS (0 Critical, 0 Moderate; R1 4/5 PASS, #4 R2 PASS)",
-  "receipt_sha256": "96dac70f7fca6d561d24781f11f687aad2c67c2e1b82b124c39539fed2350a73"
+  "post_rebase_note": "Rebased onto merged origin/main (2699648, PR #5 / 470314c) preserving ledger (43 lines) and all Phase 14 receipts.",
+  "wave6_cross_review_fixes": [
+    "packed_root_cone_scheduler.py: reused reverse-Kahn cone_desc_mask & incremental closure counters (eliminating O(C^3) DFS; C=200 runs in 0.0265s with bit-for-bit identical 16/16 benchmark receipt aa089d0a...); replaced assert with RuntimeError; rejected empty/whitespace seed; passed dep_map_sets; reframed shuffled benchmark as end-to-end name sensitivity",
+    "test_phase15_cycle6.py: added crown-chain/many-cone, zero-byte, oversized singleton, max_chunk_bytes=1, permutation parity, strict invalid-input matrix, seed validation, deep-chain liveness, graph isomorphism + 48->32 cone-collapse assertion, and full live 16-config/delta/summary parity (41/41 OK; 7/7 under python -O)",
+    "README.md & docs: fixed 16/16 fewer-or-equal (15/16 strictly fewer) chunk phrasing, inline receipts, single-seed variance caveat, and end-to-end name-sensitivity framing"
+  ],
+  "receipt_sha256": "4442f1f21bee813ab1956df0009152e5255067f0967b6a32959364870d108ff7"
 }
