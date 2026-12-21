@@ -1,0 +1,2726 @@
+{
+ "(False, (2, 5, 10))": {
+  "combined": {
+   "n": 1440,
+   "mean": {
+    "primary": 5.2371709,
+    "fixed": 5.2371709,
+    "constant": 5.3550586,
+    "silent": 5.2371709,
+    "near": 5.2371709,
+    "far": 5.522049,
+    "equal": 5.3003779,
+    "greedy": 5.346405,
+    "balanced": 5.3792493,
+    "first": 5.3783913,
+    "yoked": 5.2371709
+   },
+   "counts": {
+    "reopen": 0,
+    "changed": 0,
+    "reviews": 1440,
+    "reverse": 0,
+    "first_6": 1440,
+    "wins": 0,
+    "harms": 0
+   }
+  },
+  "orientation": [
+   {
+    "n": 720,
+    "mean": {
+     "primary": 5.2371709,
+     "fixed": 5.2371709,
+     "constant": 5.423992,
+     "silent": 5.2371709,
+     "near": 5.2371709,
+     "far": 5.522049,
+     "equal": 5.3003779,
+     "greedy": 5.2517406,
+     "balanced": 5.2360507,
+     "first": 5.2348013,
+     "yoked": 5.2371709
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 720,
+     "reverse": 0,
+     "first_6": 720,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 720,
+    "mean": {
+     "primary": 5.2371709,
+     "fixed": 5.2371709,
+     "constant": 5.2861253,
+     "silent": 5.2371709,
+     "near": 5.2371709,
+     "far": 5.522049,
+     "equal": 5.3003779,
+     "greedy": 5.4410694,
+     "balanced": 5.5224478,
+     "first": 5.5219813,
+     "yoked": 5.2371709
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 720,
+     "reverse": 0,
+     "first_6": 720,
+     "wins": 0,
+     "harms": 0
+    }
+   }
+  ],
+  "by_function": [
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.2784089,
+     "fixed": 2.2784089,
+     "constant": 2.3401596,
+     "silent": 2.2784089,
+     "near": 2.2784089,
+     "far": 2.3981033,
+     "equal": 2.3461243,
+     "greedy": 2.3279654,
+     "balanced": 2.3418455,
+     "first": 2.3381785,
+     "yoked": 2.2784089
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 10.8392332,
+     "fixed": 10.8392332,
+     "constant": 11.2915072,
+     "silent": 10.8392332,
+     "near": 10.8392332,
+     "far": 11.6620692,
+     "equal": 11.0487972,
+     "greedy": 11.1483423,
+     "balanced": 11.2387445,
+     "first": 11.2408335,
+     "yoked": 10.8392332
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 4.2763509,
+     "fixed": 4.2763509,
+     "constant": 4.3364951,
+     "silent": 4.2763509,
+     "near": 4.2763509,
+     "far": 4.4452791,
+     "equal": 4.3318521,
+     "greedy": 4.373294,
+     "balanced": 4.3591654,
+     "first": 4.3621254,
+     "yoked": 4.2763509
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 4.635564,
+     "fixed": 4.635564,
+     "constant": 4.7205673,
+     "silent": 4.635564,
+     "near": 4.635564,
+     "far": 4.8383763,
+     "equal": 4.7337127,
+     "greedy": 4.6862892,
+     "balanced": 4.7369702,
+     "first": 4.7385727,
+     "yoked": 4.635564
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.392918,
+     "fixed": 3.392918,
+     "constant": 3.4869005,
+     "silent": 3.392918,
+     "near": 3.392918,
+     "far": 3.665101,
+     "equal": 3.4447059,
+     "greedy": 3.4811878,
+     "balanced": 3.539194,
+     "first": 3.5341949,
+     "yoked": 3.392918
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.8313674,
+     "fixed": 6.8313674,
+     "constant": 7.0739694,
+     "silent": 6.8313674,
+     "near": 6.8313674,
+     "far": 7.721706,
+     "equal": 6.9154468,
+     "greedy": 7.0131184,
+     "balanced": 7.2865465,
+     "first": 7.2764691,
+     "yoked": 6.8313674
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.7100928,
+     "fixed": 3.7100928,
+     "constant": 3.8012478,
+     "silent": 3.7100928,
+     "near": 3.7100928,
+     "far": 4.0307324,
+     "equal": 3.7367864,
+     "greedy": 3.8441521,
+     "balanced": 3.828446,
+     "first": 3.8297403,
+     "yoked": 3.7100928
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.9040771,
+     "fixed": 6.9040771,
+     "constant": 7.0504056,
+     "silent": 6.9040771,
+     "near": 6.9040771,
+     "far": 7.2377219,
+     "equal": 7.0677051,
+     "greedy": 7.0397524,
+     "balanced": 7.0708995,
+     "first": 7.0708995,
+     "yoked": 6.9040771
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.808691,
+     "fixed": 6.808691,
+     "constant": 7.0362976,
+     "silent": 6.808691,
+     "near": 6.808691,
+     "far": 7.2323724,
+     "equal": 6.9926526,
+     "greedy": 6.990761,
+     "balanced": 7.0206122,
+     "first": 7.0205317,
+     "yoked": 6.808691
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 11.5007911,
+     "fixed": 11.5007911,
+     "constant": 11.8027065,
+     "silent": 11.5007911,
+     "near": 11.5007911,
+     "far": 12.3493352,
+     "equal": 11.424057,
+     "greedy": 11.8560538,
+     "balanced": 11.9148911,
+     "first": 11.9190334,
+     "yoked": 11.5007911
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 9.4548626,
+     "fixed": 9.4548626,
+     "constant": 9.6794942,
+     "silent": 9.4548626,
+     "near": 9.4548626,
+     "far": 10.1599627,
+     "equal": 9.5088389,
+     "greedy": 9.8353339,
+     "balanced": 9.8074126,
+     "first": 9.8074126,
+     "yoked": 9.4548626
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 14.9170686,
+     "fixed": 14.9170686,
+     "constant": 14.911374,
+     "silent": 14.9170686,
+     "near": 14.9170686,
+     "far": 14.8718585,
+     "equal": 14.7956104,
+     "greedy": 14.8424053,
+     "balanced": 14.8927252,
+     "first": 14.8927252,
+     "yoked": 14.9170686
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 5.7481069,
+     "fixed": 5.7481069,
+     "constant": 5.8810698,
+     "silent": 5.7481069,
+     "near": 5.7481069,
+     "far": 5.8658689,
+     "equal": 5.8712229,
+     "greedy": 5.8285814,
+     "balanced": 5.8188153,
+     "first": 5.802708,
+     "yoked": 5.7481069
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 1.9579303,
+     "fixed": 1.9579303,
+     "constant": 1.9890909,
+     "silent": 1.9579303,
+     "near": 1.9579303,
+     "far": 2.114553,
+     "equal": 1.9521149,
+     "greedy": 2.0381443,
+     "balanced": 2.0362416,
+     "first": 2.0362416,
+     "yoked": 1.9579303
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 4.390644,
+     "fixed": 4.390644,
+     "constant": 4.4729471,
+     "silent": 4.390644,
+     "near": 4.390644,
+     "far": 4.58456,
+     "equal": 4.4822196,
+     "greedy": 4.4884976,
+     "balanced": 4.487602,
+     "first": 4.4812871,
+     "yoked": 4.390644
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.946897,
+     "fixed": 2.946897,
+     "constant": 2.925933,
+     "silent": 2.946897,
+     "near": 2.946897,
+     "far": 2.916667,
+     "equal": 2.8903477,
+     "greedy": 2.9007382,
+     "balanced": 2.9632451,
+     "first": 2.931782,
+     "yoked": 2.946897
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 1.9264603,
+     "fixed": 1.9264603,
+     "constant": 2.0348135,
+     "silent": 1.9264603,
+     "near": 1.9264603,
+     "far": 2.1802476,
+     "equal": 2.0710424,
+     "greedy": 2.0352109,
+     "balanced": 2.053354,
+     "first": 2.053354,
+     "yoked": 1.9264603
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.3173096,
+     "fixed": 3.3173096,
+     "constant": 3.406804,
+     "silent": 3.3173096,
+     "near": 3.3173096,
+     "far": 3.5481749,
+     "equal": 3.3971849,
+     "greedy": 3.3931902,
+     "balanced": 3.4389632,
+     "first": 3.4387699,
+     "yoked": 3.3173096
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.2541355,
+     "fixed": 2.2541355,
+     "constant": 2.2876185,
+     "silent": 2.2541355,
+     "near": 2.2541355,
+     "far": 2.33697,
+     "equal": 2.2725365,
+     "greedy": 2.2803462,
+     "balanced": 2.2908411,
+     "first": 2.2973075,
+     "yoked": 2.2541355
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.1242727,
+     "fixed": 6.1242727,
+     "constant": 6.2922052,
+     "silent": 6.1242727,
+     "near": 6.1242727,
+     "far": 6.4950638,
+     "equal": 6.2630178,
+     "greedy": 6.262046,
+     "balanced": 6.3096682,
+     "first": 6.3251195,
+     "yoked": 6.1242727
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.6890201,
+     "fixed": 2.6890201,
+     "constant": 2.8355794,
+     "silent": 2.6890201,
+     "near": 2.6890201,
+     "far": 2.9215332,
+     "equal": 2.8131911,
+     "greedy": 2.8395072,
+     "balanced": 2.8120256,
+     "first": 2.8073784,
+     "yoked": 2.6890201
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.9970331,
+     "fixed": 2.9970331,
+     "constant": 3.09417,
+     "silent": 2.9970331,
+     "near": 2.9970331,
+     "far": 3.1683493,
+     "equal": 3.0511815,
+     "greedy": 3.0897379,
+     "balanced": 3.0716738,
+     "first": 3.0826912,
+     "yoked": 2.9970331
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 1.8335667,
+     "fixed": 1.8335667,
+     "constant": 1.7700835,
+     "silent": 1.8335667,
+     "near": 1.8335667,
+     "far": 1.7854513,
+     "equal": 1.7885441,
+     "greedy": 1.7412882,
+     "balanced": 1.8068666,
+     "first": 1.8193746,
+     "yoked": 1.8335667
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.9572995,
+     "fixed": 3.9572995,
+     "constant": 3.9999678,
+     "silent": 3.9572995,
+     "near": 3.9572995,
+     "far": 3.9991186,
+     "equal": 4.0101777,
+     "greedy": 3.9777762,
+     "balanced": 3.9752328,
+     "first": 3.9746612,
+     "yoked": 3.9572995
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   }
+  ]
+ },
+ "(False, (3, 20))": {
+  "combined": {
+   "n": 960,
+   "mean": {
+    "primary": 6.1728584,
+    "fixed": 6.1728584,
+    "constant": 6.2098562,
+    "silent": 6.1728584,
+    "near": 6.1728584,
+    "far": 6.2548022,
+    "equal": 6.2006748,
+    "greedy": 6.196434,
+    "balanced": 6.2134063,
+    "first": 6.2193118,
+    "yoked": 6.1728584
+   },
+   "counts": {
+    "reopen": 0,
+    "changed": 0,
+    "reviews": 960,
+    "reverse": 0,
+    "first_6": 960,
+    "wins": 0,
+    "harms": 0
+   }
+  },
+  "orientation": [
+   {
+    "n": 480,
+    "mean": {
+     "primary": 6.1728584,
+     "fixed": 6.1728584,
+     "constant": 6.2289747,
+     "silent": 6.1728584,
+     "near": 6.1728584,
+     "far": 6.2548022,
+     "equal": 6.2006748,
+     "greedy": 6.1468867,
+     "balanced": 6.1766382,
+     "first": 6.1776194,
+     "yoked": 6.1728584
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 480,
+     "reverse": 0,
+     "first_6": 480,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 480,
+    "mean": {
+     "primary": 6.1728584,
+     "fixed": 6.1728584,
+     "constant": 6.1907377,
+     "silent": 6.1728584,
+     "near": 6.1728584,
+     "far": 6.2548022,
+     "equal": 6.2006748,
+     "greedy": 6.2459812,
+     "balanced": 6.2501743,
+     "first": 6.2610042,
+     "yoked": 6.1728584
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 480,
+     "reverse": 0,
+     "first_6": 480,
+     "wins": 0,
+     "harms": 0
+    }
+   }
+  ],
+  "by_function": [
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.0684574,
+     "fixed": 3.0684574,
+     "constant": 3.1772907,
+     "silent": 3.0684574,
+     "near": 3.0684574,
+     "far": 3.2457486,
+     "equal": 3.1886889,
+     "greedy": 3.1635295,
+     "balanced": 3.1754924,
+     "first": 3.1841219,
+     "yoked": 3.0684574
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 13.0579516,
+     "fixed": 13.0579516,
+     "constant": 13.1096334,
+     "silent": 13.0579516,
+     "near": 13.0579516,
+     "far": 12.867971,
+     "equal": 13.0261737,
+     "greedy": 13.0637774,
+     "balanced": 12.9477267,
+     "first": 13.0150482,
+     "yoked": 13.0579516
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 5.2181852,
+     "fixed": 5.2181852,
+     "constant": 5.3288559,
+     "silent": 5.2181852,
+     "near": 5.2181852,
+     "far": 5.4459826,
+     "equal": 5.3694775,
+     "greedy": 5.3293316,
+     "balanced": 5.36095,
+     "first": 5.3581033,
+     "yoked": 5.2181852
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 5.461947,
+     "fixed": 5.461947,
+     "constant": 5.5452341,
+     "silent": 5.461947,
+     "near": 5.461947,
+     "far": 5.5483909,
+     "equal": 5.5928301,
+     "greedy": 5.5245261,
+     "balanced": 5.5071201,
+     "first": 5.5071201,
+     "yoked": 5.461947
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 4.2771059,
+     "fixed": 4.2771059,
+     "constant": 4.3125821,
+     "silent": 4.2771059,
+     "near": 4.2771059,
+     "far": 4.5141941,
+     "equal": 4.3207222,
+     "greedy": 4.3158952,
+     "balanced": 4.3790944,
+     "first": 4.4009872,
+     "yoked": 4.2771059
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 9.0924918,
+     "fixed": 9.0924918,
+     "constant": 9.247069,
+     "silent": 9.0924918,
+     "near": 9.0924918,
+     "far": 9.3949199,
+     "equal": 9.1896431,
+     "greedy": 9.2824335,
+     "balanced": 9.2490334,
+     "first": 9.2481848,
+     "yoked": 9.0924918
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 4.7941572,
+     "fixed": 4.7941572,
+     "constant": 4.7498837,
+     "silent": 4.7941572,
+     "near": 4.7941572,
+     "far": 4.8903147,
+     "equal": 4.8072687,
+     "greedy": 4.7282258,
+     "balanced": 4.8422359,
+     "first": 4.8363758,
+     "yoked": 4.7941572
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 8.6582124,
+     "fixed": 8.6582124,
+     "constant": 8.95639,
+     "silent": 8.6582124,
+     "near": 8.6582124,
+     "far": 9.1095787,
+     "equal": 8.895507,
+     "greedy": 8.8746678,
+     "balanced": 8.8838955,
+     "first": 8.8838955,
+     "yoked": 8.6582124
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 8.6062193,
+     "fixed": 8.6062193,
+     "constant": 8.6059209,
+     "silent": 8.6062193,
+     "near": 8.6062193,
+     "far": 8.7259153,
+     "equal": 8.5808435,
+     "greedy": 8.6179207,
+     "balanced": 8.6660673,
+     "first": 8.6660673,
+     "yoked": 8.6062193
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 12.8272047,
+     "fixed": 12.8272047,
+     "constant": 12.9261004,
+     "silent": 12.8272047,
+     "near": 12.8272047,
+     "far": 12.8810073,
+     "equal": 12.9458439,
+     "greedy": 12.8666547,
+     "balanced": 12.854106,
+     "first": 12.866167,
+     "yoked": 12.8272047
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 9.7519589,
+     "fixed": 9.7519589,
+     "constant": 9.5114776,
+     "silent": 9.7519589,
+     "near": 9.7519589,
+     "far": 9.4336102,
+     "equal": 9.5698789,
+     "greedy": 9.460207,
+     "balanced": 9.5927845,
+     "first": 9.5927845,
+     "yoked": 9.7519589
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 16.3221796,
+     "fixed": 16.3221796,
+     "constant": 16.3871046,
+     "silent": 16.3221796,
+     "near": 16.3221796,
+     "far": 16.6597604,
+     "equal": 16.36772,
+     "greedy": 16.4414561,
+     "balanced": 16.4996186,
+     "first": 16.49097,
+     "yoked": 16.3221796
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 6.3697411,
+     "fixed": 6.3697411,
+     "constant": 6.4339996,
+     "silent": 6.3697411,
+     "near": 6.3697411,
+     "far": 6.4559555,
+     "equal": 6.4270244,
+     "greedy": 6.4260178,
+     "balanced": 6.4128483,
+     "first": 6.4128483,
+     "yoked": 6.3697411
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.5312057,
+     "fixed": 2.5312057,
+     "constant": 2.6367426,
+     "silent": 2.5312057,
+     "near": 2.5312057,
+     "far": 2.732672,
+     "equal": 2.5831202,
+     "greedy": 2.6438463,
+     "balanced": 2.6428461,
+     "first": 2.6434189,
+     "yoked": 2.5312057
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 5.1918826,
+     "fixed": 5.1918826,
+     "constant": 5.2662309,
+     "silent": 5.1918826,
+     "near": 5.1918826,
+     "far": 5.2917646,
+     "equal": 5.3097314,
+     "greedy": 5.2433364,
+     "balanced": 5.2539261,
+     "first": 5.2565896,
+     "yoked": 5.1918826
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.1894402,
+     "fixed": 3.1894402,
+     "constant": 3.1356057,
+     "silent": 3.1894402,
+     "near": 3.1894402,
+     "far": 3.1633275,
+     "equal": 3.1363689,
+     "greedy": 3.1335412,
+     "balanced": 3.1544978,
+     "first": 3.1592258,
+     "yoked": 3.1894402
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.315919,
+     "fixed": 2.315919,
+     "constant": 2.3375618,
+     "silent": 2.315919,
+     "near": 2.315919,
+     "far": 2.5179963,
+     "equal": 2.3279495,
+     "greedy": 2.3556361,
+     "balanced": 2.4169576,
+     "first": 2.4169576,
+     "yoked": 2.315919
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.5632862,
+     "fixed": 3.5632862,
+     "constant": 3.4941116,
+     "silent": 3.5632862,
+     "near": 3.5632862,
+     "far": 3.7352078,
+     "equal": 3.462476,
+     "greedy": 3.5139542,
+     "balanced": 3.6344975,
+     "first": 3.649247,
+     "yoked": 3.5632862
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.5788201,
+     "fixed": 2.5788201,
+     "constant": 2.6000374,
+     "silent": 2.5788201,
+     "near": 2.5788201,
+     "far": 2.6494701,
+     "equal": 2.6117961,
+     "greedy": 2.5942559,
+     "balanced": 2.5955093,
+     "first": 2.6141451,
+     "yoked": 2.5788201
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 8.130823,
+     "fixed": 8.130823,
+     "constant": 8.1091181,
+     "silent": 8.130823,
+     "near": 8.130823,
+     "far": 7.6025284,
+     "equal": 7.9769237,
+     "greedy": 7.9086148,
+     "balanced": 7.8645927,
+     "first": 7.8666757,
+     "yoked": 8.130823
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.0534161,
+     "fixed": 3.0534161,
+     "constant": 3.08214,
+     "silent": 3.0534161,
+     "near": 3.0534161,
+     "far": 3.0829851,
+     "equal": 3.0469077,
+     "greedy": 3.0915112,
+     "balanced": 3.0572452,
+     "first": 3.0675745,
+     "yoked": 3.0534161
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.2008072,
+     "fixed": 3.2008072,
+     "constant": 3.2181382,
+     "silent": 3.2008072,
+     "near": 3.2008072,
+     "far": 3.2848238,
+     "equal": 3.2175747,
+     "greedy": 3.2199522,
+     "balanced": 3.2439152,
+     "first": 3.2428155,
+     "yoked": 3.2008072
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.0836914,
+     "fixed": 2.0836914,
+     "constant": 2.0425243,
+     "silent": 2.0836914,
+     "near": 2.0836914,
+     "far": 2.0771717,
+     "equal": 2.0446231,
+     "greedy": 2.0988618,
+     "balanced": 2.0804315,
+     "first": 2.0804315,
+     "yoked": 2.0836914
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 4.8034988,
+     "fixed": 4.8034988,
+     "constant": 4.822796,
+     "silent": 4.8034988,
+     "near": 4.8034988,
+     "far": 4.8039564,
+     "equal": 4.8171031,
+     "greedy": 4.8162622,
+     "balanced": 4.806358,
+     "first": 4.8037276,
+     "yoked": 4.8034988
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 40,
+     "reverse": 0,
+     "first_6": 40,
+     "wins": 0,
+     "harms": 0
+    }
+   }
+  ]
+ },
+ "(True, (2, 5, 10))": {
+  "combined": {
+   "n": 1440,
+   "mean": {
+    "primary": 5.2562278,
+    "fixed": 5.2562278,
+    "constant": 5.3394348,
+    "silent": 5.2562278,
+    "near": 5.2371709,
+    "far": 5.5012354,
+    "equal": 5.2892949,
+    "greedy": 5.3354096,
+    "balanced": 5.3705101,
+    "first": 5.3692032,
+    "yoked": 5.2513617
+   },
+   "counts": {
+    "reopen": 0,
+    "changed": 0,
+    "reviews": 1440,
+    "reverse": 0,
+    "first_6": 1440,
+    "wins": 20,
+    "harms": 54
+   }
+  },
+  "orientation": [
+   {
+    "n": 720,
+    "mean": {
+     "primary": 5.2562278,
+     "fixed": 5.2562278,
+     "constant": 5.4007615,
+     "silent": 5.2562278,
+     "near": 5.2371709,
+     "far": 5.5012354,
+     "equal": 5.2892949,
+     "greedy": 5.2503458,
+     "balanced": 5.239011,
+     "first": 5.2371709,
+     "yoked": 5.2513617
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 720,
+     "reverse": 0,
+     "first_6": 720,
+     "wins": 10,
+     "harms": 27
+    }
+   },
+   {
+    "n": 720,
+    "mean": {
+     "primary": 5.2562278,
+     "fixed": 5.2562278,
+     "constant": 5.2781081,
+     "silent": 5.2562278,
+     "near": 5.2371709,
+     "far": 5.5012354,
+     "equal": 5.2892949,
+     "greedy": 5.4204734,
+     "balanced": 5.5020093,
+     "first": 5.5012354,
+     "yoked": 5.2513617
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 720,
+     "reverse": 0,
+     "first_6": 720,
+     "wins": 10,
+     "harms": 27
+    }
+   }
+  ],
+  "by_function": [
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.266034,
+     "fixed": 2.266034,
+     "constant": 2.2968243,
+     "silent": 2.266034,
+     "near": 2.2784089,
+     "far": 2.3698296,
+     "equal": 2.2862818,
+     "greedy": 2.2951275,
+     "balanced": 2.3292728,
+     "first": 2.3241192,
+     "yoked": 2.2686236
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 10.8392332,
+     "fixed": 10.8392332,
+     "constant": 11.2247487,
+     "silent": 10.8392332,
+     "near": 10.8392332,
+     "far": 11.6740778,
+     "equal": 10.9932345,
+     "greedy": 11.2830631,
+     "balanced": 11.2544205,
+     "first": 11.2566555,
+     "yoked": 10.8392332
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 4.3062918,
+     "fixed": 4.3062918,
+     "constant": 4.2970343,
+     "silent": 4.3062918,
+     "near": 4.2763509,
+     "far": 4.3825707,
+     "equal": 4.316383,
+     "greedy": 4.3467635,
+     "balanced": 4.3234334,
+     "first": 4.3294608,
+     "yoked": 4.3062918
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 4.635564,
+     "fixed": 4.635564,
+     "constant": 4.7106631,
+     "silent": 4.635564,
+     "near": 4.635564,
+     "far": 4.8322775,
+     "equal": 4.7168374,
+     "greedy": 4.6672726,
+     "balanced": 4.7339208,
+     "first": 4.7339208,
+     "yoked": 4.635564
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.3841018,
+     "fixed": 3.3841018,
+     "constant": 3.4565275,
+     "silent": 3.3841018,
+     "near": 3.392918,
+     "far": 3.6255442,
+     "equal": 3.4074934,
+     "greedy": 3.4413619,
+     "balanced": 3.5157357,
+     "first": 3.5092311,
+     "yoked": 3.3913239
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.989755,
+     "fixed": 6.989755,
+     "constant": 7.0534306,
+     "silent": 6.989755,
+     "near": 6.8313674,
+     "far": 7.7887237,
+     "equal": 6.9359081,
+     "greedy": 7.0241331,
+     "balanced": 7.3232786,
+     "first": 7.3100456,
+     "yoked": 6.9045625
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.7691478,
+     "fixed": 3.7691478,
+     "constant": 3.7945873,
+     "silent": 3.7691478,
+     "near": 3.7100928,
+     "far": 3.946434,
+     "equal": 3.6992486,
+     "greedy": 3.7988193,
+     "balanced": 3.8430374,
+     "first": 3.8282634,
+     "yoked": 3.7691478
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.9040771,
+     "fixed": 6.9040771,
+     "constant": 7.0971658,
+     "silent": 6.9040771,
+     "near": 6.9040771,
+     "far": 7.141585,
+     "equal": 7.1369635,
+     "greedy": 7.0631298,
+     "balanced": 7.0228311,
+     "first": 7.0228311,
+     "yoked": 6.9040771
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.8330049,
+     "fixed": 6.8330049,
+     "constant": 6.9538858,
+     "silent": 6.8330049,
+     "near": 6.808691,
+     "far": 7.1324679,
+     "equal": 6.8827993,
+     "greedy": 6.9688339,
+     "balanced": 6.9648073,
+     "first": 6.9705794,
+     "yoked": 6.808691
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 11.4345923,
+     "fixed": 11.4345923,
+     "constant": 11.9999785,
+     "silent": 11.4345923,
+     "near": 11.5007911,
+     "far": 12.6034366,
+     "equal": 11.6119109,
+     "greedy": 11.8760452,
+     "balanced": 12.0521139,
+     "first": 12.0521139,
+     "yoked": 11.5007911
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 9.4548626,
+     "fixed": 9.4548626,
+     "constant": 9.4025793,
+     "silent": 9.4548626,
+     "near": 9.4548626,
+     "far": 9.772008,
+     "equal": 9.2976134,
+     "greedy": 9.608163,
+     "balanced": 9.6134353,
+     "first": 9.6134353,
+     "yoked": 9.4548626
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 14.9160812,
+     "fixed": 14.9160812,
+     "constant": 14.9056196,
+     "silent": 14.9160812,
+     "near": 14.9170686,
+     "far": 14.9968406,
+     "equal": 14.8710496,
+     "greedy": 14.8582979,
+     "balanced": 14.9541199,
+     "first": 14.9569546,
+     "yoked": 14.9160812
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 5.7487889,
+     "fixed": 5.7487889,
+     "constant": 5.8172113,
+     "silent": 5.7487889,
+     "near": 5.7481069,
+     "far": 5.861679,
+     "equal": 5.7827723,
+     "greedy": 5.7879003,
+     "balanced": 5.801906,
+     "first": 5.804893,
+     "yoked": 5.784801
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 1.9688541,
+     "fixed": 1.9688541,
+     "constant": 2.0012096,
+     "silent": 1.9688541,
+     "near": 1.9579303,
+     "far": 2.1339941,
+     "equal": 1.9830625,
+     "greedy": 2.0362528,
+     "balanced": 2.0459622,
+     "first": 2.0459622,
+     "yoked": 1.9516169
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 4.4395867,
+     "fixed": 4.4395867,
+     "constant": 4.4911812,
+     "silent": 4.4395867,
+     "near": 4.390644,
+     "far": 4.613991,
+     "equal": 4.4919321,
+     "greedy": 4.4815415,
+     "balanced": 4.4992842,
+     "first": 4.5023175,
+     "yoked": 4.4395867
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.9596607,
+     "fixed": 2.9596607,
+     "constant": 2.8892547,
+     "silent": 2.9596607,
+     "near": 2.946897,
+     "far": 2.8680386,
+     "equal": 2.8638664,
+     "greedy": 2.8952282,
+     "balanced": 2.9118711,
+     "first": 2.9074678,
+     "yoked": 2.9598472
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 1.9765361,
+     "fixed": 1.9765361,
+     "constant": 2.104167,
+     "silent": 1.9765361,
+     "near": 1.9264603,
+     "far": 2.2449984,
+     "equal": 2.1342201,
+     "greedy": 2.0878603,
+     "balanced": 2.0857293,
+     "first": 2.0857293,
+     "yoked": 1.9758077
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 6
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.3596288,
+     "fixed": 3.3596288,
+     "constant": 3.3567989,
+     "silent": 3.3596288,
+     "near": 3.3173096,
+     "far": 3.4570007,
+     "equal": 3.3662373,
+     "greedy": 3.3774471,
+     "balanced": 3.3922645,
+     "first": 3.3871552,
+     "yoked": 3.3101708
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.2566103,
+     "fixed": 2.2566103,
+     "constant": 2.2433557,
+     "silent": 2.2566103,
+     "near": 2.2541355,
+     "far": 2.2391424,
+     "equal": 2.2257414,
+     "greedy": 2.2142078,
+     "balanced": 2.2478763,
+     "first": 2.246639,
+     "yoked": 2.2566103
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 6.2028497,
+     "fixed": 6.2028497,
+     "constant": 6.3414507,
+     "silent": 6.2028497,
+     "near": 6.1242727,
+     "far": 6.4307472,
+     "equal": 6.2673779,
+     "greedy": 6.2638663,
+     "balanced": 6.2775099,
+     "first": 6.2775099,
+     "yoked": 6.1806865
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 6
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.718227,
+     "fixed": 2.718227,
+     "constant": 2.7503918,
+     "silent": 2.718227,
+     "near": 2.6890201,
+     "far": 2.8755372,
+     "equal": 2.7368148,
+     "greedy": 2.8148956,
+     "balanced": 2.7902989,
+     "first": 2.7822787,
+     "yoked": 2.718227
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 4
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 2.9951129,
+     "fixed": 2.9951129,
+     "constant": 3.042163,
+     "silent": 2.9951129,
+     "near": 2.9970331,
+     "far": 3.0287142,
+     "equal": 3.0091223,
+     "greedy": 3.0211397,
+     "balanced": 3.0099712,
+     "first": 3.0128736,
+     "yoked": 2.9652098
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 2,
+     "harms": 2
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 1.8335667,
+     "fixed": 1.8335667,
+     "constant": 1.8391297,
+     "silent": 1.8335667,
+     "near": 1.8335667,
+     "far": 1.8758736,
+     "equal": 1.8506645,
+     "greedy": 1.8309979,
+     "balanced": 1.8534438,
+     "first": 1.8547201,
+     "yoked": 1.8335667
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   },
+   {
+    "n": 60,
+    "mean": {
+     "primary": 3.9572995,
+     "fixed": 3.9572995,
+     "constant": 4.0770762,
+     "silent": 3.9572995,
+     "near": 3.9572995,
+     "far": 4.1341383,
+     "equal": 4.0755428,
+     "greedy": 4.0074823,
+     "balanced": 4.0457189,
+     "first": 4.0457189,
+     "yoked": 3.9572995
+    },
+    "counts": {
+     "reopen": 0,
+     "changed": 0,
+     "reviews": 60,
+     "reverse": 0,
+     "first_6": 60,
+     "wins": 0,
+     "harms": 0
+    }
+   }
+  ]
+ },
+ "(True, (3, 20))": {
+  "combined": {
+   "n": 960,
+   "mean": {
+    "primary": 6.2364416,
+    "fixed": 6.2364416,
+    "constant": 6.2364416,
+    "silent": 6.2364416,
+    "near": 6.1728584,
+    "far": 6.2861743,
+    "equal": 6.2193789,
+    "greedy": 6.225008,
+    "balanced": 6.2319908,
+    "first": 6.2295164,
+    "yoked": 6.2364416
+   },
+   "counts": {
+    "reopen": 960,
+    "changed": 0,
+    "reviews": 5760,
+    "reverse": 960,
+    "first_1": 960,
+    "wins": 96,
+    "harms": 313
+   }
+  },
+  "orientation": [
+   {
+    "n": 480,
+    "mean": {
+     "primary": 6.2500998,
+     "fixed": 6.2500998,
+     "constant": 6.2500998,
+     "silent": 6.2500998,
+     "near": 6.1728584,
+     "far": 6.2861743,
+     "equal": 6.2193789,
+     "greedy": 6.1996469,
+     "balanced": 6.1785681,
+     "first": 6.1728584,
+     "yoked": 6.2500998
+    },
+    "counts": {
+     "reopen": 480,
+     "changed": 0,
+     "reviews": 2880,
+     "reverse": 480,
+     "first_1": 480,
+     "wins": 63,
+     "harms": 202
+    }
+   },
+   {
+    "n": 480,
+    "mean": {
+     "primary": 6.2227834,
+     "fixed": 6.2227834,
+     "constant": 6.2227834,
+     "silent": 6.2227834,
+     "near": 6.1728584,
+     "far": 6.2861743,
+     "equal": 6.2193789,
+     "greedy": 6.2503692,
+     "balanced": 6.2854135,
+     "first": 6.2861743,
+     "yoked": 6.2227834
+    },
+    "counts": {
+     "reopen": 480,
+     "changed": 0,
+     "reviews": 2880,
+     "reverse": 480,
+     "first_1": 480,
+     "wins": 33,
+     "harms": 111
+    }
+   }
+  ],
+  "by_function": [
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.1803777,
+     "fixed": 3.1803777,
+     "constant": 3.1803777,
+     "silent": 3.1803777,
+     "near": 3.0684574,
+     "far": 3.2608833,
+     "equal": 3.2127792,
+     "greedy": 3.1625138,
+     "balanced": 3.1848595,
+     "first": 3.1646704,
+     "yoked": 3.1803777
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 3,
+     "harms": 24
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 13.2339637,
+     "fixed": 13.2339637,
+     "constant": 13.2339637,
+     "silent": 13.2339637,
+     "near": 13.0579516,
+     "far": 13.1847232,
+     "equal": 13.1419863,
+     "greedy": 13.0810417,
+     "balanced": 13.1242774,
+     "first": 13.1213374,
+     "yoked": 13.2339637
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 5,
+     "harms": 17
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 5.3551548,
+     "fixed": 5.3551548,
+     "constant": 5.3551548,
+     "silent": 5.3551548,
+     "near": 5.2181852,
+     "far": 5.3830048,
+     "equal": 5.3790324,
+     "greedy": 5.3064458,
+     "balanced": 5.322869,
+     "first": 5.300595,
+     "yoked": 5.3551548
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 3,
+     "harms": 19
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 5.6325302,
+     "fixed": 5.6325302,
+     "constant": 5.6325302,
+     "silent": 5.6325302,
+     "near": 5.461947,
+     "far": 5.7105195,
+     "equal": 5.64327,
+     "greedy": 5.5481689,
+     "balanced": 5.5862333,
+     "first": 5.5862333,
+     "yoked": 5.6325302
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 3,
+     "harms": 18
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 4.2531261,
+     "fixed": 4.2531261,
+     "constant": 4.2531261,
+     "silent": 4.2531261,
+     "near": 4.2771059,
+     "far": 4.4405981,
+     "equal": 4.2616847,
+     "greedy": 4.3052071,
+     "balanced": 4.3575188,
+     "first": 4.358852,
+     "yoked": 4.2531261
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 10,
+     "harms": 11
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 9.0982579,
+     "fixed": 9.0982579,
+     "constant": 9.0982579,
+     "silent": 9.0982579,
+     "near": 9.0924918,
+     "far": 9.1408328,
+     "equal": 9.013567,
+     "greedy": 9.1151578,
+     "balanced": 9.1255561,
+     "first": 9.1166623,
+     "yoked": 9.0982579
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 6,
+     "harms": 15
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 4.7407705,
+     "fixed": 4.7407705,
+     "constant": 4.7407705,
+     "silent": 4.7407705,
+     "near": 4.7941572,
+     "far": 4.8645907,
+     "equal": 4.7909426,
+     "greedy": 4.7802271,
+     "balanced": 4.8300585,
+     "first": 4.8293739,
+     "yoked": 4.7407705
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 7,
+     "harms": 15
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 8.9604916,
+     "fixed": 8.9604916,
+     "constant": 8.9604916,
+     "silent": 8.9604916,
+     "near": 8.6582124,
+     "far": 9.1014917,
+     "equal": 8.8967338,
+     "greedy": 8.8976669,
+     "balanced": 8.8798521,
+     "first": 8.8798521,
+     "yoked": 8.9604916
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 2,
+     "harms": 17
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 8.6899285,
+     "fixed": 8.6899285,
+     "constant": 8.6899285,
+     "silent": 8.6899285,
+     "near": 8.6062193,
+     "far": 8.6984118,
+     "equal": 8.6776522,
+     "greedy": 8.6985629,
+     "balanced": 8.6523155,
+     "first": 8.6523155,
+     "yoked": 8.6899285
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 2,
+     "harms": 11
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 12.745495,
+     "fixed": 12.745495,
+     "constant": 12.745495,
+     "silent": 12.745495,
+     "near": 12.8272047,
+     "far": 12.7111454,
+     "equal": 12.6329192,
+     "greedy": 12.783886,
+     "balanced": 12.7608856,
+     "first": 12.7691751,
+     "yoked": 12.745495
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 10,
+     "harms": 9
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 9.9584394,
+     "fixed": 9.9584394,
+     "constant": 9.9584394,
+     "silent": 9.9584394,
+     "near": 9.7519589,
+     "far": 9.8169533,
+     "equal": 9.8724204,
+     "greedy": 9.7837611,
+     "balanced": 9.7844561,
+     "first": 9.7844561,
+     "yoked": 9.9584394
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 5,
+     "harms": 13
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 16.4177036,
+     "fixed": 16.4177036,
+     "constant": 16.4177036,
+     "silent": 16.4177036,
+     "near": 16.3221796,
+     "far": 16.673171,
+     "equal": 16.4781995,
+     "greedy": 16.4513481,
+     "balanced": 16.4976753,
+     "first": 16.4976753,
+     "yoked": 16.4177036
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 2,
+     "harms": 18
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 6.4502173,
+     "fixed": 6.4502173,
+     "constant": 6.4502173,
+     "silent": 6.4502173,
+     "near": 6.3697411,
+     "far": 6.4492269,
+     "equal": 6.4475647,
+     "greedy": 6.4348278,
+     "balanced": 6.409484,
+     "first": 6.409484,
+     "yoked": 6.4502173
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 1,
+     "harms": 18
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.6344997,
+     "fixed": 2.6344997,
+     "constant": 2.6344997,
+     "silent": 2.6344997,
+     "near": 2.5312057,
+     "far": 2.6747961,
+     "equal": 2.5958924,
+     "greedy": 2.6123099,
+     "balanced": 2.6064503,
+     "first": 2.6030009,
+     "yoked": 2.6344997
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 2,
+     "harms": 16
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 5.2957623,
+     "fixed": 5.2957623,
+     "constant": 5.2957623,
+     "silent": 5.2957623,
+     "near": 5.1918826,
+     "far": 5.4248963,
+     "equal": 5.3114034,
+     "greedy": 5.3391117,
+     "balanced": 5.3084914,
+     "first": 5.3083895,
+     "yoked": 5.2957623
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 1,
+     "harms": 14
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.1828183,
+     "fixed": 3.1828183,
+     "constant": 3.1828183,
+     "silent": 3.1828183,
+     "near": 3.1894402,
+     "far": 3.1902865,
+     "equal": 3.1856665,
+     "greedy": 3.1958526,
+     "balanced": 3.2000315,
+     "first": 3.1898634,
+     "yoked": 3.1828183
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 7,
+     "harms": 4
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.3910072,
+     "fixed": 2.3910072,
+     "constant": 2.3910072,
+     "silent": 2.3910072,
+     "near": 2.315919,
+     "far": 2.4988131,
+     "equal": 2.3734266,
+     "greedy": 2.4023448,
+     "balanced": 2.404586,
+     "first": 2.407366,
+     "yoked": 2.3910072
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 2,
+     "harms": 7
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.6264958,
+     "fixed": 3.6264958,
+     "constant": 3.6264958,
+     "silent": 3.6264958,
+     "near": 3.5632862,
+     "far": 3.8194765,
+     "equal": 3.577512,
+     "greedy": 3.6258125,
+     "balanced": 3.6913813,
+     "first": 3.6913813,
+     "yoked": 3.6264958
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 1,
+     "harms": 12
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.594259,
+     "fixed": 2.594259,
+     "constant": 2.594259,
+     "silent": 2.594259,
+     "near": 2.5788201,
+     "far": 2.6920944,
+     "equal": 2.5912098,
+     "greedy": 2.6155306,
+     "balanced": 2.6354572,
+     "first": 2.6354572,
+     "yoked": 2.594259
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 6,
+     "harms": 11
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 8.1098861,
+     "fixed": 8.1098861,
+     "constant": 8.1098861,
+     "silent": 8.1098861,
+     "near": 8.130823,
+     "far": 7.9247509,
+     "equal": 8.0113062,
+     "greedy": 8.1230608,
+     "balanced": 8.028177,
+     "first": 8.0277869,
+     "yoked": 8.1098861
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 4,
+     "harms": 11
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.0590906,
+     "fixed": 3.0590906,
+     "constant": 3.0590906,
+     "silent": 3.0590906,
+     "near": 3.0534161,
+     "far": 3.0996355,
+     "equal": 3.0444624,
+     "greedy": 3.0829244,
+     "balanced": 3.0760796,
+     "first": 3.0765258,
+     "yoked": 3.0590906
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 4,
+     "harms": 9
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 3.1263605,
+     "fixed": 3.1263605,
+     "constant": 3.1263605,
+     "silent": 3.1263605,
+     "near": 3.2008072,
+     "far": 3.1896614,
+     "equal": 3.184038,
+     "greedy": 3.1222811,
+     "balanced": 3.1952343,
+     "first": 3.1952343,
+     "yoked": 3.1263605
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 3,
+     "harms": 7
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 2.1102479,
+     "fixed": 2.1102479,
+     "constant": 2.1102479,
+     "silent": 2.1102479,
+     "near": 2.0836914,
+     "far": 2.1041486,
+     "equal": 2.1175446,
+     "greedy": 2.1213866,
+     "balanced": 2.0970644,
+     "first": 2.09392,
+     "yoked": 2.1102479
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 4,
+     "harms": 6
+    }
+   },
+   {
+    "n": 40,
+    "mean": {
+     "primary": 4.8277144,
+     "fixed": 4.8277144,
+     "constant": 4.8277144,
+     "silent": 4.8277144,
+     "near": 4.8034988,
+     "far": 4.8140722,
+     "equal": 4.8238784,
+     "greedy": 4.810763,
+     "balanced": 4.8087855,
+     "first": 4.8087855,
+     "yoked": 4.8277144
+    },
+    "counts": {
+     "reopen": 40,
+     "changed": 0,
+     "reviews": 240,
+     "reverse": 40,
+     "first_1": 40,
+     "wins": 3,
+     "harms": 11
+    }
+   }
+  ]
+ }
+}
