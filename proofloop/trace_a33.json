@@ -1,0 +1,173 @@
+{
+ "rule": [
+  15,
+  13
+ ],
+ "first": {
+  "counts": {
+   "all": {
+    "cases": 1647,
+    "changes": 118,
+    "paths": 396,
+    "prefix_miss": 18,
+    "skipped": 1258,
+    "miss": 0,
+    "excess": 271,
+    "complete_skip": 1185,
+    "complete_miss": 0,
+    "complete_excess": 344,
+    "prefix_skip": 1321,
+    "suffix_skip": 1239,
+    "suffix_miss": 0
+   },
+   "bits": {
+    "cases": 663,
+    "changes": 42,
+    "paths": 155,
+    "prefix_miss": 8,
+    "skipped": 512,
+    "miss": 0,
+    "excess": 109,
+    "complete_skip": 479,
+    "complete_miss": 0,
+    "complete_excess": 142,
+    "prefix_skip": 562,
+    "suffix_skip": 508,
+    "suffix_miss": 0
+   },
+   "visible": {
+    "cases": 1032,
+    "changes": 54,
+    "paths": 225,
+    "prefix_miss": 4,
+    "skipped": 800,
+    "miss": 0,
+    "excess": 178,
+    "complete_skip": 751,
+    "complete_miss": 0,
+    "complete_excess": 227,
+    "prefix_skip": 819,
+    "suffix_skip": 797,
+    "suffix_miss": 0
+   },
+   "step0": {
+    "cases": 549,
+    "changes": 15,
+    "paths": 84,
+    "prefix_miss": 6,
+    "skipped": 473,
+    "miss": 0,
+    "excess": 61,
+    "complete_skip": 448,
+    "complete_miss": 0,
+    "complete_excess": 86
+   },
+   "step1": {
+    "cases": 549,
+    "changes": 42,
+    "paths": 140,
+    "prefix_miss": 8,
+    "skipped": 409,
+    "miss": 0,
+    "excess": 98,
+    "complete_skip": 378,
+    "complete_miss": 0,
+    "complete_excess": 129
+   },
+   "step2": {
+    "cases": 549,
+    "changes": 61,
+    "paths": 172,
+    "prefix_miss": 4,
+    "skipped": 376,
+    "miss": 0,
+    "excess": 112,
+    "complete_skip": 359,
+    "complete_miss": 0,
+    "complete_excess": 129
+   },
+   "hidden": {
+    "cases": 615,
+    "changes": 64,
+    "paths": 171,
+    "prefix_miss": 14,
+    "skipped": 458,
+    "miss": 0,
+    "excess": 93,
+    "complete_skip": 434,
+    "complete_miss": 0,
+    "complete_excess": 117,
+    "prefix_skip": 502,
+    "suffix_skip": 442,
+    "suffix_miss": 0
+   },
+   "bbob": {
+    "cases": 576,
+    "changes": 53,
+    "paths": 99,
+    "prefix_miss": 8,
+    "skipped": 488,
+    "miss": 0,
+    "excess": 35,
+    "complete_skip": 462,
+    "complete_miss": 0,
+    "complete_excess": 61,
+    "prefix_skip": 499,
+    "suffix_skip": 477,
+    "suffix_miss": 0
+   },
+   "cuts": {
+    "cases": 264,
+    "changes": 3,
+    "paths": 106,
+    "prefix_miss": 0,
+    "skipped": 150,
+    "miss": 0,
+    "excess": 111,
+    "complete_skip": 136,
+    "complete_miss": 0,
+    "complete_excess": 125,
+    "prefix_skip": 150,
+    "suffix_skip": 146,
+    "suffix_miss": 0
+   },
+   "routes": {
+    "cases": 144,
+    "changes": 20,
+    "paths": 36,
+    "prefix_miss": 2,
+    "skipped": 108,
+    "miss": 0,
+    "excess": 16,
+    "complete_skip": 108,
+    "complete_miss": 0,
+    "complete_excess": 16,
+    "prefix_skip": 110,
+    "suffix_skip": 108,
+    "suffix_miss": 0
+   }
+  },
+  "sample": {
+   "tag": "bits",
+   "name": "7",
+   "off": false,
+   "regime": 0,
+   "hidden": true,
+   "edit": "edit0",
+   "context": 0,
+   "flags": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "first": 16,
+   "effect": true
+  },
+  "counterexample": null
+ },
+ "next_rule": [
+  15,
+  13
+ ]
+}

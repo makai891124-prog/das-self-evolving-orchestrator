@@ -1,0 +1,58 @@
+{
+ "old": {
+  "total": {
+   "n": 2110,
+   "alerts": 1814,
+   "changed": 1121,
+   "miss": 87,
+   "excess": 780
+  },
+  "example": {
+   "tag": "bits",
+   "name": "5",
+   "off": false,
+   "regime": 0,
+   "context": 0,
+   "flags": [
+    14
+   ],
+   "first": 15,
+   "effect": true,
+   "low": -184.687254154,
+   "high": -174.954625138,
+   "low_loss": 2.259927532,
+   "high_loss": 2.186932814,
+   "slot": 0
+  }
+ },
+ "new": {
+  "total": {
+   "n": 2110,
+   "alerts": 2110,
+   "changed": 1121,
+   "miss": 0,
+   "excess": 989
+  },
+  "example": null
+ },
+ "all_slots": {
+  "total": {
+   "n": 2110,
+   "alerts": 2110,
+   "changed": 1121,
+   "miss": 0,
+   "excess": 989
+  },
+  "example": null
+ },
+ "before": [
+  15,
+  13
+ ],
+ "after": [
+  14,
+  15,
+  16,
+  17
+ ]
+}

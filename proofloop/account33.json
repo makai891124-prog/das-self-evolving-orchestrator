@@ -1,0 +1,2590 @@
+{
+ "promote": false,
+ "combined": {
+  "paired": {
+   "v31": [
+    77,
+    114,
+    1729
+   ],
+   "v32": [
+    83,
+    119,
+    1718
+   ],
+   "ordinal": [
+    55,
+    112,
+    1753
+   ],
+   "direct": [
+    628,
+    192,
+    1100
+   ],
+   "reuse": [
+    631,
+    140,
+    1149
+   ],
+   "verify": [
+    129,
+    175,
+    1616
+   ],
+   "local": [
+    892,
+    282,
+    746
+   ],
+   "original": [
+    969,
+    242,
+    709
+   ],
+   "near": [
+    894,
+    352,
+    674
+   ],
+   "equal": [
+    993,
+    223,
+    704
+   ],
+   "unconditional": [
+    915,
+    427,
+    578
+   ],
+   "forget": [
+    594,
+    261,
+    1065
+   ]
+  },
+  "regimes": [
+   [
+    10,
+    5,
+    945
+   ],
+   [
+    67,
+    109,
+    784
+   ]
+  ],
+  "paid": {
+   "1_0": {
+    "original": [
+     628,
+     738,
+     554
+    ],
+    "near": [
+     567,
+     811,
+     542
+    ],
+    "equal": [
+     649,
+     727,
+     544
+    ],
+    "unconditional": [
+     622,
+     817,
+     481
+    ],
+    "forget": [
+     365,
+     791,
+     764
+    ]
+   },
+   "2_0": {
+    "original": [
+     813,
+     467,
+     640
+    ],
+    "near": [
+     724,
+     568,
+     628
+    ],
+    "equal": [
+     825,
+     465,
+     630
+    ],
+    "unconditional": [
+     779,
+     608,
+     533
+    ],
+    "forget": [
+     486,
+     512,
+     922
+    ]
+   },
+   "2_1": {
+    "original": [
+     784,
+     513,
+     623
+    ],
+    "near": [
+     737,
+     595,
+     588
+    ],
+    "equal": [
+     817,
+     485,
+     618
+    ],
+    "unconditional": [
+     758,
+     636,
+     526
+    ],
+    "forget": [
+     473,
+     540,
+     907
+    ]
+   },
+   "4_0": {
+    "original": [
+     907,
+     334,
+     679
+    ],
+    "near": [
+     828,
+     442,
+     650
+    ],
+    "equal": [
+     918,
+     338,
+     664
+    ],
+    "unconditional": [
+     857,
+     504,
+     559
+    ],
+    "forget": [
+     547,
+     383,
+     990
+    ]
+   },
+   "4_1": {
+    "original": [
+     879,
+     377,
+     664
+    ],
+    "near": [
+     822,
+     474,
+     624
+    ],
+    "equal": [
+     906,
+     357,
+     657
+    ],
+    "unconditional": [
+     831,
+     534,
+     555
+    ],
+    "forget": [
+     545,
+     393,
+     982
+    ]
+   },
+   "4_2": {
+    "original": [
+     875,
+     375,
+     670
+    ],
+    "near": [
+     790,
+     478,
+     652
+    ],
+    "equal": [
+     900,
+     350,
+     670
+    ],
+    "unconditional": [
+     837,
+     531,
+     552
+    ],
+    "forget": [
+     533,
+     390,
+     997
+    ]
+   },
+   "4_3": {
+    "original": [
+     874,
+     378,
+     668
+    ],
+    "near": [
+     809,
+     473,
+     638
+    ],
+    "equal": [
+     904,
+     351,
+     665
+    ],
+    "unconditional": [
+     842,
+     529,
+     549
+    ],
+    "forget": [
+     522,
+     408,
+     990
+    ]
+   }
+  },
+  "ballots": {
+   "standard0": false,
+   "standard1": false,
+   "standard2": false,
+   "standard3": false,
+   "judge0": false,
+   "judge1": false,
+   "judge2": false,
+   "judge3": false,
+   "judge4": false,
+   "reset0": true,
+   "reset1": true,
+   "reset2": true,
+   "reset3": false
+  },
+  "safeguards": {
+   "stable_v31": true,
+   "changed_v31": false,
+   "near_1_0": false,
+   "original_1_0": false,
+   "near_2_0": true,
+   "original_2_0": true,
+   "near_2_1": true,
+   "original_2_1": true,
+   "near_4_0": true,
+   "original_4_0": true,
+   "near_4_1": true,
+   "original_4_1": true,
+   "near_4_2": true,
+   "original_4_2": true,
+   "near_4_3": true,
+   "original_4_3": true
+  },
+  "edited": {
+   "different": 1946,
+   "accepted_now": 1307,
+   "lost_same": 218,
+   "lost_other": 305,
+   "lost_either": 408,
+   "lost_after_two": 190,
+   "passed_two": 1089,
+   "always": 899,
+   "now_hidden_conflict": 42,
+   "incompatible": 219
+  },
+  "rules": {
+   "balanced": {
+    "n": 1946,
+    "yes": 1089,
+    "wrong": 190,
+    "miss": 0,
+    "joint_failure": 23,
+    "switched_failure": 190,
+    "pairs_replayed": 3253
+   },
+   "cautious": {
+    "n": 1946,
+    "yes": 4,
+    "wrong": 0,
+    "miss": 895,
+    "joint_failure": 0,
+    "switched_failure": 0,
+    "pairs_replayed": 0
+   },
+   "unpaid": {
+    "n": 1946,
+    "yes": 959,
+    "wrong": 308,
+    "miss": 248,
+    "joint_failure": 47,
+    "switched_failure": 235,
+    "pairs_replayed": 0
+   },
+   "prefix0": {
+    "n": 1946,
+    "yes": 1946,
+    "wrong": 1047,
+    "miss": 0,
+    "joint_failure": 219,
+    "switched_failure": 642,
+    "pairs_replayed": 0
+   },
+   "prefix1": {
+    "n": 1946,
+    "yes": 1307,
+    "wrong": 408,
+    "miss": 0,
+    "joint_failure": 42,
+    "switched_failure": 305,
+    "pairs_replayed": 1946
+   },
+   "prefix2": {
+    "n": 1946,
+    "yes": 1089,
+    "wrong": 190,
+    "miss": 0,
+    "joint_failure": 23,
+    "switched_failure": 190,
+    "pairs_replayed": 3253
+   }
+  },
+  "overrides": 304
+ },
+ "withdrawn": {
+  "False": {
+   "paired": {
+    "v31": [
+     38,
+     54,
+     868
+    ],
+    "v32": [
+     43,
+     55,
+     862
+    ],
+    "ordinal": [
+     27,
+     53,
+     880
+    ],
+    "direct": [
+     315,
+     87,
+     558
+    ],
+    "reuse": [
+     316,
+     66,
+     578
+    ],
+    "verify": [
+     65,
+     79,
+     816
+    ],
+    "local": [
+     444,
+     140,
+     376
+    ],
+    "original": [
+     484,
+     117,
+     359
+    ],
+    "near": [
+     443,
+     177,
+     340
+    ],
+    "equal": [
+     490,
+     113,
+     357
+    ],
+    "unconditional": [
+     452,
+     215,
+     293
+    ],
+    "forget": [
+     289,
+     130,
+     541
+    ]
+   },
+   "regimes": [
+    [
+     5,
+     1,
+     474
+    ],
+    [
+     33,
+     53,
+     394
+    ]
+   ],
+   "paid": {
+    "1_0": {
+     "original": [
+      305,
+      374,
+      281
+     ],
+     "near": [
+      281,
+      402,
+      277
+     ],
+     "equal": [
+      321,
+      366,
+      273
+     ],
+     "unconditional": [
+      303,
+      413,
+      244
+     ],
+     "forget": [
+      180,
+      395,
+      385
+     ]
+    },
+    "2_0": {
+     "original": [
+      406,
+      231,
+      323
+     ],
+     "near": [
+      361,
+      283,
+      316
+     ],
+     "equal": [
+      410,
+      236,
+      314
+     ],
+     "unconditional": [
+      385,
+      308,
+      267
+     ],
+     "forget": [
+      238,
+      255,
+      467
+     ]
+    },
+    "2_1": {
+     "original": [
+      383,
+      260,
+      317
+     ],
+     "near": [
+      363,
+      296,
+      301
+     ],
+     "equal": [
+      401,
+      243,
+      316
+     ],
+     "unconditional": [
+      370,
+      320,
+      270
+     ],
+     "forget": [
+      231,
+      270,
+      459
+     ]
+    },
+    "4_0": {
+     "original": [
+      451,
+      165,
+      344
+     ],
+     "near": [
+      412,
+      221,
+      327
+     ],
+     "equal": [
+      453,
+      171,
+      336
+     ],
+     "unconditional": [
+      422,
+      255,
+      283
+     ],
+     "forget": [
+      265,
+      192,
+      503
+     ]
+    },
+    "4_1": {
+     "original": [
+      432,
+      192,
+      336
+     ],
+     "near": [
+      405,
+      237,
+      318
+     ],
+     "equal": [
+      445,
+      183,
+      332
+     ],
+     "unconditional": [
+      407,
+      271,
+      282
+     ],
+     "forget": [
+      265,
+      200,
+      495
+     ]
+    },
+    "4_2": {
+     "original": [
+      439,
+      183,
+      338
+     ],
+     "near": [
+      392,
+      239,
+      329
+     ],
+     "equal": [
+      447,
+      178,
+      335
+     ],
+     "unconditional": [
+      415,
+      268,
+      277
+     ],
+     "forget": [
+      262,
+      193,
+      505
+     ]
+    },
+    "4_3": {
+     "original": [
+      435,
+      185,
+      340
+     ],
+     "near": [
+      401,
+      236,
+      323
+     ],
+     "equal": [
+      446,
+      173,
+      341
+     ],
+     "unconditional": [
+      415,
+      264,
+      281
+     ],
+     "forget": [
+      255,
+      200,
+      505
+     ]
+    }
+   },
+   "ballots": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false,
+    "judge0": false,
+    "judge1": false,
+    "judge2": false,
+    "judge3": false,
+    "judge4": false,
+    "reset0": true,
+    "reset1": true,
+    "reset2": true,
+    "reset3": false
+   },
+   "safeguards": {
+    "stable_v31": true,
+    "changed_v31": false,
+    "near_1_0": false,
+    "original_1_0": false,
+    "near_2_0": true,
+    "original_2_0": true,
+    "near_2_1": true,
+    "original_2_1": true,
+    "near_4_0": true,
+    "original_4_0": true,
+    "near_4_1": true,
+    "original_4_1": true,
+    "near_4_2": true,
+    "original_4_2": true,
+    "near_4_3": true,
+    "original_4_3": true
+   },
+   "edited": {
+    "different": 976,
+    "accepted_now": 663,
+    "lost_same": 105,
+    "lost_other": 149,
+    "lost_either": 198,
+    "lost_after_two": 93,
+    "passed_two": 558,
+    "always": 465,
+    "now_hidden_conflict": 19,
+    "incompatible": 101
+   },
+   "rules": {
+    "balanced": {
+     "n": 976,
+     "yes": 558,
+     "wrong": 93,
+     "miss": 0,
+     "joint_failure": 11,
+     "switched_failure": 93,
+     "pairs_replayed": 1639
+    },
+    "cautious": {
+     "n": 976,
+     "yes": 3,
+     "wrong": 0,
+     "miss": 462,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    },
+    "unpaid": {
+     "n": 976,
+     "yes": 482,
+     "wrong": 140,
+     "miss": 123,
+     "joint_failure": 20,
+     "switched_failure": 110,
+     "pairs_replayed": 0
+    },
+    "prefix0": {
+     "n": 976,
+     "yes": 976,
+     "wrong": 511,
+     "miss": 0,
+     "joint_failure": 101,
+     "switched_failure": 307,
+     "pairs_replayed": 0
+    },
+    "prefix1": {
+     "n": 976,
+     "yes": 663,
+     "wrong": 198,
+     "miss": 0,
+     "joint_failure": 19,
+     "switched_failure": 149,
+     "pairs_replayed": 976
+    },
+    "prefix2": {
+     "n": 976,
+     "yes": 558,
+     "wrong": 93,
+     "miss": 0,
+     "joint_failure": 11,
+     "switched_failure": 93,
+     "pairs_replayed": 1639
+    }
+   },
+   "overrides": 147
+  },
+  "True": {
+   "paired": {
+    "v31": [
+     39,
+     60,
+     861
+    ],
+    "v32": [
+     40,
+     64,
+     856
+    ],
+    "ordinal": [
+     28,
+     59,
+     873
+    ],
+    "direct": [
+     313,
+     105,
+     542
+    ],
+    "reuse": [
+     315,
+     74,
+     571
+    ],
+    "verify": [
+     64,
+     96,
+     800
+    ],
+    "local": [
+     448,
+     142,
+     370
+    ],
+    "original": [
+     485,
+     125,
+     350
+    ],
+    "near": [
+     451,
+     175,
+     334
+    ],
+    "equal": [
+     503,
+     110,
+     347
+    ],
+    "unconditional": [
+     463,
+     212,
+     285
+    ],
+    "forget": [
+     305,
+     131,
+     524
+    ]
+   },
+   "regimes": [
+    [
+     5,
+     4,
+     471
+    ],
+    [
+     34,
+     56,
+     390
+    ]
+   ],
+   "paid": {
+    "1_0": {
+     "original": [
+      323,
+      364,
+      273
+     ],
+     "near": [
+      286,
+      409,
+      265
+     ],
+     "equal": [
+      328,
+      361,
+      271
+     ],
+     "unconditional": [
+      319,
+      404,
+      237
+     ],
+     "forget": [
+      185,
+      396,
+      379
+     ]
+    },
+    "2_0": {
+     "original": [
+      407,
+      236,
+      317
+     ],
+     "near": [
+      363,
+      285,
+      312
+     ],
+     "equal": [
+      415,
+      229,
+      316
+     ],
+     "unconditional": [
+      394,
+      300,
+      266
+     ],
+     "forget": [
+      248,
+      257,
+      455
+     ]
+    },
+    "2_1": {
+     "original": [
+      401,
+      253,
+      306
+     ],
+     "near": [
+      374,
+      299,
+      287
+     ],
+     "equal": [
+      416,
+      242,
+      302
+     ],
+     "unconditional": [
+      388,
+      316,
+      256
+     ],
+     "forget": [
+      242,
+      270,
+      448
+     ]
+    },
+    "4_0": {
+     "original": [
+      456,
+      169,
+      335
+     ],
+     "near": [
+      416,
+      221,
+      323
+     ],
+     "equal": [
+      465,
+      167,
+      328
+     ],
+     "unconditional": [
+      435,
+      249,
+      276
+     ],
+     "forget": [
+      282,
+      191,
+      487
+     ]
+    },
+    "4_1": {
+     "original": [
+      447,
+      185,
+      328
+     ],
+     "near": [
+      417,
+      237,
+      306
+     ],
+     "equal": [
+      461,
+      174,
+      325
+     ],
+     "unconditional": [
+      424,
+      263,
+      273
+     ],
+     "forget": [
+      280,
+      193,
+      487
+     ]
+    },
+    "4_2": {
+     "original": [
+      436,
+      192,
+      332
+     ],
+     "near": [
+      398,
+      239,
+      323
+     ],
+     "equal": [
+      453,
+      172,
+      335
+     ],
+     "unconditional": [
+      422,
+      263,
+      275
+     ],
+     "forget": [
+      271,
+      197,
+      492
+     ]
+    },
+    "4_3": {
+     "original": [
+      439,
+      193,
+      328
+     ],
+     "near": [
+      408,
+      237,
+      315
+     ],
+     "equal": [
+      458,
+      178,
+      324
+     ],
+     "unconditional": [
+      427,
+      265,
+      268
+     ],
+     "forget": [
+      267,
+      208,
+      485
+     ]
+    }
+   },
+   "ballots": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false,
+    "judge0": false,
+    "judge1": false,
+    "judge2": false,
+    "judge3": false,
+    "judge4": false,
+    "reset0": true,
+    "reset1": true,
+    "reset2": true,
+    "reset3": false
+   },
+   "safeguards": {
+    "stable_v31": true,
+    "changed_v31": false,
+    "near_1_0": false,
+    "original_1_0": false,
+    "near_2_0": true,
+    "original_2_0": true,
+    "near_2_1": true,
+    "original_2_1": true,
+    "near_4_0": true,
+    "original_4_0": true,
+    "near_4_1": true,
+    "original_4_1": true,
+    "near_4_2": true,
+    "original_4_2": true,
+    "near_4_3": true,
+    "original_4_3": true
+   },
+   "edited": {
+    "different": 970,
+    "accepted_now": 644,
+    "lost_same": 113,
+    "lost_other": 156,
+    "lost_either": 210,
+    "lost_after_two": 97,
+    "passed_two": 531,
+    "always": 434,
+    "now_hidden_conflict": 23,
+    "incompatible": 118
+   },
+   "rules": {
+    "balanced": {
+     "n": 970,
+     "yes": 531,
+     "wrong": 97,
+     "miss": 0,
+     "joint_failure": 12,
+     "switched_failure": 97,
+     "pairs_replayed": 1614
+    },
+    "cautious": {
+     "n": 970,
+     "yes": 1,
+     "wrong": 0,
+     "miss": 433,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    },
+    "unpaid": {
+     "n": 970,
+     "yes": 477,
+     "wrong": 168,
+     "miss": 125,
+     "joint_failure": 27,
+     "switched_failure": 125,
+     "pairs_replayed": 0
+    },
+    "prefix0": {
+     "n": 970,
+     "yes": 970,
+     "wrong": 536,
+     "miss": 0,
+     "joint_failure": 118,
+     "switched_failure": 335,
+     "pairs_replayed": 0
+    },
+    "prefix1": {
+     "n": 970,
+     "yes": 644,
+     "wrong": 210,
+     "miss": 0,
+     "joint_failure": 23,
+     "switched_failure": 156,
+     "pairs_replayed": 970
+    },
+    "prefix2": {
+     "n": 970,
+     "yes": 531,
+     "wrong": 97,
+     "miss": 0,
+     "joint_failure": 12,
+     "switched_failure": 97,
+     "pairs_replayed": 1614
+    }
+   },
+   "overrides": 157
+  }
+ },
+ "domains": {
+  "bits": {
+   "paired": {
+    "v31": [
+     36,
+     76,
+     656
+    ],
+    "v32": [
+     31,
+     75,
+     662
+    ],
+    "ordinal": [
+     18,
+     74,
+     676
+    ],
+    "direct": [
+     157,
+     126,
+     485
+    ],
+    "reuse": [
+     161,
+     74,
+     533
+    ],
+    "verify": [
+     46,
+     127,
+     595
+    ],
+    "local": [
+     360,
+     48,
+     360
+    ],
+    "original": [
+     387,
+     51,
+     330
+    ],
+    "near": [
+     362,
+     76,
+     330
+    ],
+    "equal": [
+     391,
+     65,
+     312
+    ],
+    "unconditional": [
+     469,
+     12,
+     287
+    ],
+    "forget": [
+     280,
+     117,
+     371
+    ]
+   },
+   "regimes": [
+    [
+     10,
+     4,
+     370
+    ],
+    [
+     26,
+     72,
+     286
+    ]
+   ],
+   "paid": {
+    "1_0": {
+     "original": [
+      243,
+      258,
+      267
+     ],
+     "near": [
+      240,
+      254,
+      274
+     ],
+     "equal": [
+      258,
+      255,
+      255
+     ],
+     "unconditional": [
+      311,
+      205,
+      252
+     ],
+     "forget": [
+      197,
+      290,
+      281
+     ]
+    },
+    "2_0": {
+     "original": [
+      318,
+      151,
+      299
+     ],
+     "near": [
+      290,
+      171,
+      307
+     ],
+     "equal": [
+      326,
+      156,
+      286
+     ],
+     "unconditional": [
+      393,
+      99,
+      276
+     ],
+     "forget": [
+      240,
+      198,
+      330
+     ]
+    },
+    "2_1": {
+     "original": [
+      312,
+      158,
+      298
+     ],
+     "near": [
+      312,
+      159,
+      297
+     ],
+     "equal": [
+      323,
+      164,
+      281
+     ],
+     "unconditional": [
+      387,
+      118,
+      263
+     ],
+     "forget": [
+      237,
+      209,
+      322
+     ]
+    },
+    "4_0": {
+     "original": [
+      361,
+      92,
+      315
+     ],
+     "near": [
+      336,
+      113,
+      319
+     ],
+     "equal": [
+      364,
+      109,
+      295
+     ],
+     "unconditional": [
+      437,
+      48,
+      283
+     ],
+     "forget": [
+      270,
+      147,
+      351
+     ]
+    },
+    "4_1": {
+     "original": [
+      353,
+      98,
+      317
+     ],
+     "near": [
+      342,
+      114,
+      312
+     ],
+     "equal": [
+      362,
+      110,
+      296
+     ],
+     "unconditional": [
+      427,
+      61,
+      280
+     ],
+     "forget": [
+      268,
+      154,
+      346
+     ]
+    },
+    "4_2": {
+     "original": [
+      344,
+      110,
+      314
+     ],
+     "near": [
+      316,
+      134,
+      318
+     ],
+     "equal": [
+      353,
+      112,
+      303
+     ],
+     "unconditional": [
+      425,
+      63,
+      280
+     ],
+     "forget": [
+      250,
+      168,
+      350
+     ]
+    },
+    "4_3": {
+     "original": [
+      346,
+      111,
+      311
+     ],
+     "near": [
+      332,
+      121,
+      315
+     ],
+     "equal": [
+      352,
+      119,
+      297
+     ],
+     "unconditional": [
+      429,
+      69,
+      270
+     ],
+     "forget": [
+      249,
+      172,
+      347
+     ]
+    }
+   },
+   "ballots": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false,
+    "judge0": false,
+    "judge1": false,
+    "judge2": false,
+    "judge3": false,
+    "judge4": false,
+    "reset0": true,
+    "reset1": true,
+    "reset2": true,
+    "reset3": false
+   },
+   "safeguards": {
+    "stable_v31": true,
+    "changed_v31": false,
+    "near_1_0": false,
+    "original_1_0": false,
+    "near_2_0": true,
+    "original_2_0": true,
+    "near_2_1": true,
+    "original_2_1": true,
+    "near_4_0": true,
+    "original_4_0": true,
+    "near_4_1": true,
+    "original_4_1": true,
+    "near_4_2": true,
+    "original_4_2": true,
+    "near_4_3": true,
+    "original_4_3": true
+   },
+   "edited": {
+    "different": 766,
+    "accepted_now": 463,
+    "lost_same": 61,
+    "lost_other": 101,
+    "lost_either": 112,
+    "lost_after_two": 51,
+    "passed_two": 402,
+    "always": 351,
+    "now_hidden_conflict": 0,
+    "incompatible": 62
+   },
+   "rules": {
+    "balanced": {
+     "n": 766,
+     "yes": 402,
+     "wrong": 51,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 51,
+     "pairs_replayed": 1229
+    },
+    "cautious": {
+     "n": 766,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 351,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    },
+    "unpaid": {
+     "n": 766,
+     "yes": 360,
+     "wrong": 105,
+     "miss": 96,
+     "joint_failure": 9,
+     "switched_failure": 88,
+     "pairs_replayed": 0
+    },
+    "prefix0": {
+     "n": 766,
+     "yes": 766,
+     "wrong": 415,
+     "miss": 0,
+     "joint_failure": 62,
+     "switched_failure": 257,
+     "pairs_replayed": 0
+    },
+    "prefix1": {
+     "n": 766,
+     "yes": 463,
+     "wrong": 112,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 101,
+     "pairs_replayed": 766
+    },
+    "prefix2": {
+     "n": 766,
+     "yes": 402,
+     "wrong": 51,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 51,
+     "pairs_replayed": 1229
+    }
+   },
+   "overrides": 202
+  },
+  "bbob": {
+   "paired": {
+    "v31": [
+     37,
+     37,
+     694
+    ],
+    "v32": [
+     46,
+     41,
+     681
+    ],
+    "ordinal": [
+     37,
+     37,
+     694
+    ],
+    "direct": [
+     360,
+     60,
+     348
+    ],
+    "reuse": [
+     359,
+     59,
+     350
+    ],
+    "verify": [
+     67,
+     46,
+     655
+    ],
+    "local": [
+     355,
+     206,
+     207
+    ],
+    "original": [
+     407,
+     162,
+     199
+    ],
+    "near": [
+     363,
+     240,
+     165
+    ],
+    "equal": [
+     428,
+     136,
+     204
+    ],
+    "unconditional": [
+     258,
+     406,
+     104
+    ],
+    "forget": [
+     233,
+     120,
+     415
+    ]
+   },
+   "regimes": [
+    [
+     0,
+     0,
+     384
+    ],
+    [
+     37,
+     37,
+     310
+    ]
+   ],
+   "paid": {
+    "1_0": {
+     "original": [
+      259,
+      389,
+      120
+     ],
+     "near": [
+      212,
+      455,
+      101
+     ],
+     "equal": [
+      268,
+      380,
+      120
+     ],
+     "unconditional": [
+      173,
+      533,
+      62
+     ],
+     "forget": [
+      124,
+      397,
+      247
+     ]
+    },
+    "2_0": {
+     "original": [
+      340,
+      262,
+      166
+     ],
+     "near": [
+      289,
+      335,
+      144
+     ],
+     "equal": [
+      344,
+      258,
+      166
+     ],
+     "unconditional": [
+      218,
+      468,
+      82
+     ],
+     "forget": [
+      181,
+      252,
+      335
+     ]
+    },
+    "2_1": {
+     "original": [
+      326,
+      289,
+      153
+     ],
+     "near": [
+      286,
+      360,
+      122
+     ],
+     "equal": [
+      352,
+      258,
+      158
+     ],
+     "unconditional": [
+      213,
+      471,
+      84
+     ],
+     "forget": [
+      176,
+      265,
+      327
+     ]
+    },
+    "4_0": {
+     "original": [
+      378,
+      206,
+      184
+     ],
+     "near": [
+      333,
+      281,
+      154
+     ],
+     "equal": [
+      384,
+      202,
+      182
+     ],
+     "unconditional": [
+      235,
+      441,
+      92
+     ],
+     "forget": [
+      204,
+      197,
+      367
+     ]
+    },
+    "4_1": {
+     "original": [
+      361,
+      231,
+      176
+     ],
+     "near": [
+      325,
+      300,
+      143
+     ],
+     "equal": [
+      383,
+      204,
+      181
+     ],
+     "unconditional": [
+      229,
+      443,
+      96
+     ],
+     "forget": [
+      207,
+      190,
+      371
+     ]
+    },
+    "4_2": {
+     "original": [
+      369,
+      218,
+      181
+     ],
+     "near": [
+      319,
+      294,
+      155
+     ],
+     "equal": [
+      388,
+      192,
+      188
+     ],
+     "unconditional": [
+      241,
+      433,
+      94
+     ],
+     "forget": [
+      210,
+      175,
+      383
+     ]
+    },
+    "4_3": {
+     "original": [
+      372,
+      220,
+      176
+     ],
+     "near": [
+      324,
+      300,
+      144
+     ],
+     "equal": [
+      397,
+      190,
+      181
+     ],
+     "unconditional": [
+      242,
+      434,
+      92
+     ],
+     "forget": [
+      202,
+      195,
+      371
+     ]
+    }
+   },
+   "ballots": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false,
+    "judge0": false,
+    "judge1": false,
+    "judge2": false,
+    "judge3": false,
+    "judge4": false,
+    "reset0": true,
+    "reset1": true,
+    "reset2": true,
+    "reset3": false
+   },
+   "safeguards": {
+    "stable_v31": false,
+    "changed_v31": false,
+    "near_1_0": false,
+    "original_1_0": false,
+    "near_2_0": false,
+    "original_2_0": true,
+    "near_2_1": false,
+    "original_2_1": true,
+    "near_4_0": true,
+    "original_4_0": true,
+    "near_4_1": true,
+    "original_4_1": true,
+    "near_4_2": true,
+    "original_4_2": true,
+    "near_4_3": true,
+    "original_4_3": true
+   },
+   "edited": {
+    "different": 758,
+    "accepted_now": 503,
+    "lost_same": 115,
+    "lost_other": 151,
+    "lost_either": 216,
+    "lost_after_two": 101,
+    "passed_two": 388,
+    "always": 287,
+    "now_hidden_conflict": 34,
+    "incompatible": 115
+   },
+   "rules": {
+    "balanced": {
+     "n": 758,
+     "yes": 388,
+     "wrong": 101,
+     "miss": 0,
+     "joint_failure": 19,
+     "switched_failure": 101,
+     "pairs_replayed": 1261
+    },
+    "cautious": {
+     "n": 758,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 287,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    },
+    "unpaid": {
+     "n": 758,
+     "yes": 360,
+     "wrong": 146,
+     "miss": 73,
+     "joint_failure": 26,
+     "switched_failure": 105,
+     "pairs_replayed": 0
+    },
+    "prefix0": {
+     "n": 758,
+     "yes": 758,
+     "wrong": 471,
+     "miss": 0,
+     "joint_failure": 115,
+     "switched_failure": 296,
+     "pairs_replayed": 0
+    },
+    "prefix1": {
+     "n": 758,
+     "yes": 503,
+     "wrong": 216,
+     "miss": 0,
+     "joint_failure": 34,
+     "switched_failure": 151,
+     "pairs_replayed": 758
+    },
+    "prefix2": {
+     "n": 758,
+     "yes": 388,
+     "wrong": 101,
+     "miss": 0,
+     "joint_failure": 19,
+     "switched_failure": 101,
+     "pairs_replayed": 1261
+    }
+   },
+   "overrides": 101
+  },
+  "cuts": {
+   "paired": {
+    "v31": [
+     0,
+     0,
+     192
+    ],
+    "v32": [
+     0,
+     0,
+     192
+    ],
+    "ordinal": [
+     0,
+     0,
+     192
+    ],
+    "direct": [
+     30,
+     0,
+     162
+    ],
+    "reuse": [
+     30,
+     0,
+     162
+    ],
+    "verify": [
+     0,
+     0,
+     192
+    ],
+    "local": [
+     34,
+     12,
+     146
+    ],
+    "original": [
+     35,
+     10,
+     147
+    ],
+    "near": [
+     32,
+     12,
+     148
+    ],
+    "equal": [
+     32,
+     9,
+     151
+    ],
+    "unconditional": [
+     43,
+     0,
+     149
+    ],
+    "forget": [
+     22,
+     2,
+     168
+    ]
+   },
+   "regimes": [
+    [
+     0,
+     0,
+     96
+    ],
+    [
+     0,
+     0,
+     96
+    ]
+   ],
+   "paid": {
+    "1_0": {
+     "original": [
+      27,
+      19,
+      146
+     ],
+     "near": [
+      20,
+      22,
+      150
+     ],
+     "equal": [
+      28,
+      21,
+      143
+     ],
+     "unconditional": [
+      32,
+      18,
+      142
+     ],
+     "forget": [
+      7,
+      22,
+      163
+     ]
+    },
+    "2_0": {
+     "original": [
+      31,
+      12,
+      149
+     ],
+     "near": [
+      26,
+      12,
+      154
+     ],
+     "equal": [
+      32,
+      13,
+      147
+     ],
+     "unconditional": [
+      38,
+      10,
+      144
+     ],
+     "forget": [
+      12,
+      12,
+      168
+     ]
+    },
+    "2_1": {
+     "original": [
+      31,
+      17,
+      144
+     ],
+     "near": [
+      26,
+      22,
+      144
+     ],
+     "equal": [
+      28,
+      17,
+      147
+     ],
+     "unconditional": [
+      37,
+      8,
+      147
+     ],
+     "forget": [
+      17,
+      12,
+      163
+     ]
+    },
+    "4_0": {
+     "original": [
+      33,
+      10,
+      149
+     ],
+     "near": [
+      30,
+      12,
+      150
+     ],
+     "equal": [
+      32,
+      9,
+      151
+     ],
+     "unconditional": [
+      42,
+      2,
+      148
+     ],
+     "forget": [
+      16,
+      6,
+      170
+     ]
+    },
+    "4_1": {
+     "original": [
+      35,
+      14,
+      143
+     ],
+     "near": [
+      32,
+      16,
+      144
+     ],
+     "equal": [
+      32,
+      13,
+      147
+     ],
+     "unconditional": [
+      43,
+      4,
+      145
+     ],
+     "forget": [
+      20,
+      8,
+      164
+     ]
+    },
+    "4_2": {
+     "original": [
+      33,
+      12,
+      147
+     ],
+     "near": [
+      28,
+      12,
+      152
+     ],
+     "equal": [
+      32,
+      13,
+      147
+     ],
+     "unconditional": [
+      39,
+      8,
+      145
+     ],
+     "forget": [
+      18,
+      8,
+      166
+     ]
+    },
+    "4_3": {
+     "original": [
+      31,
+      13,
+      148
+     ],
+     "near": [
+      26,
+      18,
+      148
+     ],
+     "equal": [
+      28,
+      13,
+      151
+     ],
+     "unconditional": [
+      37,
+      4,
+      151
+     ],
+     "forget": [
+      19,
+      6,
+      167
+     ]
+    }
+   },
+   "ballots": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false,
+    "judge0": false,
+    "judge1": false,
+    "judge2": false,
+    "judge3": false,
+    "judge4": false,
+    "reset0": false,
+    "reset1": false,
+    "reset2": false,
+    "reset3": false
+   },
+   "safeguards": {
+    "stable_v31": false,
+    "changed_v31": false,
+    "near_1_0": false,
+    "original_1_0": true,
+    "near_2_0": true,
+    "original_2_0": true,
+    "near_2_1": true,
+    "original_2_1": true,
+    "near_4_0": true,
+    "original_4_0": true,
+    "near_4_1": true,
+    "original_4_1": true,
+    "near_4_2": true,
+    "original_4_2": true,
+    "near_4_3": true,
+    "original_4_3": true
+   },
+   "edited": {
+    "different": 220,
+    "accepted_now": 196,
+    "lost_same": 2,
+    "lost_other": 5,
+    "lost_either": 7,
+    "lost_after_two": 5,
+    "passed_two": 194,
+    "always": 189,
+    "now_hidden_conflict": 0,
+    "incompatible": 4
+   },
+   "rules": {
+    "balanced": {
+     "n": 220,
+     "yes": 194,
+     "wrong": 5,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 5,
+     "pairs_replayed": 416
+    },
+    "cautious": {
+     "n": 220,
+     "yes": 4,
+     "wrong": 0,
+     "miss": 185,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    },
+    "unpaid": {
+     "n": 220,
+     "yes": 113,
+     "wrong": 1,
+     "miss": 77,
+     "joint_failure": 0,
+     "switched_failure": 1,
+     "pairs_replayed": 0
+    },
+    "prefix0": {
+     "n": 220,
+     "yes": 220,
+     "wrong": 31,
+     "miss": 0,
+     "joint_failure": 4,
+     "switched_failure": 9,
+     "pairs_replayed": 0
+    },
+    "prefix1": {
+     "n": 220,
+     "yes": 196,
+     "wrong": 7,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 5,
+     "pairs_replayed": 220
+    },
+    "prefix2": {
+     "n": 220,
+     "yes": 194,
+     "wrong": 5,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 5,
+     "pairs_replayed": 416
+    }
+   },
+   "overrides": 0
+  },
+  "routes": {
+   "paired": {
+    "v31": [
+     4,
+     1,
+     187
+    ],
+    "v32": [
+     6,
+     3,
+     183
+    ],
+    "ordinal": [
+     0,
+     1,
+     191
+    ],
+    "direct": [
+     81,
+     6,
+     105
+    ],
+    "reuse": [
+     81,
+     7,
+     104
+    ],
+    "verify": [
+     16,
+     2,
+     174
+    ],
+    "local": [
+     143,
+     16,
+     33
+    ],
+    "original": [
+     140,
+     19,
+     33
+    ],
+    "near": [
+     137,
+     24,
+     31
+    ],
+    "equal": [
+     142,
+     13,
+     37
+    ],
+    "unconditional": [
+     145,
+     9,
+     38
+    ],
+    "forget": [
+     59,
+     22,
+     111
+    ]
+   },
+   "regimes": [
+    [
+     0,
+     1,
+     95
+    ],
+    [
+     4,
+     0,
+     92
+    ]
+   ],
+   "paid": {
+    "1_0": {
+     "original": [
+      99,
+      72,
+      21
+     ],
+     "near": [
+      95,
+      80,
+      17
+     ],
+     "equal": [
+      95,
+      71,
+      26
+     ],
+     "unconditional": [
+      106,
+      61,
+      25
+     ],
+     "forget": [
+      37,
+      82,
+      73
+     ]
+    },
+    "2_0": {
+     "original": [
+      124,
+      42,
+      26
+     ],
+     "near": [
+      119,
+      50,
+      23
+     ],
+     "equal": [
+      123,
+      38,
+      31
+     ],
+     "unconditional": [
+      130,
+      31,
+      31
+     ],
+     "forget": [
+      53,
+      50,
+      89
+     ]
+    },
+    "2_1": {
+     "original": [
+      115,
+      49,
+      28
+     ],
+     "near": [
+      113,
+      54,
+      25
+     ],
+     "equal": [
+      114,
+      46,
+      32
+     ],
+     "unconditional": [
+      121,
+      39,
+      32
+     ],
+     "forget": [
+      43,
+      54,
+      95
+     ]
+    },
+    "4_0": {
+     "original": [
+      135,
+      26,
+      31
+     ],
+     "near": [
+      129,
+      36,
+      27
+     ],
+     "equal": [
+      138,
+      18,
+      36
+     ],
+     "unconditional": [
+      143,
+      13,
+      36
+     ],
+     "forget": [
+      57,
+      33,
+      102
+     ]
+    },
+    "4_1": {
+     "original": [
+      130,
+      34,
+      28
+     ],
+     "near": [
+      123,
+      44,
+      25
+     ],
+     "equal": [
+      129,
+      30,
+      33
+     ],
+     "unconditional": [
+      132,
+      26,
+      34
+     ],
+     "forget": [
+      50,
+      41,
+      101
+     ]
+    },
+    "4_2": {
+     "original": [
+      129,
+      35,
+      28
+     ],
+     "near": [
+      127,
+      38,
+      27
+     ],
+     "equal": [
+      127,
+      33,
+      32
+     ],
+     "unconditional": [
+      132,
+      27,
+      33
+     ],
+     "forget": [
+      55,
+      39,
+      98
+     ]
+    },
+    "4_3": {
+     "original": [
+      125,
+      34,
+      33
+     ],
+     "near": [
+      127,
+      34,
+      31
+     ],
+     "equal": [
+      127,
+      29,
+      36
+     ],
+     "unconditional": [
+      134,
+      22,
+      36
+     ],
+     "forget": [
+      52,
+      35,
+      105
+     ]
+    }
+   },
+   "ballots": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false,
+    "judge0": false,
+    "judge1": false,
+    "judge2": false,
+    "judge3": false,
+    "judge4": false,
+    "reset0": true,
+    "reset1": true,
+    "reset2": true,
+    "reset3": true
+   },
+   "safeguards": {
+    "stable_v31": false,
+    "changed_v31": true,
+    "near_1_0": true,
+    "original_1_0": true,
+    "near_2_0": true,
+    "original_2_0": true,
+    "near_2_1": true,
+    "original_2_1": true,
+    "near_4_0": true,
+    "original_4_0": true,
+    "near_4_1": true,
+    "original_4_1": true,
+    "near_4_2": true,
+    "original_4_2": true,
+    "near_4_3": true,
+    "original_4_3": true
+   },
+   "edited": {
+    "different": 202,
+    "accepted_now": 145,
+    "lost_same": 40,
+    "lost_other": 48,
+    "lost_either": 73,
+    "lost_after_two": 33,
+    "passed_two": 105,
+    "always": 72,
+    "now_hidden_conflict": 8,
+    "incompatible": 38
+   },
+   "rules": {
+    "balanced": {
+     "n": 202,
+     "yes": 105,
+     "wrong": 33,
+     "miss": 0,
+     "joint_failure": 4,
+     "switched_failure": 33,
+     "pairs_replayed": 347
+    },
+    "cautious": {
+     "n": 202,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 72,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    },
+    "unpaid": {
+     "n": 202,
+     "yes": 126,
+     "wrong": 56,
+     "miss": 2,
+     "joint_failure": 12,
+     "switched_failure": 41,
+     "pairs_replayed": 0
+    },
+    "prefix0": {
+     "n": 202,
+     "yes": 202,
+     "wrong": 130,
+     "miss": 0,
+     "joint_failure": 38,
+     "switched_failure": 80,
+     "pairs_replayed": 0
+    },
+    "prefix1": {
+     "n": 202,
+     "yes": 145,
+     "wrong": 73,
+     "miss": 0,
+     "joint_failure": 8,
+     "switched_failure": 48,
+     "pairs_replayed": 202
+    },
+    "prefix2": {
+     "n": 202,
+     "yes": 105,
+     "wrong": 33,
+     "miss": 0,
+     "joint_failure": 4,
+     "switched_failure": 33,
+     "pairs_replayed": 347
+    }
+   },
+   "overrides": 1
+  }
+ }
+}
