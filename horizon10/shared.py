@@ -134,7 +134,11 @@ def analyze37(name, Z, b):
 
 
 if __name__ == "__main__":
-    a, b, _ = seed(Path(sys.argv[1]))
+    from .inputs37 import normalized
+
+    a, b = normalized()
+    if len(sys.argv) > 1:
+        assert (a, b) == seed(Path(sys.argv[1]))[:2]
     Z = bundles(a)
     for name in (334, 336, 341):
         put(ROOT / ("shared" + str(name) + ".json"), analyze37(name, Z, b))

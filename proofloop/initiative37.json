@@ -1,0 +1,47 @@
+{
+ "decide0_0": {
+  "sha": "96e70bae65326dce5b0cf9467d5e514c338d5e068f8d2967a3ccbf5b6303d7d1",
+  "utc": "2026-12-21T22:26:55.229070+00:00",
+  "text": "[0]"
+ },
+ "decide1_0": {
+  "sha": "400cbecc1e44ca5726da57e5d8899a0c844c754bb9cf542b2432b7773d752e48",
+  "utc": "2026-12-21T22:27:00.564145+00:00",
+  "text": "```json\n[1]\n```"
+ },
+ "decide1_1": {
+  "sha": "801b564568878235257ab5fca1ed68ae63119e586a661d69829a493f647a9e78",
+  "utc": "2026-12-21T22:27:06.041024+00:00",
+  "text": "```json\n[2]\n```"
+ },
+ "invent1_1": {
+  "sha": "315e5fa32c1b6d76717d7b2d1a7783c038dd6f51ed3bed250daed0136c435389",
+  "utc": "2026-12-21T22:27:11.513511+00:00",
+  "text": "def move(q,u,v): return [min(max(q[i], u[i]), v[i]) for i in range(len(q))]"
+ },
+ "decide2_0": {
+  "sha": "5c51595af1ed4944a55df61deb25152576a30fddf7b8072914054f5f17eefece",
+  "utc": "2026-12-21T22:27:16.950944+00:00",
+  "text": "```json\n[1]\n```"
+ },
+ "decide2_1": {
+  "sha": "b3c53961a6ccc97ce0cc08dbb17c60e38b6a3343bbd135df955c8b62566b408c",
+  "utc": "2026-12-21T22:27:22.213009+00:00",
+  "text": "```json\n[1]\n```"
+ },
+ "decide3_0": {
+  "sha": "3d4f8bfcc3e06d18ffdb7d2152dc04f2a8c649fda552bbe187374a8a7f5c38c3",
+  "utc": "2026-12-21T22:27:27.590877+00:00",
+  "text": "```json\n[1]\n```"
+ },
+ "decide3_1": {
+  "sha": "51354e21cee8cf752cf57173b7ef1674115f8cd2f0b092bc728557e43ff7a465",
+  "utc": "2026-12-21T22:27:33.190311+00:00",
+  "text": "```json\n[2]\n```"
+ },
+ "invent3_1": {
+  "sha": "6ab6188490a39362a65e96ab6a9a76932b9e89647a4a8f0e05fc779f73e1efd4",
+  "utc": "2026-12-21T22:27:39.028615+00:00",
+  "text": "```python\ndef move(q,u,v):\n    return [max(0, min(1000, q[i] + abs(u[i] - v[i]))) for i in range(len(q))]\n```"
+ }
+}

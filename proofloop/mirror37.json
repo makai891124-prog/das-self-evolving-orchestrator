@@ -1,0 +1,4842 @@
+{
+ "bits_halton": {
+  "counts": {
+   "native": {
+    "abs": [
+     81,
+     15,
+     4
+    ],
+    "router": [
+     79,
+     3,
+     18
+    ],
+    "retained": [
+     81,
+     15,
+     4
+    ],
+    "over_retained": [
+     12,
+     4,
+     84
+    ]
+   },
+   "mirror": {
+    "abs": [
+     30,
+     35,
+     35
+    ],
+    "router": [
+     23,
+     6,
+     71
+    ],
+    "retained": [
+     30,
+     35,
+     35
+    ],
+    "over_retained": [
+     30,
+     12,
+     58
+    ]
+   }
+  },
+  "records": [
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 6,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 3,
+    "flip": 0,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 6,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 6,
+    "t": 3,
+    "flip": 1,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 6,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 7,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 3,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 7,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 3,
+    "flip": 1,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 8,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 8,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 8,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 9,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 4,
+    "flip": 0,
+    "pick": 3,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 4,
+    "flip": 1,
+    "pick": 3,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 1,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 2,
+    "flip": 0,
+    "pick": 7,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 10,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 1,
+    "flip": 1,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 2,
+    "flip": 1,
+    "pick": 7,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 11,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 11,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 11,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 13,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 13,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 13,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 14,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 14,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 14,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 3,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 3,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 18,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 18,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 18,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 19,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 3,
+    "flip": 0,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 3,
+    "flip": 1,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 22,
+    "t": 1,
+    "flip": 0,
+    "pick": 0,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 22,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 22,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 22,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 22,
+    "t": 1,
+    "flip": 1,
+    "pick": 0,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 22,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": -1
+   },
+   {
+    "family": 22,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": -1
+   },
+   {
+    "family": 22,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": -1
+   },
+   {
+    "family": 23,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 23,
+    "t": 2,
+    "flip": 0,
+    "pick": 0,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 23,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 23,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 2,
+    "flip": 1,
+    "pick": 0,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 23,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 25,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 25,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 25,
+    "t": 3,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 25,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 25,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 25,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 25,
+    "t": 3,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 25,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   }
+  ]
+ },
+ "bits_random": {
+  "counts": {
+   "native": {
+    "abs": [
+     82,
+     15,
+     3
+    ],
+    "router": [
+     80,
+     3,
+     17
+    ],
+    "retained": [
+     82,
+     15,
+     3
+    ],
+    "over_retained": [
+     12,
+     3,
+     85
+    ]
+   },
+   "mirror": {
+    "abs": [
+     27,
+     38,
+     35
+    ],
+    "router": [
+     24,
+     6,
+     70
+    ],
+    "retained": [
+     27,
+     38,
+     35
+    ],
+    "over_retained": [
+     33,
+     8,
+     59
+    ]
+   }
+  },
+  "records": [
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 1,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 5,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 5,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 6,
+    "t": 1,
+    "flip": 0,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 1,
+    "flip": 1,
+    "pick": 8,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 6,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 6,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 7,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 7,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 7,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 8,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 8,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 8,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 8,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 9,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 4,
+    "flip": 0,
+    "pick": 3,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 9,
+    "t": 4,
+    "flip": 1,
+    "pick": 3,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 10,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 10,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 10,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 11,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 11,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 11,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 11,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 12,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 13,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 13,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 13,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 13,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 14,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 14,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 15,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 16,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 17,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 18,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 18,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 18,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 18,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 19,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 19,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 20,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 3,
+    "flip": 0,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 3,
+    "flip": 1,
+    "pick": 8,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 21,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 22,
+    "t": 1,
+    "flip": 0,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 22,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 22,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 22,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 22,
+    "t": 1,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 22,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": -1
+   },
+   {
+    "family": 22,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": -1
+   },
+   {
+    "family": 22,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": -1
+   },
+   {
+    "family": 23,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 23,
+    "t": 2,
+    "flip": 0,
+    "pick": 0,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 23,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 2,
+    "flip": 1,
+    "pick": 0,
+    "retained": 1,
+    "abs": 1,
+    "router": 0,
+    "over_retained": -1
+   },
+   {
+    "family": 23,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 23,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 24,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 1,
+    "abs": 1,
+    "router": 1,
+    "over_retained": 0
+   },
+   {
+    "family": 25,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 25,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 25,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 25,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 25,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   },
+   {
+    "family": 25,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 25,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 25,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": -1,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 1
+   }
+  ]
+ },
+ "cuts_halton": {
+  "counts": {
+   "native": {
+    "abs": [
+     1,
+     8,
+     7
+    ],
+    "router": [
+     0,
+     1,
+     15
+    ],
+    "retained": [
+     0,
+     0,
+     16
+    ],
+    "over_retained": [
+     0,
+     1,
+     15
+    ]
+   },
+   "mirror": {
+    "abs": [
+     1,
+     8,
+     7
+    ],
+    "router": [
+     0,
+     1,
+     15
+    ],
+    "retained": [
+     0,
+     0,
+     16
+    ],
+    "over_retained": [
+     0,
+     1,
+     15
+    ]
+   }
+  },
+  "records": [
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 0,
+    "pick": 5,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 0,
+    "pick": 8,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 1,
+    "pick": 5,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 1,
+    "pick": 8,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   }
+  ]
+ },
+ "cuts_random": {
+  "counts": {
+   "native": {
+    "abs": [
+     1,
+     8,
+     7
+    ],
+    "router": [
+     0,
+     1,
+     15
+    ],
+    "retained": [
+     0,
+     0,
+     16
+    ],
+    "over_retained": [
+     0,
+     1,
+     15
+    ]
+   },
+   "mirror": {
+    "abs": [
+     1,
+     8,
+     7
+    ],
+    "router": [
+     0,
+     1,
+     15
+    ],
+    "retained": [
+     0,
+     0,
+     16
+    ],
+    "over_retained": [
+     0,
+     1,
+     15
+    ]
+   }
+  },
+  "records": [
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 0,
+    "pick": 3,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 2,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": -1,
+    "router": -1,
+    "over_retained": -1
+   },
+   {
+    "family": 1,
+    "t": 3,
+    "flip": 1,
+    "pick": 3,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 1,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 0,
+    "pick": 5,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 2,
+    "flip": 1,
+    "pick": 5,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 2,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 3,
+    "t": 4,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 0,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 0,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 1,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 2,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 3,
+    "flip": 1,
+    "pick": 6,
+    "retained": 0,
+    "abs": -1,
+    "router": 0,
+    "over_retained": 0
+   },
+   {
+    "family": 4,
+    "t": 4,
+    "flip": 1,
+    "pick": 1,
+    "retained": 0,
+    "abs": 0,
+    "router": 0,
+    "over_retained": 0
+   }
+  ]
+ }
+}

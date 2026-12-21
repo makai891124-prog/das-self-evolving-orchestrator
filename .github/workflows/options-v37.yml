@@ -32,7 +32,7 @@ jobs:
           python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           python -m pip install --only-binary=:all: ioh==0.4.2
-          python -B -m horizon10.shared "$RUNNER_TEMP/input.txt"
+          python -B -m horizon10.shared
           git diff --exit-code -- horizon10
       - name: Verify zero-import lemmas
         run: |
@@ -96,6 +96,10 @@ jobs:
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           python -m pip install --only-binary=:all: ioh==0.4.2
           python -B -m proofloop.options.blind bbob "$RUNNER_TEMP/new"
+          mkdir -p "$RUNNER_TEMP/old"
+          python -B -m proofloop.initiative37 "$RUNNER_TEMP/old"
+          python -B -m proofloop.relabel37 "$RUNNER_TEMP/old"
+          python -B -m proofloop.names37 "$RUNNER_TEMP/old"
           git diff --exit-code -- proofloop
   bits:
     runs-on: ubuntu-24.04
@@ -157,4 +161,5 @@ jobs:
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           python -m pip install --only-binary=:all: ioh==0.4.2
           python -B -m proofloop.options.blind cuts "$RUNNER_TEMP/new"
+          python -B -m proofloop.mirror37
           git diff --exit-code -- proofloop

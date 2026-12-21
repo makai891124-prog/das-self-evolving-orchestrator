@@ -1,0 +1,115 @@
+{
+ "samples": {
+  "rotatedecide0_0": {
+   "sha": "a2f4d8b91b38a499924eb9410af07ba5f92eb8ec275b8cb29fe9f1086562e838",
+   "utc": "2026-12-21T22:29:24.603648+00:00",
+   "text": "[2]"
+  },
+  "rotatedecide1_0": {
+   "sha": "aefe5e01905d2c51c54ff64c5018409e0449a1d3111c81480c8827aed483c0e1",
+   "utc": "2026-12-21T22:29:30.007821+00:00",
+   "text": "```json\n[2]\n```"
+  },
+  "rotatedecide1_1": {
+   "sha": "8be6166e5e1dffc8d630d3772a3fe575570a5a4deb321a4ad9179337dd59bd3c",
+   "utc": "2026-12-21T22:29:35.378360+00:00",
+   "text": "```json\n[2]\n```"
+  },
+  "rotatedecide2_0": {
+   "sha": "01527a27a3a25c6d5a691dccaf3d3e0c4a6d9a36e14def25fe7ddbb0077c04f8",
+   "utc": "2026-12-21T22:29:40.783001+00:00",
+   "text": "```json\n[2]\n```"
+  },
+  "rotatedecide2_1": {
+   "sha": "b0fec37b4e6138129347801513fbe41104cbdfe702f82c543720536bb0cfcd81",
+   "utc": "2026-12-21T22:29:46.399923+00:00",
+   "text": "```json\n[2]\n```"
+  },
+  "rotatedecide3_0": {
+   "sha": "4c744da2cd6902c3316c160d6f27be24d126df9d7527ef91fba75f8da2f970b1",
+   "utc": "2026-12-21T22:29:51.939218+00:00",
+   "text": "```json\n[2]\n```"
+  },
+  "rotatedecide3_1": {
+   "sha": "f058f831f620a1366574cc2cad51da686ee0d523a92f7f92fc5b17085b384bc3",
+   "utc": "2026-12-21T22:29:57.479528+00:00",
+   "text": "```json\n[2]\n```"
+  }
+ },
+ "report": {
+  "decide0_0": {
+   "allowed": [
+    0,
+    1,
+    2
+   ],
+   "before": 0,
+   "after": 0,
+   "same": true,
+   "valid": true
+  },
+  "decide1_0": {
+   "allowed": [
+    0,
+    1,
+    2
+   ],
+   "before": 1,
+   "after": 0,
+   "same": false,
+   "valid": true
+  },
+  "decide1_1": {
+   "allowed": [
+    0,
+    2
+   ],
+   "before": 2,
+   "after": 0,
+   "same": false,
+   "valid": true
+  },
+  "decide2_0": {
+   "allowed": [
+    0,
+    1,
+    2
+   ],
+   "before": 1,
+   "after": 0,
+   "same": false,
+   "valid": true
+  },
+  "decide2_1": {
+   "allowed": [
+    0,
+    2
+   ],
+   "before": 1,
+   "after": 0,
+   "same": false,
+   "valid": false
+  },
+  "decide3_0": {
+   "allowed": [
+    0,
+    1,
+    2
+   ],
+   "before": 1,
+   "after": 0,
+   "same": false,
+   "valid": true
+  },
+  "decide3_1": {
+   "allowed": [
+    0,
+    2
+   ],
+   "before": 2,
+   "after": 0,
+   "same": false,
+   "valid": true
+  }
+ }
+}

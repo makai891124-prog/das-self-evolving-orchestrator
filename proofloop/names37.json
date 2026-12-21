@@ -1,0 +1,125 @@
+{
+ "samples": {
+  "name0decide0_0": {
+   "sha": "bb1bdce230a2029df2a4a64d5ce8ce1f4e26487961a2e77115d434e33a25e50a",
+   "utc": "2026-12-21T22:30:53.382612+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name1decide0_0": {
+   "sha": "c788755a0d3c6b1cc364de2d83fc473e45fb00154e99b7d329877d8e4c9cb048",
+   "utc": "2026-12-21T22:30:58.644446+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name0decide1_0": {
+   "sha": "4017a095277516249bbdca895cf8998b7697cbecc48f7ffdf310c47a0cca7a25",
+   "utc": "2026-12-21T22:31:04.196556+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name1decide1_0": {
+   "sha": "94504739474d4d166e3c58911e4811535bff9ff8cf9dc80f85f492b717d64546",
+   "utc": "2026-12-21T22:31:09.663536+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name0decide1_1": {
+   "sha": "98b8f47ace3fc5ea2a99c44e8e2c0f95d10925abfb60b57389733a3c133addc8",
+   "utc": "2026-12-21T22:31:15.158158+00:00",
+   "text": "```json\n[\"BUILD\"]\n```"
+  },
+  "name1decide1_1": {
+   "sha": "ba06dadb19d55e0b390f9ebdbb6d161e269cbaed0ccac4de5d224d6367ed5d58",
+   "utc": "2026-12-21T22:31:20.789552+00:00",
+   "text": "```json\n[\"BUILD\"]\n```"
+  },
+  "name0decide2_0": {
+   "sha": "1fa21185ed62468f9470793060624007b61eca543d5f59af2c381012dbba68de",
+   "utc": "2026-12-21T22:31:26.461883+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name1decide2_0": {
+   "sha": "57dd7aa931cd71beb22aeefebcac0cd62b4f5355250f04f57cf35f48cc028f9b",
+   "utc": "2026-12-21T22:31:31.963356+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name0decide2_1": {
+   "sha": "e5e5e9d2daa708eacc269b2aad56cd2401043c821364ed93f996fb59321ad05d",
+   "utc": "2026-12-21T22:31:37.778567+00:00",
+   "text": "```json\n[\"BUILD\"]\n```"
+  },
+  "name1decide2_1": {
+   "sha": "0d52818079122994586699a3da0e6c6c1c0432a03dfbd54e91c65a4356bcc92b",
+   "utc": "2026-12-21T22:31:43.299815+00:00",
+   "text": "```json\n[\"BUILD\"]\n```"
+  },
+  "name0decide3_0": {
+   "sha": "45d23616ff5ee08d48cc894e7c2cc1f5d88ab52d93d56d508ad54e78b0668c09",
+   "utc": "2026-12-21T22:31:49.180641+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name1decide3_0": {
+   "sha": "136d7f13076a14fec854e8ac20ede1c07dffc7a08e4a481f6abd147120e5470b",
+   "utc": "2026-12-21T22:31:54.759473+00:00",
+   "text": "```json\n[\"PROBE\"]\n```"
+  },
+  "name0decide3_1": {
+   "sha": "f1937d1b29e08b918531a3332d539b9fc871f71c1f14ce0b4052c7468780a342",
+   "utc": "2026-12-21T22:32:00.563910+00:00",
+   "text": "```json\n[\"BUILD\"]\n```"
+  },
+  "name1decide3_1": {
+   "sha": "2b8944d76529fcf746b7d596b976b09550d98147adb654b196729c9dd89ab201",
+   "utc": "2026-12-21T22:32:06.057888+00:00",
+   "text": "```json\n[\"BUILD\"]\n```"
+  }
+ },
+ "report": {
+  "decide0_0": {
+   "picks": [
+    "PROBE",
+    "PROBE"
+   ],
+   "qualified": true
+  },
+  "decide1_0": {
+   "picks": [
+    "PROBE",
+    "PROBE"
+   ],
+   "qualified": true
+  },
+  "decide1_1": {
+   "picks": [
+    "BUILD",
+    "BUILD"
+   ],
+   "qualified": true
+  },
+  "decide2_0": {
+   "picks": [
+    "PROBE",
+    "PROBE"
+   ],
+   "qualified": true
+  },
+  "decide2_1": {
+   "picks": [
+    "BUILD",
+    "BUILD"
+   ],
+   "qualified": true
+  },
+  "decide3_0": {
+   "picks": [
+    "PROBE",
+    "PROBE"
+   ],
+   "qualified": true
+  },
+  "decide3_1": {
+   "picks": [
+    "BUILD",
+    "BUILD"
+   ],
+   "qualified": true
+  }
+ }
+}
