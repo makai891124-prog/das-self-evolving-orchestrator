@@ -1,0 +1,102 @@
+{
+ "experiment0": {
+  "sha": "9cd85b9432e9247f545bec046dd5b26651e2c47c123600b03f736256b3c72e24",
+  "utc": "2026-12-21T06:02:05.623813+00:00",
+  "text": "```json\n[\n    1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048\n]\n```"
+ },
+ "erase0": {
+  "sha": "426a51cbbd78e876d7bac009f9af3c7ed4be7e5dfb70522c968edfbbd8d7b421",
+  "utc": "2026-12-21T06:02:11.927103+00:00",
+  "text": "```json\n[3, 5, 1, 6, 4, 2, 7, 0, 8]\n```"
+ },
+ "conservative0": {
+  "sha": "0fe422f095c4531743191781d536fba7bf68fa06c51eb8f2622a5c2402ce7867",
+  "utc": "2026-12-21T06:02:18.648415+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "recall0": {
+  "sha": "d274af36fe761a8123d5aecf029d2bce07e04be188527d8f59706e2d952573ab",
+  "utc": "2026-12-21T06:02:25.262365+00:00",
+  "text": "```python\ndef ask(x, y, a, b, t, r, c, h, d, k):\n    if x == y == a == b == c == h == 0:\n        return 0\n    if k == 0 and (t != r or d != 0):\n        return 1\n    if t != r:\n        return 1\n    if d != 0:\n        return 1\n    if a != b:\n        return 1\n    return 0\n```"
+ },
+ "rewrite0": {
+  "sha": "d98ca46f2f063492e3b8717ecb890b2507cb546a1d7bbda68c2925474e54559b",
+  "utc": "2026-12-21T06:02:31.655969+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    elif x == y and a == b and t == r and c == h and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "experiment1": {
+  "sha": "4c6cd7cdac3a00a8019b04d2671142786a5c005eeaad778e8fcb06389d1893ed",
+  "utc": "2026-12-21T06:02:39.717871+00:00",
+  "text": "```json\n[\n    16, 32, 160, 80, 1, 8, 10, 16, 32, 160, 80, 1\n]\n```"
+ },
+ "erase1": {
+  "sha": "b7253518de21c26a8a232fcc7cda03dcc2c39d22188e93e3bae22b53ce0772fd",
+  "utc": "2026-12-21T06:02:45.461018+00:00",
+  "text": "```json\n[2, 3, 4, 5, 6, 7, 8, 0, 1]\n```"
+ },
+ "conservative1": {
+  "sha": "5a33ff81260a9e3b73e5b66da74fd541f750139674a7729a731dfde121ff5275",
+  "utc": "2026-12-21T06:02:51.184088+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "recall1": {
+  "sha": "503030134b3cdd2d4837393edd672963393cffad9f41c5054e7bfe0f380221fb",
+  "utc": "2026-12-21T06:02:56.945299+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "rewrite1": {
+  "sha": "509df57c32e09cf5432e1b89f7f397f43bbbe04c47ade0e854c8aee3c151f129",
+  "utc": "2026-12-21T06:03:02.748128+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "experiment2": {
+  "sha": "b65a7d47e34308e6e32fa76655c7575707c3e7e8eefc6f8989b60048ce6d5411",
+  "utc": "2026-12-21T06:03:10.727474+00:00",
+  "text": "```json\n[1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048]\n```"
+ },
+ "erase2": {
+  "sha": "abcf587c78a33593e4a8c9e70a2cf4deeb191d2e54ddc8f7d46547f2d629d329",
+  "utc": "2026-12-21T06:03:16.751588+00:00",
+  "text": "```json\n[3, 4, 5, 6, 7, 0, 1, 2, 8]\n```"
+ },
+ "conservative2": {
+  "sha": "600d9a2cbefd62c4327df43d55ed8fb8d71f4b4f308f7b975f76ea37b9ee423b",
+  "utc": "2026-12-21T06:03:23.018497+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "recall2": {
+  "sha": "2f85c239ca661d4a7fad11f73c93520b01b3a8be30587ff8a3a3578309ca4cf3",
+  "utc": "2026-12-21T06:03:29.351298+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "rewrite2": {
+  "sha": "5c22b232bcdfe26cd64b9652eed001b2845ecec7abb16185ba587ec1475514f9",
+  "utc": "2026-12-21T06:03:35.348785+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "experiment3": {
+  "sha": "69c5d6aa8b7b2e2f0dbe38d41c8f1f3673d2d9c8123a56ac654878d42ca59cc4",
+  "utc": "2026-12-21T06:03:43.265498+00:00",
+  "text": "```json\n[16, 32, 160, 1, 8, 80, 10, 17, 24, 2, 4, 8]\n```"
+ },
+ "erase3": {
+  "sha": "4bdfb188a07ed18c4a081b0b53a78e62b782c4d2e3186fe1318e9c7e3f1b0da1",
+  "utc": "2026-12-21T06:03:49.067380+00:00",
+  "text": "```json\n[3, 7, 5, 1, 6, 2, 4, 8, 0]\n```"
+ },
+ "conservative3": {
+  "sha": "cd5925212be9b652acf7e18b4cc8d46e60d75aa5e977cfb227b637ac5f70dddb",
+  "utc": "2026-12-21T06:03:54.995741+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "recall3": {
+  "sha": "58d8987c02ad74b9baacfd493663703dd4a96b0f660ee4c93edc87dd70554ec5",
+  "utc": "2026-12-21T06:04:01.471926+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    elif x == 88 and y == 174 and a == 8 and b == 0 and t == 1 and r == 1 and c == 0 and h == 0 and d == 1:\n        return 0\n    else:\n        return 1\n```"
+ },
+ "rewrite3": {
+  "sha": "092ac7a0ef5497d22018b9e37a0bfb49b66444129f110c5ab656499377611f30",
+  "utc": "2026-12-21T06:04:07.419650+00:00",
+  "text": "```python\ndef ask(x,y,a,b,t,r,c,h,d,k):\n    if x == y == a == b == 0 and t == r == 0 and c == h == 0 and d == 0:\n        return 0\n    else:\n        return 1\n```"
+ }
+}

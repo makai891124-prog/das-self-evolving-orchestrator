@@ -1,0 +1,450 @@
+{
+ "r": {
+  "trials": {
+   "cube": {
+    "n": 64512,
+    "same": 2583,
+    "reuse": 24156,
+    "certified": 24706,
+    "changed_inputs": 61929,
+    "saved_on_changed": 21573
+   },
+   "unseen_masks": {
+    "n": 60732,
+    "same": 1630,
+    "reuse": 21856,
+    "certified": 22406,
+    "changed_inputs": 59102,
+    "saved_on_changed": 20226
+   },
+   "program": {
+    "requested": 62016,
+    "unnecessary": 37854,
+    "miss": 544,
+    "fallback": 38404,
+    "miss_after_cache": 0
+   },
+   "suffix": {
+    "trials": 504,
+    "immediate": 136,
+    "scheduled_calls": 19,
+    "online_reuse": 490,
+    "visits": 1486,
+    "post": 20311,
+    "eager_calls": 1471,
+    "online_deferred": 977,
+    "refuted": 275,
+    "new_value": 275,
+    "cold_refuted": 180,
+    "late_same": 93,
+    "online_unknown": 5,
+    "delayed": 6,
+    "lost_lead": 15,
+    "online_rechecked": 14
+   },
+   "sample": {
+    "refuted": [
+     4,
+     27,
+     1,
+     [
+      -3191,
+      -3191,
+      4599000
+     ]
+    ]
+   }
+  },
+  "old": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -127606,
+   "apparent": -127606
+  },
+  "proof": {
+   "design": [
+    [
+     -1,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     -1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "plans": {
+    "actor": [
+     -1,
+     0,
+     1,
+     0
+    ],
+    "reference": [
+     -1,
+     1,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "s": {
+  "trials": {
+   "cube": {
+    "n": 64512,
+    "same": 2085,
+    "reuse": 24248,
+    "certified": 24898,
+    "changed_inputs": 62427,
+    "saved_on_changed": 22163
+   },
+   "unseen_masks": {
+    "n": 60732,
+    "same": 1201,
+    "reuse": 21950,
+    "certified": 22600,
+    "changed_inputs": 59531,
+    "saved_on_changed": 20749
+   },
+   "program": {
+    "requested": 62520,
+    "unnecessary": 38070,
+    "miss": 448,
+    "fallback": 38720,
+    "miss_after_cache": 0
+   },
+   "suffix": {
+    "trials": 504,
+    "immediate": 136,
+    "scheduled_calls": 16,
+    "online_reuse": 493,
+    "visits": 1295,
+    "post": 20281,
+    "eager_calls": 1281,
+    "online_deferred": 786,
+    "refuted": 273,
+    "new_value": 273,
+    "cold_refuted": 180,
+    "late_same": 95,
+    "online_unknown": 5,
+    "online_rechecked": 11,
+    "delayed": 5,
+    "lost_lead": 14
+   },
+   "sample": {
+    "refuted": [
+     4,
+     27,
+     1,
+     [
+      -5072,
+      -5072,
+      5373684
+     ]
+    ]
+   }
+  },
+  "old": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -1149611,
+   "apparent": -1149611
+  },
+  "proof": {
+   "design": [
+    [
+     -1,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     -1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "plans": {
+    "actor": [
+     -1,
+     0,
+     1,
+     0
+    ],
+    "reference": [
+     -1,
+     1,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "p": {
+  "trials": {
+   "cube": {
+    "n": 64512,
+    "same": 2663,
+    "reuse": 23920,
+    "certified": 24444,
+    "changed_inputs": 61849,
+    "saved_on_changed": 21257
+   },
+   "unseen_masks": {
+    "n": 60732,
+    "same": 1695,
+    "reuse": 21633,
+    "certified": 22157,
+    "changed_inputs": 59037,
+    "saved_on_changed": 19938
+   },
+   "program": {
+    "requested": 61916,
+    "unnecessary": 38016,
+    "miss": 544,
+    "fallback": 38540,
+    "miss_after_cache": 0
+   },
+   "suffix": {
+    "trials": 504,
+    "immediate": 138,
+    "scheduled_calls": 17,
+    "online_reuse": 491,
+    "visits": 1371,
+    "post": 20539,
+    "eager_calls": 1367,
+    "online_deferred": 863,
+    "refuted": 268,
+    "new_value": 268,
+    "cold_refuted": 178,
+    "late_same": 98,
+    "online_unknown": 4,
+    "online_rechecked": 13,
+    "delayed": 4,
+    "lost_lead": 4
+   },
+   "sample": {
+    "refuted": [
+     4,
+     27,
+     1,
+     [
+      0,
+      0,
+      6546665
+     ]
+    ]
+   }
+  },
+  "old": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -45650,
+   "apparent": -45650
+  },
+  "proof": {
+   "design": [
+    [
+     -1,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     -1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "plans": {
+    "actor": [
+     -1,
+     0,
+     1,
+     0
+    ],
+    "reference": [
+     -1,
+     1,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "confirmation": {
+  "trials": {
+   "cube": {
+    "n": 64512,
+    "same": 2424,
+    "reuse": 23892,
+    "certified": 24546,
+    "changed_inputs": 62088,
+    "saved_on_changed": 21468
+   },
+   "unseen_masks": {
+    "n": 60732,
+    "same": 1501,
+    "reuse": 21616,
+    "certified": 22270,
+    "changed_inputs": 59231,
+    "saved_on_changed": 20115
+   },
+   "program": {
+    "requested": 62234,
+    "unnecessary": 38200,
+    "miss": 512,
+    "fallback": 38854,
+    "miss_after_cache": 0
+   },
+   "suffix": {
+    "trials": 504,
+    "immediate": 137,
+    "scheduled_calls": 20,
+    "online_reuse": 492,
+    "visits": 1384,
+    "post": 20397,
+    "eager_calls": 1357,
+    "online_deferred": 872,
+    "refuted": 260,
+    "new_value": 260,
+    "cold_refuted": 166,
+    "late_same": 107,
+    "online_unknown": 8,
+    "online_rechecked": 12,
+    "delayed": 2,
+    "lost_lead": 27
+   },
+   "sample": {
+    "refuted": [
+     4,
+     27,
+     1,
+     [
+      -42986,
+      -42986,
+      6667620
+     ]
+    ]
+   }
+  },
+  "old": {
+   "n": 6,
+   "paid": 0,
+   "masked": 222,
+   "moved": 6,
+   "original": 0,
+   "fixed": 0,
+   "lost": 6,
+   "witnessed": 6,
+   "gain": 0,
+   "shift": -259815,
+   "apparent": -259815
+  },
+  "proof": {
+   "design": [
+    [
+     -1,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     -1
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "plans": {
+    "actor": [
+     -1,
+     0,
+     1,
+     0
+    ],
+    "reference": [
+     -1,
+     1,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}
