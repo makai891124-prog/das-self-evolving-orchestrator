@@ -1,0 +1,154 @@
+{
+ "bits": {
+  "6_halton": {
+   "direct": 4241708700,
+   "direct_setup": 3669060000,
+   "raw": 3925008200,
+   "raw_setup": 3610982100,
+   "generated": 3827965200,
+   "generated_setup": 3694977500,
+   "n": 209
+  },
+  "6_random": {
+   "direct": 3905763100,
+   "direct_setup": 3386262700,
+   "raw": 3657014800,
+   "raw_setup": 3379655600,
+   "generated": 3488388000,
+   "generated_setup": 3367635700,
+   "n": 213
+  },
+  "7_halton": {
+   "direct": 4221240300,
+   "direct_setup": 3731876000,
+   "raw": 4013704800,
+   "raw_setup": 3744244800,
+   "generated": 3852116800,
+   "generated_setup": 3732321000,
+   "n": 226
+  },
+  "7_random": {
+   "direct": 4251107800,
+   "direct_setup": 3741843900,
+   "raw": 4065981200,
+   "raw_setup": 3787788900,
+   "generated": 3893245200,
+   "generated_setup": 3770361900,
+   "n": 226
+  }
+ },
+ "bbob": {
+  "6_halton": {
+   "direct": 709272900,
+   "direct_setup": 556722000,
+   "raw": 682515100,
+   "raw_setup": 571243900,
+   "generated": 679928900,
+   "generated_setup": 567201800,
+   "n": 198
+  },
+  "6_random": {
+   "direct": 687683900,
+   "direct_setup": 535045500,
+   "raw": 628322300,
+   "raw_setup": 527645200,
+   "generated": 644956200,
+   "generated_setup": 539786300,
+   "n": 201
+  },
+  "7_halton": {
+   "direct": 580884100,
+   "direct_setup": 451898300,
+   "raw": 543208800,
+   "raw_setup": 446346000,
+   "generated": 556753000,
+   "generated_setup": 461157900,
+   "n": 200
+  },
+  "7_random": {
+   "direct": 575118300,
+   "direct_setup": 456557200,
+   "raw": 520040600,
+   "raw_setup": 430004200,
+   "generated": 515819400,
+   "generated_setup": 427010800,
+   "n": 199
+  }
+ },
+ "cuts": {
+  "6_halton": {
+   "direct": 305272400,
+   "direct_setup": 236342700,
+   "raw": 278480800,
+   "raw_setup": 239323100,
+   "generated": 244296000,
+   "generated_setup": 228064700,
+   "n": 44
+  },
+  "6_random": {
+   "direct": 262866000,
+   "direct_setup": 200684000,
+   "raw": 250860900,
+   "raw_setup": 212837300,
+   "generated": 221952700,
+   "generated_setup": 206462100,
+   "n": 42
+  },
+  "7_halton": {
+   "direct": 360707300,
+   "direct_setup": 257248000,
+   "raw": 302911500,
+   "raw_setup": 251831500,
+   "generated": 267408800,
+   "generated_setup": 246455100,
+   "n": 47
+  },
+  "7_random": {
+   "direct": 306978700,
+   "direct_setup": 228041900,
+   "raw": 269801200,
+   "raw_setup": 224087000,
+   "generated": 262547800,
+   "generated_setup": 243301400,
+   "n": 45
+  }
+ },
+ "routes": {
+  "6_halton": {
+   "direct": 3013464800,
+   "direct_setup": 2851375000,
+   "raw": 2995077200,
+   "raw_setup": 2872436500,
+   "generated": 2897114300,
+   "generated_setup": 2772255800,
+   "n": 61
+  },
+  "6_random": {
+   "direct": 2481864700,
+   "direct_setup": 2351399700,
+   "raw": 2487308600,
+   "raw_setup": 2384258100,
+   "generated": 2455355600,
+   "generated_setup": 2351296500,
+   "n": 58
+  },
+  "7_halton": {
+   "direct": 2415745100,
+   "direct_setup": 2273342100,
+   "raw": 2391814000,
+   "raw_setup": 2269859000,
+   "generated": 2421028200,
+   "generated_setup": 2299470200,
+   "n": 55
+  },
+  "7_random": {
+   "direct": 2513725000,
+   "direct_setup": 2378821200,
+   "raw": 2542435800,
+   "raw_setup": 2427106400,
+   "generated": 2525550300,
+   "generated_setup": 2413061900,
+   "n": 56
+  }
+ }
+}
