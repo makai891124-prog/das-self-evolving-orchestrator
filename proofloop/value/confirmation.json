@@ -1,0 +1,261 @@
+{
+  "control": 0,
+  "pins": {
+    "192_vineyard": "55dbc985067fc77003b9eeabd829198669ae84868f6e8c3cf35031bf846571a4",
+    "197_cpu_act": "d00fd6bac2eda0821a04ff10277663d211127745a19a474c0feee41a16914fdc",
+    "210_cloud": "030e8ed8bc25b858a391eb1f9eb275c144de9bbe08ce0e5150c068903d8f8246",
+    "218_house_8L": "034378d7304b89725c914779ed819b6d22e62f60f15d1eac774c4a1244bbc790",
+    "225_puma8NH": "0be6203e167cc5e7b038368dbfe0a7790d5dc423c9d7e42887907c5c03f81c27",
+    "228_elusage": "3928945d6aa3bf9ed029c35c270e8791cfd127d1641dc7e0b655ff069b8af480",
+    "503_wind": "2cc1e040bdc20737674a00039cd80e16758c511e697e524ed17e4335ec93e9a6",
+    "522_pm10": "ecbabaa5a989a8c11f5a57e874c135f386da5379d6689ae6d5d4264a652fa5e0"
+  },
+  "order": [
+    "192_vineyard",
+    "197_cpu_act",
+    "210_cloud",
+    "218_house_8L",
+    "225_puma8NH",
+    "228_elusage",
+    "503_wind",
+    "522_pm10"
+  ],
+  "episodes": 384,
+  "traces": "fd076ca95671531ac250847f4e26812fdd4a8998cbebf29bc5aa7722924c0850",
+  "totals": {
+    "off": [
+      3753988,
+      6912
+    ],
+    "prefix": [
+      4691172,
+      6912
+    ],
+    "before": [
+      6511236,
+      6912
+    ],
+    "high": [
+      4298168,
+      5835
+    ],
+    "fixed": [
+      4008739,
+      6528
+    ],
+    "knn": [
+      4370064,
+      6912
+    ],
+    "on": [
+      4954899,
+      5905
+    ],
+    "random": [
+      6791393,
+      6912
+    ],
+    "both": [
+      3573692,
+      6912
+    ],
+    "placebo": [
+      4121236,
+      5835
+    ]
+  },
+  "contrasts": {
+    "high-placebo@500": {
+      "changed": 157,
+      "wins": 75,
+      "losses": 82,
+      "ties": 227,
+      "gross": -176932,
+      "extra": 0,
+      "net": -176932,
+      "domains": [
+        17021,
+        -51515,
+        -29500,
+        -88420,
+        -22026,
+        -7877,
+        11943,
+        -6558
+      ],
+      "accepted": false
+    },
+    "high-off@500": {
+      "changed": 208,
+      "wins": 170,
+      "losses": 38,
+      "ties": 176,
+      "gross": -544180,
+      "extra": -1077,
+      "net": -5680,
+      "domains": [
+        -8564,
+        14864,
+        19164,
+        -17920,
+        -77562,
+        37494,
+        30075,
+        -3231
+      ],
+      "accepted": false
+    },
+    "high-fixed@500": {
+      "changed": 378,
+      "wins": 176,
+      "losses": 202,
+      "ties": 6,
+      "gross": -289429,
+      "extra": -693,
+      "net": 57071,
+      "domains": [
+        -32564,
+        52480,
+        41331,
+        28840,
+        -69822,
+        21371,
+        29170,
+        -13735
+      ],
+      "accepted": false
+    },
+    "high-on@500": {
+      "changed": 382,
+      "wins": 146,
+      "losses": 84,
+      "ties": 154,
+      "gross": 656731,
+      "extra": -70,
+      "net": 691731,
+      "domains": [
+        78966,
+        125823,
+        153497,
+        206000,
+        -26281,
+        -10076,
+        139020,
+        24782
+      ],
+      "accepted": false
+    },
+    "off-prefix@100": {
+      "changed": 361,
+      "wins": 97,
+      "losses": 40,
+      "ties": 247,
+      "gross": 937184,
+      "extra": 0,
+      "net": 937184,
+      "domains": [
+        278724,
+        122222,
+        46335,
+        203260,
+        138804,
+        25897,
+        63269,
+        58673
+      ],
+      "accepted": true
+    },
+    "off-before@100": {
+      "changed": 384,
+      "wins": 173,
+      "losses": 56,
+      "ties": 155,
+      "gross": 2757248,
+      "extra": 0,
+      "net": 2757248,
+      "domains": [
+        76594,
+        844445,
+        646335,
+        642520,
+        26651,
+        93295,
+        369076,
+        58332
+      ],
+      "accepted": true
+    },
+    "off-knn@100": {
+      "changed": 383,
+      "wins": 107,
+      "losses": 59,
+      "ties": 218,
+      "gross": 616076,
+      "extra": 0,
+      "net": 616076,
+      "domains": [
+        44678,
+        64647,
+        172832,
+        269700,
+        39064,
+        -57513,
+        103728,
+        -21060
+      ],
+      "accepted": false
+    },
+    "off-random@100": {
+      "changed": 384,
+      "wins": 220,
+      "losses": 46,
+      "ties": 118,
+      "gross": 3037405,
+      "extra": 0,
+      "net": 3037405,
+      "domains": [
+        742550,
+        259595,
+        882169,
+        283980,
+        80598,
+        166277,
+        465376,
+        156860
+      ],
+      "accepted": true
+    },
+    "off-both@100": {
+      "changed": 384,
+      "wins": 94,
+      "losses": 69,
+      "ties": 221,
+      "gross": -180296,
+      "extra": 0,
+      "net": -180296,
+      "domains": [
+        42554,
+        -286868,
+        -34665,
+        87980,
+        65238,
+        -51163,
+        73493,
+        -76865
+      ],
+      "accepted": false
+    }
+  },
+  "exact_numerators": {
+    "192_vineyard": 263835,
+    "197_cpu_act": -687878,
+    "210_cloud": -397349,
+    "218_house_8L": -1826740,
+    "225_puma8NH": -1216644,
+    "228_elusage": -4642,
+    "503_wind": 454994,
+    "522_pm10": 51200
+  },
+  "denominator": 23,
+  "exact_accepted": false
+}

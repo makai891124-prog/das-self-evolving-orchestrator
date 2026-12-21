@@ -1,0 +1,372 @@
+{
+  "point.0": {
+    "text": "```python\ndef point(x, y, q):\n    if not x:\n        return 0\n    total = 0\n    for i in range(len(x)):\n        total += abs(y[i] - (y[0] + (y[-1] - y[0]) * i // len(x)))\n    return total // len(x) + abs(y[0] + (y[-1] - y[0]) * q // len(x) - y[0])\n```",
+    "digest": "b0580c6c92e41dbf4373b24bb4e576a582b5eb4f9d9d4c261ddb03899fa3cbe8",
+    "utc": "2026-12-21T00:30:05.095671+00:00"
+  },
+  "worth.0": {
+    "text": "```python\ndef worth(g, c):\n    if not g or not c or len(g) != len(c):\n        return False\n    if sum(g) == 0 and sum(c) == 0:\n        return True\n    if sum(g) > 0 and sum(c) > 0 and sum(g) > sum(c):\n        return True\n    if sum(g) < 0 and sum(c) < 0 and sum(g) < sum(c):\n        return True\n    if sum(g) == 0 and sum(c) != 0:\n        return False\n    if sum(g) != 0 and sum(c) == 0:\n        return False\n    return False\n```",
+    "digest": "4ed95771ce09e76f5cbab7443b08f70f2bcfff76009a60b677395b0193a31e43",
+    "utc": "2026-12-21T00:29:53.409756+00:00"
+  },
+  "price.0": {
+    "text": "```python\ndef price(g, c):\n    return sum(max(0, g[i] - c[i]) for i in range(len(g)))\n```",
+    "digest": "93ff9e01d1b0f17a93848a09086dd668989a33577d8aae97c6e0312f1a38b554",
+    "utc": "2026-12-21T00:30:10.624034+00:00"
+  },
+  "weight.0": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "3fb8a8c50b35916903d396a6a609425060d0035c05b43bdc1dcc78a5e028cb19",
+    "utc": "2026-12-21T00:29:59.042751+00:00"
+  },
+  "point.1": {
+    "text": "```python\ndef point(x, y, q):\n    if not x:\n        return 0\n    total = 0\n    for i in range(len(x)):\n        total += abs(y[i] - (y[0] + (y[-1] - y[0]) * i // len(x)))\n    avg_error = total // len(x)\n    return avg_error + abs(y[0] + (y[-1] - y[0]) * q // len(x) - y[0])\n```",
+    "digest": "ce96bd8f6ded4aa2d3d5076d9193bae9106d9467c47e0f8c0977a149a1017025",
+    "utc": "2026-12-21T00:30:29.455527+00:00"
+  },
+  "worth.1": {
+    "text": "```python\ndef worth(g, c):\n    if not g or not c or len(g) != len(c):\n        return False\n    sg, sc = sum(g), sum(c)\n    if sg == 0 and sc == 0:\n        return True\n    if sg > 0 and sc > 0 and sg > sc:\n        return True\n    if sg < 0 and sc < 0 and sg < sc:\n        return True\n    if sg == 0 and sc != 0:\n        return False\n    if sg != 0 and sc == 0:\n        return False\n    return False\n```",
+    "digest": "b06b732c56e704363d7f7777d8fa28cbcbad54cfb7356428d2c26237a360deb9",
+    "utc": "2026-12-21T00:30:17.017468+00:00"
+  },
+  "price.1": {
+    "text": "```python\ndef price(g, c):\n    return sum(max(0, g[i] - c[i]) for i in range(len(g)))\n```",
+    "digest": "69f3894d2f3932b16241f6a43204743bd0f0f8a010853d3ffb560ee08cac5aa0",
+    "utc": "2026-12-21T00:30:35.214497+00:00"
+  },
+  "weight.1": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "8b9f4d1524ab8a8f8a971d9e91242c6006d0be89a6ec91b4d84249ca28ade9d5",
+    "utc": "2026-12-21T00:30:23.367540+00:00"
+  },
+  "point.2": {
+    "text": "```python\ndef point(x, y, q):\n    if not x:\n        return 0\n    n = len(x)\n    if n == 1:\n        return abs(y[0] - y[0])\n    total_error = 0\n    for i in range(n):\n        total_error += abs(y[i] - (y[0] + (y[-1] - y[0]) * i // n))\n    avg_error = total_error // n\n    return avg_error + abs(y[0] + (y[-1] - y[0]) * q // n - y[0])\n```",
+    "digest": "b9e8fe7085a11296c7608b48403291068712c484e2b55fa7549ff1b6e549ec2c",
+    "utc": "2026-12-21T00:30:53.185420+00:00"
+  },
+  "worth.2": {
+    "text": "```python\ndef worth(g, c):\n    if not g or not c or len(g) != len(c):\n        return False\n    sg, sc = 0, 0\n    for i in range(len(g)):\n        sg += g[i]\n        sc += c[i]\n    if sg == 0 and sc == 0:\n        return True\n    if sg > 0 and sc > 0 and sg > sc:\n        return True\n    if sg < 0 and sc < 0 and sg < sc:\n        return True\n    return False\n```",
+    "digest": "f61db221a710653ca0df72bae27ec010ff0c94af97b045cb7c2fba1118a958af",
+    "utc": "2026-12-21T00:30:41.467825+00:00"
+  },
+  "price.2": {
+    "text": "```python\ndef price(g, c):\n    return sum(max(0, g[i] - c[i]) for i in range(len(g)))\n```",
+    "digest": "a06120472b48cea1ae39432da6af41c8b5954ffb428447ab6610c1326d0e593f",
+    "utc": "2026-12-21T00:30:58.492894+00:00"
+  },
+  "weight.2": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "f71c68fa225b169f7d9bcf251838eafe5d2eaf4cfd13d7648e131c39299799f2",
+    "utc": "2026-12-21T00:30:46.943410+00:00"
+  },
+  "point.3": {
+    "text": "```python\ndef point(x, y, q):\n    if not x:\n        return 0\n    n = len(x)\n    if n == 1:\n        return abs(y[0] - y[0])\n    total_error = 0\n    for i in range(n):\n        total_error += abs(y[i] - (y[0] + (y[-1] - y[0]) * i // n))\n    avg_error = total_error // n\n    return avg_error + abs(y[0] + (y[-1] - y[0]) * q // n - y[0])\n```",
+    "digest": "0589364d9ed100213567d79e2ef55bb99b3062f96ce4e9538c59a9ef4339576d",
+    "utc": "2026-12-21T00:31:16.197142+00:00"
+  },
+  "worth.3": {
+    "text": "```python\ndef worth(g, c):\n    if not g or not c or len(g) != len(c):\n        return False\n    sg, sc = 0, 0\n    for i in range(len(g)):\n        sg += g[i]\n        sc += c[i]\n    return sg * sc >= 0 and abs(sg) <= abs(sc)\n```",
+    "digest": "b9959b4ffa421ba60d7b1143b34eb255f2ebece66cfaffc2ffd4952e98f1c36e",
+    "utc": "2026-12-21T00:31:04.360560+00:00"
+  },
+  "price.3": {
+    "text": "```python\ndef price(g, c):\n    return sum(max(0, g[i] - c[i]) for i in range(len(g)))\n```",
+    "digest": "e160b2396773785a4d021f0acc3a58c3fbb6c74198e3b87e15212d2ac3c78243",
+    "utc": "2026-12-21T00:31:21.549679+00:00"
+  },
+  "weight.3": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "b881d4b3d24839724d3d024adb201211c70adeb3d63431f8bfbbb927e71cac5f",
+    "utc": "2026-12-21T00:31:10.038226+00:00"
+  },
+  "point.4": {
+    "text": "```python\ndef point(x, y, q):\n    if not x:\n        return 0\n    n = len(x)\n    if n == 1:\n        return abs(y[0] - y[0])\n    total_error = 0\n    for i in range(n):\n        total_error += abs(y[i] - (y[0] + (y[-1] - y[0]) * i // n))\n    avg_error = total_error // n\n    return avg_error + abs(y[0] + (y[-1] - y[0]) * q // n - y[0])\n```",
+    "digest": "1c25d838770900f0e1aa3e50544fb95e55f16ffae9e22283b8adbe9e0b69bd9f",
+    "utc": "2026-12-21T00:31:39.039502+00:00"
+  },
+  "worth.4": {
+    "text": "```python\ndef worth(g, c):\n    if not g or not c or len(g) != len(c):\n        return False\n    sg, sc = 0, 0\n    for i in range(len(g)):\n        sg += g[i]\n        sc += c[i]\n    return sg * sc >= 0 and abs(sg) <= abs(sc)\n```",
+    "digest": "49cb8e600c70687dcae54769767c1c4ce7115dd5b52c0eeb52e282538a26d4ca",
+    "utc": "2026-12-21T00:31:27.335092+00:00"
+  },
+  "price.4": {
+    "text": "```python\ndef price(g, c):\n    return sum(max(0, g[i] - c[i]) for i in range(len(g)))\n```",
+    "digest": "efd90a0f2301df0f4706bb83e41a1f07f00da53221688287bede194774acc2cb",
+    "utc": "2026-12-21T00:31:44.801402+00:00"
+  },
+  "weight.4": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "469a808aa146a74f2122c67c0818a05b0314f001967d3aad2ded6fe368e66131",
+    "utc": "2026-12-21T00:31:32.773468+00:00"
+  },
+  "point.5": {
+    "text": "```python\ndef point(x, y, q):\n    if not x:\n        return 0\n    n = len(x)\n    if n == 1:\n        return abs(y[0] - y[0])\n    total_error = 0\n    for i in range(n):\n        total_error += abs(y[i] - (y[0] + (y[-1] - y[0]) * i // n))\n    avg_error = total_error // n\n    return avg_error + abs(y[0] + (y[-1] - y[0]) * q // n - y[0])\n```",
+    "digest": "733af7f4c5347da4cea27075be1c9d2d5a2ccd393005ea41a0bacd1c6a655d88",
+    "utc": "2026-12-21T00:32:02.628984+00:00"
+  },
+  "worth.5": {
+    "text": "```python\ndef worth(g, c):\n    if not g or not c or len(g) != len(c):\n        return False\n    sg, sc = 0, 0\n    for i in range(len(g)):\n        sg += g[i]\n        sc += c[i]\n    return (sg // sc) >= 0 and abs(sg) <= abs(sc)\n```",
+    "digest": "12101e1096c8b4142ba28d3bc92c5eaf9c4f8baad142d5b49fe38b77c4a2c9f7",
+    "utc": "2026-12-21T00:31:50.791927+00:00"
+  },
+  "price.5": {
+    "text": "```python\ndef price(g, c):\n    return sum((g[i] - c[i]) // 1 for i in range(len(g)) if g[i] > c[i])\n```",
+    "digest": "7f46fbdb46bf83c5e37f47080d926652f6b9ade97714540c6df3522a81e9fc69",
+    "utc": "2026-12-21T00:32:08.275847+00:00"
+  },
+  "weight.5": {
+    "text": "```python\ndef weight(x, y):\n    return sum((a - b) * (a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "08c752f181732b6ca3ceff1f020000270be43bb0ef9c2d2e82691f8f1c9508b4",
+    "utc": "2026-12-21T00:31:56.249012+00:00"
+  },
+  "point.6": {
+    "text": "```python\ndef point(x, y, q):\n    n = len(x)\n    s = sum(y[i] * (x[i] - x[0]) for i in range(n)) // sum((x[i] - x[0]) for i in range(n))\n    return s + (q - x[0]) * s // (x[1] - x[0])\n```",
+    "digest": "5f6160c25f3cb4461a9f5ee421f9eff18fabcfe6c2f41cbe548b7b7f4956b5b6",
+    "utc": "2026-12-21T00:32:47.357924+00:00"
+  },
+  "worth.6": {
+    "text": "```python\ndef worth(g, c): return g > 0 and g > c\n```",
+    "digest": "712eaeb58f59dd080106ad96cb31805deab7bdd0e9755d11b7babfb8cff969b4",
+    "utc": "2026-12-21T00:32:41.634639+00:00"
+  },
+  "price.6": {
+    "text": "```python\ndef price(g, c):\n    return sum(g) - sum(c)\n```",
+    "digest": "c273cabb0db2b98edcdfb6fa92f353c67964961fd03203ea623008c1cc99cd37",
+    "utc": "2026-12-21T00:32:31.129164+00:00"
+  },
+  "weight.6": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "3f5397a0b972eb7a1f807ab7a255cfed28fc85db721089dd74709c2143d253ff",
+    "utc": "2026-12-21T00:32:36.403247+00:00"
+  },
+  "point.7": {
+    "text": "```python\ndef point(x,y,q):\n    n = len(x)\n    if n != len(y):\n        raise ValueError(\"x and y must have the same length\")\n    if n < 2:\n        raise ValueError(\"At least two points are needed to learn a predictive law\")\n    if q in x:\n        return y[x.index(q)]\n    s = 0\n    for i in range(n):\n        s += (x[i] - q) * y[i]\n    return s // sum(y)\n```",
+    "digest": "0455f8519ff5f91957edc95df8f727f8c25b6684443b0b0df5a59bd5e7bfbd64",
+    "utc": "2026-12-21T00:33:09.374787+00:00"
+  },
+  "worth.7": {
+    "text": "```python\ndef worth(g, c):\n    return g > c\n```",
+    "digest": "fdf7ff192936f03a9dad64bd841d81b4d788da9aef60106cefe932395269d181",
+    "utc": "2026-12-21T00:33:03.248785+00:00"
+  },
+  "price.7": {
+    "text": "```python\ndef price(g, c):\n    return sum(g) - sum(c)\n```",
+    "digest": "bb5ee9f37c91d01d10117b812297c8f6f0f8d45e5e202833c98707ffbc398fdc",
+    "utc": "2026-12-21T00:32:52.653752+00:00"
+  },
+  "weight.7": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a - b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "f2619ea0f020b39becfdbe65d9db6afc9a4cdf13e7d0cf73dfa5ae2b009f93ba",
+    "utc": "2026-12-21T00:32:57.982807+00:00"
+  },
+  "point.8": {
+    "text": "```python\ndef point(x,y,q):\n    a,b,c = x[0],x[1],x[2]\n    d,e,f = y[0],y[1],y[2]\n    if a == b == c:\n        return d\n    m = (d - f) * (q - a) // (b - a) + f\n    return m\n```",
+    "digest": "177768d401a33678545caabf4d13cd7b08558607a297856bac7589afaf21b708",
+    "utc": "2026-12-21T00:33:31.185567+00:00"
+  },
+  "worth.8": {
+    "text": "```python\ndef worth(g, c): return g > c\n```",
+    "digest": "7063ce54f2b1e64e5c49c5701ee1f6a395a1fe30f1f93a3452d8c4399c298486",
+    "utc": "2026-12-21T00:33:25.415980+00:00"
+  },
+  "price.8": {
+    "text": "def price(g,c): return sum([g[i]-c[i] for i in range(len(g))])",
+    "digest": "692ad551f1ffcc62b30cab5582c46d7e2fad380f1d48a727f36144da84304502",
+    "utc": "2026-12-21T00:33:14.652714+00:00"
+  },
+  "weight.8": {
+    "text": "```python\ndef weight(x, y):\n    return sum((a - b) ** 2 for a, b in zip(x, y))\n```",
+    "digest": "dc570bdbf951e0d711a0c4c0eecf52eb5200636d4e0086e8edfa3fd7e30e4cdf",
+    "utc": "2026-12-21T00:33:20.022360+00:00"
+  },
+  "point.9": {
+    "text": "```python\ndef point(x, y, q):\n    n = len(x)\n    dx = [x[i] - x[i-1] for i in range(1, n)]\n    dy = [y[i] - y[i-1] for i in range(1, n)]\n    a = sum(dy[i] // dx[i] for i in range(n-1)) // (n-2)\n    return y[0] + a * (q - x[0])\n```",
+    "digest": "1ff8cc847b8cb51964a3c291464e8b3b1a4ada782b98ba3a1dad035fb1c8c510",
+    "utc": "2026-12-21T00:33:53.534314+00:00"
+  },
+  "worth.9": {
+    "text": "```python\ndef worth(g, c):\n    return g > c\n```",
+    "digest": "d339701ee635e73179c8d9f68efd950a3bd4a6228a2fe60ce60c1df77d596a5b",
+    "utc": "2026-12-21T00:33:47.451978+00:00"
+  },
+  "price.9": {
+    "text": "```python\ndef price(g, c):\n    return sum(g) - sum(c)\n```",
+    "digest": "c0bac3b280dfdbb4deb34c02df305997bbfadf34e94c160333ed6a0720d8d141",
+    "utc": "2026-12-21T00:33:36.616588+00:00"
+  },
+  "weight.9": {
+    "text": "```python\ndef weight(x, y):\n    return sum(a * b for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "d4b0e2fbac792b2b9530b7b47032d161cbc72c4137e41573023f8e0c04e68d82",
+    "utc": "2026-12-21T00:33:41.978094+00:00"
+  },
+  "point.10": {
+    "text": "```python\ndef point(x,y,q):\n    if len(x) < 2:\n        return y[0]\n    a, b = x[0], x[1]\n    d, e = y[0], y[1]\n    if a == b:\n        return d\n    m = (e - d) * (q - a) // (b - a) + d\n    return m\n```",
+    "digest": "2174c9a2521754d4f8dc58dbba5214762851695d035bcec8ce9a52c1a7b33ff6",
+    "utc": "2026-12-21T00:34:19.054520+00:00"
+  },
+  "worth.10": {
+    "text": "```python\ndef worth(g, c):\n    return all(x >= 0 for x in g) and sum(g) > sum(c)\n```",
+    "digest": "aad3e0b544e6d62d03f016c357630ec837a8dd04b91c1892e391a221dfd6f308",
+    "utc": "2026-12-21T00:34:29.967466+00:00"
+  },
+  "price.10": {
+    "text": "```python\ndef price(g, c):\n    return sum([g_i - c_i for g_i, c_i in zip(g, c) if g_i > c_i])\n```",
+    "digest": "403b72fbd5efec454e8d42b0193a561eb600c9f1012184ab1538dc5793e22c1a",
+    "utc": "2026-12-21T00:34:35.377894+00:00"
+  },
+  "weight.10": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a * b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "21125ee886eb74d2c1416d04d3a938282ae2e69231c160d4063d242ee040b302",
+    "utc": "2026-12-21T00:34:24.566993+00:00"
+  },
+  "point.11": {
+    "text": "```python\ndef point(x,y,q):\n    if len(x) < 2:\n        return y[0]\n    a, b = x[0], x[1]\n    d, e = y[0], y[1]\n    if a == b:\n        return d\n    m = (e - d) * (q - a) // (b - a) + d\n    return m\n```",
+    "digest": "e51ed6975fa8a6d8c0952caf6fcfb53d3cb61db2eb4f64f843c66533dc1b72ae",
+    "utc": "2026-12-21T00:34:41.192584+00:00"
+  },
+  "worth.11": {
+    "text": "```python\ndef worth(g, c):\n    return all(x >= 0 for x in g) and sum(g) > sum(c)\n```",
+    "digest": "99834ab778c3b501896b534276e819a256fcf1235f621581e7dba304c982e2b2",
+    "utc": "2026-12-21T00:34:51.889621+00:00"
+  },
+  "price.11": {
+    "text": "```python\ndef price(g, c):\n    return sum([g_i - c_i for g_i, c_i in zip(g, c) if g_i > c_i and g_i - c_i > 0])\n```",
+    "digest": "210ec073edc761b2b9f40b5d691d8d0184aa6da74cab97b186db1df8bbabd252",
+    "utc": "2026-12-21T00:34:57.488753+00:00"
+  },
+  "weight.11": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a * b) for a, b in zip(x, y)) // len(x)\n```",
+    "digest": "b5a1e730aa96e8b01221b3084eef7b989bcb0b3fe1e25009a1561b995f22684a",
+    "utc": "2026-12-21T00:34:46.575170+00:00"
+  },
+  "point.12": {
+    "text": "```python\ndef point(x, y, q):\n    if len(x) < 2:\n        return y[0]\n    a, b = x[0], x[1]\n    d, e = y[0], y[1]\n    if a == b:\n        return d\n    m = (e - d) * (q - a) // (b - a) + d\n    return m\n```",
+    "digest": "4391b13b1d7f10bdd53f31d255c945e4b2a7ac6a3dcb67005f71609822c60381",
+    "utc": "2026-12-21T00:35:03.432041+00:00"
+  },
+  "worth.12": {
+    "text": "```python\ndef worth(g, c):\n    return all(x >= 0 for x in g) and sum(g) > sum(c)\n```",
+    "digest": "3a0848a263101958ad86d557c049617ce0a35b0364dd766e37ea6e138b79127a",
+    "utc": "2026-12-21T00:35:14.505991+00:00"
+  },
+  "price.12": {
+    "text": "```python\ndef price(g, c):\n    return sum([max(g_i - c_i, 0) for g_i, c_i in zip(g, c)])\n```",
+    "digest": "d1bfcd284627089c519f9600dc406495a239590c2fe16f79696621521a77b855",
+    "utc": "2026-12-21T00:35:20.168027+00:00"
+  },
+  "weight.12": {
+    "text": "```python\ndef weight(x, y):\n    return sum(abs(a * b) for a, b in zip(x, y)) // max(len(x), 1)\n```",
+    "digest": "f1dbc14d533912e4f647b29193d5b8d5e1bb17091770daaecfdbf39c65d1bd77",
+    "utc": "2026-12-21T00:35:08.980536+00:00"
+  },
+  "weight.13": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "64c1432234b6c0b2844f23cf9fd101f2a640f60e2d39ffc99fef8bb4bf92da81",
+    "utc": "2026-12-21T00:39:19.972054+00:00"
+  },
+  "need.13": {
+    "text": "```python\ndef need(y):\n    return sum(y) // len(y)\n```",
+    "digest": "8c3bfd128e9cd4e278714517193887be7003c96e15ec6f7887bc07dad00572fa",
+    "utc": "2026-12-21T00:39:52.154463+00:00"
+  },
+  "weight.14": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "62c167ac89c80655b1ef2807724fdf3754cb8b66b9f3a80913c0aa6be5c3252e",
+    "utc": "2026-12-21T00:39:25.360824+00:00"
+  },
+  "need.14": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 500 else avg // 2\n```",
+    "digest": "0964e756673b8ba225fda774ebb0ea8cf36f4bf763a9c6cd1beacc66bd4d07df",
+    "utc": "2026-12-21T00:39:57.449405+00:00"
+  },
+  "weight.15": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "36351e2ecd02ee32106ad107cbb2e733c0602439c95cb9ddb584fbc195e7d469",
+    "utc": "2026-12-21T00:39:30.773922+00:00"
+  },
+  "need.15": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 500 else avg // 2\n```",
+    "digest": "5e05ab0ee1431d4201a5f23897d2acf57490bf230cf88e80bfb5be5dbdea14f9",
+    "utc": "2026-12-21T00:40:02.854624+00:00"
+  },
+  "weight.16": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "27f34ef6dd997be93cd620ac8968ead6fa3de80b56f54a0419735c9ac6d5fe06",
+    "utc": "2026-12-21T00:39:36.204555+00:00"
+  },
+  "need.16": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 500 else avg // 2\n```",
+    "digest": "56d1561488fc4c4c5241a22a6233b336872a7cdc75da91813e6ebbe61286c72d",
+    "utc": "2026-12-21T00:40:08.106560+00:00"
+  },
+  "weight.17": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "f6e704c57c42544db7ab7eecdc976bf54748824ba91c159f08a1edd00c183ab9",
+    "utc": "2026-12-21T00:39:41.621691+00:00"
+  },
+  "need.17": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 500 else avg // 2\n```",
+    "digest": "a827bae59b9e9c6a879801673830d5a2beecb4b0fe20043e93e3482e8db08145",
+    "utc": "2026-12-21T00:40:13.502866+00:00"
+  },
+  "weight.18": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "7b384b4e03a1fd2a6d3d8b7b1929d037361f6fc14c84a372177100a2a0f84ec7",
+    "utc": "2026-12-21T00:39:46.985450+00:00"
+  },
+  "need.18": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 400 else avg // 2\n```",
+    "digest": "b06d301259b6190645ad02d2eeb20c0f292a8f64b51afe3e7226a1dfb03d923e",
+    "utc": "2026-12-21T00:40:18.893009+00:00"
+  },
+  "weight.19": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "e9ef3ed0e3da396004719d6bc8fafd93a475f1200b75112d333f1cc87617e9d1",
+    "utc": "2026-12-21T00:41:17.380132+00:00"
+  },
+  "need.19": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 400 else avg // 2\n```",
+    "digest": "55486626682bb5ff56b178d51ddec56c894ba5660d7afb5f72dc52b249b613a7",
+    "utc": "2026-12-21T00:40:51.050320+00:00"
+  },
+  "weight.20": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "6bb6427f9663e03ca1e4d0bb27053f534e9c4b95b0c15874525f0591c8650cc0",
+    "utc": "2026-12-21T00:41:22.741554+00:00"
+  },
+  "need.20": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 400 else avg // 2\n```",
+    "digest": "0256a099f5628b50748f6d716e153306682dd42ba00cea3d2d8bb3395527f2aa",
+    "utc": "2026-12-21T00:40:56.365409+00:00"
+  },
+  "weight.21": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "f02780b425f291e997183f6222cbe0afc664bfba0ea5bab2afbdcaa56fe5a8f0",
+    "utc": "2026-12-21T00:41:28.138012+00:00"
+  },
+  "need.21": {
+    "text": "```python\ndef need(y):\n    return sum(y) // len(y) if sum(y) // len(y) < 400 else sum(y) // (len(y) * 2)\n```",
+    "digest": "0434be8a567483a63133137bd74af652c96fb7432c3cf53eeb3f3c5a7a57ffa8",
+    "utc": "2026-12-21T00:41:01.710897+00:00"
+  },
+  "weight.22": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n = len(x)\n    return sum(abs(x[i] - y[i]) for i in range(n)) // n\n```",
+    "digest": "1a013a7027642c1941b3a04a8feeb6edd3b6f79f938d3816c1749118bb8f760f",
+    "utc": "2026-12-21T00:41:33.530927+00:00"
+  },
+  "need.22": {
+    "text": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 400 else avg // 2\n```",
+    "digest": "bd611d11c08714d9fd49f27c6e9ec647465d125f8cdf7ef216c89d967ed127ac",
+    "utc": "2026-12-21T00:41:06.892725+00:00"
+  },
+  "weight.23": {
+    "text": "```python\ndef weight(x, y):\n    x, y = sorted(x), sorted(y)\n    n, s = len(x), 0\n    for i in range(n):\n        s += abs(x[i] - y[i])\n    return s // n\n```",
+    "digest": "140d9ea48d5aca29e76a1301c6c59fffcbbd10f999662c0920bae164459fc6b4",
+    "utc": "2026-12-21T00:41:38.910710+00:00"
+  },
+  "need.23": {
+    "text": "```python\ndef need(y):\n    return sum(y[-4:]) // 4\n```",
+    "digest": "f931739d6fd61e8d5cffd194b4918595e9c6424769fcc47cfb09db4f17f4f7a3",
+    "utc": "2026-12-21T00:41:12.085670+00:00"
+  }
+}

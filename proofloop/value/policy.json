@@ -1,0 +1,110 @@
+{
+  "selected": {
+    "worth": "worth.10",
+    "price": "price.6",
+    "point": "point.10",
+    "error": 50
+  },
+  "fee": 100,
+  "rounds": [
+    {
+      "domains": 2,
+      "mode": "spread",
+      "values": {
+        "equal": 1538560,
+        "fit": 1481619,
+        "spread": 1548908,
+        "vote": 1376031
+      },
+      "stop": {
+        "key": "need.14",
+        "cap": 18,
+        "cut": 254,
+        "direction": 1,
+        "start": 8,
+        "source": "```python\ndef need(y):\n    avg = sum(y) // len(y)\n    return avg if avg < 500 else avg // 2\n```"
+      },
+      "fixed": 18,
+      "gain": 1564643,
+      "fixed_gain": 1548908,
+      "candidates": 375,
+      "invalid": []
+    },
+    {
+      "domains": 4,
+      "mode": "equal",
+      "values": {
+        "equal": 3332706,
+        "fit": 3196639,
+        "spread": 3282966,
+        "vote": 3090090
+      },
+      "stop": {
+        "key": "need.13",
+        "cap": 18,
+        "cut": 207,
+        "direction": 1,
+        "start": 8,
+        "source": "```python\ndef need(y):\n    return sum(y) // len(y)\n```"
+      },
+      "fixed": 18,
+      "gain": 3347847,
+      "fixed_gain": 3332706,
+      "candidates": 375,
+      "invalid": []
+    },
+    {
+      "domains": 6,
+      "mode": "equal",
+      "values": {
+        "equal": 4036207,
+        "fit": 3929091,
+        "spread": 3999046,
+        "vote": 3775228
+      },
+      "stop": {
+        "cap": 18
+      },
+      "fixed": 18,
+      "gain": 4036207,
+      "fixed_gain": 4036207,
+      "candidates": 375,
+      "invalid": []
+    },
+    {
+      "domains": 8,
+      "mode": "spread",
+      "values": {
+        "equal": 5060539,
+        "fit": 5048002,
+        "spread": 5098050,
+        "vote": 4786079
+      },
+      "stop": {
+        "cap": 18
+      },
+      "fixed": 18,
+      "gain": 5098050,
+      "fixed_gain": 5098050,
+      "candidates": 375,
+      "invalid": []
+    }
+  ],
+  "high_fee": {
+    "fee": 500,
+    "mode": "spread",
+    "stop": {
+      "key": "need.23",
+      "cap": 18,
+      "cut": 296,
+      "direction": 1,
+      "start": 12,
+      "source": "```python\ndef need(y):\n    return sum(y[-4:]) // 4\n```"
+    },
+    "fixed": 17,
+    "gain": 3747135,
+    "fixed_gain": 3687572,
+    "candidates": 375,
+    "invalid": []
+  }
+}

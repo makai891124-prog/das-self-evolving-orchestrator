@@ -1,0 +1,126 @@
+{
+  "isolated": {
+    "before": {
+      "pass_gate": false,
+      "net": 3406178,
+      "domains": 14,
+      "regressions": [
+        "fires",
+        "appliances",
+        "servo"
+      ]
+    },
+    "prefix": {
+      "pass_gate": false,
+      "net": 860411,
+      "domains": 14,
+      "regressions": [
+        "fires",
+        "appliances",
+        "servo"
+      ]
+    },
+    "knn": {
+      "pass_gate": false,
+      "net": 356484,
+      "domains": 14,
+      "regressions": [
+        "fires",
+        "appliances",
+        "228_elusage",
+        "522_pm10"
+      ]
+    },
+    "random": {
+      "pass_gate": false,
+      "net": 4172288,
+      "domains": 14,
+      "regressions": [
+        "fires",
+        "appliances"
+      ]
+    },
+    "both": {
+      "pass_gate": false,
+      "net": -466556,
+      "domains": 14,
+      "regressions": [
+        "abalone",
+        "fires",
+        "appliances",
+        "servo",
+        "197_cpu_act",
+        "210_cloud",
+        "228_elusage",
+        "522_pm10"
+      ]
+    }
+  },
+  "tool_toggle": {
+    "pass_gate": false,
+    "net": 691731,
+    "domains": 8,
+    "regressions": [
+      "225_puma8NH",
+      "228_elusage"
+    ]
+  },
+  "budget": {
+    "pass_gate": false,
+    "net": 206093,
+    "domains": 14,
+    "regressions": [
+      "192_vineyard",
+      "218_house_8L",
+      "225_puma8NH",
+      "522_pm10"
+    ]
+  },
+  "fixed": {
+    "pass_gate": false,
+    "net": 189613,
+    "domains": 14,
+    "regressions": [
+      "mpg",
+      "abalone",
+      "bike",
+      "192_vineyard",
+      "225_puma8NH",
+      "522_pm10"
+    ]
+  },
+  "timing": {
+    "pass_gate": false,
+    "net": -176932,
+    "domains": 8,
+    "regressions": [
+      "197_cpu_act",
+      "210_cloud",
+      "218_house_8L",
+      "225_puma8NH",
+      "228_elusage",
+      "522_pm10"
+    ],
+    "exact_pass": false,
+    "exact_sum": -3363224,
+    "denominator": 23
+  },
+  "price": {
+    "uci": {
+      "saved": 1359,
+      "extra_regret": 467727,
+      "first_positive_integer_fee": 345
+    },
+    "pmlb": {
+      "saved": 1077,
+      "extra_regret": 544180,
+      "first_positive_integer_fee": 506
+    }
+  },
+  "credit": {
+    "predictor": false,
+    "feedback": false,
+    "allocation": false,
+    "superiority": false
+  }
+}
