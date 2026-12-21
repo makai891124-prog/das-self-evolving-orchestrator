@@ -1,0 +1,439 @@
+{
+  "schema": "phase16_mathpy_q16to25_scope_audit.v1",
+  "source_repo": "makai891124-prog/mathpy",
+  "source_sha": "eeea77e048669beec288e19728f15686a17872ba",
+  "queue_range": "16-25",
+  "points_weight": 0.0,
+  "yaml_pdf_count": 199,
+  "contents_pdf_count": 748,
+  "total_unique_pdf_refs_in_q16to25": 15,
+  "matrix_totals": {
+    "YC": 1,
+    "-C": 14,
+    "Y-": 0,
+    "--": 0
+  },
+  "families": [
+    {
+      "queue_rank": 16,
+      "doc": "lean/docs/381.md",
+      "family_id": "381",
+      "title_line": "Exotic four-spheres and the smooth Poincar\u00e9 conjecture",
+      "doc_sha256": "9eb15c9142145f468c8cb1c55a0bc488ce0315aac3bacda8e0bc0d06045350f9",
+      "doc_bytes": 1829,
+      "doc_lines": 22,
+      "prior_cev_score": 0.7325,
+      "triage_bucket": "COMPACT_COVERAGE_CHECK",
+      "unique_pdf_count": 6,
+      "matrix_counts": {
+        "YC": 1,
+        "-C": 5,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "The smooth four-dimensional Poincar\u00e9 conjecture is false. The formalized proof differs from the arguments in the accompanying papers.",
+        "As in *The exact Yamabe invariant of an exotic four-sphere*, the construction uses torus fillings to produce a smooth manifold homeomorphic to the standard four-sphere. The Lean proof also uses a nonabelian monopole count. It rules out a\u2026"
+      ],
+      "base_toolkit_mapping": [
+        "M11",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 17,
+      "doc": "lean/docs/009.md",
+      "family_id": "009",
+      "title_line": "Function-field reconstruction from Milnor K-theory and Galois data",
+      "doc_sha256": "024d1fe5d1386214841b9fdca0ed9a3767bca2f854eaef187f3e5e0ea85cd30a",
+      "doc_bytes": 1248,
+      "doc_lines": 17,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The Bogomolov\u2013Pop reconstruction conjecture concerns recovering a function field and its constants from pro-$\\ell$ abelian-by-central Galois data. The linked formalization proves injectivity of the reconstruction correspondence for\u2026",
+        "If two isomorphisms of perfect closures preserving the constant fields induce the same Galois-data isomorphism modulo $\\ell$-adic unit scaling, then they agree modulo Frobenius. The selected statement proves this uniqueness; existence of\u2026"
+      ],
+      "base_toolkit_mapping": [
+        "M09",
+        "M10",
+        "M14"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 18,
+      "doc": "lean/docs/017.md",
+      "family_id": "017",
+      "title_line": "The irrationality exponent of <i>\u03c0</i> is 2",
+      "doc_sha256": "a738f64b79494db1ed2deacb26a8c0a2c0babe85c8153f75bcba388bc46a534c",
+      "doc_bytes": 893,
+      "doc_lines": 17,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization proves that the irrationality exponent of $\\pi$ is exactly two. For every $\\nu>2$, all sufficiently large positive denominators $q$ satisfy $|\\pi-p/q|\\ge q^{-\\nu}$ for every integer numerator $p$. It also states the\u2026",
+        "The paper's convergence consequence for the Flint\u2013Hills series is outside this selected statement."
+      ],
+      "base_toolkit_mapping": [
+        "M14",
+        "M22"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 19,
+      "doc": "lean/docs/033.md",
+      "family_id": "033",
+      "title_line": "Iitaka subadditivity, variation, and logarithmic additivity",
+      "doc_sha256": "ee8a912ca3648b62b35421d7f540e74dfaae0f9f6016ac0e6f4db2fecc67b330",
+      "doc_bytes": 1245,
+      "doc_lines": 17,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/The-reverse-logarithmic-Kodaira-inequality-and-additivity-September-26-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The paper studies logarithmic Kodaira additivity for connected-fiber morphisms of smooth projective reduced simple-normal-crossing pairs that are smooth on all boundary strata away from the base boundary. The linked formalization proves\u2026",
+        "The finite-dimension and negative-base branches of the paper's additivity theorem are outside this selected statement."
+      ],
+      "base_toolkit_mapping": [
+        "M10"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 20,
+      "doc": "lean/docs/126.md",
+      "family_id": "126",
+      "title_line": "Exponential semidefinite complexity of perfect matching",
+      "doc_sha256": "a26a6efcfa8666482560d9c6eafbd1364fbf2e61a131a6c7b7bd4c07f5c79e4b",
+      "doc_bytes": 1258,
+      "doc_lines": 18,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/shifted-matching-psd.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The paper proves exponential PSD-rank lower bounds for positively shifted matching matrices. The linked formalization records the related superpolynomial lower bounds: for every fixed $C>0$, the PSD rank of the selected perfect-matching\u2026",
+        "These selected statements give superpolynomial growth. They do not state the paper's exponential bound for every fixed positive shift."
+      ],
+      "base_toolkit_mapping": [
+        "M04",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 21,
+      "doc": "lean/docs/194.md",
+      "family_id": "194",
+      "title_line": "Lech\u2019s multiplicity conjecture",
+      "doc_sha256": "9d92190a28df7e9d9daf0a822cdea6cf4d7aa74f7d0f5991d5bc6213ff58fcbe",
+      "doc_bytes": 1052,
+      "doc_lines": 17,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Lechs-multiplicity-conjecture-September-23-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "Lech's multiplicity conjecture compares Hilbert\u2013Samuel multiplicities across flat local maps. The linked formalization covers a supporting characteristic-$p$ comparison over a complete Noetherian local domain $D$: for a complex satisfying\u2026",
+        "This selected statement is the complete-domain Dutta comparison. The paper's full flat-local result in arbitrary characteristic is outside it."
+      ],
+      "base_toolkit_mapping": [
+        "M09",
+        "M10"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 22,
+      "doc": "lean/docs/218.md",
+      "family_id": "218",
+      "title_line": "Conformal universality for weakly interacting and random-bond Ising models",
+      "doc_sha256": "1e56cf817147166594130cac3a34c1f559754f8df664ab950d8967ad3ef04423",
+      "doc_bytes": 1160,
+      "doc_lines": 15,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Buffered-comparison-and-stopping-band-resolution-in-critical-Ising-September-23-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalized result compares conditional Ising probabilities on finite graphs when two boundary mixtures differ but a common set of spins is pinned. If $q_0$ is the associated zero-field Fortuin\u2013Kasteleyn connection probability after\u2026"
+      ],
+      "base_toolkit_mapping": [
+        "M06",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 23,
+      "doc": "lean/docs/229.md",
+      "family_id": "229",
+      "title_line": "Exact three- and four-state reconstruction thresholds and four-state tree capacity",
+      "doc_sha256": "58030cb8b8a8b994f80e24a9d3f34788081ef8a1bcc90d7bb777ade0ba25d5bb",
+      "doc_bytes": 1429,
+      "doc_lines": 18,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization proves the supercritical direction of reconstruction for the symmetric three-state broadcast channel, whose parameter satisfies $-1/2\\le\\lambda\\le1$. On a regular $b$-ary tree, reconstruction holds when $b\\lambda^2>1$\u2026",
+        "The selected statements cover reconstruction above the Kesten\u2013Stigum threshold. Non-reconstruction at or below the threshold and the stochastic-block-model consequences in the paper are outside them."
+      ],
+      "base_toolkit_mapping": [
+        "M03",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 24,
+      "doc": "lean/docs/247.md",
+      "family_id": "247",
+      "title_line": "An infinite finitely presented residually finite 2-group and a finitely presented nil algebra",
+      "doc_sha256": "11c93070f0c0e176f76029d4528506aa60ec7d4dc5de4804d1b484100f7f8b83",
+      "doc_bytes": 1068,
+      "doc_lines": 15,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/An-infinite-finitely-presented-periodic-group-September-23-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The finitely presented Burnside question asks whether a finitely presented group in which every element has finite order must be finite. The formalization gives a negative answer by constructing an infinite finitely presented periodic\u2026"
+      ],
+      "base_toolkit_mapping": [
+        "M09",
+        "M13"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 25,
+      "doc": "lean/docs/260.md",
+      "family_id": "260",
+      "title_line": "Spacetime Penrose inequalities: enclosing area, charge, rotation, and anti-de Sitter extensions",
+      "doc_sha256": "4780482ca9c7f7c38ffc9fab39443e0fff155e31dbf29d6380d0b5f6b1b1f16f",
+      "doc_bytes": 1525,
+      "doc_lines": 19,
+      "prior_cev_score": 0.7075,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "unique_pdf_count": 1,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Area-controlled-end-replacement-and-the-Bondi-Penrose-inequality-in-the-CKS-class-September-27-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization replaces a three-dimensional Cha\u2013Khuri\u2013Sakovich hyperboloidal end by asymptotically flat ends while preserving each fixed compact interior, completeness, and the dominant energy condition. For strictly future-timelike\u2026",
+        "The Comparator also includes canonical Schwarzschild equality examples at every positive mass, with $m_{\\mathrm{Bondi}}=m$ and enclosing area $16\\pi m^2$. The paper's general Bondi\u2013Penrose inequality for possibly disconnected weakly\u2026",
+        "The implementation retains a conditional inequality for the connected marginal-boundary case, assuming the asymptotically flat exterior Penrose inequality. This supporting result is not selected as a substitute for the paper's main\u2026"
+      ],
+      "base_toolkit_mapping": [
+        "M11",
+        "M16"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M35 (Cycle 8 candidate \u2014 subject to scope review)"
+      ],
+      "points_weight": 0.0
+    }
+  ],
+  "honest_note": "All 10 families remain unformalized in M01-M34 (formalized_in=[]); queued conservatively for Cycle 8 scope review with points_weight==0.0.",
+  "receipt_sha256": "4c6144d3501a5508c2d3af4cc5382e2e8948048ca69a0cde195bf6ad3db4eb64"
+}
