@@ -1,0 +1,147 @@
+{
+ "derived": {
+  "active": {
+   "5": 8,
+   "6": 24
+  },
+  "keep": 48,
+  "horizon": 6,
+  "length": 8
+ },
+ "counts": {
+  "12_halton": {
+   "ties": 58,
+   "changed": 26,
+   "interaction": 1,
+   "full_time_miss": 3,
+   "full_time_false": 0,
+   "full_time_caught": 1,
+   "short_time_miss": 3,
+   "short_time_false": 0,
+   "short_time_caught": 1,
+   "moved_miss": 5,
+   "moved_false": 1,
+   "moved_caught": 0,
+   "no_edit_miss": 4,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "12_random": {
+   "ties": 57,
+   "changed": 24,
+   "interaction": 1,
+   "full_time_miss": 2,
+   "full_time_false": 0,
+   "full_time_caught": 1,
+   "short_time_miss": 2,
+   "short_time_false": 0,
+   "short_time_caught": 1,
+   "moved_miss": 4,
+   "moved_false": 1,
+   "moved_caught": 0,
+   "no_edit_miss": 3,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "13_halton": {
+   "ties": 68,
+   "changed": 25,
+   "interaction": 5,
+   "full_time_miss": 4,
+   "full_time_false": 0,
+   "full_time_caught": 4,
+   "short_time_miss": 6,
+   "short_time_false": 0,
+   "short_time_caught": 4,
+   "moved_miss": 5,
+   "moved_false": 1,
+   "moved_caught": 3,
+   "no_edit_miss": 8,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "13_random": {
+   "ties": 67,
+   "changed": 25,
+   "interaction": 3,
+   "full_time_miss": 4,
+   "full_time_false": 0,
+   "full_time_caught": 2,
+   "short_time_miss": 6,
+   "short_time_false": 0,
+   "short_time_caught": 2,
+   "moved_miss": 4,
+   "moved_false": 1,
+   "moved_caught": 2,
+   "no_edit_miss": 6,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  }
+ },
+ "examples": {
+  "full_time": {
+   "key": "12_halton",
+   "loc": [
+    "2",
+    0,
+    2,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    254,
+    0,
+    0,
+    0
+   ]
+  },
+  "short_time": {
+   "key": "12_halton",
+   "loc": [
+    "2",
+    0,
+    2,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    254,
+    0,
+    0,
+    0
+   ]
+  },
+  "moved": {
+   "key": "12_halton",
+   "loc": [
+    "2",
+    0,
+    2,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    254,
+    0,
+    0,
+    0
+   ]
+  },
+  "no_edit": {
+   "key": "12_halton",
+   "loc": [
+    "2",
+    0,
+    2,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    254,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

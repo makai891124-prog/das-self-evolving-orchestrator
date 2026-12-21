@@ -1,0 +1,166 @@
+{
+ "12_halton": {
+  "initial": {
+   "n": 96,
+   "edit": 64,
+   "win": 3,
+   "loss": 20,
+   "up": 0,
+   "down": 0,
+   "pairs": 20,
+   "skip": 0,
+   "saved": 0,
+   "full": 1044,
+   "miss": 0
+  },
+  "warm": {
+   "n": 96,
+   "edit": 68,
+   "win": 3,
+   "loss": 21,
+   "up": 1,
+   "down": 2,
+   "pairs": 20,
+   "skip": 0,
+   "saved": 0,
+   "full": 1044,
+   "miss": 0
+  },
+  "reset": {
+   "n": 96,
+   "edit": 84,
+   "win": 3,
+   "loss": 25,
+   "up": 3,
+   "down": 8,
+   "pairs": 20,
+   "skip": 0,
+   "saved": 0,
+   "full": 1044,
+   "miss": 0
+  }
+ },
+ "12_random": {
+  "initial": {
+   "n": 96,
+   "edit": 67,
+   "win": 3,
+   "loss": 22,
+   "up": 0,
+   "down": 0,
+   "pairs": 19,
+   "skip": 0,
+   "saved": 0,
+   "full": 948,
+   "miss": 0
+  },
+  "warm": {
+   "n": 96,
+   "edit": 68,
+   "win": 3,
+   "loss": 22,
+   "up": 1,
+   "down": 1,
+   "pairs": 19,
+   "skip": 0,
+   "saved": 0,
+   "full": 948,
+   "miss": 0
+  },
+  "reset": {
+   "n": 96,
+   "edit": 84,
+   "win": 3,
+   "loss": 27,
+   "up": 2,
+   "down": 7,
+   "pairs": 19,
+   "skip": 0,
+   "saved": 0,
+   "full": 948,
+   "miss": 0
+  }
+ },
+ "13_halton": {
+  "initial": {
+   "n": 96,
+   "edit": 83,
+   "win": 4,
+   "loss": 26,
+   "up": 0,
+   "down": 0,
+   "pairs": 23,
+   "skip": 1,
+   "saved": 96,
+   "full": 1106,
+   "miss": 0
+  },
+  "warm": {
+   "n": 96,
+   "edit": 89,
+   "win": 4,
+   "loss": 27,
+   "up": 1,
+   "down": 2,
+   "pairs": 23,
+   "skip": 0,
+   "saved": 0,
+   "full": 1106,
+   "miss": 0
+  },
+  "reset": {
+   "n": 96,
+   "edit": 83,
+   "win": 4,
+   "loss": 23,
+   "up": 4,
+   "down": 1,
+   "pairs": 23,
+   "skip": 1,
+   "saved": 96,
+   "full": 1106,
+   "miss": 0
+  }
+ },
+ "13_random": {
+  "initial": {
+   "n": 96,
+   "edit": 85,
+   "win": 5,
+   "loss": 26,
+   "up": 0,
+   "down": 0,
+   "pairs": 26,
+   "skip": 1,
+   "saved": 8,
+   "full": 1210,
+   "miss": 1
+  },
+  "warm": {
+   "n": 96,
+   "edit": 89,
+   "win": 5,
+   "loss": 26,
+   "up": 0,
+   "down": 0,
+   "pairs": 26,
+   "skip": 1,
+   "saved": 8,
+   "full": 1210,
+   "miss": 1
+  },
+  "reset": {
+   "n": 96,
+   "edit": 86,
+   "win": 5,
+   "loss": 25,
+   "up": 3,
+   "down": 2,
+   "pairs": 26,
+   "skip": 2,
+   "saved": 104,
+   "full": 1210,
+   "miss": 1
+  }
+ }
+}

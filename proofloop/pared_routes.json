@@ -1,0 +1,147 @@
+{
+ "derived": {
+  "active": {
+   "5": 8,
+   "6": 24
+  },
+  "keep": 48,
+  "horizon": 6,
+  "length": 8
+ },
+ "counts": {
+  "12_halton": {
+   "ties": 14,
+   "changed": 10,
+   "interaction": 0,
+   "full_time_miss": 1,
+   "full_time_false": 0,
+   "full_time_caught": 0,
+   "short_time_miss": 2,
+   "short_time_false": 0,
+   "short_time_caught": 0,
+   "moved_miss": 0,
+   "moved_false": 1,
+   "moved_caught": 0,
+   "no_edit_miss": 0,
+   "no_edit_false": 1,
+   "no_edit_caught": 0
+  },
+  "12_random": {
+   "ties": 14,
+   "changed": 8,
+   "interaction": 0,
+   "full_time_miss": 0,
+   "full_time_false": 0,
+   "full_time_caught": 0,
+   "short_time_miss": 1,
+   "short_time_false": 0,
+   "short_time_caught": 0,
+   "moved_miss": 0,
+   "moved_false": 2,
+   "moved_caught": 0,
+   "no_edit_miss": 1,
+   "no_edit_false": 2,
+   "no_edit_caught": 0
+  },
+  "13_halton": {
+   "ties": 15,
+   "changed": 7,
+   "interaction": 2,
+   "full_time_miss": 1,
+   "full_time_false": 0,
+   "full_time_caught": 2,
+   "short_time_miss": 1,
+   "short_time_false": 0,
+   "short_time_caught": 2,
+   "moved_miss": 2,
+   "moved_false": 2,
+   "moved_caught": 1,
+   "no_edit_miss": 2,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "13_random": {
+   "ties": 14,
+   "changed": 7,
+   "interaction": 4,
+   "full_time_miss": 0,
+   "full_time_false": 0,
+   "full_time_caught": 4,
+   "short_time_miss": 0,
+   "short_time_false": 0,
+   "short_time_caught": 4,
+   "moved_miss": 0,
+   "moved_false": 2,
+   "moved_caught": 4,
+   "no_edit_miss": 4,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  }
+ },
+ "examples": {
+  "short_time": {
+   "key": "12_halton",
+   "loc": [
+    "pr264",
+    1,
+    0,
+    1
+   ],
+   "n": 2,
+   "masks": [
+    192,
+    192,
+    192,
+    255
+   ]
+  },
+  "moved": {
+   "key": "12_halton",
+   "loc": [
+    "rat195",
+    0,
+    0,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    0,
+    224,
+    0,
+    224
+   ]
+  },
+  "no_edit": {
+   "key": "12_halton",
+   "loc": [
+    "rat195",
+    0,
+    0,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    0,
+    224,
+    0,
+    224
+   ]
+  },
+  "full_time": {
+   "key": "12_halton",
+   "loc": [
+    "rat195",
+    2,
+    2,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    254,
+    224,
+    0,
+    224
+   ]
+  }
+ }
+}

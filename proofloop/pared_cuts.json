@@ -1,0 +1,115 @@
+{
+ "derived": {
+  "active": {
+   "5": 8,
+   "6": 24
+  },
+  "keep": 48,
+  "horizon": 6,
+  "length": 8
+ },
+ "counts": {
+  "12_halton": {
+   "ties": 20,
+   "changed": 9,
+   "interaction": 0,
+   "full_time_miss": 0,
+   "full_time_false": 0,
+   "full_time_caught": 0,
+   "short_time_miss": 0,
+   "short_time_false": 2,
+   "short_time_caught": 0,
+   "moved_miss": 0,
+   "moved_false": 0,
+   "moved_caught": 0,
+   "no_edit_miss": 0,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "12_random": {
+   "ties": 19,
+   "changed": 9,
+   "interaction": 0,
+   "full_time_miss": 0,
+   "full_time_false": 0,
+   "full_time_caught": 0,
+   "short_time_miss": 0,
+   "short_time_false": 2,
+   "short_time_caught": 0,
+   "moved_miss": 0,
+   "moved_false": 0,
+   "moved_caught": 0,
+   "no_edit_miss": 0,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "13_halton": {
+   "ties": 23,
+   "changed": 10,
+   "interaction": 0,
+   "full_time_miss": 0,
+   "full_time_false": 0,
+   "full_time_caught": 0,
+   "short_time_miss": 2,
+   "short_time_false": 4,
+   "short_time_caught": 0,
+   "moved_miss": 1,
+   "moved_false": 0,
+   "moved_caught": 0,
+   "no_edit_miss": 0,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  },
+  "13_random": {
+   "ties": 26,
+   "changed": 12,
+   "interaction": 0,
+   "full_time_miss": 0,
+   "full_time_false": 0,
+   "full_time_caught": 0,
+   "short_time_miss": 2,
+   "short_time_false": 4,
+   "short_time_caught": 0,
+   "moved_miss": 1,
+   "moved_false": 0,
+   "moved_caught": 0,
+   "no_edit_miss": 0,
+   "no_edit_false": 0,
+   "no_edit_caught": 0
+  }
+ },
+ "examples": {
+  "short_time": {
+   "key": "12_halton",
+   "loc": [
+    "regular36",
+    2,
+    1,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    121,
+    121,
+    121,
+    121
+   ]
+  },
+  "moved": {
+   "key": "13_halton",
+   "loc": [
+    "islands36",
+    0,
+    2,
+    0
+   ],
+   "n": 3,
+   "masks": [
+    128,
+    128,
+    128,
+    0
+   ]
+  }
+ }
+}
