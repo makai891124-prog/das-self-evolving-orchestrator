@@ -184,19 +184,29 @@ def simulate_streaming_wavefront_liveness(
     # Validate chunk DAG acyclicity and compute exact transitive-reduction Hasse edge count
     _validate_dag({c: sorted(ds) for c, ds in chunk_deps.items()}, chunk_bytes)
     cids = [f"chunk_{i:02d}" for i in range(len(chunks))]
-    ancestors: Dict[str, Set[str]] = {}
-    def _get_anc(cid: str) -> Set[str]:
-        if cid not in ancestors:
-            acc: Set[str] = set()
-            for p in chunk_deps[cid]:
-                acc.add(p)
-                acc.update(_get_anc(p))
-            ancestors[cid] = acc
-        return ancestors[cid]
+    def _has_anc_via(start: str, target: str) -> bool:
+        seen: Set[str] = set()
+        stk = [start]
+        while stk:
+            cur = stk.pop()
+            if cur in seen:
+                continue
+            seen.add(cur)
+            for nxt in chunk_deps[cur]:
+                if nxt == target:
+                    return True
+                if nxt not in seen:
+                    stk.append(nxt)
+        return False
+
     minimal_hasse_edges = 0
     for cid in cids:
-        for p in chunk_deps[cid]:
-            if not any(p in _get_anc(other) for other in chunk_deps[cid] if other != p):
+        ps = chunk_deps[cid]
+        if len(ps) <= 1:
+            minimal_hasse_edges += len(ps)
+            continue
+        for p in ps:
+            if not any(_has_anc_via(other, p) for other in ps if other != p):
                 minimal_hasse_edges += 1
 
     seen_order: Set[str] = set()

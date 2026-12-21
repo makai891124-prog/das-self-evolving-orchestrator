@@ -1,4 +1,4 @@
-# DAS Self-Evolving Orchestrator (`v3.3.0` + Phases 10–12 Extensions)
+# DAS Self-Evolving Orchestrator (`v3.3.0` + Phases 10–13 Extensions)
 
 **Top-Level Verifiable Self-Evolution, Zero-Points-Weight Cognitive-Core Problem Capturer (`CEV` / `CEV v2`), Hash-Chained Success+Failure Problem-Contour Ledger, Dual Math–Theoretical Physics (`PhyslibAlpha`) Cross-Domain Verification, Local Multi-Tier GPU `H-LoRA v5` Consolidation & 24/7 Hardware-Governed Orchestrator**
 
@@ -7,10 +7,11 @@
 [![Phase 9](https://img.shields.io/badge/Phase%208--9%20Cognitive%20Core%20%2B%20PhyslibAlpha-PASS-success.svg)](docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md)
 [![H-LoRA v5](https://img.shields.io/badge/H--LoRA%20v5%20External%20Lean%204-19%2F24%20(79.17%25)-0284C7)](results/phase9_cognitive_core_hlora_v5.json)
 
-> **What's New in Phases 10–12 (Cycles 1–3 Extensions, stacked PRs atop `v3.3.0`)**:
+> **What's New in Phases 10–13 (Cycles 1–4 Extensions, stacked PRs atop `v3.3.0`)**:
+> - **Phase 13 (Cone-Aware Streaming, Complete `mathpy` 751-PDF Triage & 20-Repo Harvest)**: Adds `orchestrator/cone_aware_streaming_scheduler.py` (with iterative height & Hasse DFS, strict container/key validation, and undeclared-dep rejection) benchmarked 3-way on both 100-node 5-cone and 200-node 8-cone DAGs (`results/phase13_cone_aware_streaming_benchmark.json`: closes Cycle 3's 100-node peak gap `-32,638` B vs `wavefront` and `-638` B vs `naive`; on 200-node saves `-17,665` B peak & `-25` cross vs `wavefront`, `-31` cross vs `naive`, honestly `+24,131` B peak vs `naive`), live 3-way `mathpy@eeea77e0` triage over all `252` `lean/docs/*.md` (`373` PDFs) / `199` YAML / `748` `CONTENTS.md` PDFs (`751` 3-way union incl. `CAT(0)` and `376.md` extra PDF, `points_weight == 0.0`, `results/phase13_mathpy_complete_triage.json`), and **20** live-verified repos (`44/44` HTTP-200 paths, `results/phase13_cycle4_expanded_repo_harvest.json`). Full report & Cycle 5 plan: [`docs/PHASE13_CYCLE4_M31_CONE_STREAMING_AND_CYCLE5_PLAN.md`](docs/PHASE13_CYCLE4_M31_CONE_STREAMING_AND_CYCLE5_PLAN.md) (`tests/test_phase13_cycle4.py`; **23/23 CPU tests passing** across Phases 10–13; 5/5 automated same-model adversarial audit `PASS`: [`results/phase13_5agent_adversarial_audit.json`](results/phase13_5agent_adversarial_audit.json), not external human peer review).
 > - **Phase 10 (`CEV v2` Skyline Engine)**: Smooth wall/saturation kernels, zero-`points_weight` epistemic lock (`points_weight == 0.0` strictly enforced), and apples-to-apples ablation (`orchestrator/cev_v2_skyline_engine.py`, `tests/test_cev_v2_skyline.py`).
 > - **Phase 11 (Signature Alignment, `OMA` Guard & Wavefront Packing)**: Signature alignment across toolkit/orchestrator, `open-math-agents` static/nonce-guarded Lean 4 verifier (`orchestrator/oma_guard_harness.py`), and multi-cone DAG wavefront packing (`tests/test_phase11_cycle2.py`).
-> - **Phase 12 (Streaming Liveness, `AtomicBudgetLedger`, Live `mathpy` Reconciliation & 11-Repo Harvest)**: Bounded-RAM `.olean` chunk eviction simulator (honestly reporting `naive` beating `wavefront` by `32,000` B peak RAM on the 100-node DAG), thread-safe `AtomicBudgetLedger` with deterministic 20-thread barrier stress receipt, guillemet-aware single-pass `OMA` token scanner + multi-line `#print axioms` folding, and live GitHub API reconciliation of `mathpy` @ `eeea77e0` (`docs/PHASE12_CYCLE3_M30_STREAMING_AND_CYCLE4_PLAN.md`, `tests/test_phase12_cycle3.py`; **17/17 CPU tests passing** across Phases 10–12).
+> - **Phase 12 (Streaming Liveness, `AtomicBudgetLedger`, Live `mathpy` Reconciliation & 11-Repo Harvest)**: Bounded-RAM `.olean` chunk eviction simulator (honestly reporting `naive` beating `wavefront` by `32,000` B peak RAM on the 100-node DAG), thread-safe `AtomicBudgetLedger` with deterministic 20-thread barrier stress receipt, guillemet-aware single-pass `OMA` token scanner + multi-line `#print axioms` folding, and live GitHub API reconciliation of `mathpy` @ `eeea77e0` (`docs/PHASE12_CYCLE3_M30_STREAMING_AND_CYCLE4_PLAN.md`, `tests/test_phase12_cycle3.py`).
 >
 > **Historical `v3.3.0` Milestone (Phases 8–9 Cognitive-Core Expansion & Dual Math–Physics Verification)** — Full report: [`docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md`](docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md):
 > - **Zero-Points-Weight Capability-Driven Problem Capture (`orchestrator/capability_problem_capturer.py`)**: Replaces leaderboard point-sorting with a 5-axis Cognitive Expansion Value (`CEV`, `points_weight == 0.0` unit-test locked) across `goldbach.tech`, `Physlib`, `AxQM`, and `Lean4PHYS`, wired directly into the 24/7 self-healing `autonomous_master_daemon.py`.
@@ -98,9 +99,9 @@ cd lean
 lake build
 lake env leanchecker --fresh AuditOrchestrator
 
-# 2. Run Phase 10-12 CPU tests (17 tests; full tests/ has 35 incl. 18 GPU/sibling tests)
+# 2. Run Phase 10-13 CPU tests (23 tests; full tests/ has 41 incl. 18 GPU/sibling tests)
 cd ..
-python -B -m unittest tests/test_cev_v2_skyline.py tests/test_phase11_cycle2.py tests/test_phase12_cycle3.py -v
+python -B -m unittest tests/test_cev_v2_skyline.py tests/test_phase11_cycle2.py tests/test_phase12_cycle3.py tests/test_phase13_cycle4.py -v
 
 # 3. Reproduce individual autonomous evolution phases
 python -B -m orchestrator.phase1_code_evolution --temperature 0.3

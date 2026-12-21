@@ -1,0 +1,96 @@
+{
+  "schema": "phase13_5agent_adversarial_audit.v1",
+  "scope": "Phase 13 / Cycle 4 (cone-aware streaming 100/200/1500/2500-node DAGs, CAT(0)-exact 751-PDF 3-way mathpy triage, 20-repo 44/44 HTTP-200 harvest, 23/23 Phase 10-13 tests)",
+  "branch": "feat/phase13-cone-aware-streaming-mathpy-triage",
+  "base_commit": "378976939b7266349b81636d336121bef20d84f9",
+  "review_type": "automated_same_model_5agent_adversarial_audit_not_external_human_peer_review",
+  "rounds": 2,
+  "final_pass_count": 5,
+  "final_total_auditors": 5,
+  "final_critical": 0,
+  "final_moderate": 0,
+  "verdict": "PASS",
+  "receipts_verified": {
+    "phase13_cone_aware_streaming_benchmark": "ed81da447ed6ed85132d64ebda12fe01187d4c8d8fc4da67793238e38fabb797",
+    "phase13_mathpy_complete_triage": "ad237fc2be15667073dad346aa95c420859c6c202e258af853e58c244e852d1e",
+    "phase13_cycle4_expanded_repo_harvest": "3f0932553e44af99825cad746081c64f31ddb30ca4fb4a8064723facc7485574"
+  },
+  "auditors": [
+    {
+      "id": 1,
+      "role": "Lean 4.36.0 Kernel & Axiom Soundness",
+      "conversation_id": "145d008a10703d9a1b3c38ac6606fa31",
+      "round1_verdict": "FAIL",
+      "round1_moderate": [
+        "kronecker_sum8_rank_collapse Peano stub vs matrix rank/det docstring"
+      ],
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "note": "Verified 175 M19 entries, 97/97 M24-M31 [], 108 overall [], 18/18 M31 [] incl. Idx4 Mat4Z Kronecker sum & det=4096, leanchecker --fresh M19 exit 0."
+    },
+    {
+      "id": 2,
+      "role": "Pure Math & Duality Breaker",
+      "conversation_id": "2c4694553e3f9678cf8bfc4a627b0137",
+      "round1_verdict": "FAIL",
+      "round1_moderate": [
+        "qec_d3_binomial_crossterm_and_contraction detached 7 < 9",
+        "kronecker_sum8_rank_collapse docstring overclaim",
+        "toolkit README.md:33,35 stale v0.8.0/26/157"
+      ],
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "note": "Verified mat4Det against numpy.linalg.det on 50 random 4x4 matrices, 240 random non-commuting fold triples, 30 octonion pairs, all 5 receipt hashes preserved."
+    },
+    {
+      "id": 3,
+      "role": "Python Streaming & Guards",
+      "conversation_id": "0c2ed43b7f269c3c3865a0abb20f4be9",
+      "round1_verdict": "FAIL",
+      "round1_moderate": [
+        "Recursive Hasse DFS RecursionError on 1500-node chain+chord",
+        "M31 sequence validators accepted bytes/bytearray/dict",
+        "cone_aware_skyline_pack missing container/key/empty-str guards"
+      ],
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "round2_minor": 0,
+      "note": "Re-tested N=1500 & N=2500 chain+chord, bytes/bytearray/dict/FakeOp/SneakyStr/MyTuple, 50/50 toolkit tests, 23/23 Phase 10-13 tests."
+    },
+    {
+      "id": 4,
+      "role": "20-Repo Harvest, mathpy Triage & Epistemic",
+      "conversation_id": "d1465c2959e9ec921976c34b4d99e7b8",
+      "round1_verdict": "FAIL",
+      "round1_moderate": [
+        "pdf_regex dropped CAT(0) paper from CONTENTS.md & 337.md",
+        "Unexplained 40 vs 146/150 scope_regex discrepancy",
+        "toolkit README.md:33,35 stale v0.8.0/26/157",
+        "orchestrator README.md:102,104 stale test count & command"
+      ],
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "round2_minor": 0,
+      "note": "Verified balanced-paren 748/750/551/373/751/252 algebra, 20/20 live SHAs, 44/44 HTTP-200 key_paths, points_weight==0.0, all 8 SHA-256 receipts."
+    },
+    {
+      "id": 5,
+      "role": "Hygiene, Protected Files & Stacked PRs",
+      "conversation_id": "355e2a31873e3713725d0aedc044e418",
+      "round1_verdict": "FAIL",
+      "round1_moderate": [
+        "32 stray .pyc files in das_math_toolkit/__pycache__/",
+        "toolkit README.md:33,35 stale v0.8.0/26/157"
+      ],
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "note": "Verified 0 .pyc/.pyo/__pycache__, orchestrator scan_repo_hygiene clean:true, 0 secret/path leaks across all changed/new files, 43-entry ledger intact, protected repos clean."
+    }
+  ],
+  "receipt_sha256": "16e3a1a2a287db7190f1be659c76abc60126cdf538b725b41127c328f0e14d96"
+}
