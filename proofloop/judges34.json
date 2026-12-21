@@ -1,0 +1,27 @@
+{
+ "cost0": {
+  "sha": "08acf7962cbec6bc1f2f641d60d1e786f53a74067e361dfb9bf79aac82a1a96e",
+  "utc": "2026-12-21T20:47:41.306816+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] and a[2] >= b[2]\n```"
+ },
+ "cost1": {
+  "sha": "e96e5f0c110327b8b8ca41c3339799e96e837806bd85ddd8a0269736f2c7db2d",
+  "utc": "2026-12-21T20:47:47.637337+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] < b[1] and a[2] > b[2]\n```"
+ },
+ "cost2": {
+  "sha": "cccd94dca09568d11ab9e826cf2bd49b65ea4773cb3dca6dcd6904695e73fc66",
+  "utc": "2026-12-21T20:47:53.742674+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] and a[2] >= b[2]\n```"
+ },
+ "cost3": {
+  "sha": "a8f9feffab24059d01ccc129468b79b37f4fbdeff2b95eb176064edd25803ebd",
+  "utc": "2026-12-21T20:47:59.421255+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] and a[2] > b[2]\n```"
+ },
+ "cost4": {
+  "sha": "205719e80155fe0349ea4d82779924662780f60765fdaa507642b6963770ed0b",
+  "utc": "2026-12-21T20:48:05.223370+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] and a[2] > b[2]\n```"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "reconsider0": {
+  "sha": "7e775b973048eaf3b4a2afa791615e95f37484cd14e557dcdb1cf2121f7952ac",
+  "utc": "2026-12-21T20:49:13.084741+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] or (a[1] == b[1] and a[2] >= b[2])\n```"
+ },
+ "reconsider2": {
+  "sha": "650b87ce7554e9885c165952a0c9d99cdd6d391ecfd3356848da574db0a9c45a",
+  "utc": "2026-12-21T20:49:19.110351+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] or (a[1] == b[1] and a[2] > b[2])\n```"
+ },
+ "reconsider3": {
+  "sha": "9c0e71ee64c1c6ba4bf208f68782054da90d60aedbd14724acbd52189cbe7d6a",
+  "utc": "2026-12-21T20:49:25.057914+00:00",
+  "text": "```python\ndef replace(a, b):\n    return (a[1] > b[1] or a[2] > b[2]) and a[0] < b[0]\n```"
+ },
+ "reconsider4": {
+  "sha": "84cba3a4eb42a7dbf11cb09935746aff8c378f13ec8c4d04259de1bb444f8399",
+  "utc": "2026-12-21T20:49:31.053019+00:00",
+  "text": "```python\ndef replace(a, b):\n    return a[1] > b[1] or (a[1] == b[1] and a[2] > b[2])\n```"
+ }
+}

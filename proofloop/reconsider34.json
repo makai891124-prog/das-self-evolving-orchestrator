@@ -1,0 +1,90 @@
+{
+ "reconsider0": {
+  "feedback": {
+   "trials": 64,
+   "accepted": 40,
+   "dual": 16,
+   "same": 16,
+   "worse": 20
+  },
+  "held": {
+   "trials": 64,
+   "accepted": 48,
+   "dual": 32,
+   "same": 32,
+   "worse": 16
+  },
+  "decisions": {
+   "both_over_memo": false,
+   "learned_over_memo": true,
+   "learned_over_replay": false
+  },
+  "accepts_extra_error": 10
+ },
+ "reconsider2": {
+  "feedback": {
+   "trials": 64,
+   "accepted": 24,
+   "dual": 0,
+   "same": 0,
+   "worse": 20
+  },
+  "held": {
+   "trials": 64,
+   "accepted": 16,
+   "dual": 0,
+   "same": 0,
+   "worse": 16
+  },
+  "decisions": {
+   "both_over_memo": false,
+   "learned_over_memo": true,
+   "learned_over_replay": false
+  },
+  "accepts_extra_error": 6
+ },
+ "reconsider3": {
+  "feedback": {
+   "trials": 64,
+   "accepted": 0,
+   "dual": 0,
+   "same": 0,
+   "worse": 0
+  },
+  "held": {
+   "trials": 64,
+   "accepted": 0,
+   "dual": 0,
+   "same": 0,
+   "worse": 0
+  },
+  "decisions": {
+   "both_over_memo": false,
+   "learned_over_memo": false,
+   "learned_over_replay": false
+  },
+  "accepts_extra_error": 0
+ },
+ "reconsider4": {
+  "feedback": {
+   "trials": 64,
+   "accepted": 24,
+   "dual": 0,
+   "same": 0,
+   "worse": 20
+  },
+  "held": {
+   "trials": 64,
+   "accepted": 16,
+   "dual": 0,
+   "same": 0,
+   "worse": 16
+  },
+  "decisions": {
+   "both_over_memo": false,
+   "learned_over_memo": true,
+   "learned_over_replay": false
+  },
+  "accepts_extra_error": 6
+ }
+}

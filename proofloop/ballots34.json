@@ -1,0 +1,141 @@
+{
+ "joint": {
+  "replay": [
+   0,
+   26880,
+   20160
+  ],
+  "memo": [
+   0,
+   7755,
+   20160
+  ],
+  "learned": [
+   0,
+   10877,
+   9616
+  ],
+  "both": [
+   0,
+   7755,
+   9616
+  ]
+ },
+ "review": {
+  "cost0": {
+   "feedback": {
+    "trials": 64,
+    "accepted": 16,
+    "dual": 0,
+    "same": 0,
+    "worse": 16
+   },
+   "held": {
+    "trials": 64,
+    "accepted": 16,
+    "dual": 0,
+    "same": 0,
+    "worse": 16
+   },
+   "verdicts": {
+    "learned_over_replay": false,
+    "memo_over_learned": false,
+    "learned_over_memo": false,
+    "both_over_memo": false,
+    "both_over_replay": false
+   }
+  },
+  "cost1": {
+   "feedback": {
+    "trials": 64,
+    "accepted": 4,
+    "dual": 0,
+    "same": 0,
+    "worse": 0
+   },
+   "held": {
+    "trials": 64,
+    "accepted": 0,
+    "dual": 0,
+    "same": 0,
+    "worse": 0
+   },
+   "verdicts": {
+    "learned_over_replay": false,
+    "memo_over_learned": true,
+    "learned_over_memo": false,
+    "both_over_memo": false,
+    "both_over_replay": false
+   }
+  },
+  "cost2": {
+   "feedback": {
+    "trials": 64,
+    "accepted": 16,
+    "dual": 0,
+    "same": 0,
+    "worse": 16
+   },
+   "held": {
+    "trials": 64,
+    "accepted": 16,
+    "dual": 0,
+    "same": 0,
+    "worse": 16
+   },
+   "verdicts": {
+    "learned_over_replay": false,
+    "memo_over_learned": false,
+    "learned_over_memo": false,
+    "both_over_memo": false,
+    "both_over_replay": false
+   }
+  },
+  "cost3": {
+   "feedback": {
+    "trials": 64,
+    "accepted": 8,
+    "dual": 0,
+    "same": 0,
+    "worse": 8
+   },
+   "held": {
+    "trials": 64,
+    "accepted": 0,
+    "dual": 0,
+    "same": 0,
+    "worse": 0
+   },
+   "verdicts": {
+    "learned_over_replay": false,
+    "memo_over_learned": false,
+    "learned_over_memo": false,
+    "both_over_memo": false,
+    "both_over_replay": false
+   }
+  },
+  "cost4": {
+   "feedback": {
+    "trials": 64,
+    "accepted": 8,
+    "dual": 0,
+    "same": 0,
+    "worse": 8
+   },
+   "held": {
+    "trials": 64,
+    "accepted": 0,
+    "dual": 0,
+    "same": 0,
+    "worse": 0
+   },
+   "verdicts": {
+    "learned_over_replay": false,
+    "memo_over_learned": false,
+    "learned_over_memo": false,
+    "both_over_memo": false,
+    "both_over_replay": false
+   }
+  }
+ }
+}

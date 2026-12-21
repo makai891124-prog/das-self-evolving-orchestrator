@@ -1,0 +1,39 @@
+{
+ "tried": 120,
+ "rule": [
+  "cost0",
+  true,
+  false,
+  "review2"
+ ],
+ "train": {
+  "pairs": 64,
+  "accepts": 16,
+  "bad": 0,
+  "both": 0,
+  "fault": 0,
+  "improvements": 20,
+  "found": 16
+ },
+ "held": {
+  "pairs": 64,
+  "accepts": 16,
+  "bad": 0,
+  "both": 0,
+  "fault": 0,
+  "improvements": 16,
+  "found": 16
+ },
+ "actions": [
+  "memo over replay",
+  "learned over replay",
+  "both over replay",
+  "both over learned"
+ ],
+ "history": [
+  "memo over replay",
+  "memo over learned",
+  "both over replay",
+  "both over learned"
+ ]
+}
