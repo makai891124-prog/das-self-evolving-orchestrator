@@ -27,6 +27,7 @@ jobs:
           python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           python -m pip install --only-binary=:all: ioh==0.4.2
+          mkdir -p "$RUNNER_TEMP/tasks"
           for tag in bits bbob cuts routes; do
             python -B -m proofloop.stream_route prepare "$tag" "$RUNNER_TEMP/tasks"
           done
