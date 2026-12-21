@@ -1,0 +1,201 @@
+{
+ "judge": {
+  "original": [
+   [
+    461,
+    "def object(E, S):\n    return len([x for x in S if x == 1]) > len([x for x in S if x == -1]) and len(E) > 4"
+   ],
+   [
+    461,
+    "def object(E, S):\n    return sum(S) > 0 and len(E) > 4"
+   ],
+   [
+    461,
+    "def object(E, S):\n    return sum(S) > 2 * len(E)"
+   ],
+   [
+    11641,
+    "def object(E, S):\n    return sum(S) > max(S) + min(S) and len([x for x in S if x == 0]) < len(E) // 2"
+   ],
+   [
+    13816,
+    "def object(E, S):\n    return sum(S) > 0 and len([x for x in S if x == 0]) < len(E) // 2"
+   ],
+   [
+    14994,
+    "def object(E, S):\n    return len([x for x in S if x == 1]) > len([x for x in S if x == -1])"
+   ],
+   [
+    39209,
+    "def object(E, S):\n    return sum(S) < len(E) // 2 or (max(S) == 0 and len([x for x in S if x == -1]) > len(E) // 2)"
+   ]
+  ],
+  "splits": [
+   [
+    461,
+    0,
+    "False"
+   ],
+   [
+    461,
+    0,
+    "False"
+   ],
+   [
+    0,
+    2,
+    "((False if sum(E) > 0 else True) if sum(S) > 0 else False)"
+   ]
+  ],
+  "program": "def object(E,S): return ((False if sum(E) > 0 else True) if sum(S) > 0 else False)",
+  "pairs": 463,
+  "total": 52704,
+  "tests": 58
+ },
+ "masks": [
+  [
+   106,
+   75,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x > -1]"
+  ],
+  [
+   106,
+   1370,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x > 0]"
+  ],
+  [
+   50,
+   122,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x > -1 and i % 2 == 0]"
+  ],
+  [
+   50,
+   1491,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x > 0 and i % 2 == 0]"
+  ],
+  [
+   48,
+   144,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 0 and E[i] > -1]"
+  ],
+  [
+   48,
+   1484,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 0 and E[i] > 0]"
+  ],
+  [
+   28,
+   1083,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 0 and E[i] != 0]"
+  ],
+  [
+   25,
+   1111,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x != 0 and i % 2 == 0]"
+  ],
+  [
+   0,
+   477,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x < 1]"
+  ],
+  [
+   0,
+   531,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 0 and E[i] < 1]"
+  ],
+  [
+   0,
+   538,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x < 1 and i % 2 == 0]"
+  ],
+  [
+   0,
+   574,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x == 0]"
+  ],
+  [
+   0,
+   622,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 != 1 and E[i] == 0]"
+  ],
+  [
+   0,
+   670,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 > 0 and E[i] == 0]"
+  ],
+  [
+   0,
+   688,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x == 0 and i % 2 == 0]"
+  ],
+  [
+   0,
+   701,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 0 and E[i] == 0]"
+  ],
+  [
+   0,
+   713,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x == 0 and i % 2 > 0]"
+  ],
+  [
+   0,
+   880,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 > 1 and E[i] == 0]"
+  ],
+  [
+   0,
+   888,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x != 0]"
+  ],
+  [
+   0,
+   893,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 1 and E[i] == 0]"
+  ],
+  [
+   0,
+   1587,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x < 0]"
+  ],
+  [
+   0,
+   1769,
+   "def show(E):\n    return [i for i in range(len(E)) if i % 3 == 0 and E[i] < 0]"
+  ],
+  [
+   0,
+   1788,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x < 0 and i % 2 == 0]"
+  ],
+  [
+   0,
+   2196,
+   "def show(E):\n    return [i for (i, x) in enumerate(E) if x > 1]"
+  ]
+ ],
+ "feature": "def feature(E):\n    return [sum(E), min(E), max(E), abs(sum(E))]",
+ "changes": [
+  [
+   2,
+   1478,
+   "def vary(E):\n    return [1, -1, 0, -1] if E == [1, -1, 0, 1] else [-1, 0, 1, 1]"
+  ],
+  [
+   2,
+   1478,
+   "def vary(E):\n    return [0, -1, 1, -1] if E == [1, -1, 0, 1] else [-1, 1, 0, 1]"
+  ],
+  [
+   2,
+   720,
+   "def vary(E):\n    return [1, -1, 0, -1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]"
+  ],
+  [
+   2,
+   718,
+   "def vary(E):\n    return [1, -1, 0, 1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]"
+  ]
+ ],
+ "writer_count": 19
+}

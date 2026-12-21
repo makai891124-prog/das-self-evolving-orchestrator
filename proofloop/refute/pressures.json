@@ -1,0 +1,345 @@
+{
+ "show0": {
+  "metrics": {
+   "empty": 574,
+   "distinct_outputs_on_inputs_changed": 734,
+   "different_outputs": 15
+  },
+  "witness": {
+   "silent": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "vary0": {
+  "metrics": {
+   "empty": 0,
+   "distinct_outputs_on_inputs_changed": 2191,
+   "change_in_majority": 718,
+   "different_outputs": 2
+  },
+  "witness": {
+   "collapse": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     0,
+     1,
+     -1
+    ]
+   ]
+  }
+ },
+ "object0": {
+  "metrics": {
+   "rows": 2196,
+   "false": 482,
+   "correct_silence": 1714
+  },
+  "witness": [
+   [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    true
+   ],
+   [
+    [
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1
+    ],
+    true
+   ]
+  ]
+ },
+ "rshow0": {
+  "metrics": {
+   "empty": 688,
+   "distinct_outputs_on_inputs_changed": 1508,
+   "different_outputs": 29
+  },
+  "witness": {
+   "silent": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "rvary0": {
+  "metrics": {
+   "empty": 0,
+   "distinct_outputs_on_inputs_changed": 2194,
+   "fabricated_gain": 1476,
+   "change_in_majority": 1478,
+   "different_outputs": 2
+  },
+  "witness": {
+   "collapse": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     0,
+     1,
+     1
+    ]
+   ],
+   "example": [
+    [
+     0,
+     0,
+     0,
+     -1
+    ],
+    [
+     -1,
+     0,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ "robject0": {
+  "metrics": {
+   "rows": 4392,
+   "false": 1009,
+   "correct_silence": 3383
+  },
+  "witness": [
+   [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    true
+   ],
+   [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    true
+   ]
+  ]
+ },
+ "rshow1": {
+  "metrics": {
+   "empty": 688,
+   "distinct_outputs_on_inputs_changed": 1508,
+   "different_outputs": 29
+  },
+  "witness": {
+   "silent": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "rvary1": {
+  "metrics": {
+   "empty": 0,
+   "distinct_outputs_on_inputs_changed": 2195,
+   "fabricated_gain": 1476,
+   "change_in_majority": 1478,
+   "different_outputs": 2
+  },
+  "witness": {
+   "collapse": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     0,
+     1
+    ]
+   ],
+   "example": [
+    [
+     0,
+     0,
+     0,
+     -1
+    ],
+    [
+     -1,
+     1,
+     0,
+     1
+    ]
+   ]
+  }
+ },
+ "robject1": {
+  "metrics": {
+   "rows": 4392,
+   "correct_silence": 4392
+  },
+  "witness": []
+ },
+ "rshow2": {
+  "metrics": {
+   "empty": 688,
+   "distinct_outputs_on_inputs_changed": 1508,
+   "different_outputs": 29
+  },
+  "witness": {
+   "silent": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "rvary2": {
+  "error": "ValueError invalid intervention"
+ },
+ "robject2": {
+  "metrics": {
+   "rows": 4392,
+   "false": 1009,
+   "correct_silence": 3383
+  },
+  "witness": [
+   [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    true
+   ],
+   [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    true
+   ]
+  ]
+ },
+ "rshow3": {
+  "metrics": {
+   "empty": 701,
+   "distinct_outputs_on_inputs_changed": 1495,
+   "different_outputs": 29
+  },
+  "witness": {
+   "silent": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "rvary3": {
+  "error": "KeyError <class 'ast.Div'>"
+ },
+ "robject3": {
+  "metrics": {
+   "rows": 6588,
+   "correct_silence": 1541,
+   "false": 5047
+  },
+  "witness": [
+   [
+    [
+     0,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    true
+   ],
+   [
+    [
+     0,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    true
+   ]
+  ]
+ }
+}

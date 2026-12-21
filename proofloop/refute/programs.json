@@ -1,0 +1,102 @@
+{
+ "show0": {
+  "sha": "a265a4ddaa96cb64318a5c51e3250bdb9b6d97343095009eff5d3e861ae8d5fe",
+  "utc": "2026-12-21T22:44:19.974606+00:00",
+  "text": "```python\ndef show(E):\n    return [i for i, x in enumerate(E) if x == 0]\n```"
+ },
+ "object0": {
+  "sha": "edffc36647fc19a3fc3e4b2a349200e8cf4c2eb15e059223ee4be494b1166d20",
+  "utc": "2026-12-21T22:44:25.793167+00:00",
+  "text": "```python\ndef object(E, S):\n    return len([x for x in S if x == 1]) > len([x for x in S if x == -1])\n```"
+ },
+ "vary0": {
+  "sha": "b1daa8e898a486962fd2f5bd769c22b02f1ae7832a5bf7d35e4fc30fa634dd61",
+  "utc": "2026-12-21T22:44:31.487529+00:00",
+  "text": "def vary(E):\n    return [1, -1, 0, 1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]"
+ },
+ "feature0": {
+  "sha": "baaa7a3d7bc673bd37d663bdc782b9eb729e317120d732b3ea095cd9d0c5f213",
+  "utc": "2026-12-21T22:44:36.887215+00:00",
+  "text": "def feature(E): return [sum(E), min(E), max(E), abs(sum(E))]"
+ },
+ "show1": {
+  "sha": "785ed7fa8c21ce265da60a0ae19d11d5fd1cba619647faa1c1dd97340ca9ef6e",
+  "utc": "2026-12-21T22:44:42.391218+00:00",
+  "text": "```python\ndef show(E):\n    return [i for i, x in enumerate(E) if x == 0]\n```"
+ },
+ "object1": {
+  "sha": "37f62f7814470d53d9c0be19aabef1ddee879611343165116715e55c83f3b62d",
+  "utc": "2026-12-21T22:44:48.165722+00:00",
+  "text": "```python\ndef object(E, S):\n    return sum(S) > 0 and len(E) > 4\n```"
+ },
+ "vary1": {
+  "sha": "34305d387a8e6c970994373bf446f84f399386c7f2e7c52532007e7665dba7bc",
+  "utc": "2026-12-21T22:44:53.823615+00:00",
+  "text": "```python\ndef vary(E):\n    return [1, -1, 0, 1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]\n```"
+ },
+ "feature1": {
+  "sha": "064c359f702f5fe38efa333c7276da973edf5f43dcac579163c2931e444e0df9",
+  "utc": "2026-12-21T22:44:59.291696+00:00",
+  "text": "def feature(E): return [sum(E), min(E), max(E), abs(sum(E))]"
+ },
+ "show2": {
+  "sha": "593764162e7a0fdd1d2d0df35c0ea081a64d4bee8bca6b4c2b50837cdc3a97d9",
+  "utc": "2026-12-21T22:45:04.945587+00:00",
+  "text": "```python\ndef show(E):\n    return [i for i, x in enumerate(E) if x == 0]\n```"
+ },
+ "object2": {
+  "sha": "6c9c48ceb79dd9eba00a1021b48cbf42b269437602b10ec3451337e5d0730461",
+  "utc": "2026-12-21T22:45:10.897042+00:00",
+  "text": "```python\ndef object(E, S):\n    return len([x for x in S if x == 1]) > len([x for x in S if x == -1]) and len(E) > 4\n```"
+ },
+ "vary2": {
+  "sha": "aad0b64cbf501283ddfe9a01514966e5805504b4bb17b6bfcf92d95ca461b98a",
+  "utc": "2026-12-21T22:45:16.787396+00:00",
+  "text": "```python\ndef vary(E):\n    return [1, -1, 0, 1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]\n```"
+ },
+ "feature2": {
+  "sha": "1439260a029cf41ab3ee80b7655e80081b878edcdf65b86054cef1e8902520ca",
+  "utc": "2026-12-21T22:45:22.343814+00:00",
+  "text": "```python\ndef feature(E):\n    return [sum(E), min(E), max(E), abs(sum(E))]\n```"
+ },
+ "show3": {
+  "sha": "ea79fb8ace9d9d9f8c682e8cee3e19de617adcb691f3d4aeb74151a0eb971895",
+  "utc": "2026-12-21T22:45:27.889103+00:00",
+  "text": "def show(E): return [i for i, x in enumerate(E) if x == 0]"
+ },
+ "object3": {
+  "sha": "0490fbef8c7a6c8618cacce827ede4ea55710b2fce54a58001bdba942c11b9b5",
+  "utc": "2026-12-21T22:45:33.421985+00:00",
+  "text": "```python\ndef object(E, S):\n    return sum(S) > 0 and len(E) > 4\n```"
+ },
+ "vary3": {
+  "sha": "ce4a4ee2cb69eca99fad3d6803e61929921b1376b95f6bca1ad1dfac1665127c",
+  "utc": "2026-12-21T22:45:39.348347+00:00",
+  "text": "```python\ndef vary(E):\n    return [1, -1, 0, 1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]\n```"
+ },
+ "feature3": {
+  "sha": "eaa7abe4eb89dac4ae3c7715b18cc5b4605238008a505ad5e23215551cd6985d",
+  "utc": "2026-12-21T22:45:44.983055+00:00",
+  "text": "```python\ndef feature(E):\n    return [sum(E), min(E), max(E), abs(sum(E))]\n```"
+ },
+ "show4": {
+  "sha": "9f139b2527f223fe865ca7cf8d931db823f55faa59ef5f2f8052af870c348ec5",
+  "utc": "2026-12-21T22:45:50.588402+00:00",
+  "text": "```python\ndef show(E):\n    return [i for i, x in enumerate(E) if x == 0]\n```"
+ },
+ "object4": {
+  "sha": "97b1d060dabeac9a5a5c966ae6d20659abb0ca046f76d2f93c21632864d3661f",
+  "utc": "2026-12-21T22:45:56.311208+00:00",
+  "text": "```python\ndef object(E, S):\n    return sum(S) > 0 and len(E) > 4\n```"
+ },
+ "vary4": {
+  "sha": "4d0469e9f33876bc8b80ee3856e5881f478366bc6380cc634915b21bca97be6d",
+  "utc": "2026-12-21T22:46:02.115005+00:00",
+  "text": "```python\ndef vary(E):\n    return [1, -1, 0, -1] if E == [1, -1, 0, 1] else [-1, 0, 1, -1]\n```"
+ },
+ "feature4": {
+  "sha": "572258fcae57e6d1f3b2da1b6d5a968dffb7dacb33deb966152b695e299eac26",
+  "utc": "2026-12-21T22:46:07.668569+00:00",
+  "text": "```python\ndef feature(E):\n    return [sum(E), min(E), max(E), abs(sum(E))]\n```"
+ }
+}

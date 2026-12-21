@@ -1,0 +1,150 @@
+[
+ {
+  "panel": "20_halton",
+  "prequential": {
+   "groups": 122,
+   "choose": 59,
+   "net": 147,
+   "without": 141
+  },
+  "head": {
+   "raw": {
+    "bias": 0,
+    "u0": 3,
+    "u1": 5,
+    "u2": -2,
+    "u3": 3
+   },
+   "weights": {
+    "bias": -181,
+    "u0": 666,
+    "u1": 1485,
+    "u2": -649,
+    "u3": 1302
+   },
+   "seen": 488,
+   "updates": 28
+  },
+  "mute": {
+   "raw": {
+    "bias": 1
+   },
+   "weights": {
+    "bias": 284
+   },
+   "seen": 488,
+   "updates": 53
+  }
+ },
+ {
+  "panel": "20_random",
+  "prequential": {
+   "groups": 122,
+   "choose": 51,
+   "net": 155,
+   "without": 143
+  },
+  "head": {
+   "raw": {
+    "bias": -1,
+    "u0": 2,
+    "u1": 5,
+    "u2": -2,
+    "u3": 4
+   },
+   "weights": {
+    "bias": -110,
+    "u0": 1490,
+    "u1": 3473,
+    "u2": -1377,
+    "u3": 3214
+   },
+   "seen": 976,
+   "updates": 45
+  },
+  "mute": {
+   "raw": {
+    "bias": 1
+   },
+   "weights": {
+    "bias": 579
+   },
+   "seen": 976,
+   "updates": 103
+  }
+ },
+ {
+  "panel": "21_halton",
+  "prequential": {
+   "groups": 122,
+   "choose": 47,
+   "net": 131,
+   "without": 117
+  },
+  "head": {
+   "raw": {
+    "bias": -1,
+    "u0": 2,
+    "u1": 4,
+    "u2": -4,
+    "u3": 2
+   },
+   "weights": {
+    "bias": -300,
+    "u0": 2732,
+    "u1": 5653,
+    "u2": -3112,
+    "u3": 4252
+   },
+   "seen": 1464,
+   "updates": 73
+  },
+  "mute": {
+   "raw": {
+    "bias": -1
+   },
+   "weights": {
+    "bias": 812
+   },
+   "seen": 1464,
+   "updates": 155
+  }
+ },
+ {
+  "panel": "21_random",
+  "prequential": {
+   "groups": 122,
+   "choose": 43,
+   "net": 134,
+   "without": 116
+  },
+  "head": {
+   "raw": {
+    "bias": -3,
+    "u0": 0,
+    "u1": 2,
+    "u2": -4,
+    "u3": -2
+   },
+   "weights": {
+    "bias": -436,
+    "u0": 3903,
+    "u1": 7127,
+    "u2": -4722,
+    "u3": 5393
+   },
+   "seen": 1952,
+   "updates": 107
+  },
+  "mute": {
+   "raw": {
+    "bias": -1
+   },
+   "weights": {
+    "bias": 1059
+   },
+   "seen": 1952,
+   "updates": 213
+  }
+ }
+]

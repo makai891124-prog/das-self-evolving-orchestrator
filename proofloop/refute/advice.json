@@ -1,0 +1,17 @@
+{
+ "critic0": {
+  "utc": "2026-12-21T22:43:04.891802+00:00",
+  "digest": "78ee3751f69f657049e172fda7c1750431f88aa7ded1c99184eee1b365296691",
+  "answer": "The controller's consistent choice of PROBE, despite changing gains and router evidence, disproves its use of evidence."
+ },
+ "critic1": {
+  "utc": "2026-12-21T22:43:16.201393+00:00",
+  "digest": "9f8b09802ae836bb4636a9d7603e266d33b32052828d80e8543851347f25f69f",
+  "answer": "To expose self-confirmation caused by selective logging, force the controller to choose PROBE in a task where it is not optimal. Observe if this choice results in a loss, revealing the bias."
+ },
+ "critic2": {
+  "utc": "2026-12-21T22:43:28.949333+00:00",
+  "digest": "ffb64b54f9db64b5045088807d5a41dd00f40be2dd69fc704a8ba98125f83a27",
+  "answer": "To distinguish between an effect and a report change, the router should analyze the historical consistency of the recent signs beyond the short history E, ensuring that the conditions and data collection methods remain unchanged."
+ }
+}
