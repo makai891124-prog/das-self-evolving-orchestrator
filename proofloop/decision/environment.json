@@ -1,0 +1,7276 @@
+{
+ "sources": {
+  "ais": {
+   "sha": "be935334eb1ef053e155d888dc9d86134a6afab6f5a3db73ce783187b7d460f3",
+   "target": "wt",
+   "trace": "d013bc58bca2993e1be6b95399ad4bf153d3cd0169a6785b1b6296f70e269922",
+   "isolated": "acdff72e42447d76ae0c73258d90d2996260b53be511ee098910071a42d76fb7",
+   "shape": [
+    202,
+    10
+   ]
+  },
+  "antigua": {
+   "sha": "59c4a188da433f34320da0229093f2b129e0375f7fed21ed1a2cd68d18b7c3fb",
+   "target": "ears",
+   "trace": "5e1a217bcf68c470f22d2c31771e6b31aaf5216e064010f1cf71eb4bddfcddea",
+   "isolated": "64231913e91a16b37597d2f6201c1d52965d3161dfeebc8456dcd35549957fab",
+   "shape": [
+    288,
+    2
+   ]
+  },
+  "bomsoi": {
+   "sha": "225e6ec833824d1f6ee2b4b7ed2f70fe350e0245f401d60ea36ef7daec4f2590",
+   "target": "swRain",
+   "trace": "08cd60905ae581cbbf139c9ad7258f774832f4def87f9796d8e22bc400cbc534",
+   "isolated": "30b0e4da9815acd39ddccec62aaea4df1662494783308d4eb1b44c8f3ac4c766",
+   "shape": [
+    106,
+    19
+   ]
+  },
+  "greatLakes": {
+   "sha": "7d203e6699304d67f0af4b1368187268a2d4da98377e5f58c3bf42bac337017e",
+   "target": "StClair",
+   "trace": "7765483f55b95694f1a699cb200e4d9c818430605c585a143af4f4e9acba1645",
+   "isolated": "39fba626e2a9adadae157e72167fc598e60cdb90ef7bdfb890d981c8e02ef6a8",
+   "shape": [
+    92,
+    3
+   ]
+  },
+  "leafshape": {
+   "sha": "aa9267201ddf42dbf0ab9cb3893605274dea5c525dd73a75491221bb217b8fb5",
+   "target": "arch",
+   "trace": "46b4d5b11d558a29c97c4d5eba1b0d02c7625b11682ae5f0fa42241012be46ee",
+   "isolated": "7f914dc3860c6117b49e4d3ab1de570ca6539e9cb39b309d2da0effbf3359967",
+   "shape": [
+    286,
+    7
+   ]
+  },
+  "tinting": {
+   "sha": "15b65bed0cac2b4f5baa780a42e3650321e9d34fc1ff15ef1a44492044fdb472",
+   "target": "csoa",
+   "trace": "9dddddbcf25f94504114eebd85962f994d572cbf436ffd4a8c6f28d1a78fcd4d",
+   "isolated": "40ecc8dc8c8a5d0e5125aba24e7e7e96269dacd86bd6e7e5d54efeb17d2265fc",
+   "shape": [
+    182,
+    2
+   ]
+  }
+ },
+ "telemetry": {
+  "ais": {
+   "cpu_ns": 3093750000,
+   "wall_ns": 3247736000,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1676318132,
+     26044527
+    ],
+    "features": [
+     64,
+     132495161,
+     2020470
+    ],
+    "field0": [
+     384,
+     190397790,
+     484768
+    ],
+    "field4": [
+     384,
+     184149997,
+     470737
+    ],
+    "field10": [
+     384,
+     186160666,
+     481865
+    ],
+    "own": [
+     384,
+     1632691229,
+     4214624
+    ],
+    "random": [
+     384,
+     944624,
+     2177
+    ],
+    "both": [
+     384,
+     58510048,
+     115024
+    ],
+    "knn": [
+     384,
+     3351004370,
+     995055
+    ]
+   }
+  },
+  "antigua": {
+   "cpu_ns": 1171875000,
+   "wall_ns": 1242611500,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     944248663,
+     14719372
+    ],
+    "features": [
+     64,
+     122871413,
+     1870129
+    ],
+    "field0": [
+     384,
+     146263382,
+     352932
+    ],
+    "field4": [
+     384,
+     136367983,
+     339506
+    ],
+    "field10": [
+     384,
+     136297849,
+     338660
+    ],
+    "own": [
+     384,
+     909370315,
+     2281721
+    ],
+    "random": [
+     384,
+     1043796,
+     2177
+    ],
+    "both": [
+     384,
+     52296848,
+     99663
+    ],
+    "knn": [
+     384,
+     415896965,
+     983565
+    ]
+   }
+  },
+  "bomsoi": {
+   "cpu_ns": 2687500000,
+   "wall_ns": 2731020700,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     2502556856,
+     37667460
+    ],
+    "features": [
+     64,
+     152761056,
+     2207579
+    ],
+    "field0": [
+     384,
+     259836176,
+     651678
+    ],
+    "field4": [
+     384,
+     250017696,
+     640309
+    ],
+    "field10": [
+     384,
+     250463509,
+     638616
+    ],
+    "own": [
+     384,
+     2462160307,
+     6376000
+    ],
+    "random": [
+     384,
+     956957,
+     2177
+    ],
+    "both": [
+     384,
+     69426745,
+     133770
+    ],
+    "knn": [
+     384,
+     447812034,
+     1061820
+    ]
+   }
+  },
+  "greatLakes": {
+   "cpu_ns": 1265625000,
+   "wall_ns": 1285896300,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1009497560,
+     15772726
+    ],
+    "features": [
+     64,
+     123384964,
+     1854284
+    ],
+    "field0": [
+     384,
+     145866685,
+     365269
+    ],
+    "field4": [
+     384,
+     137675950,
+     349666
+    ],
+    "field10": [
+     384,
+     136509488,
+     346885
+    ],
+    "own": [
+     384,
+     955683988,
+     2436538
+    ],
+    "random": [
+     384,
+     956232,
+     2177
+    ],
+    "both": [
+     384,
+     51008724,
+     100146
+    ],
+    "knn": [
+     384,
+     405691688,
+     975220
+    ]
+   }
+  },
+  "leafshape": {
+   "cpu_ns": 1703125000,
+   "wall_ns": 1749560600,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1448824957,
+     22499120
+    ],
+    "features": [
+     64,
+     133264647,
+     2073567
+    ],
+    "field0": [
+     384,
+     181714071,
+     450176
+    ],
+    "field4": [
+     384,
+     173590339,
+     426711
+    ],
+    "field10": [
+     384,
+     176221242,
+     431912
+    ],
+    "own": [
+     384,
+     1442639337,
+     3691151
+    ],
+    "random": [
+     384,
+     1011376,
+     2177
+    ],
+    "both": [
+     384,
+     59509822,
+     111032
+    ],
+    "knn": [
+     384,
+     429220584,
+     1016584
+    ]
+   }
+  },
+  "tinting": {
+   "cpu_ns": 1171875000,
+   "wall_ns": 1210755100,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     949294210,
+     14785775
+    ],
+    "features": [
+     64,
+     123875297,
+     1834085
+    ],
+    "field0": [
+     384,
+     137889299,
+     349183
+    ],
+    "field4": [
+     384,
+     130823148,
+     335878
+    ],
+    "field10": [
+     384,
+     129909009,
+     331402
+    ],
+    "own": [
+     384,
+     863025421,
+     2223303
+    ],
+    "random": [
+     384,
+     964703,
+     2177
+    ],
+    "both": [
+     384,
+     49344191,
+     94704
+    ],
+    "knn": [
+     384,
+     397884612,
+     957924
+    ]
+   }
+  }
+ },
+ "performance": {
+  "(False, 14, False)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 4428034,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 337092
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 4090942
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 517753,
+    "wins": 24,
+    "harm": 28,
+    "abstain": 0,
+    "opportunity": 4428034,
+    "path_wins": 120,
+    "path_harm": 124,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": -13269,
+      "wins": 4,
+      "harm": 5,
+      "abstain": 0,
+      "opportunity": 337092
+     },
+     {
+      "changed": 128,
+      "net": 531022,
+      "wins": 20,
+      "harm": 23,
+      "abstain": 0,
+      "opportunity": 4090942
+     }
+    ]
+   },
+   "trace": {
+    "changed": 52,
+    "net": -460330,
+    "wins": 12,
+    "harm": 6,
+    "abstain": 142,
+    "opportunity": 4428034,
+    "path_wins": 61,
+    "path_harm": 34,
+    "by_actor": [
+     {
+      "changed": 21,
+      "net": 55670,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 77,
+      "opportunity": 337092
+     },
+     {
+      "changed": 31,
+      "net": -516000,
+      "wins": 10,
+      "harm": 6,
+      "abstain": 65,
+      "opportunity": 4090942
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 17,
+    "net": -321818,
+    "wins": 11,
+    "harm": 5,
+    "abstain": 219,
+    "opportunity": 4428034,
+    "path_wins": 61,
+    "path_harm": 29,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 55670,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 337092
+     },
+     {
+      "changed": 14,
+      "net": -377488,
+      "wins": 9,
+      "harm": 5,
+      "abstain": 97,
+      "opportunity": 4090942
+     }
+    ]
+   },
+   "selected": {
+    "changed": 17,
+    "net": -321818,
+    "wins": 11,
+    "harm": 5,
+    "abstain": 219,
+    "opportunity": 4428034,
+    "path_wins": 61,
+    "path_harm": 29,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 55670,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 337092
+     },
+     {
+      "changed": 14,
+      "net": -377488,
+      "wins": 9,
+      "harm": 5,
+      "abstain": 97,
+      "opportunity": 4090942
+     }
+    ]
+   },
+   "direct": {
+    "changed": 3,
+    "net": 823684,
+    "wins": 2,
+    "harm": 1,
+    "abstain": 251,
+    "opportunity": 4428034,
+    "path_wins": 14,
+    "path_harm": 4,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 127,
+      "opportunity": 337092
+     },
+     {
+      "changed": 3,
+      "net": 823684,
+      "wins": 2,
+      "harm": 1,
+      "abstain": 124,
+      "opportunity": 4090942
+     }
+    ]
+   }
+  },
+  "(False, 14, True)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 0
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 0
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 0,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 0,
+      "opportunity": 0
+     },
+     {
+      "changed": 128,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 0,
+      "opportunity": 0
+     }
+    ]
+   },
+   "trace": {
+    "changed": 68,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 138,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 0
+     },
+     {
+      "changed": 40,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 62,
+      "opportunity": 0
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 67,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 138,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 0
+     },
+     {
+      "changed": 39,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 62,
+      "opportunity": 0
+     }
+    ]
+   },
+   "selected": {
+    "changed": 68,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 138,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 0
+     },
+     {
+      "changed": 40,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 62,
+      "opportunity": 0
+     }
+    ]
+   },
+   "direct": {
+    "changed": 18,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 222,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 5,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 117,
+      "opportunity": 0
+     },
+     {
+      "changed": 13,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 105,
+      "opportunity": 0
+     }
+    ]
+   }
+  },
+  "(False, 23, False)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 5418022,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 432734
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 4985288
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 472000,
+    "wins": 25,
+    "harm": 20,
+    "abstain": 0,
+    "opportunity": 5418022,
+    "path_wins": 101,
+    "path_harm": 94,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": -23582,
+      "wins": 6,
+      "harm": 4,
+      "abstain": 0,
+      "opportunity": 432734
+     },
+     {
+      "changed": 128,
+      "net": 495582,
+      "wins": 19,
+      "harm": 16,
+      "abstain": 0,
+      "opportunity": 4985288
+     }
+    ]
+   },
+   "trace": {
+    "changed": 52,
+    "net": -777880,
+    "wins": 12,
+    "harm": 5,
+    "abstain": 142,
+    "opportunity": 5418022,
+    "path_wins": 50,
+    "path_harm": 28,
+    "by_actor": [
+     {
+      "changed": 21,
+      "net": 71690,
+      "wins": 3,
+      "harm": 0,
+      "abstain": 77,
+      "opportunity": 432734
+     },
+     {
+      "changed": 31,
+      "net": -849570,
+      "wins": 9,
+      "harm": 5,
+      "abstain": 65,
+      "opportunity": 4985288
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 17,
+    "net": -584221,
+    "wins": 12,
+    "harm": 5,
+    "abstain": 219,
+    "opportunity": 5418022,
+    "path_wins": 51,
+    "path_harm": 28,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 71690,
+      "wins": 3,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 432734
+     },
+     {
+      "changed": 14,
+      "net": -655911,
+      "wins": 9,
+      "harm": 5,
+      "abstain": 97,
+      "opportunity": 4985288
+     }
+    ]
+   },
+   "selected": {
+    "changed": 17,
+    "net": -584221,
+    "wins": 12,
+    "harm": 5,
+    "abstain": 219,
+    "opportunity": 5418022,
+    "path_wins": 51,
+    "path_harm": 28,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 71690,
+      "wins": 3,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 432734
+     },
+     {
+      "changed": 14,
+      "net": -655911,
+      "wins": 9,
+      "harm": 5,
+      "abstain": 97,
+      "opportunity": 4985288
+     }
+    ]
+   },
+   "direct": {
+    "changed": 3,
+    "net": 1099303,
+    "wins": 2,
+    "harm": 1,
+    "abstain": 251,
+    "opportunity": 5418022,
+    "path_wins": 14,
+    "path_harm": 4,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 127,
+      "opportunity": 432734
+     },
+     {
+      "changed": 3,
+      "net": 1099303,
+      "wins": 2,
+      "harm": 1,
+      "abstain": 124,
+      "opportunity": 4985288
+     }
+    ]
+   }
+  },
+  "(False, 23, True)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 5297656,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 435446
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 4862210
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 898118,
+    "wins": 26,
+    "harm": 21,
+    "abstain": 0,
+    "opportunity": 5297656,
+    "path_wins": 100,
+    "path_harm": 94,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": 167171,
+      "wins": 7,
+      "harm": 4,
+      "abstain": 0,
+      "opportunity": 435446
+     },
+     {
+      "changed": 128,
+      "net": 730947,
+      "wins": 19,
+      "harm": 17,
+      "abstain": 0,
+      "opportunity": 4862210
+     }
+    ]
+   },
+   "trace": {
+    "changed": 68,
+    "net": -1170767,
+    "wins": 15,
+    "harm": 7,
+    "abstain": 138,
+    "opportunity": 5297656,
+    "path_wins": 55,
+    "path_harm": 37,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": -1856,
+      "wins": 6,
+      "harm": 1,
+      "abstain": 76,
+      "opportunity": 435446
+     },
+     {
+      "changed": 40,
+      "net": -1168911,
+      "wins": 9,
+      "harm": 6,
+      "abstain": 62,
+      "opportunity": 4862210
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 67,
+    "net": -1867745,
+    "wins": 14,
+    "harm": 7,
+    "abstain": 138,
+    "opportunity": 5297656,
+    "path_wins": 49,
+    "path_harm": 37,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": -1856,
+      "wins": 6,
+      "harm": 1,
+      "abstain": 76,
+      "opportunity": 435446
+     },
+     {
+      "changed": 39,
+      "net": -1865889,
+      "wins": 8,
+      "harm": 6,
+      "abstain": 62,
+      "opportunity": 4862210
+     }
+    ]
+   },
+   "selected": {
+    "changed": 68,
+    "net": -1170767,
+    "wins": 15,
+    "harm": 7,
+    "abstain": 138,
+    "opportunity": 5297656,
+    "path_wins": 55,
+    "path_harm": 37,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": -1856,
+      "wins": 6,
+      "harm": 1,
+      "abstain": 76,
+      "opportunity": 435446
+     },
+     {
+      "changed": 40,
+      "net": -1168911,
+      "wins": 9,
+      "harm": 6,
+      "abstain": 62,
+      "opportunity": 4862210
+     }
+    ]
+   },
+   "direct": {
+    "changed": 18,
+    "net": 2477314,
+    "wins": 15,
+    "harm": 2,
+    "abstain": 222,
+    "opportunity": 5297656,
+    "path_wins": 60,
+    "path_harm": 12,
+    "by_actor": [
+     {
+      "changed": 5,
+      "net": 1003,
+      "wins": 5,
+      "harm": 0,
+      "abstain": 117,
+      "opportunity": 435446
+     },
+     {
+      "changed": 13,
+      "net": 2476311,
+      "wins": 10,
+      "harm": 2,
+      "abstain": 105,
+      "opportunity": 4862210
+     }
+    ]
+   }
+  },
+  "(True, 14, False)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 11051894,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 77739
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 10974155
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": -3906758,
+    "wins": 22,
+    "harm": 30,
+    "abstain": 0,
+    "opportunity": 11051894,
+    "path_wins": 109,
+    "path_harm": 136,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": -2125281,
+      "wins": 3,
+      "harm": 6,
+      "abstain": 0,
+      "opportunity": 77739
+     },
+     {
+      "changed": 128,
+      "net": -1781477,
+      "wins": 19,
+      "harm": 24,
+      "abstain": 0,
+      "opportunity": 10974155
+     }
+    ]
+   },
+   "trace": {
+    "changed": 52,
+    "net": 10649084,
+    "wins": 17,
+    "harm": 1,
+    "abstain": 142,
+    "opportunity": 11051894,
+    "path_wins": 86,
+    "path_harm": 10,
+    "by_actor": [
+     {
+      "changed": 21,
+      "net": 55670,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 77,
+      "opportunity": 77739
+     },
+     {
+      "changed": 31,
+      "net": 10593414,
+      "wins": 15,
+      "harm": 1,
+      "abstain": 65,
+      "opportunity": 10974155
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 17,
+    "net": 10787596,
+    "wins": 16,
+    "harm": 0,
+    "abstain": 219,
+    "opportunity": 11051894,
+    "path_wins": 86,
+    "path_harm": 5,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 55670,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 77739
+     },
+     {
+      "changed": 14,
+      "net": 10731926,
+      "wins": 14,
+      "harm": 0,
+      "abstain": 97,
+      "opportunity": 10974155
+     }
+    ]
+   },
+   "selected": {
+    "changed": 17,
+    "net": 10787596,
+    "wins": 16,
+    "harm": 0,
+    "abstain": 219,
+    "opportunity": 11051894,
+    "path_wins": 86,
+    "path_harm": 5,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 55670,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 77739
+     },
+     {
+      "changed": 14,
+      "net": 10731926,
+      "wins": 14,
+      "harm": 0,
+      "abstain": 97,
+      "opportunity": 10974155
+     }
+    ]
+   },
+   "direct": {
+    "changed": 3,
+    "net": -1347073,
+    "wins": 1,
+    "harm": 2,
+    "abstain": 251,
+    "opportunity": 11051894,
+    "path_wins": 6,
+    "path_harm": 12,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 127,
+      "opportunity": 77739
+     },
+     {
+      "changed": 3,
+      "net": -1347073,
+      "wins": 1,
+      "harm": 2,
+      "abstain": 124,
+      "opportunity": 10974155
+     }
+    ]
+   }
+  },
+  "(True, 14, True)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 0
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 0
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 0,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 0,
+      "opportunity": 0
+     },
+     {
+      "changed": 128,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 0,
+      "opportunity": 0
+     }
+    ]
+   },
+   "trace": {
+    "changed": 68,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 138,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 0
+     },
+     {
+      "changed": 40,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 62,
+      "opportunity": 0
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 67,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 138,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 0
+     },
+     {
+      "changed": 39,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 62,
+      "opportunity": 0
+     }
+    ]
+   },
+   "selected": {
+    "changed": 68,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 138,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 0
+     },
+     {
+      "changed": 40,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 62,
+      "opportunity": 0
+     }
+    ]
+   },
+   "direct": {
+    "changed": 18,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 222,
+    "opportunity": 0,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 5,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 117,
+      "opportunity": 0
+     },
+     {
+      "changed": 13,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 105,
+      "opportunity": 0
+     }
+    ]
+   }
+  },
+  "(True, 23, False)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 4617254,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 458368
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 4158886
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 1195547,
+    "wins": 13,
+    "harm": 12,
+    "abstain": 0,
+    "opportunity": 4617254,
+    "path_wins": 58,
+    "path_harm": 47,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": 458368,
+      "wins": 2,
+      "harm": 0,
+      "abstain": 0,
+      "opportunity": 458368
+     },
+     {
+      "changed": 128,
+      "net": 737179,
+      "wins": 11,
+      "harm": 12,
+      "abstain": 0,
+      "opportunity": 4158886
+     }
+    ]
+   },
+   "trace": {
+    "changed": 52,
+    "net": -2974720,
+    "wins": 4,
+    "harm": 5,
+    "abstain": 142,
+    "opportunity": 4617254,
+    "path_wins": 9,
+    "path_harm": 32,
+    "by_actor": [
+     {
+      "changed": 21,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 77,
+      "opportunity": 458368
+     },
+     {
+      "changed": 31,
+      "net": -2974720,
+      "wins": 4,
+      "harm": 5,
+      "abstain": 65,
+      "opportunity": 4158886
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 17,
+    "net": -2994854,
+    "wins": 4,
+    "harm": 5,
+    "abstain": 219,
+    "opportunity": 4617254,
+    "path_wins": 9,
+    "path_harm": 32,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 458368
+     },
+     {
+      "changed": 14,
+      "net": -2994854,
+      "wins": 4,
+      "harm": 5,
+      "abstain": 97,
+      "opportunity": 4158886
+     }
+    ]
+   },
+   "selected": {
+    "changed": 17,
+    "net": -2994854,
+    "wins": 4,
+    "harm": 5,
+    "abstain": 219,
+    "opportunity": 4617254,
+    "path_wins": 9,
+    "path_harm": 32,
+    "by_actor": [
+     {
+      "changed": 3,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 122,
+      "opportunity": 458368
+     },
+     {
+      "changed": 14,
+      "net": -2994854,
+      "wins": 4,
+      "harm": 5,
+      "abstain": 97,
+      "opportunity": 4158886
+     }
+    ]
+   },
+   "direct": {
+    "changed": 3,
+    "net": 949494,
+    "wins": 2,
+    "harm": 1,
+    "abstain": 251,
+    "opportunity": 4617254,
+    "path_wins": 14,
+    "path_harm": 4,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 127,
+      "opportunity": 458368
+     },
+     {
+      "changed": 3,
+      "net": 949494,
+      "wins": 2,
+      "harm": 1,
+      "abstain": 124,
+      "opportunity": 4158886
+     }
+    ]
+   }
+  },
+  "(True, 23, True)": {
+   "original": {
+    "changed": 0,
+    "net": 0,
+    "wins": 0,
+    "harm": 0,
+    "abstain": 256,
+    "opportunity": 9806447,
+    "path_wins": 0,
+    "path_harm": 0,
+    "by_actor": [
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 724427
+     },
+     {
+      "changed": 0,
+      "net": 0,
+      "wins": 0,
+      "harm": 0,
+      "abstain": 128,
+      "opportunity": 9082020
+     }
+    ]
+   },
+   "all": {
+    "changed": 256,
+    "net": 558307,
+    "wins": 28,
+    "harm": 20,
+    "abstain": 0,
+    "opportunity": 9806447,
+    "path_wins": 109,
+    "path_harm": 97,
+    "by_actor": [
+     {
+      "changed": 128,
+      "net": -694585,
+      "wins": 9,
+      "harm": 3,
+      "abstain": 0,
+      "opportunity": 724427
+     },
+     {
+      "changed": 128,
+      "net": 1252892,
+      "wins": 19,
+      "harm": 17,
+      "abstain": 0,
+      "opportunity": 9082020
+     }
+    ]
+   },
+   "trace": {
+    "changed": 68,
+    "net": 2422471,
+    "wins": 17,
+    "harm": 6,
+    "abstain": 138,
+    "opportunity": 9806447,
+    "path_wins": 62,
+    "path_harm": 36,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 271039,
+      "wins": 7,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 724427
+     },
+     {
+      "changed": 40,
+      "net": 2151432,
+      "wins": 10,
+      "harm": 6,
+      "abstain": 62,
+      "opportunity": 9082020
+     }
+    ]
+   },
+   "repaired": {
+    "changed": 67,
+    "net": 1195571,
+    "wins": 16,
+    "harm": 6,
+    "abstain": 138,
+    "opportunity": 9806447,
+    "path_wins": 56,
+    "path_harm": 36,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 271039,
+      "wins": 7,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 724427
+     },
+     {
+      "changed": 39,
+      "net": 924532,
+      "wins": 9,
+      "harm": 6,
+      "abstain": 62,
+      "opportunity": 9082020
+     }
+    ]
+   },
+   "selected": {
+    "changed": 68,
+    "net": 2422471,
+    "wins": 17,
+    "harm": 6,
+    "abstain": 138,
+    "opportunity": 9806447,
+    "path_wins": 62,
+    "path_harm": 36,
+    "by_actor": [
+     {
+      "changed": 28,
+      "net": 271039,
+      "wins": 7,
+      "harm": 0,
+      "abstain": 76,
+      "opportunity": 724427
+     },
+     {
+      "changed": 40,
+      "net": 2151432,
+      "wins": 10,
+      "harm": 6,
+      "abstain": 62,
+      "opportunity": 9082020
+     }
+    ]
+   },
+   "direct": {
+    "changed": 18,
+    "net": 5021416,
+    "wins": 15,
+    "harm": 2,
+    "abstain": 222,
+    "opportunity": 9806447,
+    "path_wins": 65,
+    "path_harm": 12,
+    "by_actor": [
+     {
+      "changed": 5,
+      "net": 226226,
+      "wins": 5,
+      "harm": 0,
+      "abstain": 117,
+      "opportunity": 724427
+     },
+     {
+      "changed": 13,
+      "net": 4795190,
+      "wins": 10,
+      "harm": 2,
+      "abstain": 105,
+      "opportunity": 9082020
+     }
+    ]
+   }
+  }
+ },
+ "actions": [
+  {
+   "original": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "trace": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    1,
+    1,
+    0,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    -1,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    -1
+   ],
+   "repaired": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "selected": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "direct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "original": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "trace": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    -1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    -1
+   ],
+   "repaired": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    -1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    -1
+   ],
+   "selected": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    -1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    -1,
+    0,
+    -1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    -1
+   ],
+   "direct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "jobs": {
+  "calls": {
+   "records": {
+    "(14, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -102516,
+      "apparent": -102516
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        27677,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        10220,
+        0
+       ],
+       "last": [
+        0,
+        36,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        27677,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        10220,
+        0
+       ],
+       "last": [
+        0,
+        36,
+        0
+       ]
+      }
+     ]
+    },
+    "(14, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 222,
+      "masked": 222,
+      "moved": 6,
+      "original": 6,
+      "fixed": 6,
+      "lost": 0,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4705128,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001935164,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -160946,
+      "apparent": -160946
+     },
+     "original": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 932,
+       "calls": 2304,
+       "cycles": 1533245842,
+       "totals": [
+        0,
+        32715,
+        -2041148
+       ],
+       "last": [
+        0,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 933,
+       "calls": 2304,
+       "cycles": 1533395091,
+       "totals": [
+        0,
+        32765,
+        -1891899
+       ],
+       "last": [
+        0,
+        43,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 935,
+       "calls": 2304,
+       "cycles": 1534876848,
+       "totals": [
+        0,
+        32715,
+        -410142
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 936,
+       "calls": 2304,
+       "cycles": 1535286990,
+       "totals": [
+        0,
+        32715,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 936,
+       "calls": 2304,
+       "cycles": 1535286990,
+       "totals": [
+        0,
+        32715,
+        0
+       ],
+       "last": [
+        0,
+        39,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716135,
+       "tools": 931,
+       "calls": 2304,
+       "cycles": 1532243285,
+       "totals": [
+        -2,
+        53925,
+        -3043705
+       ],
+       "last": [
+        2,
+        31,
+        2
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 932,
+       "calls": 2304,
+       "cycles": 1533245842,
+       "totals": [
+        0,
+        32715,
+        -2041148
+       ],
+       "last": [
+        0,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 933,
+       "calls": 2304,
+       "cycles": 1533395091,
+       "totals": [
+        0,
+        32765,
+        -1891899
+       ],
+       "last": [
+        0,
+        43,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 935,
+       "calls": 2304,
+       "cycles": 1534876848,
+       "totals": [
+        0,
+        32715,
+        -410142
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 936,
+       "calls": 2304,
+       "cycles": 1535286990,
+       "totals": [
+        0,
+        32715,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716133,
+       "tools": 936,
+       "calls": 2304,
+       "cycles": 1535286990,
+       "totals": [
+        0,
+        32715,
+        0
+       ],
+       "last": [
+        0,
+        39,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4716135,
+       "tools": 931,
+       "calls": 2304,
+       "cycles": 1532243285,
+       "totals": [
+        -2,
+        53925,
+        -3043705
+       ],
+       "last": [
+        2,
+        31,
+        2
+       ]
+      }
+     ]
+    },
+    "(23, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -110334,
+      "apparent": -110334
+     },
+     "original": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001605356,
+       "totals": [
+        0,
+        22101,
+        56124
+       ],
+       "last": [
+        0,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724333,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001589510,
+       "totals": [
+        -100,
+        22051,
+        40278
+       ],
+       "last": [
+        2,
+        39,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001560601,
+       "totals": [
+        0,
+        22101,
+        11369
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        8,
+        null,
+        8
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001596041,
+       "totals": [
+        0,
+        22101,
+        46809
+       ],
+       "last": [
+        0,
+        47,
+        8
+       ]
+      },
+      {
+       "partial": [
+        8,
+        null,
+        8
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001690022,
+       "totals": [
+        0,
+        22101,
+        140790
+       ],
+       "last": [
+        0,
+        39,
+        8
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724235,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001615757,
+       "totals": [
+        -2,
+        22099,
+        66525
+       ],
+       "last": [
+        2,
+        31,
+        2
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001605356,
+       "totals": [
+        0,
+        22101,
+        56124
+       ],
+       "last": [
+        0,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724333,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001589510,
+       "totals": [
+        -100,
+        22051,
+        40278
+       ],
+       "last": [
+        2,
+        39,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001560601,
+       "totals": [
+        0,
+        22101,
+        11369
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        8,
+        null,
+        8
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001596041,
+       "totals": [
+        0,
+        22101,
+        46809
+       ],
+       "last": [
+        0,
+        47,
+        8
+       ]
+      },
+      {
+       "partial": [
+        8,
+        null,
+        8
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724233,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001690022,
+       "totals": [
+        0,
+        22101,
+        140790
+       ],
+       "last": [
+        0,
+        39,
+        8
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4724235,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 1001615757,
+       "totals": [
+        -2,
+        22099,
+        66525
+       ],
+       "last": [
+        2,
+        31,
+        2
+       ]
+      }
+     ]
+    }
+   },
+   "fixed": {
+    "knn": {
+     "loss": 4711279,
+     "cycles": 2300224512,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "field4": {
+     "loss": 4676292,
+     "cycles": 984117888,
+     "tools": 0,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 4853441,
+     "cycles": 251266176,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 4742356,
+     "cycles": 8149761408,
+     "tools": 0,
+     "calls": 2304
+    },
+    "random": {
+     "loss": 5338587,
+     "cycles": 5015808,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  },
+  "work": {
+   "records": {
+    "(14, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -102516,
+      "apparent": -102516
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        27677,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        10220,
+        0
+       ],
+       "last": [
+        0,
+        36,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        27677,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        28402,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4853441,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 251266176,
+       "totals": [
+        0,
+        10220,
+        0
+       ],
+       "last": [
+        0,
+        36,
+        0
+       ]
+      }
+     ]
+    },
+    "(14, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 222,
+      "masked": 222,
+      "moved": 6,
+      "original": 6,
+      "fixed": 6,
+      "lost": 0,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 4753670,
+       "tools": 0,
+       "calls": 2127,
+       "cycles": 926389891,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1575,
+       "cycles": 882176388,
+       "totals": [
+        0,
+        0,
+        4362912
+       ],
+       "last": [
+        0,
+        0,
+        4
+       ]
+      },
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1566,
+       "cycles": 877813476,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1571,
+       "cycles": 881071866,
+       "totals": [
+        0,
+        0,
+        3258390
+       ],
+       "last": [
+        0,
+        0,
+        3
+       ]
+      },
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1566,
+       "cycles": 877813476,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1576,
+       "cycles": 882315236,
+       "totals": [
+        0,
+        0,
+        4501760
+       ],
+       "last": [
+        0,
+        0,
+        4
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1566,
+       "cycles": 877813476,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1575,
+       "cycles": 882176388,
+       "totals": [
+        0,
+        0,
+        4362912
+       ],
+       "last": [
+        0,
+        0,
+        4
+       ]
+      },
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1566,
+       "cycles": 877813476,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1571,
+       "cycles": 881071866,
+       "totals": [
+        0,
+        0,
+        3258390
+       ],
+       "last": [
+        0,
+        0,
+        3
+       ]
+      },
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1566,
+       "cycles": 877813476,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        4,
+        null,
+        4
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1576,
+       "cycles": 882315236,
+       "totals": [
+        0,
+        0,
+        4501760
+       ],
+       "last": [
+        0,
+        0,
+        4
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 5039873,
+       "tools": 334,
+       "calls": 1566,
+       "cycles": 877813476,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -519157,
+      "apparent": -519157
+     },
+     "original": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2106,
+       "cycles": 916634819,
+       "totals": [
+        0,
+        120989,
+        -1826824
+       ],
+       "last": [
+        0,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772875,
+       "tools": 0,
+       "calls": 2107,
+       "cycles": 917483403,
+       "totals": [
+        -100,
+        120939,
+        -978240
+       ],
+       "last": [
+        2,
+        39,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2109,
+       "cycles": 917832703,
+       "totals": [
+        0,
+        88804,
+        -628940
+       ],
+       "last": [
+        0,
+        46,
+        2
+       ]
+      },
+      {
+       "partial": [
+        10,
+        null,
+        10
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2106,
+       "cycles": 917056208,
+       "totals": [
+        0,
+        120989,
+        -1405435
+       ],
+       "last": [
+        0,
+        48,
+        10
+       ]
+      },
+      {
+       "partial": [
+        8,
+        null,
+        8
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2104,
+       "cycles": 916042167,
+       "totals": [
+        0,
+        120989,
+        -2419476
+       ],
+       "last": [
+        0,
+        40,
+        8
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4812171,
+       "tools": 0,
+       "calls": 2105,
+       "cycles": 916848778,
+       "totals": [
+        -39396,
+        77552,
+        -1612865
+       ],
+       "last": [
+        2,
+        32,
+        2
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2106,
+       "cycles": 916634819,
+       "totals": [
+        0,
+        120989,
+        -1826824
+       ],
+       "last": [
+        0,
+        47,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772875,
+       "tools": 0,
+       "calls": 2107,
+       "cycles": 917483403,
+       "totals": [
+        -100,
+        120939,
+        -978240
+       ],
+       "last": [
+        2,
+        39,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2109,
+       "cycles": 917832703,
+       "totals": [
+        0,
+        88804,
+        -628940
+       ],
+       "last": [
+        0,
+        46,
+        2
+       ]
+      },
+      {
+       "partial": [
+        10,
+        null,
+        10
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2106,
+       "cycles": 917056208,
+       "totals": [
+        0,
+        120989,
+        -1405435
+       ],
+       "last": [
+        0,
+        48,
+        10
+       ]
+      },
+      {
+       "partial": [
+        8,
+        null,
+        8
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4772775,
+       "tools": 0,
+       "calls": 2104,
+       "cycles": 916042167,
+       "totals": [
+        0,
+        120989,
+        -2419476
+       ],
+       "last": [
+        0,
+        40,
+        8
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 4812171,
+       "tools": 0,
+       "calls": 2105,
+       "cycles": 916848778,
+       "totals": [
+        -39396,
+        77552,
+        -1612865
+       ],
+       "last": [
+        2,
+        32,
+        2
+       ]
+      }
+     ]
+    }
+   },
+   "fixed": {
+    "knn": {
+     "loss": 5388095,
+     "cycles": 834697984,
+     "tools": 832,
+     "calls": 832
+    },
+    "field4": {
+     "loss": 4676292,
+     "cycles": 984117888,
+     "tools": 0,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 4853441,
+     "cycles": 251266176,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 5812510,
+     "cycles": 0,
+     "tools": 0,
+     "calls": 0
+    },
+    "random": {
+     "loss": 5338587,
+     "cycles": 5015808,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  }
+ }
+}

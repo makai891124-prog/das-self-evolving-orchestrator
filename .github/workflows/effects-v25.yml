@@ -1,0 +1,111 @@
+name: Rebuild counterfactual decisions and finite Latin bound
+on:
+  push:
+    branches: [research/effects-v25]
+    paths:
+      - 'proofloop/effects*'
+      - 'proofloop/decision/**'
+      - 'proofloop/effects/**'
+      - 'horizon10/**'
+      - 'tests/test_effects.py'
+      - 'tests/test_decision.py'
+      - 'tests/test_horizon10.py'
+      - '.github/workflows/effects-v25.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check the residual bound in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/horizon10/Capacity.lean" | tee kernel.log
+          test "$(grep -c 'Capacity[.].*does not depend on any axioms' kernel.log)" = 2
+  covers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Recreate the pinned external control, relax two coordinates, recheck the obstruction
+        run: |
+          set -eu
+          python3 -B -m unittest discover -s tests -p 'test_horizon10.py' -v
+          python3 -B -m horizon10.sweep "$RUNNER_TEMP/input.txt"
+          python3 -B -m horizon10.certificate "$RUNNER_TEMP/input.txt"
+          git diff --exit-code -- horizon10
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Load the audited verifier and recover historical data
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m unittest discover -s tests -p 'test_effects.py' -v
+          python -B -m unittest discover -s tests -p 'test_decision.py' -v
+          export CACHE="$RUNNER_TEMP/previous"
+          python -B -m proofloop.relations.blind markets "$CACHE" &
+          one=$!
+          python -B -m proofloop.relations.blind people "$CACHE" &
+          two=$!
+          python -B -m proofloop.relations.blind nature "$CACHE"
+          wait "$one"
+          wait "$two"
+      - name: Regenerate both frozen studies from archives
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          export CACHE="$RUNNER_TEMP/previous"
+          python -B -m proofloop.effects.source "$CACHE"
+          python -B -m proofloop.effects.evolve "$CACHE"
+          python -B -m proofloop.effects.controls "$CACHE"
+          python -B -m proofloop.effects.switch
+          python -B -m proofloop.effects.blind seal
+          python -B -m proofloop.decision.learn "$CACHE"
+          python -B -m proofloop.decision.blind repair "$CACHE"
+          python -B -m proofloop.decision.blind seal
+      - name: Replay the five new panels
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          export CACHE="$RUNNER_TEMP/prospective"
+          python -B -m proofloop.effects.blind surveys "$CACHE" &
+          a=$!
+          python -B -m proofloop.effects.blind measures "$CACHE" &
+          b=$!
+          python -B -m proofloop.effects.blind objects "$CACHE"
+          wait "$a"
+          wait "$b"
+          python -B -m proofloop.decision.blind industry "$CACHE" &
+          a=$!
+          python -B -m proofloop.decision.blind environment "$CACHE"
+          wait "$a"
+          python -B -m proofloop.instrument
+          python -B -m proofloop.effects_cost
+          git diff --exit-code -- proofloop
