@@ -1,0 +1,2562 @@
+{
+ "solver_pass": false,
+ "skip_pass": false,
+ "all": {
+  "solver": {
+   "n": 3840,
+   "point": {
+    "v31": [
+     1290,
+     287,
+     2263
+    ],
+    "v32": [
+     1351,
+     281,
+     2208
+    ],
+    "v33": [
+     1373,
+     331,
+     2136
+    ],
+    "v34": [
+     1646,
+     675,
+     1519
+    ],
+    "v35": [
+     622,
+     207,
+     3011
+    ],
+    "base": [
+     50,
+     38,
+     3752
+    ],
+    "generated": [
+     171,
+     166,
+     3503
+    ],
+    "type": [
+     46,
+     137,
+     3657
+    ],
+    "original": [
+     2648,
+     489,
+     703
+    ],
+    "near": [
+     2568,
+     735,
+     537
+    ],
+    "equal": [
+     2665,
+     501,
+     674
+    ],
+    "unconditional": [
+     2483,
+     732,
+     625
+    ]
+   },
+   "paid": {
+    "1_0": {
+     "original": [
+      2151,
+      1212,
+      477
+     ],
+     "near": [
+      2067,
+      1417,
+      356
+     ],
+     "equal": [
+      2159,
+      1205,
+      476
+     ],
+     "unconditional": [
+      2040,
+      1354,
+      446
+     ]
+    },
+    "2_0": {
+     "original": [
+      2401,
+      833,
+      606
+     ],
+     "near": [
+      2327,
+      1055,
+      458
+     ],
+     "equal": [
+      2413,
+      855,
+      572
+     ],
+     "unconditional": [
+      2276,
+      1032,
+      532
+     ]
+    },
+    "2_1": {
+     "original": [
+      2398,
+      868,
+      574
+     ],
+     "near": [
+      2308,
+      1097,
+      435
+     ],
+     "equal": [
+      2411,
+      851,
+      578
+     ],
+     "unconditional": [
+      2247,
+      1054,
+      539
+     ]
+    },
+    "4_0": {
+     "original": [
+      2527,
+      651,
+      662
+     ],
+     "near": [
+      2455,
+      876,
+      509
+     ],
+     "equal": [
+      2544,
+      667,
+      629
+     ],
+     "unconditional": [
+      2388,
+      872,
+      580
+     ]
+    },
+    "4_1": {
+     "original": [
+      2533,
+      670,
+      637
+     ],
+     "near": [
+      2449,
+      906,
+      485
+     ],
+     "equal": [
+      2549,
+      666,
+      625
+     ],
+     "unconditional": [
+      2373,
+      893,
+      574
+     ]
+    },
+    "4_2": {
+     "original": [
+      2522,
+      671,
+      647
+     ],
+     "near": [
+      2440,
+      914,
+      486
+     ],
+     "equal": [
+      2534,
+      689,
+      617
+     ],
+     "unconditional": [
+      2371,
+      892,
+      577
+     ]
+    },
+    "4_3": {
+     "original": [
+      2513,
+      687,
+      640
+     ],
+     "near": [
+      2427,
+      926,
+      487
+     ],
+     "equal": [
+      2527,
+      686,
+      627
+     ],
+     "unconditional": [
+      2357,
+      893,
+      590
+     ]
+    }
+   }
+  },
+  "net_pass": false,
+  "scope": {
+   "eligible": 2041,
+   "ties": 841,
+   "temporary": 35,
+   "split_then_tied": 69,
+   "all_calls": 67502,
+   "ordered": 43310,
+   "direct": 53164,
+   "reverse": 48976,
+   "zero_calls": 15782,
+   "zero_tests": 427,
+   "zero_misread": 110,
+   "zero_waste": 131,
+   "calibrated_calls": 40206,
+   "calibrated_tests": 794,
+   "calibrated_misread": 8,
+   "calibrated_waste": 396,
+   "old_calls": 22516,
+   "old_miss": 312,
+   "proposals_calls": 23216,
+   "proposals_miss": 10,
+   "front_calls": 32298,
+   "front_miss": 1,
+   "shadow_calls": 19166,
+   "new_delay": 14,
+   "outside": 26,
+   "opened": 406,
+   "needs_new_horizon": 282,
+   "first_late": 347,
+   "beyond_three": 245,
+   "new_action": 14,
+   "same_time": 124
+  },
+  "heads": {
+   "base": 2012,
+   "generated": 1608,
+   "joint": 2035,
+   "type": 1536
+  },
+  "checkpoints": [
+   [
+    1305,
+    344,
+    2191
+   ],
+   [
+    1308,
+    331,
+    2201
+   ],
+   [
+    1295,
+    301,
+    2244
+   ],
+   [
+    1290,
+    287,
+    2263
+   ]
+  ]
+ },
+ "domains": {
+  "bits": {
+   "solver": {
+    "n": 1536,
+    "point": {
+     "v31": [
+      1251,
+      151,
+      134
+     ],
+     "v32": [
+      1253,
+      155,
+      128
+     ],
+     "v33": [
+      1269,
+      158,
+      109
+     ],
+     "v34": [
+      1251,
+      151,
+      134
+     ],
+     "v35": [
+      7,
+      1,
+      1528
+     ],
+     "base": [
+      7,
+      5,
+      1524
+     ],
+     "generated": [
+      107,
+      94,
+      1335
+     ],
+     "type": [
+      7,
+      1,
+      1528
+     ],
+     "original": [
+      1367,
+      61,
+      108
+     ],
+     "near": [
+      1358,
+      96,
+      82
+     ],
+     "equal": [
+      1366,
+      68,
+      102
+     ],
+     "unconditional": [
+      1393,
+      8,
+      135
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       1311,
+       165,
+       60
+      ],
+      "near": [
+       1303,
+       187,
+       46
+      ],
+      "equal": [
+       1311,
+       171,
+       54
+      ],
+      "unconditional": [
+       1333,
+       128,
+       75
+      ]
+     },
+     "2_0": {
+      "original": [
+       1343,
+       109,
+       84
+      ],
+      "near": [
+       1334,
+       140,
+       62
+      ],
+      "equal": [
+       1346,
+       122,
+       68
+      ],
+      "unconditional": [
+       1373,
+       68,
+       95
+      ]
+     },
+     "2_1": {
+      "original": [
+       1335,
+       117,
+       84
+      ],
+      "near": [
+       1327,
+       143,
+       66
+      ],
+      "equal": [
+       1331,
+       117,
+       88
+      ],
+      "unconditional": [
+       1353,
+       68,
+       115
+      ]
+     },
+     "4_0": {
+      "original": [
+       1359,
+       77,
+       100
+      ],
+      "near": [
+       1350,
+       108,
+       78
+      ],
+      "equal": [
+       1362,
+       86,
+       88
+      ],
+      "unconditional": [
+       1389,
+       32,
+       115
+      ]
+     },
+     "4_1": {
+      "original": [
+       1355,
+       89,
+       92
+      ],
+      "near": [
+       1343,
+       119,
+       74
+      ],
+      "equal": [
+       1351,
+       95,
+       90
+      ],
+      "unconditional": [
+       1377,
+       40,
+       119
+      ]
+     },
+     "4_2": {
+      "original": [
+       1351,
+       93,
+       92
+      ],
+      "near": [
+       1342,
+       128,
+       66
+      ],
+      "equal": [
+       1350,
+       104,
+       82
+      ],
+      "unconditional": [
+       1377,
+       44,
+       115
+      ]
+     },
+     "4_3": {
+      "original": [
+       1347,
+       89,
+       100
+      ],
+      "near": [
+       1342,
+       120,
+       74
+      ],
+      "equal": [
+       1346,
+       90,
+       100
+      ],
+      "unconditional": [
+       1369,
+       36,
+       131
+      ]
+     }
+    }
+   },
+   "net_pass": true,
+   "scope": {
+    "eligible": 856,
+    "ties": 439,
+    "temporary": 29,
+    "split_then_tied": 61,
+    "all_calls": 35410,
+    "ordered": 26178,
+    "direct": 31672,
+    "reverse": 28786,
+    "zero_calls": 3622,
+    "zero_tests": 109,
+    "zero_misread": 74,
+    "zero_waste": 30,
+    "calibrated_calls": 23170,
+    "calibrated_tests": 393,
+    "calibrated_misread": 8,
+    "calibrated_waste": 248,
+    "old_calls": 12696,
+    "old_miss": 153,
+    "proposals_calls": 13360,
+    "proposals_miss": 0,
+    "front_calls": 19158,
+    "front_miss": 0,
+    "shadow_calls": 10018,
+    "new_delay": 14,
+    "outside": 20,
+    "opened": 153,
+    "needs_new_horizon": 153,
+    "first_late": 158,
+    "beyond_three": 123,
+    "new_action": 8
+   },
+   "heads": {
+    "base": 1530,
+    "generated": 1273,
+    "joint": 1528,
+    "type": 1536
+   },
+   "checkpoints": [
+    [
+     1236,
+     156,
+     144
+    ],
+    [
+     1248,
+     155,
+     133
+    ],
+    [
+     1252,
+     156,
+     128
+    ],
+    [
+     1251,
+     151,
+     134
+    ]
+   ]
+  },
+  "bbob": {
+   "solver": {
+    "n": 1536,
+    "point": {
+     "v31": [
+      7,
+      15,
+      1514
+     ],
+     "v32": [
+      35,
+      17,
+      1484
+     ],
+     "v33": [
+      72,
+      52,
+      1412
+     ],
+     "v34": [
+      314,
+      336,
+      886
+     ],
+     "v35": [
+      491,
+      171,
+      874
+     ],
+     "base": [
+      12,
+      12,
+      1512
+     ],
+     "generated": [
+      7,
+      15,
+      1514
+     ],
+     "type": [
+      7,
+      15,
+      1514
+     ],
+     "original": [
+      878,
+      333,
+      325
+     ],
+     "near": [
+      820,
+      499,
+      217
+     ],
+     "equal": [
+      899,
+      322,
+      315
+     ],
+     "unconditional": [
+      596,
+      712,
+      228
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       569,
+       758,
+       209
+      ],
+      "near": [
+       512,
+       890,
+       134
+      ],
+      "equal": [
+       576,
+       744,
+       216
+      ],
+      "unconditional": [
+       371,
+       1008,
+       157
+      ]
+     },
+     "2_0": {
+      "original": [
+       721,
+       538,
+       277
+      ],
+      "near": [
+       676,
+       682,
+       178
+      ],
+      "equal": [
+       733,
+       538,
+       265
+      ],
+      "unconditional": [
+       481,
+       863,
+       192
+      ]
+     },
+     "2_1": {
+      "original": [
+       726,
+       553,
+       257
+      ],
+      "near": [
+       656,
+       707,
+       173
+      ],
+      "equal": [
+       742,
+       528,
+       266
+      ],
+      "unconditional": [
+       486,
+       857,
+       193
+      ]
+     },
+     "4_0": {
+      "original": [
+       803,
+       436,
+       297
+      ],
+      "near": [
+       751,
+       589,
+       196
+      ],
+      "equal": [
+       818,
+       430,
+       288
+      ],
+      "unconditional": [
+       544,
+       783,
+       209
+      ]
+     },
+     "4_1": {
+      "original": [
+       810,
+       436,
+       290
+      ],
+      "near": [
+       746,
+       595,
+       195
+      ],
+      "equal": [
+       829,
+       415,
+       292
+      ],
+      "unconditional": [
+       546,
+       781,
+       209
+      ]
+     },
+     "4_2": {
+      "original": [
+       796,
+       435,
+       305
+      ],
+      "near": [
+       745,
+       592,
+       199
+      ],
+      "equal": [
+       814,
+       430,
+       292
+      ],
+      "unconditional": [
+       533,
+       792,
+       211
+      ]
+     },
+     "4_3": {
+      "original": [
+       794,
+       450,
+       292
+      ],
+      "near": [
+       730,
+       611,
+       195
+      ],
+      "equal": [
+       812,
+       435,
+       289
+      ],
+      "unconditional": [
+       536,
+       788,
+       212
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 787,
+    "ties": 255,
+    "all_calls": 20008,
+    "ordered": 10598,
+    "direct": 13088,
+    "reverse": 12788,
+    "zero_calls": 8784,
+    "zero_tests": 225,
+    "zero_misread": 14,
+    "zero_waste": 76,
+    "calibrated_calls": 10598,
+    "calibrated_tests": 255,
+    "calibrated_misread": 0,
+    "calibrated_waste": 92,
+    "old_calls": 5982,
+    "old_miss": 101,
+    "proposals_calls": 6214,
+    "proposals_miss": 10,
+    "front_calls": 8158,
+    "front_miss": 0,
+    "shadow_calls": 5776,
+    "opened": 163,
+    "needs_new_horizon": 80,
+    "first_late": 118,
+    "beyond_three": 68,
+    "same_time": 83,
+    "new_action": 4,
+    "outside": 4
+   },
+   "heads": {
+    "base": 41,
+    "generated": 0,
+    "joint": 64,
+    "type": 0
+   },
+   "checkpoints": [
+    [
+     23,
+     45,
+     1468
+    ],
+    [
+     21,
+     47,
+     1468
+    ],
+    [
+     11,
+     17,
+     1508
+    ],
+    [
+     7,
+     15,
+     1514
+    ]
+   ]
+  },
+  "cuts": {
+   "solver": {
+    "n": 384,
+    "point": {
+     "v31": [
+      5,
+      78,
+      301
+     ],
+     "v32": [
+      25,
+      67,
+      292
+     ],
+     "v33": [
+      5,
+      78,
+      301
+     ],
+     "v34": [
+      5,
+      78,
+      301
+     ],
+     "v35": [
+      31,
+      4,
+      349
+     ],
+     "base": [
+      4,
+      2,
+      378
+     ],
+     "generated": [
+      30,
+      14,
+      340
+     ],
+     "type": [
+      5,
+      78,
+      301
+     ],
+     "original": [
+      167,
+      39,
+      178
+     ],
+     "near": [
+      156,
+      71,
+      157
+     ],
+     "equal": [
+      166,
+      44,
+      174
+     ],
+     "unconditional": [
+      239,
+      0,
+      145
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       109,
+       118,
+       157
+      ],
+      "near": [
+       92,
+       160,
+       132
+      ],
+      "equal": [
+       107,
+       124,
+       153
+      ],
+      "unconditional": [
+       156,
+       84,
+       144
+      ]
+     },
+     "2_0": {
+      "original": [
+       132,
+       74,
+       178
+      ],
+      "near": [
+       115,
+       111,
+       158
+      ],
+      "equal": [
+       130,
+       77,
+       177
+      ],
+      "unconditional": [
+       196,
+       33,
+       155
+      ]
+     },
+     "2_1": {
+      "original": [
+       144,
+       83,
+       157
+      ],
+      "near": [
+       133,
+       120,
+       131
+      ],
+      "equal": [
+       143,
+       91,
+       150
+      ],
+      "unconditional": [
+       199,
+       51,
+       134
+      ]
+     },
+     "4_0": {
+      "original": [
+       149,
+       53,
+       182
+      ],
+      "near": [
+       136,
+       86,
+       162
+      ],
+      "equal": [
+       148,
+       58,
+       178
+      ],
+      "unconditional": [
+       216,
+       18,
+       150
+      ]
+     },
+     "4_1": {
+      "original": [
+       159,
+       51,
+       174
+      ],
+      "near": [
+       151,
+       88,
+       145
+      ],
+      "equal": [
+       161,
+       56,
+       167
+      ],
+      "unconditional": [
+       225,
+       17,
+       142
+      ]
+     },
+     "4_2": {
+      "original": [
+       150,
+       60,
+       174
+      ],
+      "near": [
+       135,
+       96,
+       153
+      ],
+      "equal": [
+       148,
+       63,
+       173
+      ],
+      "unconditional": [
+       219,
+       15,
+       150
+      ]
+     },
+     "4_3": {
+      "original": [
+       152,
+       71,
+       161
+      ],
+      "near": [
+       138,
+       103,
+       143
+      ],
+      "equal": [
+       148,
+       79,
+       157
+      ],
+      "unconditional": [
+       213,
+       34,
+       137
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 185,
+    "ties": 86,
+    "opened": 40,
+    "needs_new_horizon": 40,
+    "first_late": 39,
+    "beyond_three": 33,
+    "all_calls": 7112,
+    "ordered": 4608,
+    "direct": 6014,
+    "reverse": 5358,
+    "zero_calls": 1450,
+    "zero_tests": 32,
+    "zero_misread": 22,
+    "zero_waste": 14,
+    "calibrated_calls": 4512,
+    "calibrated_tests": 85,
+    "calibrated_misread": 0,
+    "calibrated_waste": 45,
+    "old_calls": 2568,
+    "old_miss": 40,
+    "proposals_calls": 2478,
+    "proposals_miss": 0,
+    "front_calls": 3398,
+    "front_miss": 0,
+    "shadow_calls": 1976,
+    "split_then_tied": 8,
+    "new_action": 2,
+    "outside": 2,
+    "temporary": 6
+   },
+   "heads": {
+    "base": 307,
+    "generated": 335,
+    "joint": 304,
+    "type": 0
+   },
+   "checkpoints": [
+    [
+     9,
+     80,
+     295
+    ],
+    [
+     7,
+     72,
+     305
+    ],
+    [
+     7,
+     79,
+     298
+    ],
+    [
+     5,
+     78,
+     301
+    ]
+   ]
+  },
+  "routes": {
+   "solver": {
+    "n": 384,
+    "point": {
+     "v31": [
+      27,
+      43,
+      314
+     ],
+     "v32": [
+      38,
+      42,
+      304
+     ],
+     "v33": [
+      27,
+      43,
+      314
+     ],
+     "v34": [
+      76,
+      110,
+      198
+     ],
+     "v35": [
+      93,
+      31,
+      260
+     ],
+     "base": [
+      27,
+      19,
+      338
+     ],
+     "generated": [
+      27,
+      43,
+      314
+     ],
+     "type": [
+      27,
+      43,
+      314
+     ],
+     "original": [
+      236,
+      56,
+      92
+     ],
+     "near": [
+      234,
+      69,
+      81
+     ],
+     "equal": [
+      234,
+      67,
+      83
+     ],
+     "unconditional": [
+      255,
+      12,
+      117
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       162,
+       171,
+       51
+      ],
+      "near": [
+       160,
+       180,
+       44
+      ],
+      "equal": [
+       165,
+       166,
+       53
+      ],
+      "unconditional": [
+       180,
+       134,
+       70
+      ]
+     },
+     "2_0": {
+      "original": [
+       205,
+       112,
+       67
+      ],
+      "near": [
+       202,
+       122,
+       60
+      ],
+      "equal": [
+       204,
+       118,
+       62
+      ],
+      "unconditional": [
+       226,
+       68,
+       90
+      ]
+     },
+     "2_1": {
+      "original": [
+       193,
+       115,
+       76
+      ],
+      "near": [
+       192,
+       127,
+       65
+      ],
+      "equal": [
+       195,
+       115,
+       74
+      ],
+      "unconditional": [
+       209,
+       78,
+       97
+      ]
+     },
+     "4_0": {
+      "original": [
+       216,
+       85,
+       83
+      ],
+      "near": [
+       218,
+       93,
+       73
+      ],
+      "equal": [
+       216,
+       93,
+       75
+      ],
+      "unconditional": [
+       239,
+       39,
+       106
+      ]
+     },
+     "4_1": {
+      "original": [
+       209,
+       94,
+       81
+      ],
+      "near": [
+       209,
+       104,
+       71
+      ],
+      "equal": [
+       208,
+       100,
+       76
+      ],
+      "unconditional": [
+       225,
+       55,
+       104
+      ]
+     },
+     "4_2": {
+      "original": [
+       225,
+       83,
+       76
+      ],
+      "near": [
+       218,
+       98,
+       68
+      ],
+      "equal": [
+       222,
+       92,
+       70
+      ],
+      "unconditional": [
+       242,
+       41,
+       101
+      ]
+     },
+     "4_3": {
+      "original": [
+       220,
+       77,
+       87
+      ],
+      "near": [
+       217,
+       92,
+       75
+      ],
+      "equal": [
+       221,
+       82,
+       81
+      ],
+      "unconditional": [
+       239,
+       35,
+       110
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 213,
+    "ties": 61,
+    "opened": 50,
+    "same_time": 41,
+    "all_calls": 4972,
+    "ordered": 1926,
+    "direct": 2390,
+    "reverse": 2044,
+    "zero_calls": 1926,
+    "zero_tests": 61,
+    "zero_misread": 0,
+    "zero_waste": 11,
+    "calibrated_calls": 1926,
+    "calibrated_tests": 61,
+    "calibrated_misread": 0,
+    "calibrated_waste": 11,
+    "old_calls": 1270,
+    "old_miss": 18,
+    "proposals_calls": 1164,
+    "proposals_miss": 0,
+    "front_calls": 1584,
+    "front_miss": 1,
+    "shadow_calls": 1396,
+    "first_late": 32,
+    "beyond_three": 21,
+    "needs_new_horizon": 9
+   },
+   "heads": {
+    "base": 134,
+    "generated": 0,
+    "joint": 139,
+    "type": 0
+   },
+   "checkpoints": [
+    [
+     37,
+     63,
+     284
+    ],
+    [
+     32,
+     57,
+     295
+    ],
+    [
+     25,
+     49,
+     310
+    ],
+    [
+     27,
+     43,
+     314
+    ]
+   ]
+  }
+ },
+ "panels": {
+  "10_halton": {
+   "solver": {
+    "n": 960,
+    "point": {
+     "v31": [
+      325,
+      67,
+      568
+     ],
+     "v32": [
+      342,
+      68,
+      550
+     ],
+     "v33": [
+      342,
+      81,
+      537
+     ],
+     "v34": [
+      398,
+      173,
+      389
+     ],
+     "v35": [
+      167,
+      42,
+      751
+     ],
+     "base": [
+      16,
+      12,
+      932
+     ],
+     "generated": [
+      52,
+      38,
+      870
+     ],
+     "type": [
+      16,
+      37,
+      907
+     ],
+     "original": [
+      683,
+      119,
+      158
+     ],
+     "near": [
+      656,
+      183,
+      121
+     ],
+     "equal": [
+      688,
+      121,
+      151
+     ],
+     "unconditional": [
+      646,
+      181,
+      133
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       556,
+       297,
+       107
+      ],
+      "near": [
+       529,
+       349,
+       82
+      ],
+      "equal": [
+       557,
+       288,
+       115
+      ],
+      "unconditional": [
+       524,
+       342,
+       94
+      ]
+     },
+     "2_0": {
+      "original": [
+       617,
+       204,
+       139
+      ],
+      "near": [
+       594,
+       262,
+       104
+      ],
+      "equal": [
+       617,
+       210,
+       133
+      ],
+      "unconditional": [
+       587,
+       259,
+       114
+      ]
+     },
+     "2_1": {
+      "original": [
+       622,
+       212,
+       126
+      ],
+      "near": [
+       591,
+       270,
+       99
+      ],
+      "equal": [
+       628,
+       199,
+       133
+      ],
+      "unconditional": [
+       583,
+       264,
+       113
+      ]
+     },
+     "4_0": {
+      "original": [
+       648,
+       162,
+       150
+      ],
+      "near": [
+       626,
+       217,
+       117
+      ],
+      "equal": [
+       653,
+       166,
+       141
+      ],
+      "unconditional": [
+       621,
+       216,
+       123
+      ]
+     },
+     "4_1": {
+      "original": [
+       655,
+       163,
+       142
+      ],
+      "near": [
+       629,
+       223,
+       108
+      ],
+      "equal": [
+       662,
+       157,
+       141
+      ],
+      "unconditional": [
+       616,
+       219,
+       125
+      ]
+     },
+     "4_2": {
+      "original": [
+       652,
+       161,
+       147
+      ],
+      "near": [
+       624,
+       228,
+       108
+      ],
+      "equal": [
+       652,
+       165,
+       143
+      ],
+      "unconditional": [
+       612,
+       224,
+       124
+      ]
+     },
+     "4_3": {
+      "original": [
+       650,
+       168,
+       142
+      ],
+      "near": [
+       618,
+       230,
+       112
+      ],
+      "equal": [
+       654,
+       163,
+       143
+      ],
+      "unconditional": [
+       613,
+       226,
+       121
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 513,
+    "ties": 218,
+    "temporary": 8,
+    "split_then_tied": 14,
+    "all_calls": 17288,
+    "ordered": 10578,
+    "direct": 13488,
+    "reverse": 12300,
+    "zero_calls": 4162,
+    "zero_tests": 112,
+    "zero_misread": 37,
+    "zero_waste": 35,
+    "calibrated_calls": 9734,
+    "calibrated_tests": 205,
+    "calibrated_misread": 2,
+    "calibrated_waste": 93,
+    "old_calls": 5840,
+    "old_miss": 93,
+    "proposals_calls": 5864,
+    "proposals_miss": 3,
+    "front_calls": 7928,
+    "front_miss": 0,
+    "shadow_calls": 4952,
+    "new_delay": 4,
+    "outside": 7,
+    "opened": 114,
+    "needs_new_horizon": 84,
+    "first_late": 97,
+    "beyond_three": 67,
+    "new_action": 4,
+    "same_time": 30
+   },
+   "heads": {
+    "base": 497,
+    "generated": 400,
+    "joint": 497,
+    "type": 384
+   },
+   "checkpoints": [
+    [
+     326,
+     85,
+     549
+    ],
+    [
+     328,
+     81,
+     551
+    ],
+    [
+     328,
+     71,
+     561
+    ],
+    [
+     325,
+     67,
+     568
+    ]
+   ]
+  },
+  "10_random": {
+   "solver": {
+    "n": 960,
+    "point": {
+     "v31": [
+      329,
+      62,
+      569
+     ],
+     "v32": [
+      350,
+      64,
+      546
+     ],
+     "v33": [
+      350,
+      74,
+      536
+     ],
+     "v34": [
+      405,
+      176,
+      379
+     ],
+     "v35": [
+      173,
+      44,
+      743
+     ],
+     "base": [
+      20,
+      7,
+      933
+     ],
+     "generated": [
+      57,
+      36,
+      867
+     ],
+     "type": [
+      14,
+      34,
+      912
+     ],
+     "original": [
+      677,
+      134,
+      149
+     ],
+     "near": [
+      662,
+      180,
+      118
+     ],
+     "equal": [
+      684,
+      129,
+      147
+     ],
+     "unconditional": [
+      636,
+      185,
+      139
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       557,
+       299,
+       104
+      ],
+      "near": [
+       532,
+       349,
+       79
+      ],
+      "equal": [
+       559,
+       290,
+       111
+      ],
+      "unconditional": [
+       533,
+       335,
+       92
+      ]
+     },
+     "2_0": {
+      "original": [
+       615,
+       214,
+       131
+      ],
+      "near": [
+       595,
+       262,
+       103
+      ],
+      "equal": [
+       617,
+       214,
+       129
+      ],
+      "unconditional": [
+       583,
+       259,
+       118
+      ]
+     },
+     "2_1": {
+      "original": [
+       619,
+       219,
+       122
+      ],
+      "near": [
+       599,
+       267,
+       94
+      ],
+      "equal": [
+       626,
+       205,
+       129
+      ],
+      "unconditional": [
+       586,
+       261,
+       113
+      ]
+     },
+     "4_0": {
+      "original": [
+       646,
+       172,
+       142
+      ],
+      "near": [
+       629,
+       215,
+       116
+      ],
+      "equal": [
+       653,
+       170,
+       137
+      ],
+      "unconditional": [
+       615,
+       216,
+       129
+      ]
+     },
+     "4_1": {
+      "original": [
+       650,
+       176,
+       134
+      ],
+      "near": [
+       636,
+       221,
+       103
+      ],
+      "equal": [
+       658,
+       165,
+       137
+      ],
+      "unconditional": [
+       613,
+       219,
+       128
+      ]
+     },
+     "4_2": {
+      "original": [
+       646,
+       176,
+       138
+      ],
+      "near": [
+       628,
+       227,
+       105
+      ],
+      "equal": [
+       648,
+       173,
+       139
+      ],
+      "unconditional": [
+       604,
+       228,
+       128
+      ]
+     },
+     "4_3": {
+      "original": [
+       646,
+       177,
+       137
+      ],
+      "near": [
+       625,
+       226,
+       109
+      ],
+      "equal": [
+       652,
+       169,
+       139
+      ],
+      "unconditional": [
+       609,
+       227,
+       124
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 518,
+    "ties": 217,
+    "temporary": 9,
+    "split_then_tied": 13,
+    "all_calls": 17166,
+    "ordered": 10440,
+    "direct": 13388,
+    "reverse": 12112,
+    "zero_calls": 4280,
+    "zero_tests": 112,
+    "zero_misread": 38,
+    "zero_waste": 36,
+    "calibrated_calls": 9596,
+    "calibrated_tests": 204,
+    "calibrated_misread": 2,
+    "calibrated_waste": 92,
+    "old_calls": 5796,
+    "old_miss": 93,
+    "proposals_calls": 5870,
+    "proposals_miss": 4,
+    "front_calls": 7860,
+    "front_miss": 0,
+    "shadow_calls": 4926,
+    "new_delay": 2,
+    "outside": 4,
+    "opened": 114,
+    "needs_new_horizon": 84,
+    "first_late": 92,
+    "beyond_three": 61,
+    "new_action": 3,
+    "same_time": 30
+   },
+   "heads": {
+    "base": 492,
+    "generated": 399,
+    "joint": 502,
+    "type": 384
+   },
+   "checkpoints": [
+    [
+     334,
+     85,
+     541
+    ],
+    [
+     334,
+     80,
+     546
+    ],
+    [
+     331,
+     69,
+     560
+    ],
+    [
+     329,
+     62,
+     569
+    ]
+   ]
+  },
+  "11_halton": {
+   "solver": {
+    "n": 960,
+    "point": {
+     "v31": [
+      317,
+      78,
+      565
+     ],
+     "v32": [
+      329,
+      76,
+      555
+     ],
+     "v33": [
+      340,
+      87,
+      533
+     ],
+     "v34": [
+      419,
+      163,
+      378
+     ],
+     "v35": [
+      143,
+      60,
+      757
+     ],
+     "base": [
+      6,
+      8,
+      946
+     ],
+     "generated": [
+      30,
+      43,
+      887
+     ],
+     "type": [
+      7,
+      32,
+      921
+     ],
+     "original": [
+      647,
+      112,
+      201
+     ],
+     "near": [
+      627,
+      183,
+      150
+     ],
+     "equal": [
+      648,
+      123,
+      189
+     ],
+     "unconditional": [
+      602,
+      183,
+      175
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       516,
+       310,
+       134
+      ],
+      "near": [
+       504,
+       360,
+       96
+      ],
+      "equal": [
+       518,
+       316,
+       126
+      ],
+      "unconditional": [
+       491,
+       338,
+       131
+      ]
+     },
+     "2_0": {
+      "original": [
+       586,
+       203,
+       171
+      ],
+      "near": [
+       571,
+       264,
+       125
+      ],
+      "equal": [
+       588,
+       212,
+       160
+      ],
+      "unconditional": [
+       552,
+       259,
+       149
+      ]
+     },
+     "2_1": {
+      "original": [
+       577,
+       219,
+       164
+      ],
+      "near": [
+       560,
+       279,
+       121
+      ],
+      "equal": [
+       578,
+       227,
+       155
+      ],
+      "unconditional": [
+       541,
+       262,
+       157
+      ]
+     },
+     "4_0": {
+      "original": [
+       618,
+       153,
+       189
+      ],
+      "near": [
+       602,
+       219,
+       139
+      ],
+      "equal": [
+       619,
+       162,
+       179
+      ],
+      "unconditional": [
+       576,
+       220,
+       164
+      ]
+     },
+     "4_1": {
+      "original": [
+       612,
+       164,
+       184
+      ],
+      "near": [
+       594,
+       229,
+       137
+      ],
+      "equal": [
+       615,
+       173,
+       172
+      ],
+      "unconditional": [
+       574,
+       227,
+       159
+      ]
+     },
+     "4_2": {
+      "original": [
+       615,
+       162,
+       183
+      ],
+      "near": [
+       596,
+       228,
+       136
+      ],
+      "equal": [
+       617,
+       173,
+       170
+      ],
+      "unconditional": [
+       578,
+       222,
+       160
+      ]
+     },
+     "4_3": {
+      "original": [
+       612,
+       167,
+       181
+      ],
+      "near": [
+       593,
+       233,
+       134
+      ],
+      "equal": [
+       611,
+       177,
+       172
+      ],
+      "unconditional": [
+       569,
+       218,
+       173
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 501,
+    "ties": 200,
+    "opened": 91,
+    "needs_new_horizon": 59,
+    "split_then_tied": 19,
+    "first_late": 78,
+    "beyond_three": 61,
+    "all_calls": 16392,
+    "ordered": 10870,
+    "direct": 12988,
+    "reverse": 12014,
+    "zero_calls": 3722,
+    "zero_tests": 102,
+    "zero_misread": 19,
+    "zero_waste": 30,
+    "calibrated_calls": 10280,
+    "calibrated_tests": 191,
+    "calibrated_misread": 2,
+    "calibrated_waste": 102,
+    "old_calls": 5420,
+    "old_miss": 66,
+    "proposals_calls": 5650,
+    "proposals_miss": 2,
+    "front_calls": 8068,
+    "front_miss": 1,
+    "shadow_calls": 4584,
+    "temporary": 9,
+    "new_delay": 4,
+    "outside": 7,
+    "new_action": 3,
+    "same_time": 32
+   },
+   "heads": {
+    "base": 509,
+    "generated": 407,
+    "joint": 513,
+    "type": 384
+   },
+   "checkpoints": [
+    [
+     324,
+     82,
+     554
+    ],
+    [
+     325,
+     81,
+     554
+    ],
+    [
+     316,
+     81,
+     563
+    ],
+    [
+     317,
+     78,
+     565
+    ]
+   ]
+  },
+  "11_random": {
+   "solver": {
+    "n": 960,
+    "point": {
+     "v31": [
+      319,
+      80,
+      561
+     ],
+     "v32": [
+      330,
+      73,
+      557
+     ],
+     "v33": [
+      341,
+      89,
+      530
+     ],
+     "v34": [
+      424,
+      163,
+      373
+     ],
+     "v35": [
+      139,
+      61,
+      760
+     ],
+     "base": [
+      8,
+      11,
+      941
+     ],
+     "generated": [
+      32,
+      49,
+      879
+     ],
+     "type": [
+      9,
+      34,
+      917
+     ],
+     "original": [
+      641,
+      124,
+      195
+     ],
+     "near": [
+      623,
+      189,
+      148
+     ],
+     "equal": [
+      645,
+      128,
+      187
+     ],
+     "unconditional": [
+      599,
+      183,
+      178
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       522,
+       306,
+       132
+      ],
+      "near": [
+       502,
+       359,
+       99
+      ],
+      "equal": [
+       525,
+       311,
+       124
+      ],
+      "unconditional": [
+       492,
+       339,
+       129
+      ]
+     },
+     "2_0": {
+      "original": [
+       583,
+       212,
+       165
+      ],
+      "near": [
+       567,
+       267,
+       126
+      ],
+      "equal": [
+       591,
+       219,
+       150
+      ],
+      "unconditional": [
+       554,
+       255,
+       151
+      ]
+     },
+     "2_1": {
+      "original": [
+       580,
+       218,
+       162
+      ],
+      "near": [
+       558,
+       281,
+       121
+      ],
+      "equal": [
+       579,
+       220,
+       161
+      ],
+      "unconditional": [
+       537,
+       267,
+       156
+      ]
+     },
+     "4_0": {
+      "original": [
+       615,
+       164,
+       181
+      ],
+      "near": [
+       598,
+       225,
+       137
+      ],
+      "equal": [
+       619,
+       169,
+       172
+      ],
+      "unconditional": [
+       576,
+       220,
+       164
+      ]
+     },
+     "4_1": {
+      "original": [
+       616,
+       167,
+       177
+      ],
+      "near": [
+       590,
+       233,
+       137
+      ],
+      "equal": [
+       614,
+       171,
+       175
+      ],
+      "unconditional": [
+       570,
+       228,
+       162
+      ]
+     },
+     "4_2": {
+      "original": [
+       609,
+       172,
+       179
+      ],
+      "near": [
+       592,
+       231,
+       137
+      ],
+      "equal": [
+       617,
+       178,
+       165
+      ],
+      "unconditional": [
+       577,
+       218,
+       165
+      ]
+     },
+     "4_3": {
+      "original": [
+       605,
+       175,
+       180
+      ],
+      "near": [
+       591,
+       237,
+       132
+      ],
+      "equal": [
+       610,
+       177,
+       173
+      ],
+      "unconditional": [
+       566,
+       222,
+       172
+      ]
+     }
+    }
+   },
+   "net_pass": false,
+   "scope": {
+    "eligible": 509,
+    "ties": 206,
+    "opened": 87,
+    "needs_new_horizon": 55,
+    "split_then_tied": 23,
+    "first_late": 80,
+    "beyond_three": 56,
+    "all_calls": 16656,
+    "ordered": 11422,
+    "direct": 13300,
+    "reverse": 12550,
+    "zero_calls": 3618,
+    "zero_tests": 101,
+    "zero_misread": 16,
+    "zero_waste": 30,
+    "calibrated_calls": 10596,
+    "calibrated_tests": 194,
+    "calibrated_misread": 2,
+    "calibrated_waste": 109,
+    "old_calls": 5460,
+    "old_miss": 60,
+    "proposals_calls": 5832,
+    "proposals_miss": 1,
+    "front_calls": 8442,
+    "front_miss": 0,
+    "shadow_calls": 4704,
+    "temporary": 9,
+    "new_delay": 4,
+    "outside": 8,
+    "new_action": 4,
+    "same_time": 32
+   },
+   "heads": {
+    "base": 514,
+    "generated": 402,
+    "joint": 523,
+    "type": 384
+   },
+   "checkpoints": [
+    [
+     321,
+     92,
+     547
+    ],
+    [
+     321,
+     89,
+     550
+    ],
+    [
+     320,
+     80,
+     560
+    ],
+    [
+     319,
+     80,
+     561
+    ]
+   ]
+  }
+ }
+}
