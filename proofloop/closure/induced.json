@@ -1,0 +1,110 @@
+{
+ "metric": {
+  "initial": 96,
+  "cuts": [],
+  "equivalent": 1,
+  "program": "def novel(A,B):\n    return any(all(any(a[i] < b[i] for i in range(len(a))) for a in A) for b in B)",
+  "correct": 144
+ },
+ "operators": {
+  "raw": 274,
+  "probe_count": 24,
+  "programs": [
+   [
+    "rewrite21",
+    "def step(X, Y, M):\n    d = len(X[0]) if X else 0\n    p = [0] * d\n    return [p, []]"
+   ],
+   [
+    "r0p0",
+    "def step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum((X[j][i] for j in range(len(X)))) // len(X)\n    return [new_point, []]"
+   ],
+   [
+    "r0p1",
+    "def step(X, Y, M):\n    d = len(X[0])\n    point = [min(max(x, -1000), 1000) for x in X[-1]]\n    return [point, []]"
+   ],
+   [
+    "r0p1",
+    "def step(X, Y, M):\n    d = len(X[0])\n    point = [min(max(x, -1000), 1000) for x in X[-1]]\n    new_point = [point[i] + Y[-1] % 2 * (2 * (i % 2) - 1) for i in range(d)]\n    return [new_point, []]"
+   ],
+   [
+    "r0p2",
+    "def step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if X[-1][i] > 0:\n            new_point[i] = 1000\n        elif X[-1][i] < 0:\n            new_point[i] = -1000\n        else:\n            new_point[i] = 0\n    return [new_point, []]"
+   ],
+   [
+    "rewrite11",
+    "def step(X, Y, M):\n    if not X:\n        return ([0] * 14, [])\n    if not Y:\n        return ([0] * 14, [])\n    if len(X) != len(Y):\n        return ([0] * 14, [])\n    if not M:\n        M = [[0] * 80 for _ in range(len(X))]\n    d = len(X[0])\n    if len(X) == 4:\n        return ([1] * 14, [0] * 80)\n    best_idx = Y.index(0)\n    best_point = X[best_idx]\n    return [best_point, []]"
+   ],
+   [
+    "rewrite11",
+    "def step(X, Y, M):\n    if not X:\n        return ([0] * 14, [])\n    if not Y:\n        return ([0] * 14, [])\n    if len(X) != len(Y):\n        return ([0] * 14, [])\n    if not M:\n        M = [[0] * 80 for _ in range(len(X))]\n    d = len(X[0])\n    if len(X) == 4:\n        return ([1] * 14, [0] * 80)\n    best_idx = Y.index(0)\n    best_point = X[best_idx]\n    next_point = [0] * d\n    for i in range(d):\n        diffs = [abs(x[i] - best_point[i]) for x in X if x[i] != best_point[i]]\n        next_point[i] = best_point[i] + (min(diffs) if diffs else 1)\n    return [next_point, []]"
+   ],
+   [
+    "rewrite30",
+    "def step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        M = [0] * 80\n    p = [0] * d\n    for i in range(d):\n        if Y[0] == 0:\n            p[i] = X[0][i]\n        else:\n            p[i] = X[Y[0]][i] + 1 if X[Y[0]][i] < 1000 else X[Y[0]][i] - 1\n    return [p, []]"
+   ]
+  ]
+ },
+ "rules": [
+  {
+   "left": 5,
+   "right": 6,
+   "field": 88,
+   "value": 0,
+   "fit": 180,
+   "static": 5,
+   "static_fit": 152,
+   "width": 140,
+   "memory_width": 0,
+   "usage": {
+    "5": 56,
+    "6": 50
+   }
+  },
+  {
+   "left": 3,
+   "right": 6,
+   "field": 62,
+   "value": 0,
+   "fit": 148,
+   "static": 6,
+   "static_fit": 115,
+   "width": 288,
+   "memory_width": 140,
+   "usage": {
+    "6": 79,
+    "3": 27
+   }
+  },
+  {
+   "left": 6,
+   "right": 0,
+   "field": 126,
+   "value": 500,
+   "fit": 151,
+   "static": 6,
+   "static_fit": 124,
+   "width": 444,
+   "memory_width": 288,
+   "usage": {
+    "0": 61,
+    "6": 45
+   }
+  },
+  {
+   "left": 1,
+   "right": 6,
+   "field": 50,
+   "value": 0,
+   "fit": 122,
+   "static": 1,
+   "static_fit": 80,
+   "width": 608,
+   "memory_width": 444,
+   "usage": {
+    "1": 45,
+    "6": 61
+   }
+  }
+ ],
+ "incremental": 3392
+}

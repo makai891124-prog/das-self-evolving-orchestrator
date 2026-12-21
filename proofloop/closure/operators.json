@@ -1,0 +1,820 @@
+{
+ "initial": {
+  "total": 12,
+  "valid": 11,
+  "distinct": 3,
+  "largest_family": 9,
+  "best": -0.1919935
+ },
+ "trajectory": [
+  {
+   "best": "r0p0",
+   "changed": false
+  },
+  {
+   "best": "r0p0",
+   "changed": false
+  },
+  {
+   "best": "r0p0",
+   "changed": false
+  },
+  {
+   "best": "r0p0",
+   "changed": false
+  }
+ ],
+ "final": {
+  "total": 20,
+  "valid": 13,
+  "distinct": 5,
+  "largest_family": 9,
+  "best": -0.1919935
+ },
+ "history": {
+  "r0p0": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r0p1": {
+   "errors": {
+    "ValueError contract": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 403,
+    "writes": 0
+   },
+   "quality": -0.0778186,
+   "worst": -0.1770833,
+   "hash": "b747dd2dcce65fa5c6e8cea27c7043298d3b4ee857e4d04794cac30c7a4dcd1b"
+  },
+  "r0p2": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -22,
+     -28
+    ],
+    "bits": [
+     -7,
+     -3
+    ],
+    "tables": [
+     -8,
+     -5
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 156,
+    "writes": 0
+   },
+   "quality": -0.3129085,
+   "worst": -0.5208333,
+   "hash": "8dc1ed521becfb769cd400619ce7f9596e46f9ee5f27341ee3e7463c010c7bea"
+  },
+  "r1p0": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r1p1": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r1p2": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r2p0": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r2p1": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r2p2": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -13,
+     -19
+    ],
+    "bits": [
+     -5,
+     -1
+    ],
+    "tables": [
+     -6,
+     -6
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 158,
+    "writes": 424
+   },
+   "quality": -0.2238562,
+   "worst": -0.3333333,
+   "hash": "3a1d6235ab73fec6f45ebdef3039c408f5c2109faf06d475fa3d85fa5864106d"
+  },
+  "r3p0": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r3p1": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "r3p2": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -16
+    ],
+    "bits": [
+     -6,
+     -2
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 288,
+    "writes": 424
+   },
+   "quality": -0.1919935,
+   "worst": -0.25,
+   "hash": "38e8c655342d03cdd6afcd78021b392dde56aeb93f29aef9cb641893460e6684"
+  },
+  "rewrite00": {
+   "errors": {
+    "IndentationError expected an indented block after 'if' stateme": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 403,
+    "writes": 0
+   },
+   "quality": -0.0778186,
+   "worst": -0.1770833,
+   "hash": "b747dd2dcce65fa5c6e8cea27c7043298d3b4ee857e4d04794cac30c7a4dcd1b"
+  },
+  "rewrite01": {
+   "errors": {
+    "ValueError Call": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 403,
+    "writes": 0
+   },
+   "quality": -0.0778186,
+   "worst": -0.1770833,
+   "hash": "b747dd2dcce65fa5c6e8cea27c7043298d3b4ee857e4d04794cac30c7a4dcd1b"
+  },
+  "rewrite10": {
+   "errors": {
+    "KeyError <class 'ast.Div'>": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -1,
+     -16
+    ],
+    "bits": [
+     -3,
+     1
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 331,
+    "writes": 212
+   },
+   "quality": -0.1382761,
+   "worst": -0.2083333,
+   "hash": "5247f1596fb925f95d1b74bd6fcab34d512d9621c89d87159c5cc5cc27ceb75e"
+  },
+  "rewrite11": {
+   "errors": {
+    "ValueError contract": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 403,
+    "writes": 0
+   },
+   "quality": -0.0778186,
+   "worst": -0.1770833,
+   "hash": "b747dd2dcce65fa5c6e8cea27c7043298d3b4ee857e4d04794cac30c7a4dcd1b"
+  },
+  "rewrite20": {
+   "errors": {
+    "KeyError <class 'ast.Div'>": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -1,
+     -16
+    ],
+    "bits": [
+     -3,
+     1
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 331,
+    "writes": 212
+   },
+   "quality": -0.1382761,
+   "worst": -0.2083333,
+   "hash": "5247f1596fb925f95d1b74bd6fcab34d512d9621c89d87159c5cc5cc27ceb75e"
+  },
+  "rewrite21": {
+   "errors": {
+    "ValueError Call": 106
+   },
+   "net_vs_near_then_v27": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 403,
+    "writes": 0
+   },
+   "quality": -0.0778186,
+   "worst": -0.1770833,
+   "hash": "b747dd2dcce65fa5c6e8cea27c7043298d3b4ee857e4d04794cac30c7a4dcd1b"
+  },
+  "rewrite30": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -22,
+     -29
+    ],
+    "bits": [
+     -7,
+     -3
+    ],
+    "tables": [
+     -8,
+     -6
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 250,
+    "writes": 424
+   },
+   "quality": -0.3233252,
+   "worst": -0.53125,
+   "hash": "5a09dc08e88b513bd98c21648e674210d2c64d8397a6ae5541a3cd7660a929fa"
+  },
+  "rewrite31": {
+   "errors": {},
+   "net_vs_near_then_v27": {
+    "continuous": [
+     -8,
+     -18
+    ],
+    "bits": [
+     -5,
+     -1
+    ],
+    "tables": [
+     -8,
+     -6
+    ]
+   },
+   "totals": {
+    "distinct_suffix": 250,
+    "writes": 424
+   },
+   "quality": -0.2169118,
+   "worst": -0.2916667,
+   "hash": "4b2b9ac18c86127812ca018251a86f10534dcf8d890319887bab8f4fe7f6f1a3"
+  }
+ },
+ "tests": {
+  "sensor0": {
+   "n": 144,
+   "correct": 77,
+   "fp": 63,
+   "fn": 4,
+   "exception": null,
+   "example": [
+    [
+     [
+      279,
+      279
+     ],
+     [
+      276,
+      280
+     ]
+    ],
+    [
+     [
+      279,
+      279
+     ],
+     [
+      276,
+      280
+     ]
+    ],
+    false,
+    true
+   ]
+  },
+  "sensor1": {
+   "n": 144,
+   "correct": 94,
+   "fp": 0,
+   "fn": 50,
+   "exception": null,
+   "example": [
+    [
+     [
+      279,
+      279
+     ],
+     [
+      276,
+      280
+     ]
+    ],
+    [
+     [
+      279,
+      279
+     ],
+     [
+      277,
+      280
+     ]
+    ],
+    true,
+    false
+   ]
+  },
+  "sensor2": {
+   "n": 144,
+   "correct": 94,
+   "fp": 0,
+   "fn": 50,
+   "exception": null,
+   "example": [
+    [
+     [
+      279,
+      279
+     ],
+     [
+      276,
+      280
+     ]
+    ],
+    [
+     [
+      279,
+      279
+     ],
+     [
+      277,
+      280
+     ]
+    ],
+    true,
+    false
+   ]
+  },
+  "sensor3": {
+   "n": 144,
+   "correct": 94,
+   "fp": 0,
+   "fn": 50,
+   "exception": null,
+   "example": [
+    [
+     [
+      279,
+      279
+     ],
+     [
+      276,
+      280
+     ]
+    ],
+    [
+     [
+      279,
+      279
+     ],
+     [
+      277,
+      280
+     ]
+    ],
+    true,
+    false
+   ]
+  }
+ },
+ "selected": "r0p0",
+ "metric": "sensor1",
+ "evidence": {
+  "rewrite00": {
+   "error": {
+    "IndentationError expected an indented block after 'if' stateme": 106
+   },
+   "wins": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "repeat": false
+  },
+  "rewrite01": {
+   "error": {
+    "ValueError Call": 106
+   },
+   "wins": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "repeat": false
+  },
+  "rewrite10": {
+   "error": {
+    "KeyError <class 'ast.Div'>": 106
+   },
+   "wins": {
+    "continuous": [
+     -1,
+     -16
+    ],
+    "bits": [
+     -3,
+     1
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "repeat": false
+  },
+  "rewrite11": {
+   "error": {
+    "ValueError contract": 106
+   },
+   "wins": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "repeat": false
+  },
+  "rewrite20": {
+   "error": {
+    "KeyError <class 'ast.Div'>": 106
+   },
+   "wins": {
+    "continuous": [
+     -1,
+     -16
+    ],
+    "bits": [
+     -3,
+     1
+    ],
+    "tables": [
+     -6,
+     -4
+    ]
+   },
+   "repeat": false
+  },
+  "rewrite21": {
+   "error": {
+    "ValueError Call": 106
+   },
+   "wins": {
+    "continuous": [
+     1,
+     -18
+    ],
+    "bits": [
+     -3,
+     2
+    ],
+    "tables": [
+     -2,
+     0
+    ]
+   },
+   "repeat": false
+  },
+  "rewrite30": {
+   "error": {},
+   "wins": {
+    "continuous": [
+     -22,
+     -29
+    ],
+    "bits": [
+     -7,
+     -3
+    ],
+    "tables": [
+     -8,
+     -6
+    ]
+   },
+   "repeat": false,
+   "rank": 412,
+   "memory": 0
+  },
+  "rewrite31": {
+   "error": {},
+   "wins": {
+    "continuous": [
+     -8,
+     -18
+    ],
+    "bits": [
+     -5,
+     -1
+    ],
+    "tables": [
+     -8,
+     -6
+    ]
+   },
+   "repeat": false,
+   "rank": 0,
+   "memory": 318
+  }
+ }
+}

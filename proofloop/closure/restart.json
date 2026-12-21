@@ -1,0 +1,62 @@
+{
+ "sensor0": {
+  "sha": "b71c307b4778b86ed90f04b056b3b76f2c39ed1facf507ad9b04029b452f59b0",
+  "utc": "2026-12-21T10:52:31.671475+00:00",
+  "text": "```python\ndef novel(A,B):\n    return any(all(a[i] <= b[i] for i in range(len(a))) for a in A for b in B)\n```"
+ },
+ "rewrite00": {
+  "sha": "0334633016eaf21584cfb7cd294f85e7b210b6beb160cc7c1a1e23ca476e5f43",
+  "utc": "2026-12-21T10:52:40.227864+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        M = [0] * 80\n    if len(X) == 14:\n        M[0] = 1\n    if len(X) == 15:\n        M[1] = 1\n    if len(X) == 16:\n        M[2] = 1\n    if len(X) == 17:\n        M[3] = 1\n    if len(X) == 18:\n        M[4] = 1\n    if len(X) == 19:\n        M[5] = 1\n    if len(X) == 20:\n        M[6] = 1\n    if len(X) == 21:\n        M[7] = 1\n    if len(X) == 22:\n        M[8] = 1\n    if len(X) == 23:\n        M[9] = 1\n    if len(X) == 24:\n        M[10] = 1\n    if len(X) == 25:\n        M[11] = 1\n    if len(X) == 26:\n        M[12] = 1\n    if len(X) == 27:\n        M[13] = 1\n    if len(X) == 28:\n        M[14] = 1\n    if len(X) == 29:\n        M[15] = 1\n    if len(X) == 30:\n        M[16] = 1\n    if len(X) == 31:\n        M[17] = 1\n    if len(X) == 32:"
+ },
+ "rewrite01": {
+  "sha": "1fb82edf69b0ee20c9668c9f6d3033aeb657f3dec51d41964a8a58b085e76f91",
+  "utc": "2026-12-21T10:52:47.394642+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0]) if X else 2  # Default dimension if no points\n    if not X or len(X) < 14:\n        return [0] * d, [0] * 80  # Initial query\n    \n    # Sort X and Y by Y rank\n    sorted_indices = sorted(range(len(Y)), key=lambda i: Y[i])\n    X_sorted = [X[i] for i in sorted_indices]\n    Y_sorted = [Y[i] for i in sorted_indices]\n    \n    # Calculate the improvement vector\n    improvement = [x1 - x2 for x1, x2 in zip(X_sorted[1:], X_sorted)]\n    \n    # Determine the next query based on the improvement vector\n    p = [x + i * 10 for x, i in zip(X_sorted[0], improvement)]\n    \n    # Update memory M with the improvement vector\n    M += improvement + [0] * (80 - len(improvement))\n    \n    return p, M[:80]\n```"
+ },
+ "sensor1": {
+  "sha": "7c0ab4aecbbfc10430f006e7e67634ca09efed988e116b1b7e760fc10265776d",
+  "utc": "2026-12-21T10:52:52.956275+00:00",
+  "text": "```python\ndef novel(A,B):\n    return any(all(a[i] < b[i] for i in range(len(a))) for a in A for b in B)\n```"
+ },
+ "rewrite10": {
+  "sha": "db53978b224141eb80f1602fa8cec07da512d0e0e7472889acdd9bcb0ec7e125",
+  "utc": "2026-12-21T10:52:59.262096+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        M = [0] * 80\n        p = [0] * d\n        return p, M\n    \n    # Calculate the average rank of the best 3 points\n    avg_best_rank = sum(sorted(Y)[:3]) / 3\n    \n    # Update memory with the average best rank\n    M[0] = avg_best_rank\n    \n    # Generate the next point by projecting the average best rank onto the axes\n    p = [int(avg_best_rank * abs(x)) for x in range(-1, 2)]\n    \n    return p, M\n```"
+ },
+ "rewrite11": {
+  "sha": "e7d2ad13dddf042283706cd4b610dba6f89833161521e475a226c2fb0358ecf7",
+  "utc": "2026-12-21T10:53:06.131421+00:00",
+  "text": "```python\ndef step(X,Y,M):\n    if not X: return [0]*14, []\n    if not Y: return [0]*14, []\n    if len(X) != len(Y): return [0]*14, []\n    if not M: M = [[0]*80 for _ in range(len(X))]\n    d = len(X[0])\n    if len(X) == 4:\n        return [1]*14, [0]*80\n    best_idx = Y.index(0)\n    best_point = X[best_idx]\n    next_point = [0]*d\n    for i in range(d):\n        diffs = [abs(x[i] - best_point[i]) for x in X if x[i] != best_point[i]]\n        next_point[i] = best_point[i] + (min(diffs) if diffs else 1)\n    return next_point, M\n```"
+ },
+ "sensor2": {
+  "sha": "2278d1b9aa9b592abb80ccbbaf6c0bd86e935226ffcfdffbb997b37ece432809",
+  "utc": "2026-12-21T10:53:11.962946+00:00",
+  "text": "```python\ndef novel(A,B):\n    return any(all(a[i] < b[i] for i in range(len(a))) for a in A for b in B)\n```"
+ },
+ "rewrite20": {
+  "sha": "40fb0d2558355a193b42091752a4b27eb65a900ee4bf150e48be08f555960f1d",
+  "utc": "2026-12-21T10:53:18.466164+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        p = [0] * d\n        m = [0] * 80\n        return p, m\n    \n    # Calculate the average improvement\n    avg_improvement = sum(Y[i-1] - Y[i] for i in range(1, len(Y))) / (len(Y) - 1)\n    \n    # Update the memory with the average improvement\n    m.append(avg_improvement)\n    if len(m) > 80:\n        m.pop(0)\n    \n    # Calculate the next point based on the average improvement\n    p = [int(x + avg_improvement * d) for x in X[-1]]\n    \n    return p, m\n```"
+ },
+ "rewrite21": {
+  "sha": "59a85d6944127b2da6ff3b6b5d29881b6bdbd23351ffe67819f48a886ce7456a",
+  "utc": "2026-12-21T10:53:25.366347+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0]) if X else 0\n    p = [0] * d\n    m = [0] * 80\n    \n    if not X:\n        return p, m\n    \n    # Sort by loss rank\n    sorted_points = sorted(zip(X, Y), key=lambda x: x[1])\n    best_point, _ = sorted_points[0]\n    worst_point, _ = sorted_points[-1]\n    \n    # Calculate the average of the best and worst points\n    avg_point = [(best + worst) // 2 for best, worst in zip(best_point, worst_point)]\n    \n    # Use the average point as the next query\n    p = avg_point\n    \n    # Store the best and worst points in memory\n    if len(M) < 40:\n        M.append(best_point)\n        M.append(worst_point)\n    \n    return p, m\n```"
+ },
+ "sensor3": {
+  "sha": "fd867fba658ac9daacb8a5dceb95db41e8fe382b1c8c7537ea65af793f9b8659",
+  "utc": "2026-12-21T10:53:30.908194+00:00",
+  "text": "```python\ndef novel(A,B):\n    return any(all(a[i] < b[i] for i in range(len(a))) for a in A for b in B)\n```"
+ },
+ "rewrite30": {
+  "sha": "f75d64dbc838c7b9ee20edb724f97b6edad773d024fa5bbadeabff8f7631390d",
+  "utc": "2026-12-21T10:53:37.094643+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        M = [0] * 80\n    p = [0] * d\n    for i in range(d):\n        if Y[0] == 0:\n            p[i] = X[0][i]\n        else:\n            p[i] = X[Y[0]][i] + 1 if X[Y[0]][i] < 1000 else X[Y[0]][i] - 1\n    return p, M\n```"
+ },
+ "rewrite31": {
+  "sha": "15552f5fc1ec97f3da07ece9348a123a1b9c9efed339d5155df092ad174769a0",
+  "utc": "2026-12-21T10:53:44.346499+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        p = [0] * d\n        m = [0] * 80\n    else:\n        # Analyze the ranks to find the best and worst points\n        best_idx = Y.index(0)\n        worst_idx = Y.index(max(Y))\n        best_point = X[best_idx]\n        worst_point = X[worst_idx]\n\n        # Calculate the midpoint between the best and worst points\n        midpoint = [(bp + wp) // 2 for bp, wp in zip(best_point, worst_point)]\n        p = midpoint\n\n        # Update memory with the difference between best and worst points\n        diff = [bp - wp for bp, wp in zip(best_point, worst_point)]\n        m = diff + M[:-len(diff)]\n    return p, m\n```"
+ }
+}

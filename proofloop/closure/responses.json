@@ -1,0 +1,62 @@
+{
+ "r0p0": {
+  "sha": "69cf84c56400b8bccdf47c7a8b95da5e27b17864b35b074ab0dd098fb8d9b72f",
+  "utc": "2026-12-21T10:50:27.882528+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    return [min(max(p, -1000), 1000) for p in new_point], M + [new_point[0]]\n```"
+ },
+ "r0p1": {
+  "sha": "7fc00a1867624910e6331dba5b4ebfaacb829fa382e6351965803d354e81f485",
+  "utc": "2026-12-21T10:50:34.419258+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    point = [min(max(x, -1000), 1000) for x in X[-1]]\n    new_point = [point[i] + (Y[-1] % 2) * (2 * (i % 2) - 1) for i in range(d)]\n    new_point = [min(max(x, -1000), 1000) for x in new_point]\n    M = M + [new_point]\n    return new_point, M\n```"
+ },
+ "r0p2": {
+  "sha": "865282eac4209ad50daab701d86a39d6e15f923efe343b5751e72faca447ee8c",
+  "utc": "2026-12-21T10:50:40.644710+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if X[-1][i] > 0:\n            new_point[i] = 1000\n        elif X[-1][i] < 0:\n            new_point[i] = -1000\n        else:\n            new_point[i] = 0\n    return [new_point, M]\n```"
+ },
+ "r1p0": {
+  "sha": "ac3efcdea43659ca34a916cb0275338ad554edb9c21ff00ff58b59ff86ed0277",
+  "utc": "2026-12-21T10:50:47.013728+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    M = M + [new_point[0]]\n    return new_point, M\n```"
+ },
+ "r1p1": {
+  "sha": "738e6211f0e6b1df4b3129a9cea1fe10e80b5c96a24714b5c0f9e4e611b3aec8",
+  "utc": "2026-12-21T10:50:53.673786+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    if len(M) < 40:\n        M.append(new_point[0])\n    return [new_point, M]\n```"
+ },
+ "r1p2": {
+  "sha": "87fa5d8912ecd5b17ce0580e4d8bc1eab9f14164aff85095aa1a9b74f985bc39",
+  "utc": "2026-12-21T10:51:00.387280+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    new_memory = M + [new_point[0]]\n    return new_point, new_memory\n```"
+ },
+ "r2p0": {
+  "sha": "d473e1a18e18e31942b79fb2d99c9cb0e627b263a8fad78f82c8ac896114af09",
+  "utc": "2026-12-21T10:51:06.802784+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    return [min(max(p, -1000), 1000) for p in new_point], M + [new_point[0]]\n```"
+ },
+ "r2p1": {
+  "sha": "74b275b157f88ad44c73ce27a1793e8bd0e704d8f6a1e29620c10a305b2d815b",
+  "utc": "2026-12-21T10:51:13.382897+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    new_memory = M + [new_point[0]]\n    return new_point, new_memory\n```"
+ },
+ "r2p2": {
+  "sha": "2fc514de0e2a440151e41c92ea68b96d82bf38cc98198cbc86faedb025e27c3f",
+  "utc": "2026-12-21T10:51:20.118931+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    if not M:\n        M = [0] * d\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    M += [new_point[0]]\n    return new_point, M\n```"
+ },
+ "r3p0": {
+  "sha": "6956045707c208f7911907aaca5c2a77cbcec6c22ce67346d7a6f0bf18311a2a",
+  "utc": "2026-12-21T10:51:26.472285+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    M = M + [new_point[0]]\n    return new_point, M\n```"
+ },
+ "r3p1": {
+  "sha": "29884d7d8f10c86903ae6604ea09ba81ba91ae4673143224933854c645525fee",
+  "utc": "2026-12-21T10:51:32.963520+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    M += [new_point[0]]\n    return new_point, M\n```"
+ },
+ "r3p2": {
+  "sha": "c30f89181f229f583cc7c4e0ab640f70835803b33b4a7c0c6f12e5c67888b1df",
+  "utc": "2026-12-21T10:51:39.492498+00:00",
+  "text": "```python\ndef step(X, Y, M):\n    d = len(X[0])\n    new_point = [0] * d\n    for i in range(d):\n        if i < len(M):\n            new_point[i] = M[i]\n        else:\n            new_point[i] = sum(X[j][i] for j in range(len(X))) // len(X)\n    new_point = [min(max(p, -1000), 1000) for p in new_point]\n    M = M + [new_point[0]]\n    return new_point, M\n```"
+ }
+}
