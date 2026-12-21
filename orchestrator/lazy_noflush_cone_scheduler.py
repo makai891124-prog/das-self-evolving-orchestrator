@@ -22,6 +22,7 @@ from orchestrator.cone_aware_streaming_scheduler import (
     cone_aware_skyline_pack,
 )
 from orchestrator.lazy_root_cone_scheduler import (
+    _compute_hasse_edges,
     _validate_inputs,
     build_500node_12cone_dag,
     lazy_root_cone_skyline_pack,
@@ -64,52 +65,75 @@ def lazy_noflush_cone_skyline_pack(
     for u in rdeps:
         rdeps[u].sort()
 
-    # Iterative longest remaining height (safe on n >= 2500 chains).
+    # Single reverse-Kahn pass computes longest remaining height and descendant-cone bitmask `cone_desc_mask`.
+    cone_of = _compute_cone_ids(nodes, dep_map_sets)
+    cone_list = sorted(set(cone_of.values()))
+    cone_idx: Dict[str, int] = {c: i for i, c in enumerate(cone_list)}
+    n_cones = len(cone_list)
+    node_cone_i: Dict[str, int] = {u: cone_idx[cone_of[u]] for u in nodes}
+
     height_memo: Dict[str, int] = {}
+    cone_desc_mask: Dict[str, int] = {}
     outdeg_rem = {u: len(rdeps[u]) for u in nodes}
     stk = [u for u in nodes if outdeg_rem[u] == 0]
     while stk:
         u = stk.pop()
-        height_memo[u] = 0 if not rdeps[u] else 1 + max(height_memo[nxt] for nxt in rdeps[u])
+        mask = 1 << node_cone_i[u]
+        if not rdeps[u]:
+            height_memo[u] = 0
+        else:
+            best_h = 0
+            for nxt in rdeps[u]:
+                if height_memo[nxt] > best_h:
+                    best_h = height_memo[nxt]
+                mask |= cone_desc_mask[nxt]
+            height_memo[u] = 1 + best_h
+        cone_desc_mask[u] = mask
         for p in dep_map[u]:
             outdeg_rem[p] -= 1
             if outdeg_rem[p] == 0:
-                stk.append(p)
+                stack_append = stk.append
+                stack_append(p)
 
-    cone_of = _compute_cone_ids(nodes, dep_map)
     indeg = {u: len(dep_map[u]) for u in nodes}
     ready: Set[str] = {u for u in nodes if indeg[u] == 0}
     scheduled: Set[str] = set()
     last_consumer_remaining: Dict[str, int] = {u: len(rdeps[u]) for u in nodes}
 
-    cone_members: Dict[str, List[str]] = {}
+    # Incremental per-cone closure counters maintained via `cone_desc_mask` (zero repeated DFS, zero self-counting).
+    remaining_in_cone = [0] * n_cones
+    remaining_nonroot_in_cone = [0] * n_cones
+    own_remaining_bytes = [0] * n_cones
+    own_ready_count = [0] * n_cones
+    closure_count = [0] * n_cones
+    closure_cost = [0] * n_cones
     for u in nodes:
-        cone_members.setdefault(cone_of[u], []).append(u)
-    remaining_in_cone: Dict[str, int] = {c: len(ms) for c, ms in cone_members.items()}
-
-    # Precompute cone roots (unscheduled dependencies needed to unlock each cone).
-    cone_roots: Dict[str, List[str]] = {}
-    for c, ms in cone_members.items():
-        ms_set = set(ms)
-        ext = sorted({d for u in ms for d in dep_map[u] if d not in ms_set})
-        cone_roots[c] = ext
+        ci = node_cone_i[u]
+        sz = node_size[u]
+        remaining_in_cone[ci] += 1
+        own_remaining_bytes[ci] += sz
+        if dep_map[u]:
+            remaining_nonroot_in_cone[ci] += 1
+        if u in ready:
+            own_ready_count[ci] += 1
+        m = cone_desc_mask[u]
+        while m:
+            lsb = m & -m
+            k = lsb.bit_length() - 1
+            m ^= lsb
+            closure_count[k] += 1
+            closure_cost[k] += sz
 
     chunks: List[List[str]] = []
     cur_chunk: List[str] = []
     cur_bytes = 0
-    cur_chunk_set: Set[str] = set()
-    node_to_chunk: Dict[str, int] = {}
 
     def _finish_chunk() -> None:
-        nonlocal cur_chunk, cur_bytes, cur_chunk_set
+        nonlocal cur_chunk, cur_bytes
         if cur_chunk:
-            cidx = len(chunks)
-            for v in cur_chunk:
-                node_to_chunk[v] = cidx
             chunks.append(cur_chunk)
             cur_chunk = []
             cur_bytes = 0
-            cur_chunk_set = set()
 
     def _emit(u: str) -> None:
         nonlocal cur_bytes
@@ -117,75 +141,60 @@ def lazy_noflush_cone_skyline_pack(
         if cur_chunk and cur_bytes + sz > max_chunk_bytes:
             _finish_chunk()
         cur_chunk.append(u)
-        cur_chunk_set.add(u)
         cur_bytes += sz
         if sz > max_chunk_bytes:
             _finish_chunk()
         ready.discard(u)
         scheduled.add(u)
-        remaining_in_cone[cone_of[u]] -= 1
+        ci_u = node_cone_i[u]
+        remaining_in_cone[ci_u] -= 1
+        own_remaining_bytes[ci_u] -= sz
+        if dep_map[u]:
+            remaining_nonroot_in_cone[ci_u] -= 1
+        own_ready_count[ci_u] -= 1
+        m_u = cone_desc_mask[u]
+        while m_u:
+            lsb = m_u & -m_u
+            k = lsb.bit_length() - 1
+            m_u ^= lsb
+            closure_count[k] -= 1
+            closure_cost[k] -= sz
         for d in dep_map[u]:
             last_consumer_remaining[d] -= 1
         for nxt in rdeps[u]:
             indeg[nxt] -= 1
             if indeg[nxt] == 0 and nxt not in scheduled:
                 ready.add(nxt)
+                own_ready_count[node_cone_i[nxt]] += 1
 
-    def _unscheduled_prereq_bytes(target_cone: str) -> Tuple[int, int]:
-        # Count unscheduled transitive prereqs outside scheduled set (lazy demand!)
-        seen: Set[str] = set()
-        stack = [u for u in cone_roots[target_cone] if u not in scheduled]
-        while stack:
-            x = stack.pop()
-            if x in seen or x in scheduled:
-                continue
-            seen.add(x)
-            for d in dep_map[x]:
-                if d not in scheduled and d not in seen:
-                    stack.append(d)
-        return sum(node_size[x] for x in seen), len(seen)
-
-    def _pick_next_cone() -> str | None:
-        active = [c for c, rem in remaining_in_cone.items() if rem > 0]
-        if not active:
+    def _pick_next_cone() -> int | None:
+        candidates = [i for i in range(n_cones) if remaining_in_cone[i] > 0]
+        if not candidates:
             return None
-        # Prefer cones already partially ready and requiring fewest unscheduled prereq bytes.
-        # Ties broken strictly by structural counts + deterministic sorted cone key.
-        best_c = None
-        best_key = None
-        for c in sorted(active):
-            p_bytes, p_cnt = _unscheduled_prereq_bytes(c)
-            ready_in_c = sum(1 for u in ready if cone_of[u] == c)
-            key = (0 if p_cnt == 0 else 1, p_bytes, -ready_in_c, remaining_in_cone[c], c)
-            if best_key is None or key < best_key:
-                best_key = key
-                best_c = c
-        return best_c
-
-    def _needed_for_cone(c: str) -> Set[str]:
-        # Return ready nodes inside c or transitive unscheduled ancestors of c's members.
-        need: Set[str] = set()
-        stack = [u for u in cone_members[c] if u not in scheduled]
-        while stack:
-            x = stack.pop()
-            if x in need or x in scheduled:
-                continue
-            need.add(x)
-            for d in dep_map[x]:
-                if d not in scheduled and d not in need:
-                    stack.append(d)
-        return need & ready
+        # Prefer cones with unfinished non-root consumer nodes so shared roots are pulled on demand.
+        non_root = [i for i in candidates if remaining_nonroot_in_cone[i] > 0]
+        pool = non_root if non_root else candidates
+        return min(
+            pool,
+            key=lambda i: (
+                0 if (closure_count[i] - remaining_in_cone[i]) == 0 else 1,
+                closure_cost[i] - own_remaining_bytes[i],
+                -own_ready_count[i],
+                remaining_in_cone[i],
+                cone_list[i],
+            ),
+        )
 
     total = len(nodes)
     while len(scheduled) < total:
-        # Opportunistically emit any ready node that kills an already-live chunk/root cleanly,
-        # or fits immediately inside the active cone without upfront prefix chunk creation.
-        c = _pick_next_cone()
-        if c is None:
+        ci = _pick_next_cone()
+        if ci is None:
             raise RuntimeError("No remaining cone while nodes remain unscheduled")
-        cand = _needed_for_cone(c)
+        active_cone = cone_list[ci]
+        active_bit = 1 << ci
+        cand = [u for u in ready if cone_desc_mask[u] & active_bit]
         if not cand:
-            cand = set(ready)
+            cand = list(ready)
         if not cand:
             raise RuntimeError("Cycle detected or deadlocked DAG")
 
@@ -193,40 +202,15 @@ def lazy_noflush_cone_skyline_pack(
             sz = node_size[u]
             fits = 0 if (not cur_chunk or cur_bytes + sz <= max_chunk_bytes) else 1
             kills = sum(1 for d in dep_map[u] if last_consumer_remaining[d] == 1)
-            in_same_cone = 0 if cone_of[u] == c else 1
-            # Strictly topological structural tie-breaker (no lexicographic node-name reliance).
+            in_same_cone = 0 if cone_of[u] == active_cone else 1
+            # Structural priority with deterministic node-name tie-breaker `u`.
             return (fits, in_same_cone, -kills, -height_memo[u], sz, u)
 
         nxt = min(cand, key=_node_priority)
         _emit(nxt)
 
     _finish_chunk()
-
-    cross_edges = 0
-    chunk_adj: Dict[int, Set[int]] = {i: set() for i in range(len(chunks))}
-    for u, ds in dep_map.items():
-        cu = node_to_chunk[u]
-        for d in ds:
-            cd = node_to_chunk[d]
-            if cd != cu:
-                cross_edges += 1
-                chunk_adj[cd].add(cu)
-
-    # Iterative Hasse reduction of chunk DAG.
-    hasse_edges = 0
-    for src in range(len(chunks)):
-        direct = chunk_adj[src]
-        if not direct:
-            continue
-        indirect: Set[int] = set()
-        for mid in direct:
-            stk2 = list(chunk_adj[mid])
-            while stk2:
-                x = stk2.pop()
-                if x not in indirect:
-                    indirect.add(x)
-                    stk2.extend(chunk_adj[x])
-        hasse_edges += sum(1 for dst in direct if dst not in indirect)
+    cross_edges, hasse_edges = _compute_hasse_edges(chunks, dep_map_sets)
 
     return {
         "method": "lazy_noflush_cone_skyline_pack",
@@ -275,6 +259,8 @@ def _run_6way_config(
 
 def run_phase16_multiseed_benchmark(max_chunk_bytes: int = 12000) -> Dict[str, Any]:
     """Run controlled 6-way x 24-config sweep (4 canonical + 5 seeds x 4 DAG sizes)."""
+    if type(max_chunk_bytes) is not int or max_chunk_bytes <= 0:
+        raise ValueError(f"max_chunk_bytes must be positive exact int, got {max_chunk_bytes!r}")
     families = [
         ("100node_5cone", build_100node_multicone_dag),
         ("200node_8cone", build_200node_8cone_dag),

@@ -18,9 +18,9 @@
     "wins_vs_peak_of_24": {
       "wavefront": 22,
       "naive": 18,
-      "cone_aware": 13,
-      "lazy": 7,
-      "packed": 14
+      "cone_aware": 15,
+      "lazy": 5,
+      "packed": 20
     },
     "ties_vs_peak_of_24": {
       "wavefront": 0,
@@ -32,19 +32,19 @@
     "losses_vs_peak_of_24": {
       "wavefront": 2,
       "naive": 6,
-      "cone_aware": 11,
-      "lazy": 17,
-      "packed": 10
+      "cone_aware": 9,
+      "lazy": 19,
+      "packed": 4
     },
     "shuffled_wins_vs_peak_of_20": {
       "wavefront": 18,
       "naive": 18,
-      "cone_aware": 10,
-      "lazy": 4,
-      "packed": 10
+      "cone_aware": 12,
+      "lazy": 2,
+      "packed": 16
     },
     "chunks_le_lazy_of_24": 24,
-    "chunks_le_packed_of_24": 18
+    "chunks_le_packed_of_24": 17
   },
   "shuffled_family_stats": {
     "100node_5cone": {
@@ -84,11 +84,11 @@
         "mean_cross": 98.4
       },
       "lazy_noflush": {
-        "mean_peak": 82667.2,
-        "min_peak": 67130,
-        "max_peak": 89061,
+        "mean_peak": 75571.4,
+        "min_peak": 68980,
+        "max_peak": 80169,
         "mean_chunks": 15.0,
-        "mean_cross": 102.8
+        "mean_cross": 120.6
       }
     },
     "200node_8cone": {
@@ -128,11 +128,11 @@
         "mean_cross": 201.0
       },
       "lazy_noflush": {
-        "mean_peak": 128199.6,
-        "min_peak": 112559,
-        "max_peak": 144219,
-        "mean_chunks": 30.8,
-        "mean_cross": 225.2
+        "mean_peak": 128150.0,
+        "min_peak": 112062,
+        "max_peak": 143649,
+        "mean_chunks": 31.0,
+        "mean_cross": 228.4
       }
     },
     "500node_12cone": {
@@ -172,11 +172,11 @@
         "mean_cross": 501.4
       },
       "lazy_noflush": {
-        "mean_peak": 244137.6,
-        "min_peak": 228180,
-        "max_peak": 263077,
-        "mean_chunks": 68.0,
-        "mean_cross": 565.8
+        "mean_peak": 250778.2,
+        "min_peak": 239436,
+        "max_peak": 272317,
+        "mean_chunks": 68.2,
+        "mean_cross": 575.4
       }
     },
     "1000node_16cone": {
@@ -216,11 +216,11 @@
         "mean_cross": 940.8
       },
       "lazy_noflush": {
-        "mean_peak": 311886.6,
-        "min_peak": 261565,
-        "max_peak": 351563,
+        "mean_peak": 316344.6,
+        "min_peak": 274605,
+        "max_peak": 371190,
         "mean_chunks": 137.0,
-        "mean_cross": 1041.2
+        "mean_cross": 1040.2
       }
     }
   },
@@ -264,10 +264,10 @@
           "minimal_hasse_chunk_edges": 14
         },
         "lazy_noflush": {
-          "peak_live_bytes": 78230,
+          "peak_live_bytes": 78546,
           "chunk_count": 15,
-          "cross_chunk_node_edges": 106,
-          "minimal_hasse_chunk_edges": 14
+          "cross_chunk_node_edges": 107,
+          "minimal_hasse_chunk_edges": 15
         }
       }
     },
@@ -310,9 +310,9 @@
           "minimal_hasse_chunk_edges": 16
         },
         "lazy_noflush": {
-          "peak_live_bytes": 79023,
+          "peak_live_bytes": 79178,
           "chunk_count": 15,
-          "cross_chunk_node_edges": 106,
+          "cross_chunk_node_edges": 104,
           "minimal_hasse_chunk_edges": 14
         }
       }
@@ -356,10 +356,10 @@
           "minimal_hasse_chunk_edges": 15
         },
         "lazy_noflush": {
-          "peak_live_bytes": 67130,
+          "peak_live_bytes": 68980,
           "chunk_count": 15,
-          "cross_chunk_node_edges": 105,
-          "minimal_hasse_chunk_edges": 15
+          "cross_chunk_node_edges": 104,
+          "minimal_hasse_chunk_edges": 14
         }
       }
     },
@@ -402,10 +402,10 @@
           "minimal_hasse_chunk_edges": 14
         },
         "lazy_noflush": {
-          "peak_live_bytes": 89061,
+          "peak_live_bytes": 80169,
           "chunk_count": 15,
-          "cross_chunk_node_edges": 100,
-          "minimal_hasse_chunk_edges": 16
+          "cross_chunk_node_edges": 131,
+          "minimal_hasse_chunk_edges": 15
         }
       }
     },
@@ -448,10 +448,10 @@
           "minimal_hasse_chunk_edges": 14
         },
         "lazy_noflush": {
-          "peak_live_bytes": 89061,
+          "peak_live_bytes": 80169,
           "chunk_count": 15,
-          "cross_chunk_node_edges": 100,
-          "minimal_hasse_chunk_edges": 16
+          "cross_chunk_node_edges": 131,
+          "minimal_hasse_chunk_edges": 15
         }
       }
     },
@@ -494,10 +494,10 @@
           "minimal_hasse_chunk_edges": 14
         },
         "lazy_noflush": {
-          "peak_live_bytes": 89061,
+          "peak_live_bytes": 69361,
           "chunk_count": 15,
-          "cross_chunk_node_edges": 103,
-          "minimal_hasse_chunk_edges": 16
+          "cross_chunk_node_edges": 133,
+          "minimal_hasse_chunk_edges": 15
         }
       }
     },
@@ -540,10 +540,10 @@
           "minimal_hasse_chunk_edges": 32
         },
         "lazy_noflush": {
-          "peak_live_bytes": 124000,
+          "peak_live_bytes": 123099,
           "chunk_count": 31,
-          "cross_chunk_node_edges": 223,
-          "minimal_hasse_chunk_edges": 31
+          "cross_chunk_node_edges": 220,
+          "minimal_hasse_chunk_edges": 30
         }
       }
     },
@@ -586,9 +586,9 @@
           "minimal_hasse_chunk_edges": 35
         },
         "lazy_noflush": {
-          "peak_live_bytes": 112559,
-          "chunk_count": 30,
-          "cross_chunk_node_edges": 217,
+          "peak_live_bytes": 112062,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 224,
           "minimal_hasse_chunk_edges": 31
         }
       }
@@ -632,7 +632,7 @@
           "minimal_hasse_chunk_edges": 31
         },
         "lazy_noflush": {
-          "peak_live_bytes": 144219,
+          "peak_live_bytes": 143649,
           "chunk_count": 31,
           "cross_chunk_node_edges": 223,
           "minimal_hasse_chunk_edges": 31
@@ -678,9 +678,9 @@
           "minimal_hasse_chunk_edges": 32
         },
         "lazy_noflush": {
-          "peak_live_bytes": 135269,
+          "peak_live_bytes": 136189,
           "chunk_count": 31,
-          "cross_chunk_node_edges": 237,
+          "cross_chunk_node_edges": 238,
           "minimal_hasse_chunk_edges": 31
         }
       }
@@ -724,9 +724,9 @@
           "minimal_hasse_chunk_edges": 32
         },
         "lazy_noflush": {
-          "peak_live_bytes": 135695,
+          "peak_live_bytes": 136644,
           "chunk_count": 31,
-          "cross_chunk_node_edges": 226,
+          "cross_chunk_node_edges": 230,
           "minimal_hasse_chunk_edges": 31
         }
       }
@@ -770,9 +770,9 @@
           "minimal_hasse_chunk_edges": 31
         },
         "lazy_noflush": {
-          "peak_live_bytes": 113256,
+          "peak_live_bytes": 112206,
           "chunk_count": 31,
-          "cross_chunk_node_edges": 223,
+          "cross_chunk_node_edges": 227,
           "minimal_hasse_chunk_edges": 31
         }
       }
@@ -816,10 +816,10 @@
           "minimal_hasse_chunk_edges": 90
         },
         "lazy_noflush": {
-          "peak_live_bytes": 259403,
+          "peak_live_bytes": 250643,
           "chunk_count": 69,
-          "cross_chunk_node_edges": 506,
-          "minimal_hasse_chunk_edges": 70
+          "cross_chunk_node_edges": 496,
+          "minimal_hasse_chunk_edges": 69
         }
       }
     },
@@ -862,9 +862,9 @@
           "minimal_hasse_chunk_edges": 76
         },
         "lazy_noflush": {
-          "peak_live_bytes": 232185,
+          "peak_live_bytes": 242994,
           "chunk_count": 68,
-          "cross_chunk_node_edges": 560,
+          "cross_chunk_node_edges": 563,
           "minimal_hasse_chunk_edges": 70
         }
       }
@@ -908,10 +908,10 @@
           "minimal_hasse_chunk_edges": 75
         },
         "lazy_noflush": {
-          "peak_live_bytes": 236895,
+          "peak_live_bytes": 247625,
           "chunk_count": 68,
-          "cross_chunk_node_edges": 552,
-          "minimal_hasse_chunk_edges": 74
+          "cross_chunk_node_edges": 566,
+          "minimal_hasse_chunk_edges": 72
         }
       }
     },
@@ -954,10 +954,10 @@
           "minimal_hasse_chunk_edges": 75
         },
         "lazy_noflush": {
-          "peak_live_bytes": 260351,
+          "peak_live_bytes": 272317,
           "chunk_count": 68,
-          "cross_chunk_node_edges": 578,
-          "minimal_hasse_chunk_edges": 68
+          "cross_chunk_node_edges": 570,
+          "minimal_hasse_chunk_edges": 69
         }
       }
     },
@@ -1000,10 +1000,10 @@
           "minimal_hasse_chunk_edges": 75
         },
         "lazy_noflush": {
-          "peak_live_bytes": 263077,
+          "peak_live_bytes": 251519,
           "chunk_count": 68,
-          "cross_chunk_node_edges": 548,
-          "minimal_hasse_chunk_edges": 68
+          "cross_chunk_node_edges": 586,
+          "minimal_hasse_chunk_edges": 69
         }
       }
     },
@@ -1046,10 +1046,10 @@
           "minimal_hasse_chunk_edges": 78
         },
         "lazy_noflush": {
-          "peak_live_bytes": 228180,
-          "chunk_count": 68,
-          "cross_chunk_node_edges": 591,
-          "minimal_hasse_chunk_edges": 70
+          "peak_live_bytes": 239436,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 592,
+          "minimal_hasse_chunk_edges": 73
         }
       }
     },
@@ -1092,10 +1092,10 @@
           "minimal_hasse_chunk_edges": 171
         },
         "lazy_noflush": {
-          "peak_live_bytes": 296733,
+          "peak_live_bytes": 319877,
           "chunk_count": 138,
-          "cross_chunk_node_edges": 959,
-          "minimal_hasse_chunk_edges": 143
+          "cross_chunk_node_edges": 938,
+          "minimal_hasse_chunk_edges": 142
         }
       }
     },
@@ -1138,10 +1138,10 @@
           "minimal_hasse_chunk_edges": 143
         },
         "lazy_noflush": {
-          "peak_live_bytes": 322116,
+          "peak_live_bytes": 318391,
           "chunk_count": 137,
-          "cross_chunk_node_edges": 1035,
-          "minimal_hasse_chunk_edges": 143
+          "cross_chunk_node_edges": 1047,
+          "minimal_hasse_chunk_edges": 138
         }
       }
     },
@@ -1184,9 +1184,9 @@
           "minimal_hasse_chunk_edges": 148
         },
         "lazy_noflush": {
-          "peak_live_bytes": 351563,
+          "peak_live_bytes": 371190,
           "chunk_count": 137,
-          "cross_chunk_node_edges": 1079,
+          "cross_chunk_node_edges": 1075,
           "minimal_hasse_chunk_edges": 141
         }
       }
@@ -1230,10 +1230,10 @@
           "minimal_hasse_chunk_edges": 139
         },
         "lazy_noflush": {
-          "peak_live_bytes": 261565,
+          "peak_live_bytes": 274605,
           "chunk_count": 137,
-          "cross_chunk_node_edges": 1037,
-          "minimal_hasse_chunk_edges": 144
+          "cross_chunk_node_edges": 1043,
+          "minimal_hasse_chunk_edges": 139
         }
       }
     },
@@ -1276,10 +1276,10 @@
           "minimal_hasse_chunk_edges": 145
         },
         "lazy_noflush": {
-          "peak_live_bytes": 316469,
+          "peak_live_bytes": 308013,
           "chunk_count": 137,
-          "cross_chunk_node_edges": 1030,
-          "minimal_hasse_chunk_edges": 139
+          "cross_chunk_node_edges": 1011,
+          "minimal_hasse_chunk_edges": 138
         }
       }
     },
@@ -1322,13 +1322,13 @@
           "minimal_hasse_chunk_edges": 148
         },
         "lazy_noflush": {
-          "peak_live_bytes": 307720,
+          "peak_live_bytes": 309524,
           "chunk_count": 137,
           "cross_chunk_node_edges": 1025,
-          "minimal_hasse_chunk_edges": 144
+          "minimal_hasse_chunk_edges": 146
         }
       }
     }
   ],
-  "receipt_sha256": "c79cd2b3ff966cce6b78aac5bd2858743fc529cbe3702690ed078b7886e37e66"
+  "receipt_sha256": "6a409da812aef5f0f16d2125060709e129bc0bab351e9eb2395b52fe7a0b3752"
 }
