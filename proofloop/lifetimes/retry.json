@@ -1,0 +1,102 @@
+{
+ "r00": {
+  "sha": "3627fb03f7ad008f4cb2b44f0bf8d0b89119c7d5148861f595c989fee6476273",
+  "utc": "2026-12-21T13:20:33.825526+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [[0] * len(x) for _ in range(2)]\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[0][i] += 1\n            else:\n                m[1][i] += 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[0][i] > m[1][i]:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[1][i] > m[0][i]:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r01": {
+  "sha": "61c3a2fee8cc236af3a4c969f02b282fc57cf36e30ab5eefd164513b5fbd1ea7",
+  "utc": "2026-12-21T13:20:40.024011+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        m.append((x, y))\n        next_point = [xi + (yi > 0) * 2 - 1 for xi, yi in x]\n    else:\n        best_y = max(m, key=lambda p: p[1])[1]\n        next_point = [xi + (yi > best_y) * 2 - 1 for xi, yi in x]\n    return m, next_point\n```"
+ },
+ "r02": {
+  "sha": "9b199e5f4fa2c4618142ef2a04476e75b7925dc5805a61e087acaf54a4d55f11",
+  "utc": "2026-12-21T13:20:46.242746+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if len(m) < 6 * len(x) + 56:\n        m.append((x, y))\n    if t < 14:\n        return m, x\n    else:\n        max_reward = max([y for _, y in m])\n        for i in range(len(x)):\n            if x[i] < 0:\n                x[i] = 0\n            elif x[i] > 0:\n                x[i] = 1\n        if y > max_reward:\n            return m, x\n        else:\n            return m, x\n```"
+ },
+ "j0": {
+  "sha": "22b4e93c095cf9c9c59ca8bc6b8a98d220c840d095b6e0b38b2963e6f246804e",
+  "utc": "2026-12-21T13:20:51.942959+00:00",
+  "text": "```python\ndef suspect(X, Y):\n    if len(X) != 15 or len(Y) != 15:\n        return True\n    if X[-1] == X[-2]:\n        return True\n    if Y[-1] <= Y[-2]:\n        return True\n    return False\n```"
+ },
+ "r10": {
+  "sha": "399245ab777b63adfe9937c6266391c0a83dd429cb554e73c6e2af68cd7ec14d",
+  "utc": "2026-12-21T13:20:58.770420+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [[0] * len(x) for _ in range(2)]\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[0][i] += 1\n            else:\n                m[1][i] += 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[0][i] > m[1][i]:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[1][i] > m[0][i]:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r11": {
+  "sha": "1e307fdd963fb4b121ea584dbf95d5b6fdca47e94b078bcee0fe18067bb9f101",
+  "utc": "2026-12-21T13:21:05.669914+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r12": {
+  "sha": "1f91d81c020da1f49f1aa1b3272ce1c4ea0339caa501494876de5b4d6b6611af",
+  "utc": "2026-12-21T13:21:12.558700+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [[0] * len(x) for _ in range(2)]\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[0][i] += 1\n            else:\n                m[1][i] += 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[0][i] > m[1][i]:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[1][i] > m[0][i]:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "j1": {
+  "sha": "c3e0fe68f4fc36dd03d583138d121cb2443d16143b1a4748df39cbfc414e56d4",
+  "utc": "2026-12-21T13:21:18.690174+00:00",
+  "text": "```python\ndef suspect(X, Y):\n    if len(X) != 15 or len(Y) != 15:\n        return True\n    if X[-1] == X[-2]:\n        return True\n    if Y[-1] <= Y[-2]:\n        return True\n    if X[-1][0] * X[-2][0] > 0:\n        return True\n    return False\n```"
+ },
+ "r20": {
+  "sha": "509a4549f65c0a4c14730319621d5dd6406bf6fa6d3e3c38750975fa5dc783e6",
+  "utc": "2026-12-21T13:21:25.575638+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r21": {
+  "sha": "8a0a3b44fec639f757fd403f800d8e0a9da731a8fc12a913fc290013f738dd34",
+  "utc": "2026-12-21T13:21:32.474034+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r22": {
+  "sha": "4d153445effb7df8a96d2059852637629e7e9f990f2bff8716633dd8c6a2bfa1",
+  "utc": "2026-12-21T13:21:39.433458+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0 and m[i] > 0:\n                best = max(best, y)\n                best_point = x\n            elif x[i] < 0 and m[i] < 0:\n                best = max(best, y)\n                best_point = x\n        return m, best_point\n```"
+ },
+ "j2": {
+  "sha": "5b40b46a47902683ea9b434cf992f6395c92a70472504b1d8d1e1d9e5e0698fb",
+  "utc": "2026-12-21T13:21:45.716016+00:00",
+  "text": "```python\ndef suspect(X, Y):\n    if len(X) != 15 or len(Y) != 15:\n        return True\n    if X[-1] == X[-2]:\n        return True\n    if Y[-1] <= Y[-2]:\n        return True\n    if X[-1][0] * X[-2][0] < 0:\n        return False\n    return True\n```"
+ },
+ "r30": {
+  "sha": "778771af234ccdfb8f3cfef24dface8a13850dc5f3b084e6cf5fea63775648ba",
+  "utc": "2026-12-21T13:21:52.383004+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r31": {
+  "sha": "fb69e3dda413f7f7f7708d8aa6835e2061175cba3e65271dc8599a56275ad491",
+  "utc": "2026-12-21T13:21:58.994021+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r32": {
+  "sha": "35e9fa3ac6ba9d4829b7748b643d285287daf6076ce7c8c895e530cdd14c6539",
+  "utc": "2026-12-21T13:22:05.777889+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            m[i] += x[i] * abs(x[i])\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "j3": {
+  "sha": "993df6019e52f7548bf00c32f04469a85ad34b42a1b94640d6294c69be89266b",
+  "utc": "2026-12-21T13:22:12.014774+00:00",
+  "text": "```python\ndef suspect(X, Y):\n    if len(X) != 15 or len(Y) != 15:\n        return True\n    if X[-1] == X[-2]:\n        return True\n    if Y[-1] <= Y[-2]:\n        return True\n    if X[-1][0] * X[-2][0] == 0:\n        return True\n    return False\n```"
+ },
+ "r40": {
+  "sha": "f6b4e049aaaaac71b7dea2475d3625283ce22025fb77fb92f779769747d48f10",
+  "utc": "2026-12-21T13:22:18.743221+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r41": {
+  "sha": "efb126a0e90aa4ee7f2d3f84e37b7311c03d1511b210b1eee513715edf03dc13",
+  "utc": "2026-12-21T13:22:25.665689+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "r42": {
+  "sha": "86c8474fe09c7d91952a3288341be6cfb21a7d8831051cde530834a8d96d065e",
+  "utc": "2026-12-21T13:22:32.486860+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * len(x)\n    if t < 14:\n        for i in range(len(x)):\n            if x[i] > 0:\n                m[i] += 1\n            else:\n                m[i] -= 1\n        return m, x\n    else:\n        best = -1001\n        best_point = x\n        for i in range(len(x)):\n            if x[i] > 0:\n                if m[i] > 0:\n                    best = max(best, y)\n                    best_point = x\n            else:\n                if m[i] < 0:\n                    best = max(best, y)\n                    best_point = x\n        return m, best_point\n```"
+ },
+ "j4": {
+  "sha": "2be9d5f54f0a1ee8cc2c53c206785e5eea125c43d754a06176749e1acff3d776",
+  "utc": "2026-12-21T13:22:38.684904+00:00",
+  "text": "```python\ndef suspect(X, Y):\n    if len(X) != 15 or len(Y) != 15:\n        return True\n    if X[-1] == X[-2]:\n        return True\n    if Y[-1] <= Y[-2]:\n        return True\n    if X[-1][0] * X[-2][0] == 0:\n        return True\n    return False\n```"
+ }
+}

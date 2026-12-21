@@ -1,0 +1,175 @@
+{
+ "evidence": {
+  "observed": 75,
+  "mode": 61,
+  "distance": 1,
+  "rank": 1,
+  "by_action": {
+   "original": [
+    [
+     [
+      1,
+      1
+     ],
+     10
+    ],
+    [
+     [
+      41,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      41,
+      1
+     ],
+     1
+    ]
+   ],
+   "near": [
+    [
+     [
+      1,
+      1
+     ],
+     16
+    ]
+   ],
+   "chosen": [
+    [
+     [
+      1,
+      1
+     ],
+     9
+    ],
+    [
+     [
+      41,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      41,
+      1
+     ],
+     1
+    ]
+   ],
+   "unconditional": [
+    [
+     [
+      1,
+      1
+     ],
+     14
+    ],
+    [
+     [
+      41,
+      2
+     ],
+     2
+    ],
+    [
+     [
+      41,
+      1
+     ],
+     2
+    ]
+   ],
+   "equal": [
+    [
+     [
+      1,
+      1
+     ],
+     12
+    ],
+    [
+     [
+      41,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      41,
+      1
+     ],
+     1
+    ]
+   ],
+   "far": [
+    [
+     [
+      43,
+      9
+     ],
+     1
+    ],
+    [
+     [
+      41,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      39,
+      11
+     ],
+     1
+    ],
+    [
+     [
+      41,
+      1
+     ],
+     1
+    ]
+   ]
+  }
+ },
+ "leaders": [
+  null,
+  null,
+  null
+ ],
+ "candidates": {
+  "s00": {
+   "error": "ValueError proposal must be integer list of length d"
+  },
+  "s01": {
+   "error": "ValueError state budget"
+  },
+  "s02": {
+   "error": "ValueError proposal must be integer list of length d"
+  },
+  "s10": {
+   "error": "SyntaxError '[' was never closed (<unknown>, line 4)"
+  },
+  "s11": {
+   "error": "TypeError 'int' object is not subscriptable"
+  },
+  "s12": {
+   "error": "ValueError Call"
+  },
+  "s20": {
+   "error": "ValueError not a scalar update"
+  },
+  "s21": {
+   "error": "ValueError Call"
+  },
+  "s22": {
+   "error": "ValueError Call"
+  }
+ }
+}

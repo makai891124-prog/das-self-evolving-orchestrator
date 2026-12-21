@@ -1,0 +1,47 @@
+{
+ "case0": {
+  "sha": "7aa1a93cbae4fcaf6f6b5149fc831a1a1b57e489143c3498f59f765030c4276b",
+  "utc": "2026-12-21T13:26:06.732394+00:00",
+  "text": "```python\ndef case():\n    X = [[3, -2], [1, 4]]\n    Y = [-4, -8]\n    return X, Y\n```"
+ },
+ "test0": {
+  "sha": "a54428ca1a328ff85b4a75c23a1c6fea1d3d53b82cfd60a1671b64b0649c1821",
+  "utc": "2026-12-21T13:26:12.421077+00:00",
+  "text": "```python\ndef valid(X, Y, m):\n    for x, y in zip(X, Y):\n        if not m or y >= m[1]:\n            if x != m[0]:\n                return False\n        else:\n            if x != m[0]:\n                return False\n    return True\n```"
+ },
+ "fix0": {
+  "sha": "5117b37590937e6b34896d669a7d11bfb6621bc5dc41546eaeaa25aef7843523",
+  "utc": "2026-12-21T13:26:18.027649+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return v\n```"
+ },
+ "case1": {
+  "sha": "f47b05efffee94e160a5f2eb3124c7d3d6ec43df13381ec9afde72fb232c0c9e",
+  "utc": "2026-12-21T13:26:23.532689+00:00",
+  "text": "```python\ndef case():\n    X = [[3, -2], [1, 4]]\n    Y = [-4, -8]\n    return X, Y\n```"
+ },
+ "test1": {
+  "sha": "010bf5eb475eb132cdedcb73c9dff3aad286b6c25f8d814b4f964824b740b910",
+  "utc": "2026-12-21T13:26:29.298425+00:00",
+  "text": "```python\ndef valid(X, Y, m):\n    for x, y in zip(X, Y):\n        if not m or y >= m[1]:\n            if x != m[0]:\n                return False\n        else:\n            if x != m[0]:\n                return False\n    return True\n```"
+ },
+ "fix1": {
+  "sha": "42bc75be5c5f6b0279238fb2d37b0dda2a03ae29c40441b949c3faa2e630491c",
+  "utc": "2026-12-21T13:26:34.898791+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return v\n```"
+ },
+ "case2": {
+  "sha": "70c7118f3aa349a1b9d399650286237986d6533c53efc2b87d07c371d78c6ab7",
+  "utc": "2026-12-21T13:26:40.521413+00:00",
+  "text": "def case():\n    X = [[3, -2], [1, 4]]\n    Y = [-4, -8]\n    return X, Y"
+ },
+ "test2": {
+  "sha": "f1a4101a07d465f7fcdb907e23bd2b22cfa4bc4349be19631561b1a60cb2b7c3",
+  "utc": "2026-12-21T13:26:45.975507+00:00",
+  "text": "```python\ndef valid(X, Y, m):\n    if not m or Y[-1] >= m[1]:\n        return True\n    return False\n```"
+ },
+ "fix2": {
+  "sha": "f6773f5305974f2e0cdf56ebb084043e2c5864a93fb135f4bc31f45182d2757a",
+  "utc": "2026-12-21T13:26:52.592134+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return v\n\ndef step(x, y, t, m):\n    if not m or y >= m[1]:\n        state30 = [x, y]\n        v = x\n    else:\n        state30 = m\n        v = m[0]\n    if not v:\n        return (state30, v)\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return (state30, v)\n```"
+ }
+}

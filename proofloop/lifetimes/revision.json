@@ -1,0 +1,32 @@
+{
+ "patch0": {
+  "sha": "77ed6e15baa6ecfc26fee6e59178644a837c9e33e9acf7bb6b320f47e9291255",
+  "utc": "2026-12-21T13:27:39.901846+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return v[:]\n```"
+ },
+ "oracle0": {
+  "sha": "b71334a186cc63718b9abe8b7e2e0cd342f929e110bf78605b6bb3fe6bafb585",
+  "utc": "2026-12-21T13:27:45.469394+00:00",
+  "text": "```python\ndef valid(X, Y, m):\n    if not m or Y[-1] >= m[1]:\n        return True\n    return False\n```"
+ },
+ "patch1": {
+  "sha": "a5f2b6c92f133f3e9690042c6ad56ff66b8ccfcb1d5cdd984b47167578c6078b",
+  "utc": "2026-12-21T13:27:50.972199+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return v[:]\n```"
+ },
+ "oracle1": {
+  "sha": "0c22c9f003d1df9f07ef5abdb0b07c63e20c6156b093243f44d9a65a8bdb3758",
+  "utc": "2026-12-21T13:27:56.587264+00:00",
+  "text": "```python\ndef valid(X, Y, m):\n    if not m or Y[-1] >= m[1]:\n        return True\n    return False\n```"
+ },
+ "patch2": {
+  "sha": "4944568ab80b97afc5efa391ad8f4d6d296b7b9110e8c626e820079951cd98a6",
+  "utc": "2026-12-21T13:28:02.289797+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v_new = v[:]\n    v_new[index] = -v_new[index]\n    return v_new\n```"
+ },
+ "oracle2": {
+  "sha": "1253c4d99775986359306c2f1a2af98f33d4e6d13487a265613da7585787d930",
+  "utc": "2026-12-21T13:28:08.769756+00:00",
+  "text": "```python\ndef valid(X, Y, m):\n    if not X or not Y or not m:\n        return False\n    if len(X) != len(Y):\n        return False\n    if m[0] is None or m[1] is None:\n        return False\n    if not isinstance(m[0], list) or not isinstance(m[1], int):\n        return False\n    if m[1] < min(Y):\n        return False\n    for x, y in zip(X, Y):\n        if not isinstance(x, list) or not isinstance(y, int):\n            return False\n    return True\n```"
+ }
+}

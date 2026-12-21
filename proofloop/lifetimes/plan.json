@@ -1,0 +1,344 @@
+{
+ "rule": {
+  "chosen": [
+   "score",
+   1,
+   1
+  ],
+  "valid": [
+   [
+    "score",
+    1,
+    1
+   ]
+  ],
+  "cases": 741,
+  "eliminated": [
+   {
+    "X": [
+     [
+      -1
+     ],
+     [
+      -1
+     ]
+    ],
+    "Y": [
+     -1,
+     1
+    ],
+    "remaining": 4
+   },
+   {
+    "X": [
+     [
+      -1
+     ],
+     [
+      -1
+     ]
+    ],
+    "Y": [
+     1,
+     -1
+    ],
+    "remaining": 2
+   },
+   {
+    "X": [
+     [
+      -1
+     ],
+     [
+      0
+     ]
+    ],
+    "Y": [
+     -1,
+     -1
+    ],
+    "remaining": 1
+   }
+  ]
+ },
+ "records": {
+  "never": {
+   "tables": {
+    "n": 55,
+    "kept": 0,
+    "net": 0,
+    "loss": 0,
+    "miss": 10
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 0,
+    "net": 0,
+    "loss": 0,
+    "miss": 41
+   },
+   "bits": {
+    "n": 85,
+    "kept": 0,
+    "net": 0,
+    "loss": 0,
+    "miss": 22
+   }
+  },
+  "always": {
+   "tables": {
+    "n": 55,
+    "kept": 55,
+    "net": 6,
+    "loss": 4,
+    "miss": 0
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 120,
+    "net": 10,
+    "loss": 31,
+    "miss": 0
+   },
+   "bits": {
+    "n": 85,
+    "kept": 85,
+    "net": 14,
+    "loss": 8,
+    "miss": 0
+   }
+  },
+  "j0": {
+   "tables": {
+    "n": 55,
+    "kept": 32,
+    "net": 1,
+    "loss": 3,
+    "miss": 6
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 15,
+    "net": 3,
+    "loss": 3,
+    "miss": 35
+   },
+   "bits": {
+    "n": 85,
+    "kept": 15,
+    "net": 1,
+    "loss": 0,
+    "miss": 21
+   }
+  },
+  "~j0": {
+   "tables": {
+    "n": 55,
+    "kept": 23,
+    "net": 5,
+    "loss": 1,
+    "miss": 4
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 105,
+    "net": 7,
+    "loss": 28,
+    "miss": 6
+   },
+   "bits": {
+    "n": 85,
+    "kept": 70,
+    "net": 13,
+    "loss": 8,
+    "miss": 1
+   }
+  },
+  "j1": {
+   "tables": {
+    "n": 55,
+    "kept": 42,
+    "net": 5,
+    "loss": 3,
+    "miss": 2
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 62,
+    "net": 7,
+    "loss": 16,
+    "miss": 18
+   },
+   "bits": {
+    "n": 85,
+    "kept": 47,
+    "net": 12,
+    "loss": 1,
+    "miss": 9
+   }
+  },
+  "~j1": {
+   "tables": {
+    "n": 55,
+    "kept": 13,
+    "net": 1,
+    "loss": 1,
+    "miss": 8
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 58,
+    "net": 3,
+    "loss": 15,
+    "miss": 23
+   },
+   "bits": {
+    "n": 85,
+    "kept": 38,
+    "net": 2,
+    "loss": 7,
+    "miss": 13
+   }
+  },
+  "j2": {
+   "tables": {
+    "n": 55,
+    "kept": 43,
+    "net": 5,
+    "loss": 3,
+    "miss": 2
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 62,
+    "net": 7,
+    "loss": 16,
+    "miss": 18
+   },
+   "bits": {
+    "n": 85,
+    "kept": 47,
+    "net": 12,
+    "loss": 1,
+    "miss": 9
+   }
+  },
+  "~j2": {
+   "tables": {
+    "n": 55,
+    "kept": 12,
+    "net": 1,
+    "loss": 1,
+    "miss": 8
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 58,
+    "net": 3,
+    "loss": 15,
+    "miss": 23
+   },
+   "bits": {
+    "n": 85,
+    "kept": 38,
+    "net": 2,
+    "loss": 7,
+    "miss": 13
+   }
+  },
+  "j3": {
+   "tables": {
+    "n": 55,
+    "kept": 33,
+    "net": 1,
+    "loss": 3,
+    "miss": 6
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 15,
+    "net": 3,
+    "loss": 3,
+    "miss": 35
+   },
+   "bits": {
+    "n": 85,
+    "kept": 15,
+    "net": 1,
+    "loss": 0,
+    "miss": 21
+   }
+  },
+  "~j3": {
+   "tables": {
+    "n": 55,
+    "kept": 22,
+    "net": 5,
+    "loss": 1,
+    "miss": 4
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 105,
+    "net": 7,
+    "loss": 28,
+    "miss": 6
+   },
+   "bits": {
+    "n": 85,
+    "kept": 70,
+    "net": 13,
+    "loss": 8,
+    "miss": 1
+   }
+  },
+  "j4": {
+   "tables": {
+    "n": 55,
+    "kept": 33,
+    "net": 1,
+    "loss": 3,
+    "miss": 6
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 15,
+    "net": 3,
+    "loss": 3,
+    "miss": 35
+   },
+   "bits": {
+    "n": 85,
+    "kept": 15,
+    "net": 1,
+    "loss": 0,
+    "miss": 21
+   }
+  },
+  "~j4": {
+   "tables": {
+    "n": 55,
+    "kept": 22,
+    "net": 5,
+    "loss": 1,
+    "miss": 4
+   },
+   "bbob": {
+    "n": 120,
+    "kept": 105,
+    "net": 7,
+    "loss": 28,
+    "miss": 6
+   },
+   "bits": {
+    "n": 85,
+    "kept": 70,
+    "net": 13,
+    "loss": 8,
+    "miss": 1
+   }
+  }
+ },
+ "gate": "always",
+ "without_judges": "always"
+}

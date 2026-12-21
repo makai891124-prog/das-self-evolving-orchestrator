@@ -1,0 +1,102 @@
+{
+ "m00": {
+  "sha": "78e169d03af9f47320c5d61f263747e404d3d82acf787ca911f7b623040d65e5",
+  "utc": "2026-12-21T13:18:15.299970+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if not m:\n        m = [[0]*d for _ in range(d)]\n    for i in range(d):\n        for j in range(d):\n            m[i][j] += abs(x[i] - x[j])\n    query = [x[i] + (y > 0) * 2 - (y < 0) for i in range(d)]\n    return m, query\n```"
+ },
+ "m01": {
+  "sha": "27812f9e310b00704c1452e1f27a7d1211736a1262b987dd744f5664908ed8ea",
+  "utc": "2026-12-21T13:18:20.685599+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if t < 14:\n        return ([], x)\n    else:\n        return ([y], x)\n```"
+ },
+ "m02": {
+  "sha": "d54be8d95e9ff7ddfd36a16df5003484cc2326b68cd295eca2d75d6664e1465c",
+  "utc": "2026-12-21T13:18:26.161115+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "f0": {
+  "sha": "ad5b875895bcfdfc3ae5a3a463d9b58af73550c77171aa031e6636f947c778a8",
+  "utc": "2026-12-21T13:18:32.162429+00:00",
+  "text": "```python\ndef challenge(y):\n    # Create a sorted list of indices based on the values of y\n    sorted_indices = sorted(range(14), key=lambda i: y[i])\n    # Create a list of values in the sorted order\n    sorted_values = [y[i] for i in sorted_indices]\n    # Return the sorted indices and values\n    return sorted_indices, sorted_values\n```"
+ },
+ "m10": {
+  "sha": "c826456de4efba5e69ac0beadd64975839565366c2d34f2e902cc8bc670fcf63",
+  "utc": "2026-12-21T13:18:37.881279+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m11": {
+  "sha": "5b33089d2938427d13bb3da16d97436b630817f322f18d506a99562e484c34ca",
+  "utc": "2026-12-21T13:18:43.465972+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m12": {
+  "sha": "5731dd5b5cdce5e6e6ab351b333530c0f0ba761c1022afabb44698cb44903b82",
+  "utc": "2026-12-21T13:18:49.482665+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    d = len(x)\n    if t <= 15:\n        return (m, x)\n    query = [x[i] + (y - m[-1][i]) * (t - 13) // 2 for i in range(d)]\n    return (m + [query], query)\n```"
+ },
+ "f1": {
+  "sha": "9101b81740ce7b48048a66a1df79699b1885803c98ec8c867a7b85c62f47da62",
+  "utc": "2026-12-21T13:18:56.180892+00:00",
+  "text": "```python\ndef challenge(y):\n    indices = [13, 0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1]\n    values = [-1000000, 1000000, 999999, 999998, 999997, 999996, 999995, 999994, 999993, 999992, 999991, 999990, 999989, -999989]\n    return (indices, values)\n```"
+ },
+ "m20": {
+  "sha": "d92cc3254ebd3131127d1376fce77e3b50ce1d20eeaff9e8f315aebbc633fe9a",
+  "utc": "2026-12-21T13:19:01.783870+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m21": {
+  "sha": "ffb74f1e599435805eacafd96b179917734ad868c9608a23b5aeec1a85141c8f",
+  "utc": "2026-12-21T13:19:07.396487+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m22": {
+  "sha": "ef8265d67cb65f773f40a4654d6b20021360f6b7f55eb9145d1fddf780c9d075",
+  "utc": "2026-12-21T13:19:13.318469+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    query = [int(2 * (x_i - m[-1][i]) * (t - 13)) for i, x_i in enumerate(x)]\n    return ([m[-1], query], query)\n```"
+ },
+ "f2": {
+  "sha": "3547fd55d56ef82a3c989b7b8849cebea10b4e65bb5f34f17be61785add7bac1",
+  "utc": "2026-12-21T13:19:19.687199+00:00",
+  "text": "```python\ndef challenge(y):\n    indices = [13, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]\n    values = [y[13], y[0], y[1], y[2], y[3], y[4], y[5], y[6], y[7], y[8], y[9], y[10], y[11], y[12]]\n    return (indices, values)\n```"
+ },
+ "m30": {
+  "sha": "272b9e1b2fb69abbf83cea3d06fbc867d2b858508ef46994d7bd5afbd8da8e28",
+  "utc": "2026-12-21T13:19:25.473208+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m31": {
+  "sha": "73da4b8dd2ebed8c2594cecff7e417e68234602eabf88e1dcb8b183176134b52",
+  "utc": "2026-12-21T13:19:31.041145+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m32": {
+  "sha": "56b5d2fe2cedd36cec5d0a1d242e387e7699096cd3444b0a74c73841af0b93ff",
+  "utc": "2026-12-21T13:19:37.071610+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    avg = sum(m[1]) / len(m[1])\n    if y > avg:\n        m[1].append(y)\n    else:\n        m[1].append(avg - (avg - y) / 2)\n    return (m, x)\n```"
+ },
+ "f3": {
+  "sha": "8b3ae2950478a2b2f8ffcd1b8c5c79b317cac8f50a62e8fc7ad7bd2e4797e9ed",
+  "utc": "2026-12-21T13:19:42.600683+00:00",
+  "text": "```python\ndef challenge(y):\n    indices = list(range(14))\n    values = [y[i] for i in indices]\n    return (indices, values)\n```"
+ },
+ "m40": {
+  "sha": "45b138be6b2386e15f2261a727338c2138d1af47f7eec5fd4f3453983d82b653",
+  "utc": "2026-12-21T13:19:48.321442+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m41": {
+  "sha": "89af23ee4bff383361d2debcbd9aa2d6fee61d1d313bc6c9b34d1b5e875c2fc2",
+  "utc": "2026-12-21T13:19:54.078522+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return (m, x)\n```"
+ },
+ "m42": {
+  "sha": "0333dbd3c09bc5238bffdf2f0478235c61762497941106ee36424f5e944b0308",
+  "utc": "2026-12-21T13:19:59.854236+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if t < 14:\n        return ([], x)\n    if not m:\n        return ([], x)\n    return ([m], x)\n```"
+ },
+ "f4": {
+  "sha": "8cb75cea5c7b5f6b84a61cfbe6cf58c40e3e58d651e8707b49289c7952d9fe96",
+  "utc": "2026-12-21T13:20:05.711593+00:00",
+  "text": "```python\ndef challenge(y):\n    indices = [3, 0, 7, 10, 13, 2, 8, 11, 14, 4, 1, 9, 5, 6]\n    values = [y[i] for i in indices]\n    return (indices, values)\n```"
+ }
+}

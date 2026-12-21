@@ -1,0 +1,47 @@
+{
+ "w00": {
+  "sha": "c7f8c060d5c5ea0a8be07915288e70cf9d280b19cac413ea030c92fc2ef4c8c3",
+  "utc": "2026-12-21T13:24:16.798453+00:00",
+  "text": "```python\ndef retain(x, y, m):\n    if not m or y >= m[1]:\n        return ([x, y], x)\n    return (m, m[0])\n```"
+ },
+ "w01": {
+  "sha": "ad997b99b1f6901a1b2001252b83c0e7004bb25060069bfa4279e03e12340100",
+  "utc": "2026-12-21T13:24:22.567716+00:00",
+  "text": "```python\ndef retain(x, y, m):\n    if not m or y >= m[0][0]:\n        m = [(y, x)]\n    else:\n        m.append((y, x))\n    m = sorted(m, reverse=True)\n    return m, m[0][1]\n```"
+ },
+ "a0": {
+  "sha": "0b5ad19294789f445a731bbc9e2439b836b6568067e6bf4115d852dec5c881b6",
+  "utc": "2026-12-21T13:24:28.128930+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = t % len(v)\n    v[index] = -v[index]\n    return v\n```"
+ },
+ "w10": {
+  "sha": "1336ee98d168cd06586972817bd5fbaf76fe00ac51518547db35f5bd58f56a18",
+  "utc": "2026-12-21T13:24:33.995023+00:00",
+  "text": "```python\ndef retain(x, y, m):\n    if not m or y > m[0][1]:\n        m = [(x, y)]\n    else:\n        m.append((x, y))\n    return m, m[0][0]\n```"
+ },
+ "w11": {
+  "sha": "e3635637ab4578d7772a8d504ca2edf8d71506b177fe978c371e41f5bd0a5e62",
+  "utc": "2026-12-21T13:24:39.612515+00:00",
+  "text": "```python\ndef retain(x, y, m):\n    if not m or y > m[0][1]:\n        return ([(x, y)], x)\n    return (m + [(x, y)], m[0][0])\n```"
+ },
+ "a1": {
+  "sha": "919ae65ba12e6828c231c43826e601312879450feb91b01f3c9e3a7b35a438aa",
+  "utc": "2026-12-21T13:24:45.162298+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = t % len(v)\n    v[index] = -v[index]\n    return v\n```"
+ },
+ "w20": {
+  "sha": "97e58fd02b5fa27682868a16958e8845d6783897ca5ab81dda995104b22653b1",
+  "utc": "2026-12-21T13:24:50.765860+00:00",
+  "text": "```python\ndef retain(x, y, m):\n    if not m or y > m[0][1]:\n        m = [(x, y)]\n    elif y == m[0][1]:\n        m.append((x, y))\n    return m, m[0][0]\n```"
+ },
+ "w21": {
+  "sha": "d68fdf6e12aa0f5d7db421791678baa3b380e507e8562cae9ce1e3f15ce2e80f",
+  "utc": "2026-12-21T13:24:56.507376+00:00",
+  "text": "```python\ndef retain(x, y, m):\n    if not m or y > m[0][1]:\n        m = [(x, y)]\n    elif y == m[0][1]:\n        m.append((x, y))\n    return m, m[0][0]\n```"
+ },
+ "a2": {
+  "sha": "29398ab467a1442c449c6114c23fe6e3ddec42c0c7dc1d2830623196a82f54e8",
+  "utc": "2026-12-21T13:25:02.166158+00:00",
+  "text": "```python\ndef act(v, t):\n    if not v:\n        return v\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return v\n```"
+ }
+}

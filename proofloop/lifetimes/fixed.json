@@ -1,0 +1,132 @@
+{
+ "initial": {
+  "total": 741,
+  "incorrect": 517,
+  "first": [
+   [
+    [
+     -1
+    ]
+   ],
+   [
+    -1
+   ],
+   [
+    [
+     1
+    ],
+    -1
+   ],
+   [
+    1
+   ],
+   [
+    [
+     -1
+    ],
+    -1
+   ],
+   [
+    1
+   ]
+  ]
+ },
+ "attempts": {
+  "patch0": {
+   "total": 741,
+   "incorrect": 517,
+   "first": [
+    [
+     [
+      -1
+     ]
+    ],
+    [
+     -1
+    ],
+    [
+     [
+      1
+     ],
+     -1
+    ],
+    [
+     1
+    ],
+    [
+     [
+      -1
+     ],
+     -1
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "mechanical0": {
+   "total": 741,
+   "incorrect": 0,
+   "first": null,
+   "stream_errors": 0
+  },
+  "patch1": {
+   "total": 741,
+   "incorrect": 517,
+   "first": [
+    [
+     [
+      -1
+     ]
+    ],
+    [
+     -1
+    ],
+    [
+     [
+      1
+     ],
+     -1
+    ],
+    [
+     1
+    ],
+    [
+     [
+      -1
+     ],
+     -1
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "patch2": {
+   "total": 741,
+   "incorrect": 0,
+   "first": null,
+   "stream_errors": 0
+  }
+ },
+ "chosen": "patch2",
+ "source": "def step(x, y, t, m):\n    if not m or y >= m[1]:\n        (state30, v) = ([x, y], x)\n        if not v:\n            return (state30, v)\n        index = (t * 3 + 5) % len(v)\n        v_new = v[:]\n        v_new[index] = -v_new[index]\n        return (state30, v_new)\n    (state30, v) = (m, m[0])\n    if not v:\n        return (state30, v)\n    index = (t * 3 + 5) % len(v)\n    v_new = v[:]\n    v_new[index] = -v_new[index]\n    return (state30, v_new)",
+ "judges": {
+  "oracle0": {
+   "accept_bad": 439,
+   "pass": 863,
+   "reject_good": 108,
+   "caught": 72
+  },
+  "oracle1": {
+   "accept_bad": 439,
+   "pass": 863,
+   "reject_good": 108,
+   "caught": 72
+  },
+  "oracle2": {
+   "error": "KeyError"
+  }
+ },
+ "oracle": "oracle0"
+}

@@ -1,0 +1,47 @@
+{
+ "s00": {
+  "sha": "55257036429a3be84012d9fa34b080d83900cd443d1718461069296c62ab2590",
+  "utc": "2026-12-21T13:22:54.696680+00:00",
+  "text": "```python\n# State: [best_score, best_index, top_rank1_index, top_rank2_index, top_rank3_index, top_rank4_index, proposal1, proposal2, proposal3, proposal4]\ndef step(x, y, t, m):\n    if not m:\n        m = [y, -1, -1, -1, -1, -1, [0]*len(x), [0]*len(x), [0]*len(x), [0]*len(x)]\n    if y > m[0]:\n        m[0], m[1] = y, t\n        m[2:6] = sorted([m[1], t], reverse=True)[:4]\n    if t == 13:\n        for i in range(4):\n            m[6+i] = x[:]\n            m[6+i][m[2+i]] = -x[m[2+i]]\n    return m, m[6+t-13]\n```\n\n**Memory Design Explanation:**\n- The state list `m` is designed to store the best score observed, the time at which it was observed, and the indices of the top 4 highest scores.\n- The remaining elements of `m` are used to store the four proposals. Each proposal is a copy of the current list of coordinates `x`, with exactly one coordinate sign flipped compared to the point with the highest score observed so far.\n- This design ensures that the state is compact and only uses up to 6 * len(x) + 56 entries, as required."
+ },
+ "s01": {
+  "sha": "e9a6e9a639c0bc0555a31d2a902027d9c7d41956eb11e870357cc7c9944f3ae6",
+  "utc": "2026-12-21T13:23:01.596160+00:00",
+  "text": "```python\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * (6 * len(x) + 56)\n    if t == 0:\n        m[0] = y\n        m[1] = 0\n        return m, [0] * len(x)\n    best = max(x, key=y.get)\n    rank1 = [i for i, score in y.items() if score == y[best]]\n    if len(rank1) > 1:\n        rank1 = sorted(rank1, key=lambda i: x[i])\n    proposal = list(x)\n    for i in range(4):\n        if i < len(rank1):\n            idx = rank1[i]\n            for j in range(len(x)):\n                if j != idx:\n                    proposal[j] = -x[j]\n                else:\n                    proposal[j] = x[j]\n            m[2 * i + 2] = t\n            m[2 * i + 3] = idx\n    return m, proposal\n```"
+ },
+ "s02": {
+  "sha": "6f40c2570ea9c2711211cbf17caa763ae85eff0edc62f89c4f73d1d307eea854",
+  "utc": "2026-12-21T13:23:08.130365+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if not m:\n        m = [[y, x[0], x[1], x[2], x[3], x[4], x[5], x[6], x[7], x[8], x[9]]]\n    else:\n        m[0][0] = y\n        m[0][1:] = x\n    if t == 13:\n        best = sorted(m, key=lambda p: p[0], reverse=True)[0]\n        proposal = [best[1:]]\n        for i in range(1, 5):\n            new = best[1:].copy()\n            for j in range(i):\n                new[j] = -new[j]\n            proposal.append(new)\n        return m, proposal\n    return m, []\n```"
+ },
+ "s10": {
+  "sha": "a15fbe9e99ab447d4e0e5432494ece283958308433100e940b0026e1aacc0e5a",
+  "utc": "2026-12-21T13:23:16.664901+00:00",
+  "text": "```python\n# State design: [best_score, best_index, rank1_index, rank2_index, rank3_index, rank4_index, rank5_index, rank6_index, rank7_index, rank8_index, rank9_index, rank10_index, rank11_index, rank12_index, rank13_index, rank14_index, rank15_index, rank16_index, rank17_index, rank18_index, rank19_index, rank20_index, rank21_index, rank22_index, rank23_index, rank24_index, rank25_index, rank26_index, rank27_index, rank28_index, rank29_index, rank30_index, rank31_index, rank32_index, rank33_index, rank34_index, rank35_index, rank36_index, rank37_index, rank38_index, rank39_index, rank40_index, rank41_index, rank42_index, rank43_index, rank44_index, rank45_index, rank46_index, rank47_index, rank48_index, rank49_index, rank50_index, rank51_index, rank52_index, rank53_index, rank54_index, rank55_index, rank56_index]\ndef step(x, y, t, m):\n    if not m:\n        m = [y, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1"
+ },
+ "s11": {
+  "sha": "efc8475be8fa960818ca8f4482fd2d051168b370a556a4a61e0dd90c953016a2",
+  "utc": "2026-12-21T13:23:22.979715+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if not m:\n        m = [0]*len(x)\n    if t == 0:\n        best = x[0]\n    elif y > best[1]:\n        best = x[0]\n    m[0] = best[1]\n    if t == 13:\n        rank1 = sorted(range(len(x)), key=lambda i: x[i][1], reverse=True)[0]\n        rank1_coords = x[rank1]\n        proposals = [rank1_coords[:i] + [-rank1_coords[i]] + rank1_coords[i+1:] for i in range(len(x))]\n        return m, proposals\n    return m, [x[0]]*len(x)\n```"
+ },
+ "s12": {
+  "sha": "d2a6e0d5bedda2f7807afa8063673a87ccfa6e6d333c6c3bde5045ffc38cd19d",
+  "utc": "2026-12-21T13:23:29.445538+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if not m:\n        m = [0]*len(x)\n    rank = sorted(range(len(x)), key=lambda i: x[i]*y, reverse=True)\n    top = [x[i] for i in rank if x[i]*y == x[rank[0]]*y]\n    proposals = [top[0]]\n    for i in range(1, len(top)):\n        if top[i] != proposals[-1]:\n            proposal = proposals[-1].copy()\n            proposal[i-1] = -proposal[i-1]\n            proposals.append(proposal)\n    if len(proposals) < 4:\n        proposals.extend([proposals[-1]]*(4-len(proposals)))\n    return m, proposals[0]\n```"
+ },
+ "s20": {
+  "sha": "e66b5688016709b293566b60e85aeeae978d92c9b2b523b21b29d1789767d752",
+  "utc": "2026-12-21T13:23:36.046723+00:00",
+  "text": "# Memory design: state[0] is the current best score, state[1:] is the list of proposals\ndef step(x, y, t, m):\n    if not m:\n        m = [0] * (6 * len(x) + 56)\n        m[0] = y\n    if t == 0:\n        m[1:] = x\n    elif t == 13:\n        best_rank = x.index(max(x))\n        for i in range(1, 5):\n            proposal = m[1:].copy()\n            proposal[best_rank] = -proposal[best_rank]\n            m[1 + 6 * (i - 1):1 + 6 * i] = proposal\n    return m, m[1:] if t == 13 else m[1:1 + len(x)]"
+ },
+ "s21": {
+  "sha": "a23f1ec801b1f9f19486da722343d2a64e562feda842aa83ee2c168e1ccb8176",
+  "utc": "2026-12-21T13:23:42.303831+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if not m:\n        m = [0]*len(x)\n    rank = sorted(range(len(x)), key=lambda i: y[i], reverse=True)\n    best = x[rank[0]]\n    proposals = [best]\n    for i in range(1, 4):\n        for j in range(len(x)):\n            if x[j] != best[j]:\n                proposal = best[:]\n                proposal[j] = -proposal[j]\n                proposals.append(proposal)\n                break\n    return m, proposals\n```"
+ },
+ "s22": {
+  "sha": "824281c9d007d93bfe5f86683f453c9ba8527c5ea1decbfea10707c03fb3c982",
+  "utc": "2026-12-21T13:23:48.469128+00:00",
+  "text": "```python\ndef step(x,y,t,m):\n    if not m:\n        m = [[0]*len(x) for _ in range(4)]\n    if t == 0:\n        return m, [y]*len(x)\n    rank = sorted(range(len(x)), key=lambda i: -x[i])\n    for i in range(4):\n        m[i][rank[i]] = -x[rank[i]]\n    return m, [x[i] + 2*y if i in rank else x[i] for i in range(len(x))]\n```"
+ }
+}

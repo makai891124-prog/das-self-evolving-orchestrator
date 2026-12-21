@@ -1,0 +1,444 @@
+{
+ "rounds": [
+  {
+   "choices": [
+    "m00",
+    "m01",
+    "m02"
+   ],
+   "leader": "m02",
+   "probe": "f0"
+  },
+  {
+   "choices": [
+    "m10",
+    "m11",
+    "m12"
+   ],
+   "leader": "m02",
+   "probe": "f1"
+  },
+  {
+   "choices": [
+    "m20",
+    "m21",
+    "m22"
+   ],
+   "leader": "m02",
+   "probe": "f2"
+  },
+  {
+   "choices": [
+    "m30",
+    "m31",
+    "m32"
+   ],
+   "leader": "m02",
+   "probe": "f3"
+  },
+  {
+   "choices": [
+    "m40",
+    "m41",
+    "m42"
+   ],
+   "leader": "m02",
+   "probe": "f4"
+  }
+ ],
+ "candidates": {
+  "m00": {
+   "error": "KeyError 'd'"
+  },
+  "m01": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 2,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m02": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m10": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m11": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m12": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m20": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m21": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m22": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m30": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m31": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m32": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m40": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m41": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  },
+  "m42": {
+   "scores": {
+    "bits": [
+     -2,
+     5,
+     0,
+     0
+    ],
+    "tables": [
+     -1,
+     1,
+     1,
+     15
+    ],
+    "bbob": [
+     -4,
+     2,
+     -1,
+     8
+    ]
+   },
+   "minimum": -0.125,
+   "average": 0.013889,
+   "peak": 1,
+   "signature": "9534bdde2929cb9f89efddd0e9c4035d9aa4246ce809ea96c05a3a3a6697a4da"
+  }
+ },
+ "experiments": {
+  "f0": {
+   "error": "ValueError Call"
+  },
+  "f1": {
+   "error": "ValueError labels changed ranks"
+  },
+  "f2": {
+   "n": 24,
+   "path": 24,
+   "positive": 1,
+   "negative": 4,
+   "modified": 24
+  },
+  "f3": {
+   "n": 24,
+   "path": 0,
+   "positive": 0,
+   "negative": 0,
+   "modified": 0
+  },
+  "f4": {
+   "error": "IndexError list index out of range"
+  }
+ },
+ "leader": "m02"
+}

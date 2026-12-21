@@ -1,0 +1,98 @@
+{
+ "actions": {
+  "natural": {
+   "n": 192,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "full_vs_erase0": {
+   "n": 192,
+   "path": 33,
+   "positive": 5,
+   "negative": 0
+  },
+  "full_vs_erase1": {
+   "n": 192,
+   "path": 125,
+   "positive": 8,
+   "negative": 9
+  },
+  "full_vs_other_seed": {
+   "n": 192,
+   "path": 13,
+   "positive": 1,
+   "negative": 1
+  },
+  "full_vs_other_family": {
+   "n": 192,
+   "path": 131,
+   "positive": 9,
+   "negative": 12
+  },
+  "full_vs_sign": {
+   "n": 192,
+   "path": 125,
+   "positive": 8,
+   "negative": 9
+  },
+  "full_vs_counter_only": {
+   "n": 192,
+   "path": 158,
+   "positive": 11,
+   "negative": 12
+  },
+  "fixed": {
+   "n": 192,
+   "path": 0,
+   "positive": 0,
+   "negative": 0
+  },
+  "stress": {
+   "n": 192,
+   "path": 158,
+   "positive": 11,
+   "negative": 12
+  },
+  "same": {
+   "n": 96,
+   "path": 93,
+   "positive": 2,
+   "negative": 8
+  },
+  "other": {
+   "n": 96,
+   "path": 65,
+   "positive": 9,
+   "negative": 4
+  }
+ },
+ "guard": {
+  "(True, False)": {
+   "n": 125,
+   "path": 125,
+   "positive": 6,
+   "negative": 12
+  },
+  "(False, False)": {
+   "n": 67,
+   "path": 33,
+   "positive": 5,
+   "negative": 0
+  }
+ },
+ "changed_only": {
+  "changed": 158,
+  "kept_erase0": 125,
+  "cancel_erase1": 65,
+  "kept_other_seed": 152,
+  "cancel_sign": 65,
+  "cancel_counter_only": 158,
+  "cancel_other_family": 53,
+  "kept_other_family": 48,
+  "cancel_other_seed": 6,
+  "cancel_erase0": 33,
+  "kept_erase1": 33,
+  "kept_sign": 33
+ }
+}

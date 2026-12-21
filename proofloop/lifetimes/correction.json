@@ -1,0 +1,70 @@
+{
+ "leader": "w00a2",
+ "attempts": {
+  "case0": {
+   "state": 2,
+   "action": 1
+  },
+  "test0": {
+   "caught": 4,
+   "pass": 3,
+   "reject_good": 3
+  },
+  "fix0": {
+   "state": 314,
+   "action": 219
+  },
+  "case1": {
+   "state": 2,
+   "action": 1
+  },
+  "test1": {
+   "caught": 4,
+   "pass": 3,
+   "reject_good": 3
+  },
+  "fix1": {
+   "state": 316,
+   "action": 220
+  },
+  "case2": {
+   "state": 2,
+   "action": 1
+  },
+  "test2": {
+   "accept_bad": 3,
+   "caught": 1,
+   "pass": 5,
+   "reject_good": 1
+  },
+  "fix2": {
+   "error": "ValueError one function required"
+  }
+ },
+ "selected": null,
+ "results": {
+  "initial": {
+   "total": 342,
+   "state": 318,
+   "action": 221,
+   "judges": {
+    "test0": {
+     "caught": 318,
+     "reject_good": 24
+    },
+    "test1": {
+     "caught": 318,
+     "reject_good": 24
+    },
+    "test2": {
+     "accept_bad": 101,
+     "caught": 217,
+     "reject_good": 24
+    }
+   }
+  }
+ },
+ "sources": {
+  "initial": "def step(x, y, t, m):\n    if not m or y >= m[1]:\n        (state30, v) = ([x, y], x)\n        if not v:\n            return (state30, v)\n        index = (t * 3 + 5) % len(v)\n        v[index] = -v[index]\n        return (state30, v)\n    (state30, v) = (m, m[0])\n    if not v:\n        return (state30, v)\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return (state30, v)"
+ }
+}

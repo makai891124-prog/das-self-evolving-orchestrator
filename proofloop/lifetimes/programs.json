@@ -1,0 +1,107 @@
+{
+ "stores": {
+  "w00": {
+   "hit": 192
+  },
+  "w01": {
+   "error": "ValueError Call"
+  },
+  "w10": {
+   "error": "ValueError non-scalar"
+  },
+  "w11": {
+   "hit": 192
+  },
+  "w20": {
+   "error": "ValueError non-scalar"
+  },
+  "w21": {
+   "error": "ValueError non-scalar"
+  }
+ },
+ "acts": {
+  "a0": {
+   "correct": 4,
+   "different": 4
+  },
+  "a1": {
+   "correct": 4,
+   "different": 4
+  },
+  "a2": {
+   "correct": 4,
+   "different": 2
+  }
+ },
+ "leader": [
+  "w00a0",
+  "w00a0",
+  "w00a2"
+ ],
+ "scores": {
+  "w00a0": {
+   "scores": {
+    "bits": [
+     0,
+     5,
+     2,
+     48
+    ],
+    "tables": [
+     -2,
+     0,
+     0,
+     15
+    ],
+    "bbob": [
+     2,
+     6,
+     5,
+     32
+    ]
+   },
+   "minimum": -0.166667,
+   "average": 0.189815,
+   "peak": 103,
+   "signature": "0a7f5649609f211a68de56a948c44bf279b4750fc041e46576b91cdc51c9b45e"
+  },
+  "w11a0": {
+   "error": "ValueError state budget"
+  },
+  "w00a2": {
+   "scores": {
+    "bits": [
+     1,
+     6,
+     3,
+     48
+    ],
+    "tables": [
+     -1,
+     0,
+     1,
+     15
+    ],
+    "bbob": [
+     2,
+     4,
+     7,
+     32
+    ]
+   },
+   "minimum": 0.0,
+   "average": 0.273148,
+   "peak": 103,
+   "signature": "fd205ecf39bc32524f7b55f43214f92425b85b359c0ec5770f388649e9012524"
+  },
+  "w11a2": {
+   "error": "ValueError state budget"
+  }
+ },
+ "programs": {
+  "w00a0": "def step(x, y, t, m):\n    if not m or y >= m[1]:\n        (state30, v) = ([x, y], x)\n        if not v:\n            return (state30, v)\n        index = t % len(v)\n        v[index] = -v[index]\n        return (state30, v)\n    (state30, v) = (m, m[0])\n    if not v:\n        return (state30, v)\n    index = t % len(v)\n    v[index] = -v[index]\n    return (state30, v)",
+  "w11a0": "def step(x, y, t, m):\n    if not m or y > m[0][1]:\n        (state30, v) = ([(x, y)], x)\n        if not v:\n            return (state30, v)\n        index = t % len(v)\n        v[index] = -v[index]\n        return (state30, v)\n    (state30, v) = (m + [(x, y)], m[0][0])\n    if not v:\n        return (state30, v)\n    index = t % len(v)\n    v[index] = -v[index]\n    return (state30, v)",
+  "w00a2": "def step(x, y, t, m):\n    if not m or y >= m[1]:\n        (state30, v) = ([x, y], x)\n        if not v:\n            return (state30, v)\n        index = (t * 3 + 5) % len(v)\n        v[index] = -v[index]\n        return (state30, v)\n    (state30, v) = (m, m[0])\n    if not v:\n        return (state30, v)\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return (state30, v)",
+  "w11a2": "def step(x, y, t, m):\n    if not m or y > m[0][1]:\n        (state30, v) = ([(x, y)], x)\n        if not v:\n            return (state30, v)\n        index = (t * 3 + 5) % len(v)\n        v[index] = -v[index]\n        return (state30, v)\n    (state30, v) = (m + [(x, y)], m[0][0])\n    if not v:\n        return (state30, v)\n    index = (t * 3 + 5) % len(v)\n    v[index] = -v[index]\n    return (state30, v)"
+ }
+}
