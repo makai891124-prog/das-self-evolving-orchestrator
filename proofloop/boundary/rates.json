@@ -1,0 +1,42 @@
+{
+ "0": {
+  "text": "def rate(g):\n    pos = sum(x > 0 for x in g)\n    neg = sum(x < 0 for x in g)\n    return pos - neg",
+  "digest": "3f173a02cf677aab0983922567e5623c644518f82cbe10ea32a1b4acced05118",
+  "utc": "2026-12-21T01:36:55.388209+00:00"
+ },
+ "1": {
+  "text": "def rate(g): return (sum(x > 0 for x in g) - sum(x < 0 for x in g)) // len(g)",
+  "digest": "4f174eee427bc68e7b11e61e447bdd288e39bf9bd980b241658cc0d1d974a16d",
+  "utc": "2026-12-21T01:37:00.704437+00:00"
+ },
+ "2": {
+  "text": "def rate(g): return sum(g) // len(g) if sum(g) > 0 else 0",
+  "digest": "97956e445d1d9ab4450346826587e592c7ecdfab3c8a0504924bad6ab56fcd82",
+  "utc": "2026-12-21T01:37:06.220081+00:00"
+ },
+ "3": {
+  "text": "def rate(g): return (sum(x > 0 for x in g) - sum(x < 0 for x in g)) // len(g)",
+  "digest": "0087f99b2be92dbd450d421231620cd772e7cdbe2e82876b92dd53629a348f63",
+  "utc": "2026-12-21T01:37:11.783522+00:00"
+ },
+ "4": {
+  "text": "```python\ndef rate(g):\n    g = sorted(g)\n    return (sum(g[1:-1]) * 2 - sum(g)) // len(g)\n```",
+  "digest": "207d032ec5a890bae36a0a792ced93ab74cae77c09662c676dcbb0ebf006a15d",
+  "utc": "2026-12-21T01:37:17.176978+00:00"
+ },
+ "5": {
+  "text": "def rate(g): return (sum(x > 0 for x in g) - sum(x < 0 for x in g)) // len(g)",
+  "digest": "dbfb76f3de6b11ce71d9315679dc4913be67abd81a9369f3a7c5b2b846ffbc0e",
+  "utc": "2026-12-21T01:37:22.568960+00:00"
+ },
+ "6": {
+  "text": "```python\ndef rate(g):\n    return sum(max(0, x) for x in g) - sum(max(0, -x) for x in g)\n```",
+  "digest": "f68a440024e5c2166e0ac0e93793928558bac0b04c6f6630f531a30fb368dcdb",
+  "utc": "2026-12-21T01:37:27.975667+00:00"
+ },
+ "7": {
+  "text": "def rate(g): return (sum(x > 0 for x in g) - sum(x < 0 for x in g)) // len(g)",
+  "digest": "7006c6ca61721c63237ff6b5c3905fe1f441d5b41e73a6da76ea1fb6276d8c49",
+  "utc": "2026-12-21T01:37:33.359075+00:00"
+ }
+}

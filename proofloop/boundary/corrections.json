@@ -1,0 +1,82 @@
+{
+ "mass6": {
+  "text": "```python\ndef mass(y): return [100 - x for x in y if x > 0]\n```",
+  "utc": "2026-12-21T01:28:24.920806+00:00",
+  "digest": "3f0bd325d06d204800e35b8d5115f464b8d4347c579e1885d5b92f1daab7c74f"
+ },
+ "check6": {
+  "text": "```python\ndef check(y,p): return sum(abs(a-b) for a,b in zip(y,p))\n```",
+  "utc": "2026-12-21T01:28:30.402137+00:00",
+  "digest": "a910453e4ea069267e03869ec80e764145119103042194a5f9a68bde956c8ccb"
+ },
+ "cue6": {
+  "text": "def cue(y): return sum(y[-6:]) - sum(y[:-6])",
+  "utc": "2026-12-21T01:28:35.853449+00:00",
+  "digest": "25b644aeba3ad157159b68e61f605d5facbe6efde526c77bf7323a5b2e03f297"
+ },
+ "policy6": {
+  "text": "```python\ndef policy(y,d):\n    return sum(abs(a-b) for a,b in zip(y,d))\n```",
+  "utc": "2026-12-21T01:28:41.163632+00:00",
+  "digest": "d6b8fcc7ffabfb3eb13832455a5881b3f1871019bcb24e287e9e2639b3b67dd1"
+ },
+ "mass7": {
+  "text": "```python\ndef mass(y): return [100 - x for x in y if x > 0]\n```",
+  "utc": "2026-12-21T01:28:46.940028+00:00",
+  "digest": "2db807c1d99250964e482a0849799399be6745b6ceebd03286468bde56cc515a"
+ },
+ "check7": {
+  "text": "```python\ndef check(y,p): return sum(abs(a-b) for a,b in zip(y,p))\n```",
+  "utc": "2026-12-21T01:28:52.319902+00:00",
+  "digest": "fe3b258835e4a9a15b42df868b15271773ce503744416e44e1052b7fb4af28a3"
+ },
+ "cue7": {
+  "text": "def cue(y): return sum(y[-6:]) - sum(y[:-6])",
+  "utc": "2026-12-21T01:28:57.619285+00:00",
+  "digest": "15808c317a29bb827908650c00601c155c39de82b9d9adb61f15888e465d729e"
+ },
+ "policy7": {
+  "text": "```python\ndef policy(y,d):\n    return sum(abs(a-b) for a,b in zip(y,d))\n```",
+  "utc": "2026-12-21T01:29:02.913810+00:00",
+  "digest": "1d1926edeefa640fff0f09d4c6e5f84489d1f6aa9adb84791eccfe26b45bc077"
+ },
+ "mass8": {
+  "text": "```python\ndef mass(y): return [int(1000000000 - x * 60000000) for x in sorted(y, reverse=True)]\n```",
+  "utc": "2026-12-21T01:29:08.446297+00:00",
+  "digest": "e6b4fdf0f98fe86a629cf56159cfc6fc8146bdcb75df13433ef694fe13dab2e9"
+ },
+ "check8": {
+  "text": "```python\ndef check(y,p): return sum(abs(yi - pi) for yi, pi in zip(y, p))\n```",
+  "utc": "2026-12-21T01:29:13.896727+00:00",
+  "digest": "82bcee27a34792517b971ca5aecfd4c5b21e4ccc5bf982b94e8386b412b8ae37"
+ },
+ "cue8": {
+  "text": "```python\ndef cue(y): return sum(y[-6:]) - sum(y[:-6])\n```",
+  "utc": "2026-12-21T01:29:19.243465+00:00",
+  "digest": "283c76750bfc71001cb48c850702745d3e30f1ebe85b5078e2978707c902dd11"
+ },
+ "policy8": {
+  "text": "```python\ndef policy(y,d):\n    return sum(abs(y[i]-d[i]) for i in range(12))\n```",
+  "utc": "2026-12-21T01:29:24.552679+00:00",
+  "digest": "9eab4d639dbf1f736c87694533650e9e35b5cf38adf1cf27cbaa556cfbcaecfd"
+ },
+ "mass9": {
+  "text": "```python\ndef mass(y): return [int(1000000000 - x * 60000000) for x in sorted(y, reverse=True)]\n```",
+  "utc": "2026-12-21T01:29:29.916433+00:00",
+  "digest": "6f726ae6ca464d3ecd1bed9691ec4ee15a7ddda77248c4a82fa9457fae89f5cf"
+ },
+ "check9": {
+  "text": "```python\ndef check(y,p): return sum(abs(yi - pi) for yi, pi in zip(y, p))\n```",
+  "utc": "2026-12-21T01:29:35.149886+00:00",
+  "digest": "f3e6af19aea12f933ed3caa6c5490d31da26baf4398f6d6cb110c8b75e222e66"
+ },
+ "cue9": {
+  "text": "```python\ndef cue(y): return sum(y[-6:]) < sum(y[:-6])\n```",
+  "utc": "2026-12-21T01:29:40.379666+00:00",
+  "digest": "437c3e6c715cc27b8684b0ce4574d982abb4871b922d20b6e1b31dffc8cacefd"
+ },
+ "policy9": {
+  "text": "def policy(y,d):\n    return sum((y[i]-d[i])**2 for i in range(12))",
+  "utc": "2026-12-21T01:29:45.645915+00:00",
+  "digest": "82c8a4688b9d6fe877e93e1a41de2095a1c65afd8c571c26a170e7017ef4a4a2"
+ }
+}

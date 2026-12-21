@@ -1,0 +1,493 @@
+{
+ "pins": {
+  "fruitohms": "4bbec1f3e4b518bb1ea1f2e9575fda444333f60a770beea6adc7e921837c2204",
+  "Rubber": "50de50b4d841f01cbfc2215055a1ba29cac293b03cb00441842124c7f8b4a7d7",
+  "hills": "32ab7acc767a5aaf4756716659cb1d1dfc51ecd4bc7f8175d267372eb593283b",
+  "topo": "ff865d2e46a9370ffadadde5312454f78627a6ff142f8e2a936e222397adea53",
+  "mammals": "2bef2807eaff76c617fcb7facb5873a2c840b120644493b68623a8f45a87c8a9",
+  "whiteside": "306930c8ea31835c768ab5657c8d5d6ef20102343dccbbf4f7010c5bbaa3762f"
+ },
+ "sizes": {
+  "fruitohms": [
+   128,
+   1
+  ],
+  "Rubber": [
+   30,
+   2
+  ],
+  "hills": [
+   35,
+   2
+  ],
+  "topo": [
+   52,
+   2
+  ],
+  "mammals": [
+   62,
+   1
+  ],
+  "whiteside": [
+   56,
+   1
+  ]
+ },
+ "trace": "0384c5fd23b7ef911373c170ebe361bd172c09c08f719f212b7db7012b75e91b",
+ "order": [
+  "fruitohms",
+  "Rubber",
+  "hills",
+  "topo",
+  "mammals",
+  "whiteside"
+ ],
+ "episodes": 384,
+ "losses": {
+  "own": 1302621,
+  "both": 1375459,
+  "knn": 1314382,
+  "random": 1897086,
+  "field0": 1278696,
+  "field4": 1179552,
+  "field10": 1206058,
+  "s1": 1302621,
+  "s2": 1302621,
+  "s3": 1302621,
+  "s4": 1245539,
+  "w1": 1302621,
+  "w2": 1302621,
+  "w3": 1196858,
+  "w4": 1196858,
+  "off": 1196858,
+  "on": 1245539,
+  "uncorrected": 1270676,
+  "on_swap": 1344254,
+  "off_swap": 1247041,
+  "adaptive": 1899715,
+  "swap": 1790817,
+  "equal": 1802709,
+  "prior": 1720488
+ },
+ "frequency": {
+  "s1": {
+   "own": 384
+  },
+  "s2": {
+   "own": 384
+  },
+  "s3": {
+   "own": 384
+  },
+  "s4": {
+   "field0": 122,
+   "knn": 218,
+   "field10": 44
+  },
+  "w1": {
+   "own": 384
+  },
+  "w2": {
+   "own": 384
+  },
+  "w3": {
+   "field0": 182,
+   "field4": 202
+  },
+  "w4": {
+   "field0": 174,
+   "field4": 210
+  },
+  "off": {
+   "field0": 174,
+   "field4": 210
+  },
+  "on": {
+   "field0": 122,
+   "knn": 218,
+   "field10": 44
+  },
+  "uncorrected": {
+   "both": 166,
+   "knn": 218
+  },
+  "visits": {
+   "18": 65,
+   "12": 65,
+   "15": 254
+  }
+ },
+ "tests": {
+  "on-off": {
+   "domains": [
+    -39682,
+    1696,
+    0,
+    -7407,
+    102,
+    -3390
+   ],
+   "net": -48681,
+   "passed": false,
+   "wins": 11,
+   "ties": 363,
+   "losses": 10
+  },
+  "on-own": {
+   "domains": [
+    34391,
+    1696,
+    -848,
+    4816,
+    77,
+    16950
+   ],
+   "net": 57082,
+   "passed": false,
+   "wins": 34,
+   "ties": 322,
+   "losses": 28
+  },
+  "on-both": {
+   "domains": [
+    39154,
+    15255,
+    -778,
+    79626,
+    53,
+    -3390
+   ],
+   "net": 129920,
+   "passed": false,
+   "wins": 36,
+   "ties": 333,
+   "losses": 15
+  },
+  "on-knn": {
+   "domains": [
+    74604,
+    1696,
+    0,
+    -7407,
+    -50,
+    0
+   ],
+   "net": 68843,
+   "passed": false,
+   "wins": 9,
+   "ties": 366,
+   "losses": 9
+  },
+  "on-field0": {
+   "domains": [
+    -1587,
+    5086,
+    0,
+    29628,
+    30,
+    0
+   ],
+   "net": 33157,
+   "passed": false,
+   "wins": 14,
+   "ties": 363,
+   "losses": 7
+  },
+  "on-field4": {
+   "domains": [
+    -48676,
+    -8473,
+    0,
+    -5555,
+    107,
+    -3390
+   ],
+   "net": -65987,
+   "passed": false,
+   "wins": 15,
+   "ties": 354,
+   "losses": 15
+  },
+  "on-field10": {
+   "domains": [
+    -46562,
+    -15253,
+    0,
+    22222,
+    112,
+    0
+   ],
+   "net": -39481,
+   "passed": false,
+   "wins": 25,
+   "ties": 341,
+   "losses": 18
+  },
+  "on-uncorrected": {
+   "domains": [
+    3175,
+    12713,
+    0,
+    9259,
+    -10,
+    0
+   ],
+   "net": 25137,
+   "passed": false,
+   "wins": 13,
+   "ties": 364,
+   "losses": 7
+  },
+  "on-on_swap": {
+   "domains": [
+    86245,
+    5086,
+    0,
+    7407,
+    -23,
+    0
+   ],
+   "net": 98715,
+   "passed": false,
+   "wins": 12,
+   "ties": 365,
+   "losses": 7
+  },
+  "off-off_swap": {
+   "domains": [
+    30159,
+    3390,
+    0,
+    16666,
+    -32,
+    0
+   ],
+   "net": 50183,
+   "passed": false,
+   "wins": 11,
+   "ties": 370,
+   "losses": 3
+  },
+  "off-own": {
+   "domains": [
+    74073,
+    0,
+    -848,
+    12223,
+    -25,
+    20340
+   ],
+   "net": 105763,
+   "passed": false,
+   "wins": 31,
+   "ties": 329,
+   "losses": 24
+  },
+  "off-both": {
+   "domains": [
+    78836,
+    13559,
+    -778,
+    87033,
+    -49,
+    0
+   ],
+   "net": 178601,
+   "passed": false,
+   "wins": 38,
+   "ties": 330,
+   "losses": 16
+  },
+  "off-knn": {
+   "domains": [
+    114286,
+    0,
+    0,
+    0,
+    -152,
+    3390
+   ],
+   "net": 117524,
+   "passed": false,
+   "wins": 17,
+   "ties": 348,
+   "losses": 19
+  },
+  "off-random": {
+   "domains": [
+    136508,
+    27962,
+    18224,
+    165188,
+    215055,
+    137291
+   ],
+   "net": 700228,
+   "passed": true,
+   "wins": 83,
+   "ties": 287,
+   "losses": 14
+  },
+  "off-field0": {
+   "domains": [
+    38095,
+    3390,
+    0,
+    37035,
+    -72,
+    3390
+   ],
+   "net": 81838,
+   "passed": false,
+   "wins": 10,
+   "ties": 369,
+   "losses": 5
+  },
+  "off-field4": {
+   "domains": [
+    -8994,
+    -10169,
+    0,
+    1852,
+    5,
+    0
+   ],
+   "net": -17306,
+   "passed": false,
+   "wins": 6,
+   "ties": 371,
+   "losses": 7
+  },
+  "off-field10": {
+   "domains": [
+    -6880,
+    -16949,
+    0,
+    29629,
+    10,
+    3390
+   ],
+   "net": 9200,
+   "passed": false,
+   "wins": 21,
+   "ties": 350,
+   "losses": 13
+  },
+  "adaptive-swap": {
+   "domains": [
+    -29628,
+    -31355,
+    -6334,
+    -4444,
+    -38832,
+    1695
+   ],
+   "net": -108898,
+   "passed": false,
+   "wins": 15,
+   "ties": 158,
+   "losses": 19
+  },
+  "adaptive-equal": {
+   "domains": [
+    -26983,
+    -33049,
+    -6334,
+    -4444,
+    -19416,
+    -6780
+   ],
+   "net": -97006,
+   "passed": false,
+   "wins": 7,
+   "ties": 166,
+   "losses": 19
+  },
+  "adaptive-prior": {
+   "domains": [
+    -20634,
+    -1,
+    7182,
+    -21109,
+    -107377,
+    -37288
+   ],
+   "net": -179227,
+   "passed": false,
+   "wins": 28,
+   "ties": 135,
+   "losses": 29
+  },
+  "s2-s1": {
+   "domains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "net": 0,
+   "passed": false,
+   "wins": 0,
+   "ties": 384,
+   "losses": 0
+  },
+  "s3-s2": {
+   "domains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "net": 0,
+   "passed": false,
+   "wins": 0,
+   "ties": 384,
+   "losses": 0
+  },
+  "s4-s3": {
+   "domains": [
+    34391,
+    1696,
+    -848,
+    4816,
+    77,
+    16950
+   ],
+   "net": 57082,
+   "passed": false,
+   "wins": 34,
+   "ties": 322,
+   "losses": 28
+  }
+ },
+ "permutation": {
+  "on": {
+   "numerators": [
+    1116413,
+    -63525,
+    0,
+    181472,
+    -154,
+    0
+   ],
+   "denominator": 31,
+   "passed": false
+  },
+  "off": {
+   "numerators": [
+    385721,
+    -150836,
+    0,
+    411094,
+    -918,
+    6780
+   ],
+   "denominator": 31,
+   "passed": false
+  }
+ }
+}

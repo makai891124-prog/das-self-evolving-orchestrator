@@ -1,0 +1,590 @@
+{
+ "pins": {
+  "1028_SWD": "b0526495039ad62169c52a9cf34a957f16b1d02cab995746d3098bbdbfa951cc",
+  "344_mv": "087be6d353160ac187935aae1bf246b787d88be3d84b44e1533ce71cc8c43cb6",
+  "4544_GeographicalOriginalofMusic": "5b20048751e68b6dd76a7b66ada790fb90f9dd41bd8c82d448fe439f8d038969",
+  "485_analcatdata_vehicle": "9693036bcd74262526987481e5d29de8ff903a89d61dc9f1a7efef4d4c323a7a",
+  "547_no2": "e116f24d2cabc7388a0714f1d0bf3a85f7613e3fc2b88642c47154fece000c73",
+  "564_fried": "f64bb4a6d214a59a50b70b0f3270e334725b6cc010443a484cc751b595a46fe9"
+ },
+ "trace": "d37fdde3c6b7abc097a9aa71c57a11bd90923d97e06e462017f681f403f6823a",
+ "effects": {
+  "on-on": {
+   "net": 81842,
+   "gains": [
+    99999,
+    -268,
+    76421,
+    -46594,
+    -55584,
+    7868
+   ],
+   "passed": false
+  },
+  "on-own": {
+   "net": 91798,
+   "gains": [
+    0,
+    -19194,
+    62888,
+    -19154,
+    43460,
+    23798
+   ],
+   "passed": false
+  },
+  "on-both": {
+   "net": 431480,
+   "gains": [
+    199998,
+    61169,
+    33854,
+    87569,
+    -3880,
+    52770
+   ],
+   "passed": false
+  },
+  "on-knn": {
+   "net": 139282,
+   "gains": [
+    99999,
+    -24369,
+    80583,
+    -34992,
+    -19689,
+    37750
+   ],
+   "passed": false
+  },
+  "on-field4": {
+   "net": 0,
+   "gains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "passed": false
+  },
+  "off-off": {
+   "net": -13858,
+   "gains": [
+    0,
+    7632,
+    2889,
+    -15654,
+    -8611,
+    -114
+   ],
+   "passed": false
+  },
+  "off-own": {
+   "net": 91798,
+   "gains": [
+    0,
+    -19194,
+    62888,
+    -19154,
+    43460,
+    23798
+   ],
+   "passed": false
+  },
+  "off-both": {
+   "net": 431480,
+   "gains": [
+    199998,
+    61169,
+    33854,
+    87569,
+    -3880,
+    52770
+   ],
+   "passed": false
+  },
+  "off-knn": {
+   "net": 139282,
+   "gains": [
+    99999,
+    -24369,
+    80583,
+    -34992,
+    -19689,
+    37750
+   ],
+   "passed": false
+  },
+  "off-field4": {
+   "net": 0,
+   "gains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "passed": false
+  }
+ },
+ "budget": "equal",
+ "order": [
+  "1028_SWD",
+  "344_mv",
+  "4544_GeographicalOriginalofMusic",
+  "485_analcatdata_vehicle",
+  "547_no2",
+  "564_fried"
+ ],
+ "episodes": 384,
+ "losses": {
+  "own": 4626199,
+  "both": 4965881,
+  "knn": 4673683,
+  "random": 5414270,
+  "field0": 4611932,
+  "field4": 4534401,
+  "field10": 4856111,
+  "s1": 4626199,
+  "s2": 4626199,
+  "s3": 4626199,
+  "s4": 4616243,
+  "w1": 4626199,
+  "w2": 4626199,
+  "w3": 4520543,
+  "w4": 4520543,
+  "off": 4520543,
+  "on": 4616243,
+  "uncorrected": 4681947,
+  "on_swap": 4701052,
+  "off_swap": 4675614,
+  "adaptive": 5275492,
+  "swap": 5201606,
+  "equal": 5214299,
+  "prior": 5188053
+ },
+ "frequency": {
+  "s1": {
+   "own": 384
+  },
+  "s2": {
+   "own": 384
+  },
+  "s3": {
+   "own": 384
+  },
+  "s4": {
+   "knn": 195,
+   "field10": 110,
+   "field0": 79
+  },
+  "w1": {
+   "own": 384
+  },
+  "w2": {
+   "own": 384
+  },
+  "w3": {
+   "field4": 278,
+   "field0": 106
+  },
+  "w4": {
+   "field4": 282,
+   "field0": 102
+  },
+  "off": {
+   "field4": 282,
+   "field0": 102
+  },
+  "on": {
+   "knn": 195,
+   "field10": 110,
+   "field0": 79
+  },
+  "uncorrected": {
+   "knn": 195,
+   "both": 189
+  },
+  "visits": {
+   "15": 250,
+   "12": 67,
+   "18": 67
+  }
+ },
+ "tests": {
+  "on-off": {
+   "domains": [
+    -99999,
+    7900,
+    -73532,
+    30940,
+    46973,
+    -7982
+   ],
+   "net": -95700,
+   "passed": false,
+   "wins": 23,
+   "ties": 326,
+   "losses": 35
+  },
+  "on-own": {
+   "domains": [
+    -99999,
+    -18926,
+    -13533,
+    27440,
+    99044,
+    15930
+   ],
+   "net": 9956,
+   "passed": false,
+   "wins": 53,
+   "ties": 279,
+   "losses": 52
+  },
+  "on-both": {
+   "domains": [
+    99999,
+    61437,
+    -42567,
+    134163,
+    51704,
+    44902
+   ],
+   "net": 349638,
+   "passed": false,
+   "wins": 67,
+   "ties": 290,
+   "losses": 27
+  },
+  "on-knn": {
+   "domains": [
+    0,
+    -24101,
+    4162,
+    11602,
+    35895,
+    29882
+   ],
+   "net": 57440,
+   "passed": false,
+   "wins": 23,
+   "ties": 328,
+   "losses": 33
+  },
+  "on-field0": {
+   "domains": [
+    -66666,
+    -5256,
+    11540,
+    -11602,
+    54534,
+    13139
+   ],
+   "net": -4311,
+   "passed": false,
+   "wins": 35,
+   "ties": 306,
+   "losses": 43
+  },
+  "on-field4": {
+   "domains": [
+    -99999,
+    268,
+    -76421,
+    46594,
+    55584,
+    -7868
+   ],
+   "net": -81842,
+   "passed": false,
+   "wins": 28,
+   "ties": 308,
+   "losses": 48
+  },
+  "on-field10": {
+   "domains": [
+    66666,
+    5335,
+    -47151,
+    110957,
+    77918,
+    26143
+   ],
+   "net": 239868,
+   "passed": false,
+   "wins": 50,
+   "ties": 303,
+   "losses": 31
+  },
+  "on-uncorrected": {
+   "domains": [
+    33333,
+    -6,
+    -27190,
+    31676,
+    -298,
+    28189
+   ],
+   "net": 65704,
+   "passed": false,
+   "wins": 20,
+   "ties": 349,
+   "losses": 15
+  },
+  "on-on_swap": {
+   "domains": [
+    33333,
+    -31348,
+    -14464,
+    19338,
+    41024,
+    36926
+   ],
+   "net": 84809,
+   "passed": false,
+   "wins": 30,
+   "ties": 324,
+   "losses": 30
+  },
+  "off-off_swap": {
+   "domains": [
+    0,
+    -1864,
+    67695,
+    15470,
+    24803,
+    48967
+   ],
+   "net": 155071,
+   "passed": false,
+   "wins": 13,
+   "ties": 362,
+   "losses": 9
+  },
+  "off-own": {
+   "domains": [
+    0,
+    -26826,
+    59999,
+    -3500,
+    52071,
+    23912
+   ],
+   "net": 105656,
+   "passed": false,
+   "wins": 56,
+   "ties": 282,
+   "losses": 46
+  },
+  "off-both": {
+   "domains": [
+    199998,
+    53537,
+    30965,
+    103223,
+    4731,
+    52884
+   ],
+   "net": 445338,
+   "passed": true,
+   "wins": 81,
+   "ties": 275,
+   "losses": 28
+  },
+  "off-knn": {
+   "domains": [
+    99999,
+    -32001,
+    77694,
+    -19338,
+    -11078,
+    37864
+   ],
+   "net": 153140,
+   "passed": false,
+   "wins": 44,
+   "ties": 302,
+   "losses": 38
+  },
+  "off-random": {
+   "domains": [
+    199998,
+    96835,
+    273136,
+    88122,
+    139098,
+    96538
+   ],
+   "net": 893727,
+   "passed": true,
+   "wins": 109,
+   "ties": 250,
+   "losses": 25
+  },
+  "off-field0": {
+   "domains": [
+    33333,
+    -13156,
+    85072,
+    -42542,
+    7561,
+    21121
+   ],
+   "net": 91389,
+   "passed": false,
+   "wins": 31,
+   "ties": 325,
+   "losses": 28
+  },
+  "off-field4": {
+   "domains": [
+    0,
+    -7632,
+    -2889,
+    15654,
+    8611,
+    114
+   ],
+   "net": 13858,
+   "passed": false,
+   "wins": 5,
+   "ties": 366,
+   "losses": 13
+  },
+  "off-field10": {
+   "domains": [
+    166665,
+    -2565,
+    26381,
+    80017,
+    30945,
+    34125
+   ],
+   "net": 335568,
+   "passed": false,
+   "wins": 64,
+   "ties": 286,
+   "losses": 34
+  },
+  "adaptive-swap": {
+   "domains": [
+    0,
+    -11559,
+    -68779,
+    -13536,
+    0,
+    19988
+   ],
+   "net": -73886,
+   "passed": false,
+   "wins": 17,
+   "ties": 160,
+   "losses": 15
+  },
+  "adaptive-equal": {
+   "domains": [
+    0,
+    -23093,
+    -62705,
+    3131,
+    0,
+    21474
+   ],
+   "net": -61193,
+   "passed": false,
+   "wins": 10,
+   "ties": 171,
+   "losses": 11
+  },
+  "adaptive-prior": {
+   "domains": [
+    33333,
+    5511,
+    -67165,
+    -50184,
+    -33401,
+    24467
+   ],
+   "net": -87439,
+   "passed": false,
+   "wins": 27,
+   "ties": 140,
+   "losses": 25
+  },
+  "s2-s1": {
+   "domains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "net": 0,
+   "passed": false,
+   "wins": 0,
+   "ties": 384,
+   "losses": 0
+  },
+  "s3-s2": {
+   "domains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "net": 0,
+   "passed": false,
+   "wins": 0,
+   "ties": 384,
+   "losses": 0
+  },
+  "s4-s3": {
+   "domains": [
+    -99999,
+    -18926,
+    -13533,
+    27440,
+    99044,
+    15930
+   ],
+   "net": 9956,
+   "passed": false,
+   "wins": 53,
+   "ties": 279,
+   "losses": 52
+  }
+ },
+ "permutation": {
+  "on": {
+   "numerators": [
+    399996,
+    -380409,
+    -307969,
+    601840,
+    1863230,
+    814637
+   ],
+   "denominator": 31,
+   "passed": false
+  },
+  "off": {
+   "numerators": [
+    266664,
+    -255835,
+    256796,
+    -25044,
+    334510,
+    155606
+   ],
+   "denominator": 31,
+   "passed": false
+  }
+ }
+}

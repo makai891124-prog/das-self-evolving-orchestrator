@@ -1,0 +1,78 @@
+name: Replay prefix decisions, withdrawals and reconsideration
+on:
+  push:
+    branches: [research/boundary-v17]
+    paths:
+      - 'proofloop/boundary/**'
+      - 'proofloop/boundary_confirmation.py'
+      - 'proofloop/reconsider.py'
+      - 'proofloop/transfer_rate.py'
+      - 'tests/test_boundary.py'
+      - '.github/workflows/boundary-v17.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check fee cancellation in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/proofloop/boundary/Matched.lean" | tee kernel.log
+          test "$(grep -c 'Matched[.].*does not depend on any axioms' kernel.log)" = 4
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Reconstruct the censored decisions
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m unittest discover -s tests -p 'test_boundary.py' -v
+          for tag in r p
+          do
+            (python -B -m proofloop.observe.trial "$tag" "$RUNNER_TEMP/past") &
+            if [ "$tag" = r ]; then r_pid=$!; else p_pid=$!; fi
+          done
+          wait "$r_pid"
+          wait "$p_pid"
+          python -B -m proofloop.boundary.ledger "$RUNNER_TEMP/past"
+          python -B -m proofloop.boundary.recover "$RUNNER_TEMP/past" r "$RUNNER_TEMP/bank" &
+          pid=$!
+          python -B -m proofloop.boundary.recover "$RUNNER_TEMP/past" p "$RUNNER_TEMP/bank"
+          wait "$pid"
+      - name: Rebuild both decisions and test third collection
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m proofloop.boundary.archive "$RUNNER_TEMP/past" "$RUNNER_TEMP/bank"
+          python -B -m proofloop.boundary.learn "$RUNNER_TEMP/bank"
+          python -B -m proofloop.boundary.experiment small "$RUNNER_TEMP/unseen" &
+          pid=$!
+          python -B -m proofloop.boundary.experiment large "$RUNNER_TEMP/unseen"
+          wait "$pid"
+          python -B -m proofloop.reconsider "$RUNNER_TEMP/unseen"
+          python -B -m proofloop.boundary_confirmation "$RUNNER_TEMP/unseen"
+          git diff --exit-code -- proofloop/boundary

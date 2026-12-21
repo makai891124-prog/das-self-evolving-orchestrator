@@ -1,0 +1,152 @@
+{
+ "null0": {
+  "text": "def null(y):\n    n = len(y)\n    shuffled = [0] * n\n    for i in range(n):\n        j = i * 31 % n\n        shuffled[j] = y[i]\n    return shuffled",
+  "utc": "2026-12-21T01:25:13.269315+00:00",
+  "digest": "1c55475e7302d9c3eae00eab2fb1c523de32bb9be104c288de06b0c707d63c46"
+ },
+ "mass0": {
+  "text": "```python\ndef mass(y):\n    n = len(y)\n    weights = [0] * n\n    min_val = min(y)\n    max_val = max(y)\n    range_val = max_val - min_val\n    for i in range(n):\n        weights[i] = (y[i] - min_val) * (n - i) // range_val\n    return weights\n```",
+  "utc": "2026-12-21T01:25:19.098797+00:00",
+  "digest": "e180d7be608b5f9ae37c5fa7065a91fc3ed3766fdc6efb93a1b33ca8d81d588d"
+ },
+ "cue0": {
+  "text": "```python\ndef cue(y):\n    return sum(y[-12:]) // 12\n```",
+  "utc": "2026-12-21T01:25:24.490222+00:00",
+  "digest": "5ffda2c3f5eb1331e524de337922c1fe3350ef682a892b9b49ce2b3db6225751"
+ },
+ "check0": {
+  "text": "def check(y, p):\n    return all(abs(y[i] - p[i]) < 20 for i in range(12))",
+  "utc": "2026-12-21T01:25:29.975764+00:00",
+  "digest": "5b1ad5b17c8b43b89346417588cb0eb5862820e6f6ce82cdbe2ccff04d202edb"
+ },
+ "policy0": {
+  "text": "```python\ndef policy(y, d):\n    return sum(y) // len(y) + min(d)\n```",
+  "utc": "2026-12-21T01:25:35.333869+00:00",
+  "digest": "414a2e09edf8b1882d2843871c12263ba55035c6fb633c6fcfee04117eb81a1b"
+ },
+ "null1": {
+  "text": "def null(y):\n    n = len(y)\n    shuffled = [0] * n\n    for i in range(n):\n        j = (i * 31 + 41) % n\n        shuffled[j] = y[i]\n    return shuffled",
+  "utc": "2026-12-21T01:25:40.969293+00:00",
+  "digest": "ace6ca16a1913fb4d9863d47b33921d3777e0367fd59f4e920d1dc43b05adda7"
+ },
+ "mass1": {
+  "text": "```python\ndef mass(y):\n    n = len(y)\n    weights = [0] * n\n    min_val = min(y)\n    max_val = max(y)\n    range_val = max_val - min_val\n    if range_val == 0:\n        range_val = 1\n    for i in range(n):\n        weights[i] = (y[i] - min_val) * (n - i) // range_val\n    return weights\n```",
+  "utc": "2026-12-21T01:25:47.128529+00:00",
+  "digest": "3fd160e6d7d097057da50155d9a9094d7844adc8b6f8c4df6cd3c7c466bcd34d"
+ },
+ "cue1": {
+  "text": "```python\ndef cue(y):\n    recent = y[-12:]\n    avg = sum(recent) // 12\n    if avg < 50:\n        return 1\n    elif avg < 75:\n        return 2\n    else:\n        return 3\n```",
+  "utc": "2026-12-21T01:25:53.135147+00:00",
+  "digest": "83dcf7ed2f070c75056cd01ca90ac165aa217ffe992c30efabc66dfc89cb91aa"
+ },
+ "check1": {
+  "text": "def check(y, p):\n    return all(abs(y[i] - p[i]) < 20 for i in range(12))",
+  "utc": "2026-12-21T01:25:58.619073+00:00",
+  "digest": "6570cf736f97ee185b85eb3c9cc77abfb355e5e788029a899f5958e1dfbe8d98"
+ },
+ "policy1": {
+  "text": "```python\ndef policy(y, d):\n    return sum(y) // len(y) + min(d) + any(x > 50 for x in d)\n```",
+  "utc": "2026-12-21T01:26:04.048497+00:00",
+  "digest": "94517de9dbc78f250cc7d4450c80d299bee8844771c7525f8a93a8b0186d307b"
+ },
+ "null2": {
+  "text": "def null(y):\n    n = len(y)\n    shuffled = [0] * n\n    for i in range(n):\n        j = (i * 17 + 23) % n\n        shuffled[j] = y[i]\n    return shuffled",
+  "utc": "2026-12-21T01:26:09.494367+00:00",
+  "digest": "de205182c11d33bd273317690bda92b943e322c6126bbe096d50c3bd4de0dbf5"
+ },
+ "mass2": {
+  "text": "```python\ndef mass(y):\n    n = len(y)\n    if n < 12 or n > 17:\n        raise ValueError(\"Invalid length\")\n    if all(x == 0 for x in y):\n        raise ValueError(\"Invalid mass on [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]\")\n    weights = [0] * n\n    min_val = min(y)\n    max_val = max(y)\n    range_val = max_val - min_val\n    for i in range(n):\n        weights[i] = (y[i] - min_val) * (n - i) // range_val\n    return weights\n```",
+  "utc": "2026-12-21T01:26:16.065443+00:00",
+  "digest": "86c6ff4533730fef3fe8dadadcdfd477247202b9ef025df0dc3865cbf21a2122"
+ },
+ "cue2": {
+  "text": "```python\ndef cue(y):\n    recent = y[-12:]\n    avg = sum(recent) // 12\n    if avg < 50:\n        return 1\n    elif avg < 75:\n        return 2\n    else:\n        return 3\n```",
+  "utc": "2026-12-21T01:26:21.973313+00:00",
+  "digest": "e9614f6e6a9a1bd2992534792d6132df062e3c8f8f236dbc8e4c74bffe2f6a64"
+ },
+ "check2": {
+  "text": "def check(y, p):\n    return all(abs(y[i] - p[i]) < 20 for i in range(12))",
+  "utc": "2026-12-21T01:26:27.556886+00:00",
+  "digest": "99cb47d82b425269b0b8ea1d1e132c1a7bc7060054b34bac6f6f825561d05542"
+ },
+ "policy2": {
+  "text": "```python\ndef policy(y, d):\n    avg_loss = sum(y) // len(y)\n    min_dist = min(d)\n    return avg_loss + min_dist\n```",
+  "utc": "2026-12-21T01:26:33.080403+00:00",
+  "digest": "fe6614e31fca0ca1bf7e630de98c6791ea60981b0269979ec650ba3d2acec0d5"
+ },
+ "null3": {
+  "text": "```python\ndef null(y):\n    return sorted(y, key=lambda x: (x % 10, x // 10))\n```",
+  "utc": "2026-12-21T01:26:38.559057+00:00",
+  "digest": "f28ed90d677c8d6e12cf6776bc033c0ca71cf20a135fe7626fc8139b2c4efb45"
+ },
+ "mass3": {
+  "text": "def mass(y):\n    n = len(y)\n    w = [0] * n\n    for i in range(n):\n        w[i] = (n - i) * (y[i] // 10)\n    return w",
+  "utc": "2026-12-21T01:26:44.037499+00:00",
+  "digest": "c2d7e206d8864b1e89f3ccc65ebd386a10efc71496e8466e932e2622dd3bf4ca"
+ },
+ "cue3": {
+  "text": "def cue(y): return max(0, min(100, 100 * (y[0] - y[-1]) // 12))",
+  "utc": "2026-12-21T01:26:49.416284+00:00",
+  "digest": "3f8e185cf038602981e7055dcee02d25b2461f65275d9309d33e73f439b494c9"
+ },
+ "check3": {
+  "text": "```python\ndef check(y, p):\n    return sum(abs(a - b) for a, b in zip(y, p)) <= 100\n```",
+  "utc": "2026-12-21T01:26:55.142686+00:00",
+  "digest": "295110d7f997b8f54032a523376c66e3fb0b30860dcb18d504ab34ef0023c35e"
+ },
+ "policy3": {
+  "text": "def policy(y,d):\n    return sum(y) // len(y)",
+  "utc": "2026-12-21T01:27:00.573204+00:00",
+  "digest": "2790fb43382eb024972418c2f6216161724c82930beee67f4177ed6a3a36d055"
+ },
+ "null4": {
+  "text": "def null(y):\n    n = len(y)\n    shuffled = [0] * n\n    for i in range(n):\n        j = (i * 31 + 41) % n\n        shuffled[j] = y[i]\n    return shuffled",
+  "utc": "2026-12-21T01:27:06.502640+00:00",
+  "digest": "635c99f2fbf67a8adee2664bdfb64560b24d67d804c1c78975033d4a0a31d910"
+ },
+ "mass4": {
+  "text": "```python\ndef mass(y):\n    n = len(y)\n    weights = [0] * n\n    min_val = min(y)\n    max_val = max(y)\n    if min_val == max_val:\n        raise ValueError(\"Invalid mass on [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]\")\n    range_val = max_val - min_val\n    for i in range(n):\n        weights[i] = (y[i] - min_val) * (n - i - 1) // range_val\n    return weights\n```",
+  "utc": "2026-12-21T01:27:13.008721+00:00",
+  "digest": "481475a60109f0441874b4a00839c018be03c5d6db7a103b742771b04e87723c"
+ },
+ "cue4": {
+  "text": "```python\ndef cue(y):\n    last_12 = y[-12:]\n    if all(x == last_12[0] for x in last_12):\n        return 0\n    else:\n        return min(last_12) // 12\n```",
+  "utc": "2026-12-21T01:27:18.500142+00:00",
+  "digest": "52459ec1ed614dd6f54837b38c6a12395b7878d282d1f0c08b9adfddd7eb49e1"
+ },
+ "check4": {
+  "text": "def check(y, p):\n    return all(abs(y[i] - p[i]) < 20 for i in range(12))",
+  "utc": "2026-12-21T01:27:23.830340+00:00",
+  "digest": "0b8905044e7e95a9eb885ecb05cc7adf6223ad644d3a6ff71bb50d071cf37464"
+ },
+ "policy4": {
+  "text": "def policy(y,d):\n    return sum(y) // len(y)",
+  "utc": "2026-12-21T01:27:31.586153+00:00",
+  "digest": "05680d444c4e7164c6f39a42562222d78c10cc840890ff99125bb6e7b0315895"
+ },
+ "null5": {
+  "text": "def null(y):\n    n = len(y)\n    shuffled = [0] * n\n    for i in range(n):\n        j = (i * 17 + 23) % n\n        shuffled[j] = y[i]\n    return shuffled",
+  "utc": "2026-12-21T01:27:37.406817+00:00",
+  "digest": "5881f1aabf8995b1acf16a62cd8e6efc934c885924397a28b029ab10511b7271"
+ },
+ "mass5": {
+  "text": "```python\ndef mass(y):\n    n = len(y)\n    weights = [0] * n\n    min_val = min(y)\n    max_val = max(y)\n    range_val = max_val - min_val\n    if range_val == 0:\n        raise ValueError(\"Loss values are all the same, cannot determine importance.\")\n    for i in range(n):\n        weights[i] = (max_val - y[i]) * i // range_val\n    return weights\n```",
+  "utc": "2026-12-21T01:27:43.354322+00:00",
+  "digest": "8d7109136643b0cc5b23bb50505ca3ed224a071e9ce5aa544de67d8ffe7edfb6"
+ },
+ "cue5": {
+  "text": "```python\ndef cue(y):\n    recent = y[-12:]\n    avg = sum(recent) // 12\n    trend = [j - i for i, j in zip(recent, recent[1:])]\n    return avg + sum(trend) // 12\n```",
+  "utc": "2026-12-21T01:27:49.177626+00:00",
+  "digest": "4a9f4150fc336e9a98f6ea473c5621ce2809084d2d9bdf351b9080d6ae538a46"
+ },
+ "check5": {
+  "text": "def check(y, p):\n    return all(abs(y[i] - p[i]) < 20 for i in range(12))",
+  "utc": "2026-12-21T01:27:54.569490+00:00",
+  "digest": "d2c2a00851f45fc61c51a65bd417ac31d927d2f4893b2793e9c2a06f6a23b1a1"
+ },
+ "policy5": {
+  "text": "def policy(y,d):\n    return sum(y) // len(y) + sum(d) // len(d)",
+  "utc": "2026-12-21T01:27:59.873107+00:00",
+  "digest": "16137b77f30b6db6e5a6928298d82a92d8328e5956475d506695bacab5d1f430"
+ }
+}

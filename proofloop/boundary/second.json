@@ -1,0 +1,66 @@
+{
+ "rate": {
+  "terms": [
+   [
+    0,
+    true
+   ],
+   [
+    6,
+    true
+   ]
+  ],
+  "join": "min"
+ },
+ "on": {
+  "default": "field4",
+  "leaves": {
+   "own": "field4",
+   "field0": "field4",
+   "field4": "field4",
+   "field10": "field4",
+   "knn": "field4",
+   "both": "field4"
+  },
+  "folds": [
+   66668,
+   -2543,
+   0,
+   -5556,
+   0,
+   -16950,
+   -30653,
+   0,
+   0,
+   -42,
+   0,
+   0
+  ],
+  "conditional": false
+ },
+ "off": {
+  "default": "field4",
+  "leaves": {
+   "own": "field4",
+   "field0": "field10",
+   "field4": "field4",
+   "field10": "field4"
+  },
+  "folds": [
+   0,
+   0,
+   0,
+   -5556,
+   -2,
+   0,
+   -12121,
+   0,
+   0,
+   -34,
+   0,
+   0
+  ],
+  "conditional": false
+ },
+ "continue_allocation": false
+}
