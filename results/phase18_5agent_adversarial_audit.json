@@ -1,0 +1,22 @@
+{
+  "cycle": 9,
+  "five_agent_block_reason": "All 5 R1 auditor subagents (and 5 replacement alternates) failed to start: LLM 'Individual quota reached' (resource_exhausted). No R1 verdicts were produced; 5/5 PASS is NOT claimed.",
+  "five_agent_status": "BLOCKED_PENDING",
+  "interim_verification": "mechanical_self_audit_by_author_agent_not_independent",
+  "mechanical_self_audit": {
+    "cpu_unittests": "50/50 OK (test_cev_v2_skyline + test_phase12..18)",
+    "ledger_head_entry_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
+    "ledger_lines": 43,
+    "phase18_sweep_regenerated": "d4c90f47fcc46d4e2801a591949c1001f1329eeb6270002e3ce0102aac62dac7 (was 9eb133bf...; only lazy_noflush comparator stats changed: 1000n mean peak 324,823.4 -> 329,804.4 B; all theta/pin/lazy/packed stats, vs_lazy W/T/L and Pareto frontiers unchanged)",
+    "protected_files_untouched": true,
+    "pyc_count": 0,
+    "rebased_onto_origin_main": "02991c9 (PR #8 merged, incl. Wave 7 deferred-root lazy_noflush & Wave 8 phase17 fixes)",
+    "scan_repo_hygiene_clean": true,
+    "theta_0_1_equals_lazy_all_44": true
+  },
+  "phase": 18,
+  "points_weight": 0.0,
+  "receipt_sha256": "e9bcd01f3512e8394525cf8ce16e920a188bd0753ca2fb9f173d6a4e212b15b7",
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "schema": "das.phase18_5agent_adversarial_audit.v1"
+}
