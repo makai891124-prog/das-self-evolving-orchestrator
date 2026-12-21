@@ -24,13 +24,22 @@ def _verify_receipt(path: Path) -> dict:
     d = json.loads(path.read_text(encoding="utf-8"))
     rec = d.pop("receipt_sha256")
     got = hashlib.sha256(json.dumps(d, sort_keys=True).encode("utf-8")).hexdigest()
-    assert rec == got, f"{path.name}: expected {rec}, got {got}"
+    if rec != got:
+        raise AssertionError(f"{path.name}: expected {rec}, got {got}")
     d["receipt_sha256"] = rec
     return d
 
 
 class TestPhase17Cycle8(unittest.TestCase):
     def test_exact_rational_guards_empty_and_oversized(self) -> None:
+        import numpy as np
+
+        class MyInt(int):
+            pass
+
+        class MyStr(str):
+            pass
+
         empty = adaptive_flush_cone_skyline_pack({}, {}, 12000, flush_num=1, flush_den=4)
         self.assertEqual(empty["chunks"], [])
         self.assertEqual(empty["cross_chunk_node_edges"], 0)
@@ -41,13 +50,87 @@ class TestPhase17Cycle8(unittest.TestCase):
         self.assertEqual(sum(len(c) for c in pk["chunks"]), 3)
         self.assertGreaterEqual(sim["peak_resident_bytes"], 50000)
 
+        # Oversized middle node for both cf=True and cf=False
+        mid_d = {"a": [], "mid": ["a"], "c": ["mid"]}
+        mid_s = {"a": 10, "mid": 50000, "c": 10}
+        for cf in (True, False):
+            self.assertEqual(
+                adaptive_flush_cone_skyline_pack(mid_d, mid_s, 100, flush_num=1, flush_den=4, cone_first=cf)["chunks"],
+                [["a"], ["mid"], ["c"]],
+            )
+
+        # Zero-byte chunk equivalence: theta=0/4 cf MUST match lazy even on zero-byte unrelated cone switch
+        z_d = {"r1": [], "c00_a_00": ["r1"], "c01_b_00": ["r1"]}
+        z_s = {"r1": 12001, "c00_a_00": 0, "c01_b_00": 0}
+        self.assertEqual(
+            adaptive_flush_cone_skyline_pack(z_d, z_s, 12000, flush_num=0, flush_den=4, cone_first=True)["chunks"],
+            lazy_root_cone_skyline_pack(z_d, z_s, 12000)["chunks"],
+        )
+
+        # Exact strict `>` flush boundary (cur=3000 stays, cur=3001 flushes at theta=1/4, cap=12000)
+        for q_sz, expected in (
+            (1900, [["r1"], ["c00_fill", "c01_p", "c01_q", "c02_p"]]),
+            (1901, [["r1"], ["c00_fill", "c01_p", "c01_q"], ["c02_p"]]),
+        ):
+            self.assertEqual(
+                adaptive_flush_cone_skyline_pack(
+                    {"r1": [], "c00_fill": ["r1"], "c01_p": ["r1"], "c02_p": ["r1"], "c01_q": ["c01_p"]},
+                    {"r1": 12000, "c00_fill": 100, "c01_p": 1000, "c02_p": 100, "c01_q": q_sz},
+                    12000,
+                    flush_num=1,
+                    flush_den=4,
+                    cone_first=True,
+                )["chunks"],
+                expected,
+            )
+
+        # Scale invariance & boundary fractions
+        d100, s100 = build_100node_multicone_dag()
+        self.assertEqual(
+            adaptive_flush_cone_skyline_pack(d100, s100, 12000, 0, 1, True)["chunks"],
+            adaptive_flush_cone_skyline_pack(d100, s100, 12000, 0, 4, True)["chunks"],
+        )
+        self.assertEqual(
+            adaptive_flush_cone_skyline_pack(d100, s100, 12000, 1, 1, True)["chunks"],
+            adaptive_flush_cone_skyline_pack(d100, s100, 12000, 4, 4, True)["chunks"],
+        )
+        self.assertEqual(
+            adaptive_flush_cone_skyline_pack(d100, s100, 12000, 1, 2, True)["chunks"],
+            adaptive_flush_cone_skyline_pack(d100, s100, 12000, 2, 4, True)["chunks"],
+        )
+
+        # Duplicate deps, dict-order permutation parity & crown-chain stress
+        dup_d = {"a": [], "b": ["a", "a"], "c": ["a"], "d": ["b", "c"]}
+        dup_r = dict(reversed(list(dup_d.items())))
+        dup_s = {k: 20 for k in dup_d}
+        for cf in (True, False):
+            self.assertEqual(
+                adaptive_flush_cone_skyline_pack(dup_d, dup_s, 100, 1, 4, cf),
+                adaptive_flush_cone_skyline_pack(dup_r, dup_s, 100, 1, 4, cf),
+            )
+        p, L = 80, 200
+        cd = {f"ch_{i:03d}": ([] if i == 0 else [f"ch_{i - 1:03d}"]) for i in range(L)}
+        for j in range(p):
+            cd[f"lf_{j:03d}"] = [f"ch_{L - 1:03d}"]
+        cs = {k: 100 for k in cd}
+        cpk = adaptive_flush_cone_skyline_pack(cd, cs, 1000, 1, 4, True)
+        self.assertEqual(sum(len(c) for c in cpk["chunks"]), p + L)
+
         for kwargs in (
             {"flush_num": -1, "flush_den": 4},
             {"flush_num": 5, "flush_den": 4},
             {"flush_num": 1, "flush_den": 0},
+            {"flush_num": 0, "flush_den": -4},
+            {"flush_num": 1, "flush_den": 1001},
             {"flush_num": True, "flush_den": 4},
+            {"flush_num": 1, "flush_den": True},
+            {"flush_num": np.bool_(True), "flush_den": 4},
+            {"flush_num": np.int64(1), "flush_den": 4},
+            {"flush_num": MyInt(1), "flush_den": 4},
+            {"flush_num": 1, "flush_den": MyInt(4)},
             {"flush_num": 1, "flush_den": 4, "cone_first": 1},
             {"flush_num": 1, "flush_den": 4, "tie_seed": 123},
+            {"flush_num": 1, "flush_den": 4, "tie_seed": MyStr("s")},
         ):
             with self.assertRaises(ValueError):
                 adaptive_flush_cone_skyline_pack({"a": []}, {"a": 10}, 100, **kwargs)  # type: ignore[arg-type]

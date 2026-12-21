@@ -1,29 +1,34 @@
 """Phase 17 / Cycle 8: Adaptive-Flush Cone-Locality Scheduler & Multi-Seed Pareto Sweep.
 
 Directly tests Phase 16's breakthrough finding (chunk false-sharing lifetime coupling):
-- `lazy_root_cone` (`θ = 0/4`) flushes on EVERY unrelated cone switch, eliminating
-  false-sharing pinning (winning 17/24 peak RAM vs `lazy_noflush`), at the cost of
-  more chunks (`155.2` vs `137.0` on `1000n`).
-- `lazy_noflush` (`θ = 4/4`) never prematurely flushes, cutting chunks 24/24 vs `lazy`
-  while inflating `1000n` mean peak by `+29,991` B.
+- `lazy_root_cone` (`θ = 0/4`, `cf`) flushes on EVERY unrelated cone switch (for non-empty chunks,
+  winning `19/24` peak RAM vs post-Wave-7 `lazy_noflush`), at the cost of more chunks
+  (`155.20` vs `137.00` on `1000n`).
+- `lazy_noflush` never prematurely flushes, cutting chunks `24/24` vs `lazy` while inflating
+  `1000n` mean peak by `+34,449.2` B in Phase 16 (note: `lazy_noflush` also differs from
+  `theta_4_4_cf`/`theta_4_4_ff` in cone re-evaluation and ranking keys — multi-factor diff).
 
 `adaptive_flush_cone_skyline_pack` interpolates smoothly via EXACT integer threshold
-`cur_bytes * flush_den > flush_num * max_chunk_bytes` (`flush_num / flush_den` in `[0, 1]`),
-and evaluates BOTH:
-  1. `cone_first=True` (upstream `lazy` priority: `in_same_cone` before `fits`);
-  2. `cone_first=False` (control: `fits` before `in_same_cone`).
+`flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes` (`flush_num / flush_den`
+in `[0, 1]`, `1 <= flush_den <= 1000`), and evaluates two chunk-flush scoring modes:
+  1. `cone_first=True` (`cf`, upstream `lazy` priority: pre-filters `fitting` and flushes an
+     unfit non-empty chunk *before* scoring `cur_chunk_set`);
+  2. `cone_first=False` (`ff`, control: scores `fits` ahead of `in_same_cone` and defers
+     `_finish_chunk()` until *after* picking, so forced-flush picks still see the outgoing
+     `cur_chunk_set` — both modes still prefer fitting nodes over `in_same_cone`).
 
 Also adds a **fixed-cone tie-break permutation control** (keeping `cNN_*` cone prefixes
-intact while randomizing intra-cone tie-break hashes) alongside `relabel_dag_shuffled_names`
-so ordering effects are cleanly separated from `n_<10hex>` cone-partition shifts.
-`points_weight == 0.0` strictly preserved.
+intact while randomizing node tie-break hashes; note `_pick_next_target_cone()` still breaks
+cone ties by canonical `cone_list[i]`, and `_tie_key(u)` also randomizes ties among pulled
+foreign-cone ready nodes) alongside `relabel_dag_shuffled_names` so ordering effects are
+separated from `n_<10hex>` cone-partition shifts. `points_weight == 0.0` strictly preserved.
 """
 
 from __future__ import annotations
 
 import hashlib
 import json
-from typing import Any, Dict, List, Mapping, Set, Tuple
+from typing import Any, Dict, List, Mapping, Set
 
 from orchestrator.cone_aware_streaming_scheduler import (
     _compute_cone_ids,
@@ -219,7 +224,8 @@ def adaptive_flush_cone_skyline_pack(
                 ),
             )
         else:
-            # Control priority: `fits` ahead of `in_same_cone` (no early flush before picking).
+            # Deferred-flush scoring control: prefers `fits` ahead of `in_same_cone` and defers
+            # `_finish_chunk()` until after selection (forced-flush picks see outgoing `cur_chunk_set`).
             pick = max(
                 demand_ready,
                 key=lambda u: (
@@ -236,13 +242,13 @@ def adaptive_flush_cone_skyline_pack(
                 _finish_chunk()
 
         # Exact rational thresholded flush on unrelated cone switch:
-        # `0/den` flushes every non-empty chunk (exact `lazy`); `den/den` never premature-flushes.
+        # `0/den` flushes every non-empty chunk (exact `lazy`, incl. 0-byte chunks); `den/den` never premature-flushes.
         if (
             cur_chunk
             and dep_map[pick]
             and sum(1 for d in dep_map[pick] if d in cur_chunk_set) == 0
             and cone_of[pick] not in cur_chunk_cones
-            and cur_bytes * flush_den > flush_num * max_chunk_bytes
+            and (flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes)
         ):
             _finish_chunk()
 
@@ -327,6 +333,7 @@ def run_phase17_adaptive_flush_sweep(max_chunk_bytes: int = 12000) -> Dict[str, 
     ]
 
     configs: List[Dict[str, Any]] = []
+    eq_all_canonical = True
     for fam_name, builder in families:
         deps, sizes = builder()
         # 1. Canonical
@@ -340,8 +347,11 @@ def run_phase17_adaptive_flush_sweep(max_chunk_bytes: int = 12000) -> Dict[str, 
                 deps, sizes,
                 adaptive_flush_cone_skyline_pack(deps, sizes, max_chunk_bytes=max_chunk_bytes, flush_num=num, flush_den=den, cone_first=cf),
             )
-        # Sanity: theta_0_4_cf == lazy identically on canonical!
-        assert m_can["theta_0_4_cf"] == m_can["lazy"]
+        # Sanity (-O safe): theta_0_4_cf == lazy identically on canonical!
+        is_eq = m_can["theta_0_4_cf"] == m_can["lazy"]
+        eq_all_canonical = eq_all_canonical and is_eq
+        if not is_eq:
+            raise AssertionError(f"theta_0_4_cf != lazy on canonical {fam_name}")
         configs.append({
             "config": f"{fam_name}_canonical_cap{max_chunk_bytes}",
             "dag_family": fam_name,
@@ -468,7 +478,7 @@ def run_phase17_adaptive_flush_sweep(max_chunk_bytes: int = 12000) -> Dict[str, 
         "seeds": seeds,
         "sweep_specs": [{"label": l, "flush_num": n, "flush_den": d, "cone_first": cf} for l, n, d, cf in sweep_specs],
         "config_count": len(configs),
-        "theta_0_4_cf_equals_lazy_canonical": True,
+        "theta_0_4_cf_equals_lazy_canonical": eq_all_canonical,
         "shuffled_family_stats": shuffled_stats,
         "fixed_cone_tie_family_stats": fixed_cone_stats,
         "pareto_frontier_shuffled": pareto_shuffled,
