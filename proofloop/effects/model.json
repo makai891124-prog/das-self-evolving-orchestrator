@@ -1,0 +1,32 @@
+{
+ "round0word": {
+  "sha": "17cb6efcff659f7e2bac436349989db18d5ecf204249855e51319ee025a2470b",
+  "utc": "2026-12-21T08:14:23.850634+00:00",
+  "text": "```json\n[0, 1, 2, 3, 4, 5, 6, 7]\n```"
+ },
+ "round0judge": {
+  "sha": "1fea5711dbc255f786a178dfc4a01aad71f35951beb4ddb3f12d8d6505de0318",
+  "utc": "2026-12-21T08:14:29.852058+00:00",
+  "text": "```python\ndef judge(d):\n    t = [0] * 8\n    for i in range(1, 8):\n        if d[i] != d[0]:\n            t[i] = 1\n    return sum(t)\n```"
+ },
+ "round1word": {
+  "sha": "35c2b826fca3b17a5ae19108133e2bf628de71684d999e419f2f5a33a57c88eb",
+  "utc": "2026-12-21T08:14:36.785055+00:00",
+  "text": "```json\n[0, 1, 2, 3, 4, 5, 6, 7]\n```"
+ },
+ "round1judge": {
+  "sha": "a4da734c2da7ea1a76868ae71247f86d16838df3f7e7a02f988f58203f436639",
+  "utc": "2026-12-21T08:14:42.681491+00:00",
+  "text": "```python\ndef judge(d):\n    t = 0\n    for i in range(1, len(d)):\n        if d[i] != d[i-1]:\n            t += 1\n    return t % 256\n```"
+ },
+ "round2word": {
+  "sha": "8e1e72cd111f03f18dc996f4a8c993ded6ffd743c9314b9d21404b8cbe9f2b58",
+  "utc": "2026-12-21T08:14:50.709306+00:00",
+  "text": "```json\n[10, 10, 11, 11, 12, 12, 13, 13]\n```"
+ },
+ "round2judge": {
+  "sha": "474797d8f25a3d7fc92196d8ea93ab738799a17f273449214b3ec27f49f1f7e5",
+  "utc": "2026-12-21T08:14:56.650179+00:00",
+  "text": "```python\ndef judge(d):\n    t = 0\n    for i in range(len(d)):\n        if d[i] == 1:\n            t += 1\n    return t % 256\n```"
+ }
+}
