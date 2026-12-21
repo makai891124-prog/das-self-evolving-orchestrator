@@ -1,0 +1,599 @@
+{
+ "units": "nanoseconds in verifier loops only, four local jobs may overlap",
+ "initial": {
+  "bits": {
+   "4_halton": {
+    "direct": 526775600,
+    "reverse": 538279500,
+    "key_only": 582396800,
+    "order_only": 521972500,
+    "learned": 585582800,
+    "adapter": 536247000,
+    "short": 373606400,
+    "full": 1156309300
+   },
+   "4_random": {
+    "direct": 494232700,
+    "reverse": 504160200,
+    "key_only": 561443900,
+    "order_only": 502077500,
+    "learned": 546785400,
+    "adapter": 515379500,
+    "short": 356734400,
+    "full": 1077753300
+   },
+   "5_halton": {
+    "direct": 512545300,
+    "reverse": 507825500,
+    "key_only": 559505500,
+    "order_only": 518976300,
+    "learned": 565309100,
+    "adapter": 532088000,
+    "short": 367151300,
+    "full": 1111570900
+   },
+   "5_random": {
+    "direct": 518916300,
+    "reverse": 521990500,
+    "key_only": 573731900,
+    "order_only": 525256100,
+    "learned": 583190700,
+    "adapter": 548094500,
+    "short": 372027800,
+    "full": 1065035400
+   }
+  },
+  "bbob": {
+   "4_halton": {
+    "direct": 113895100,
+    "reverse": 123177100,
+    "key_only": 115599200,
+    "order_only": 113529800,
+    "learned": 110870700,
+    "adapter": 126903000,
+    "short": 80593500,
+    "full": 420927800
+   },
+   "4_random": {
+    "direct": 133331100,
+    "reverse": 135969400,
+    "key_only": 130687200,
+    "order_only": 123342100,
+    "learned": 139398600,
+    "adapter": 120736000,
+    "short": 91543700,
+    "full": 520180000
+   },
+   "5_halton": {
+    "direct": 144378700,
+    "reverse": 163589200,
+    "key_only": 146282700,
+    "order_only": 144400100,
+    "learned": 139871600,
+    "adapter": 137446900,
+    "short": 96354400,
+    "full": 470369300
+   },
+   "5_random": {
+    "direct": 144352100,
+    "reverse": 144691700,
+    "key_only": 141244800,
+    "order_only": 140673800,
+    "learned": 137993200,
+    "adapter": 137678200,
+    "short": 97000600,
+    "full": 461778800
+   }
+  },
+  "cuts": {
+   "4_halton": {
+    "direct": 62043100,
+    "reverse": 61036000,
+    "key_only": 67277800,
+    "order_only": 65949400,
+    "learned": 65274100,
+    "adapter": 63124600,
+    "short": 42362100,
+    "full": 135307300
+   },
+   "4_random": {
+    "direct": 68113700,
+    "reverse": 69370800,
+    "key_only": 71952800,
+    "order_only": 67524600,
+    "learned": 69525000,
+    "adapter": 66028500,
+    "short": 44685200,
+    "full": 125423600
+   },
+   "5_halton": {
+    "direct": 58413000,
+    "reverse": 58853100,
+    "key_only": 62724200,
+    "order_only": 58656200,
+    "learned": 61562700,
+    "adapter": 59536700,
+    "short": 40697300,
+    "full": 134848900
+   },
+   "5_random": {
+    "direct": 51421700,
+    "reverse": 50083400,
+    "key_only": 53895000,
+    "order_only": 52459100,
+    "learned": 55923500,
+    "adapter": 54596500,
+    "short": 37540800,
+    "full": 160919200
+   }
+  },
+  "routes": {
+   "4_halton": {
+    "direct": 138414900,
+    "reverse": 146148100,
+    "key_only": 134422500,
+    "order_only": 117342500,
+    "learned": 119067300,
+    "adapter": 127485300,
+    "short": 96302500,
+    "full": 569537300
+   },
+   "4_random": {
+    "direct": 153263200,
+    "reverse": 142621800,
+    "key_only": 156613700,
+    "order_only": 125780400,
+    "learned": 131171600,
+    "adapter": 142329400,
+    "short": 102972400,
+    "full": 562174900
+   },
+   "5_halton": {
+    "direct": 159664700,
+    "reverse": 155847500,
+    "key_only": 159069000,
+    "order_only": 145371900,
+    "learned": 143751300,
+    "adapter": 155725400,
+    "short": 113904800,
+    "full": 580369300
+   },
+   "5_random": {
+    "direct": 139676400,
+    "reverse": 144908400,
+    "key_only": 142397800,
+    "order_only": 135380700,
+    "learned": 133533100,
+    "adapter": 140599100,
+    "short": 105276700,
+    "full": 568938200
+   }
+  }
+ },
+ "second": {
+  "bits": {
+   "6_halton": [
+    {
+     "direct": 555021500,
+     "effect": 557051200,
+     "raw_suffix": 291694800,
+     "generated": 121804000
+    },
+    {
+     "effect": 569670800,
+     "raw_suffix": 293038500,
+     "generated": 119216000,
+     "direct": 555642700
+    },
+    {
+     "raw_suffix": 294994700,
+     "generated": 120671400,
+     "direct": 566505200,
+     "effect": 559605300
+    },
+    {
+     "generated": 122426400,
+     "direct": 566810100,
+     "effect": 569818800,
+     "raw_suffix": 299428000
+    }
+   ],
+   "6_random": [
+    {
+     "direct": 510192800,
+     "effect": 528311500,
+     "raw_suffix": 277933800,
+     "generated": 113761900
+    },
+    {
+     "effect": 515633000,
+     "raw_suffix": 271623000,
+     "generated": 112901500,
+     "direct": 504804400
+    },
+    {
+     "raw_suffix": 272886500,
+     "generated": 113780900,
+     "direct": 522458700,
+     "effect": 523891900
+    },
+    {
+     "generated": 114628400,
+     "direct": 514816300,
+     "effect": 518733500,
+     "raw_suffix": 275734800
+    }
+   ],
+   "7_halton": [
+    {
+     "direct": 480718100,
+     "effect": 480280000,
+     "raw_suffix": 255635300,
+     "generated": 108456200
+    },
+    {
+     "effect": 486876300,
+     "raw_suffix": 262066000,
+     "generated": 108672400,
+     "direct": 491579300
+    },
+    {
+     "raw_suffix": 256574700,
+     "generated": 110950200,
+     "direct": 483893700,
+     "effect": 486474400
+    },
+    {
+     "generated": 107636700,
+     "direct": 480195700,
+     "effect": 482337500,
+     "raw_suffix": 256671800
+    }
+   ],
+   "7_random": [
+    {
+     "direct": 471224700,
+     "effect": 476883500,
+     "raw_suffix": 250926600,
+     "generated": 108232400
+    },
+    {
+     "effect": 475038200,
+     "raw_suffix": 251412600,
+     "generated": 105329700,
+     "direct": 474006700
+    },
+    {
+     "raw_suffix": 252603000,
+     "generated": 107791600,
+     "direct": 476171400,
+     "effect": 478275500
+    },
+    {
+     "generated": 106552300,
+     "direct": 473082200,
+     "effect": 488002600,
+     "raw_suffix": 252714200
+    }
+   ]
+  },
+  "bbob": {
+   "6_halton": [
+    {
+     "direct": 128686300,
+     "effect": 130679700,
+     "raw_suffix": 93899500,
+     "generated": 94053000
+    },
+    {
+     "effect": 131600300,
+     "raw_suffix": 94020700,
+     "generated": 97359100,
+     "direct": 133971200
+    },
+    {
+     "raw_suffix": 93601400,
+     "generated": 93689300,
+     "direct": 125433700,
+     "effect": 127288600
+    },
+    {
+     "generated": 93920700,
+     "direct": 126553700,
+     "effect": 127098100,
+     "raw_suffix": 93028600
+    }
+   ],
+   "6_random": [
+    {
+     "direct": 110667400,
+     "effect": 108973200,
+     "raw_suffix": 81671200,
+     "generated": 81853700
+    },
+    {
+     "effect": 111474100,
+     "raw_suffix": 83430600,
+     "generated": 85188700,
+     "direct": 113302400
+    },
+    {
+     "raw_suffix": 88339700,
+     "generated": 86430000,
+     "direct": 111842100,
+     "effect": 116279100
+    },
+    {
+     "generated": 82945600,
+     "direct": 111505900,
+     "effect": 113656000,
+     "raw_suffix": 84424400
+    }
+   ],
+   "7_halton": [
+    {
+     "direct": 127068300,
+     "effect": 115318100,
+     "raw_suffix": 85003200,
+     "generated": 85683300
+    },
+    {
+     "effect": 112988000,
+     "raw_suffix": 84937900,
+     "generated": 99888900,
+     "direct": 113875700
+    },
+    {
+     "raw_suffix": 85304800,
+     "generated": 86762200,
+     "direct": 114090000,
+     "effect": 113545100
+    },
+    {
+     "generated": 84561800,
+     "direct": 112581800,
+     "effect": 112838300,
+     "raw_suffix": 83993000
+    }
+   ],
+   "7_random": [
+    {
+     "direct": 120298000,
+     "effect": 119336600,
+     "raw_suffix": 89493600,
+     "generated": 90279000
+    },
+    {
+     "effect": 115718200,
+     "raw_suffix": 88636800,
+     "generated": 89683000,
+     "direct": 116792800
+    },
+    {
+     "raw_suffix": 87082200,
+     "generated": 87427500,
+     "direct": 117904600,
+     "effect": 118904300
+    },
+    {
+     "generated": 88001000,
+     "direct": 116813700,
+     "effect": 119758500,
+     "raw_suffix": 86179700
+    }
+   ]
+  },
+  "cuts": {
+   "6_halton": [
+    {
+     "direct": 53553500,
+     "effect": 72637900,
+     "raw_suffix": 29364600,
+     "generated": 12831000
+    },
+    {
+     "effect": 51471500,
+     "raw_suffix": 29280900,
+     "generated": 12048800,
+     "direct": 51525700
+    },
+    {
+     "raw_suffix": 28604800,
+     "generated": 12366100,
+     "direct": 51862400,
+     "effect": 51680100
+    },
+    {
+     "generated": 12421800,
+     "direct": 53693600,
+     "effect": 53089200,
+     "raw_suffix": 28965600
+    }
+   ],
+   "6_random": [
+    {
+     "direct": 77542900,
+     "effect": 58234600,
+     "raw_suffix": 31214200,
+     "generated": 13721300
+    },
+    {
+     "effect": 52985500,
+     "raw_suffix": 31520400,
+     "generated": 13326900,
+     "direct": 56583400
+    },
+    {
+     "raw_suffix": 30952500,
+     "generated": 14824300,
+     "direct": 55565100,
+     "effect": 58898200
+    },
+    {
+     "generated": 14405300,
+     "direct": 59376600,
+     "effect": 57275700,
+     "raw_suffix": 30803100
+    }
+   ],
+   "7_halton": [
+    {
+     "direct": 72319200,
+     "effect": 79931800,
+     "raw_suffix": 38204000,
+     "generated": 14948000
+    },
+    {
+     "effect": 77217000,
+     "raw_suffix": 43330400,
+     "generated": 15586300,
+     "direct": 82407100
+    },
+    {
+     "raw_suffix": 42873400,
+     "generated": 16447700,
+     "direct": 84075800,
+     "effect": 77293700
+    },
+    {
+     "generated": 16844600,
+     "direct": 74945100,
+     "effect": 75549300,
+     "raw_suffix": 40526400
+    }
+   ],
+   "7_random": [
+    {
+     "direct": 72023300,
+     "effect": 67796400,
+     "raw_suffix": 37964300,
+     "generated": 14925800
+    },
+    {
+     "effect": 70694600,
+     "raw_suffix": 36455300,
+     "generated": 13728000,
+     "direct": 66314100
+    },
+    {
+     "raw_suffix": 37411300,
+     "generated": 14183800,
+     "direct": 69524300,
+     "effect": 68031500
+    },
+    {
+     "generated": 14245500,
+     "direct": 67943400,
+     "effect": 68021700,
+     "raw_suffix": 37849000
+    }
+   ]
+  },
+  "routes": {
+   "6_halton": [
+    {
+     "direct": 122889300,
+     "effect": 121247000,
+     "raw_suffix": 97138100,
+     "generated": 96589200
+    },
+    {
+     "effect": 124286700,
+     "raw_suffix": 96476200,
+     "generated": 101600300,
+     "direct": 124316800
+    },
+    {
+     "raw_suffix": 96248300,
+     "generated": 96344700,
+     "direct": 121028200,
+     "effect": 121992100
+    },
+    {
+     "generated": 96392700,
+     "direct": 122051700,
+     "effect": 121747600,
+     "raw_suffix": 96923700
+    }
+   ],
+   "6_random": [
+    {
+     "direct": 121062500,
+     "effect": 121996000,
+     "raw_suffix": 96190600,
+     "generated": 98595100
+    },
+    {
+     "effect": 119806200,
+     "raw_suffix": 96433500,
+     "generated": 94897800,
+     "direct": 121491400
+    },
+    {
+     "raw_suffix": 96324300,
+     "generated": 94297300,
+     "direct": 117536000,
+     "effect": 119706400
+    },
+    {
+     "generated": 94697700,
+     "direct": 121429700,
+     "effect": 126365300,
+     "raw_suffix": 99548300
+    }
+   ],
+   "7_halton": [
+    {
+     "direct": 129374600,
+     "effect": 133666300,
+     "raw_suffix": 112579500,
+     "generated": 110807700
+    },
+    {
+     "effect": 130375400,
+     "raw_suffix": 109344600,
+     "generated": 110021300,
+     "direct": 131216100
+    },
+    {
+     "raw_suffix": 114064800,
+     "generated": 112205100,
+     "direct": 133392900,
+     "effect": 135142800
+    },
+    {
+     "generated": 111523800,
+     "direct": 135403800,
+     "effect": 132848600,
+     "raw_suffix": 110784600
+    }
+   ],
+   "7_random": [
+    {
+     "direct": 115784400,
+     "effect": 116946300,
+     "raw_suffix": 98530000,
+     "generated": 97315200
+    },
+    {
+     "effect": 113483100,
+     "raw_suffix": 97868300,
+     "generated": 97636800,
+     "direct": 114815700
+    },
+    {
+     "raw_suffix": 96240900,
+     "generated": 96742500,
+     "direct": 115659500,
+     "effect": 113475600
+    },
+    {
+     "generated": 96808100,
+     "direct": 113727300,
+     "effect": 113390700,
+     "raw_suffix": 98800100
+    }
+   ]
+  }
+ }
+}

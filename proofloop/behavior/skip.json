@@ -1,0 +1,87 @@
+{
+ "bits": {
+  "count": 845,
+  "positive": 410,
+  "scans": 196251,
+  "rule": [
+   [
+    "a.proposal vs b.point greater",
+    "<=",
+    0
+   ],
+   [
+    "a.latest vs b.latest",
+    ">",
+    -1
+   ]
+  ],
+  "hits": 28
+ },
+ "bbob": {
+  "count": 750,
+  "positive": 114,
+  "scans": 17766,
+  "rule": [
+   [
+    "step",
+    "<=",
+    0
+   ],
+   [
+    "a.point vs b.point different",
+    "<=",
+    4
+   ]
+  ],
+  "hits": 2
+ },
+ "cuts": {
+  "count": 199,
+  "positive": 86,
+  "scans": 27495,
+  "rule": [
+   [
+    "step",
+    ">",
+    1
+   ]
+  ],
+  "hits": 18
+ },
+ "routes": {
+  "count": 219,
+  "positive": 24,
+  "scans": 64261,
+  "rule": [
+   [
+    "a.point vs b.point less",
+    "<=",
+    1
+   ],
+   [
+    "a.proposal vs b.point greater",
+    "<=",
+    0
+   ]
+  ],
+  "hits": 5
+ },
+ "global": {
+  "count": 2013,
+  "positive": 634,
+  "scans": 632250,
+  "rule": [
+   [
+    "a.proposal vs b.point greater",
+    "<=",
+    0
+   ],
+   [
+    "a.latest vs b.paid",
+    ">",
+    -1
+   ]
+  ],
+  "hits": 21
+ }
+}

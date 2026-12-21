@@ -74,6 +74,10 @@ jobs:
           python -B -m proofloop.reuse35 "$RUNNER_TEMP/old"
           python -B -m proofloop.speed35 seal
           python -B -m proofloop.review35
+          for tag in bits bbob routes cuts; do
+            python -B -m proofloop.predict35 "$tag" "$RUNNER_TEMP/old" old
+          done
+          python -B -m proofloop.predict35 train "$RUNNER_TEMP/old"
           git diff --exit-code -- proofloop
   bbob:
     runs-on: ubuntu-24.04
@@ -98,6 +102,7 @@ jobs:
           python -B -m proofloop.words35 bbob "$RUNNER_TEMP/old" old
           python -B -m proofloop.words35 bbob "$RUNNER_TEMP/new"
           python -B -m proofloop.speed35 bbob "$RUNNER_TEMP/new"
+          python -B -m proofloop.predict35 bbob "$RUNNER_TEMP/new"
           git diff --exit-code -- proofloop
   bits:
     runs-on: ubuntu-24.04
@@ -122,6 +127,7 @@ jobs:
           python -B -m proofloop.words35 bits "$RUNNER_TEMP/old" old
           python -B -m proofloop.words35 bits "$RUNNER_TEMP/new"
           python -B -m proofloop.speed35 bits "$RUNNER_TEMP/new"
+          python -B -m proofloop.predict35 bits "$RUNNER_TEMP/new"
           git diff --exit-code -- proofloop
   routes:
     runs-on: ubuntu-24.04
@@ -146,6 +152,7 @@ jobs:
           python -B -m proofloop.words35 routes "$RUNNER_TEMP/old" old
           python -B -m proofloop.words35 routes "$RUNNER_TEMP/new"
           python -B -m proofloop.speed35 routes "$RUNNER_TEMP/new"
+          python -B -m proofloop.predict35 routes "$RUNNER_TEMP/new"
           git diff --exit-code -- proofloop
 
   cuts:
@@ -171,4 +178,5 @@ jobs:
           python -B -m proofloop.words35 cuts "$RUNNER_TEMP/old" old
           python -B -m proofloop.words35 cuts "$RUNNER_TEMP/new"
           python -B -m proofloop.speed35 cuts "$RUNNER_TEMP/new"
+          python -B -m proofloop.predict35 cuts "$RUNNER_TEMP/new"
           git diff --exit-code -- proofloop
