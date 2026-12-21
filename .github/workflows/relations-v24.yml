@@ -1,0 +1,91 @@
+name: Replay observation audits and verify the two Latin cycles
+on:
+  push:
+    branches: [research/relations-v24]
+    paths:
+      - 'proofloop/relations*'
+      - 'proofloop/relations/**'
+      - 'combinatorics/**'
+      - 'tests/test_relations*.py'
+      - '.github/workflows/relations-v24.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check transport of pair counts in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/combinatorics/Rectangle.lean" | tee kernel.log
+          test "$(grep -c 'Rectangle[.].*does not depend on any axioms' kernel.log)" = 3
+  covers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Rebuild nineteen layers in Python
+        run: python3 -B -m combinatorics.rectangles "$RUNNER_TEMP/graph.json"
+      - name: Recompute all expanded neighborhoods and explore four further layers
+        shell: pwsh
+        run: ./combinatorics/ExpandMates.ps1 "$env:RUNNER_TEMP/graph.json" "$env:RUNNER_TEMP/more.json"
+      - name: Independently count ordered pairs and verify both cycles
+        run: python3 -B -m combinatorics.extension "$RUNNER_TEMP/graph.json" "$RUNNER_TEMP/more.json"
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Load the audited verifier and recover historical data
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m unittest discover -s tests -p 'test_relations*.py' -v
+          export CACHE="$RUNNER_TEMP/previous"
+          python -B -m proofloop.refine.blind public "$CACHE" &
+          one=$!
+          python -B -m proofloop.refine.blind lab "$CACHE" &
+          two=$!
+          python -B -m proofloop.refine.blind crops "$CACHE"
+          wait "$one"
+          wait "$two"
+          python -B -m proofloop.relations.grow "$CACHE"
+          python -B -m proofloop.relations.learn "$CACHE"
+          python -B -m proofloop.relations_attack "$CACHE"
+          python -B -m proofloop.relations.blind seal
+      - name: Verify all three new panels at the frozen prices
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          export CACHE="$RUNNER_TEMP/prospective"
+          python -B -m proofloop.relations.blind markets "$CACHE" &
+          one=$!
+          python -B -m proofloop.relations.blind people "$CACHE" &
+          two=$!
+          python -B -m proofloop.relations.blind nature "$CACHE"
+          wait "$one"
+          wait "$two"
+          git diff --exit-code -- proofloop
