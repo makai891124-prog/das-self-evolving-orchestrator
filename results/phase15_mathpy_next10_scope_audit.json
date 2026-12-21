@@ -1,0 +1,562 @@
+{
+  "schema": "phase15_mathpy_next10_scope_audit.v1",
+  "source_repo": "makai891124-prog/mathpy",
+  "source_sha": "eeea77e048669beec288e19728f15686a17872ba",
+  "queue_range": "6-15",
+  "points_weight": 0.0,
+  "yaml_pdf_count": 199,
+  "contents_pdf_count": 748,
+  "total_unique_pdf_refs_in_next10": 28,
+  "matrix_totals": {
+    "YC": 13,
+    "-C": 15,
+    "Y-": 0,
+    "--": 0
+  },
+  "families": [
+    {
+      "queue_rank": 6,
+      "doc": "lean/docs/099.md",
+      "family_id": "099",
+      "title_line": "# The sharp exponential scale of edit-distance distortion",
+      "doc_sha256": "a8c5375d30d05225922161676d681963ee0f1eed2d0ec2b5b009a7116c3ed15f",
+      "doc_bytes": 3003,
+      "doc_lines": 28,
+      "prior_cev_score": 0.7675,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 0,
+      "pdfs_missing_from_yaml": 3,
+      "unique_pdf_count": 3,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 3,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Finite-Circle-Obstructions-Binary-Codes-and-Histogram-Embeddings-for-Edit-Distance-September-27-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Tree-Constructions-for-the-l1-Distortion-of-Binary-Edit-Distance-September-27-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization determines the exponential scale of the least $\\ell_1$ distortion of unit-cost edit distance on strings of length at most $d$. For every sufficiently large $d$, uniformly over finite alphabets with at least two symbols…",
+        "The formalization gives two finite-circle constructions of binary strings whose least $\\ell_1$ distortion is at least $\\exp(c\\sqrt{\\log d\\,\\log\\log d})$ for all sufficiently large length caps $d$. The witnesses use strings of one common…",
+        "It also gives a finite histogram embedding with distortion at most $\\exp(C\\sqrt{\\log d\\,\\log\\log d})$ for all strings of length at most $d$, uniformly over finite alphabets, including the empty string. Thus the lower and upper exponential…",
+        "The formalization gives two lower-bound constructions for the $\\ell_1$ distortion of ordinary edit distance on binary words. For every sufficiently large length cap $d$, each construction supplies a finite set of at least two binary words…"
+      ],
+      "base_toolkit_mapping": [
+        "M04",
+        "M07",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 7,
+      "doc": "lean/docs/134.md",
+      "family_id": "134",
+      "title_line": "# Generalized star height at most three",
+      "doc_sha256": "5b9fdccbafa415c70b8dc442e39e51472f80018c5aae90d054c74bb39ebabf3a",
+      "doc_bytes": 2313,
+      "doc_lines": 22,
+      "prior_cev_score": 0.7675,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 0,
+      "pdfs_missing_from_yaml": 3,
+      "unique_pdf_count": 3,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 3,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Finite-Monoid-Computations-and-a-Uniform-Generalized-Star-Height-Bound-September-25-2026/Finite-Monoid-Computations-and-a-Uniform-Generalized-Star-Height-Bound-September-25-2026.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Generalized-Star-Height-at-Most-Four-September-25-2026/Generalized-Star-Height-at-Most-Four-September-25-2026.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Generalized-Star-Height-at-Most-Three-September-25-2026/article.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "Generalized star height measures the nesting of Kleene stars in regular expressions that also allow Boolean operations. The formalization proves that every regular language over a finite alphabet has a generalized expression over the same…",
+        "The formalization proves that every regular language over a finite alphabet has a generalized regular expression over that same alphabet with star height at most three. Generalized expressions allow Boolean operations as well as…",
+        "Generalized star height measures the nesting of Kleene stars in regular expressions that also allow Boolean operations. The formalization proves that every regular language over a finite alphabet has a generalized regular expression over…"
+      ],
+      "base_toolkit_mapping": [
+        "M07",
+        "M12",
+        "M13"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 8,
+      "doc": "lean/docs/350.md",
+      "family_id": "350",
+      "title_line": "# Yau’s nodal bounds: surfaces and higher dimensions",
+      "doc_sha256": "a3484bd0311876df2c3281c37975500fc6a5ddf9b51916c624d6b0ede418c1ea",
+      "doc_bytes": 2479,
+      "doc_lines": 23,
+      "prior_cev_score": 0.7675,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 2,
+      "pdfs_missing_from_yaml": 1,
+      "unique_pdf_count": 3,
+      "matrix_counts": {
+        "YC": 2,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Sharp-nodal-length-on-smooth-surfaces-September-23-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "Yau's nodal-set conjecture predicts nodal size of order $\\sqrt\\lambda$ for Laplace eigenfunctions of eigenvalue $\\lambda$. The formalization proves the upper bound on every fixed smooth closed connected Riemannian surface: there is a…",
+        "The formalized results contradict Yau's proposed $O(\\sqrt\\lambda)$ upper bound for nodal measure in dimensions three and four. On $S^3$, every prescribed smooth neighborhood of the round metric contains one fixed smooth metric with an…",
+        "Yau's nodal upper-bound conjecture predicts that the nodal measure of an eigenfunction is bounded by a constant times the square root of its eigenvalue. The formalized counterexample fixes one smooth metric on $S^4\\times S^1$ and a…"
+      ],
+      "base_toolkit_mapping": [
+        "M11",
+        "M16"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 9,
+      "doc": "lean/docs/052.md",
+      "family_id": "052",
+      "title_line": "# Tangent splittings and product decompositions",
+      "doc_sha256": "af28bd08cd595238706e7d9bb314b4b86cdb29f65eb60f5c71edda2b2f72ad1c",
+      "doc_bytes": 1981,
+      "doc_lines": 21,
+      "prior_cev_score": 0.7375,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 1,
+      "pdfs_missing_from_yaml": 1,
+      "unique_pdf_count": 2,
+      "matrix_counts": {
+        "YC": 1,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Integrability-of-split-tangent-bundles-on-rationally-connected-manifolds-September-23-2026/main.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "The splitting question asks whether a holomorphic decomposition of the tangent bundle comes from a product decomposition of the universal cover. The formalized result gives an affirmative answer for a compact connected Kähler manifold…",
+        "Both integrability assumptions are required. Automatic integrability and the paper's additional corollaries are not included.",
+        "The formalization proves integrability of both summands in a holomorphic splitting of the tangent bundle of a rationally connected projective manifold. More precisely, for a compact connected complex manifold of dimension at least two with…"
+      ],
+      "base_toolkit_mapping": [
+        "M10",
+        "M11",
+        "M16"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 10,
+      "doc": "lean/docs/113.md",
+      "family_id": "113",
+      "title_line": "# Approximate counting and entropy of perfect matchings",
+      "doc_sha256": "988234abb376528ffa180cd07778d5349ed15190b9d21c961117dd9d011c7e00",
+      "doc_bytes": 2781,
+      "doc_lines": 27,
+      "prior_cev_score": 0.7375,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 1,
+      "pdfs_missing_from_yaml": 1,
+      "unique_pdf_count": 2,
+      "matrix_counts": {
+        "YC": 1,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/Entropy-and-Face-Dimension-of-the-Perfect-Matching-Polytope-September-23-2026/main.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "The formalization gives a fully polynomial randomized approximation scheme for counting perfect matchings in every finite simple undirected graph. For rational $0<\\varepsilon<1$ and $0<\\delta<1/2$, it returns a nonnegative rational…",
+        "The algorithm is a fixed finite-alphabet randomized machine. Its worst-case running time is polynomial in the binary input length, $\\varepsilon^{-1}$, and $\\log(\\delta^{-1})$, including on unsuccessful random tapes.",
+        "For feasible edge marginals $x$ of perfect matchings in a loopless multigraph on $2m$ vertices, let $F(x)=-\\sum_e x_e\\log x_e$, $B(x)=-\\sum_e(1-x_e)\\log(1-x_e)$, and let $H(x)$ be the maximum entropy of a matching law with those marginals.…",
+        "A further statement identifies the exact face obtained by expanding a degree-three vertex into a triangle and shows that minimal faces are carried to minimal faces by the expansion. The paper's sharp global face-dimension bound is not part…"
+      ],
+      "base_toolkit_mapping": [
+        "M02",
+        "M04",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 11,
+      "doc": "lean/docs/157.md",
+      "family_id": "157",
+      "title_line": "# Graph coloring, clique minors, and Colin de Verdière invariants",
+      "doc_sha256": "67c9ebeee4d8afcc735c40f2b9b3e018cd713270dad245777d061db491228fe1",
+      "doc_bytes": 1679,
+      "doc_lines": 21,
+      "prior_cev_score": 0.7375,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 1,
+      "pdfs_missing_from_yaml": 1,
+      "unique_pdf_count": 2,
+      "matrix_counts": {
+        "YC": 1,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/A-linear-list-coloring-bound-in-terms-of-the-Hadwiger-number-September-23-2026/paper.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "Hadwiger's conjecture predicts $\\chi(G)\\le h(G)$ for every finite graph, where $h(G)$ is the largest clique-minor order. The formalization constructs arbitrarily large finite simple counterexamples with independence number at most two. For…",
+        "This disproves the ordinary chromatic form. The paper's fractional-chromatic strengthening and the Colin de Verdière consequence are outside this selected statement.",
+        "The Linear List Hadwiger conjecture asks for a universal linear bound on list chromatic number in terms of clique-minor size. The formalization proves that there is one integer $C\\ge1$ such that every finite nonempty simple graph $G$…"
+      ],
+      "base_toolkit_mapping": [
+        "M02",
+        "M04",
+        "M16"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 12,
+      "doc": "lean/docs/266.md",
+      "family_id": "266",
+      "title_line": "# Exactly three mutually unbiased bases in dimension six",
+      "doc_sha256": "3141714e25026b26a4028e27ee001e70295310bad4290b5a8f7c9fd546e8a174",
+      "doc_bytes": 2093,
+      "doc_lines": 23,
+      "prior_cev_score": 0.7375,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 0,
+      "pdfs_missing_from_yaml": 2,
+      "unique_pdf_count": 2,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 2,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026/Exact-Fourier-certificates-for-complex-Hadamard-matrices-of-order-six-September-24-2026.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The paper claims that at most three mutually unbiased orthonormal bases exist in $\\mathbb C^6$. The linked formalization proves a weaker family bound: every family in its mutually unbiased bases model has at most five members. It also…",
+        "The selected statement does not establish the paper's upper bound of three or its computer-assisted exclusion of four arbitrary bases.",
+        "The linked formalization proves a cancellation lemma used in the order-six complex Hadamard analysis. Let $H$ and its entrywise square both be complex Hadamard matrices, and fix two distinct rows. If the cubes of their six entrywise ratios…",
+        "This is a supporting Fourier cancellation statement. The paper's full character-sum vanishing theorem and its mutually unbiased bases bound are outside this selected statement."
+      ],
+      "base_toolkit_mapping": [
+        "M06",
+        "M15",
+        "M31"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 13,
+      "doc": "lean/docs/269.md",
+      "family_id": "269",
+      "title_line": "# Uniform Laughlin gap and stability under bounded scalar disorder",
+      "doc_sha256": "f229913f83b805504a4c437efbd58e108884132bcdad4d2fe2f0fc237eb58463",
+      "doc_bytes": 2334,
+      "doc_lines": 25,
+      "prior_cev_score": 0.7375,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 1,
+      "pdfs_missing_from_yaml": 1,
+      "unique_pdf_count": 2,
+      "matrix_counts": {
+        "YC": 1,
+        "-C": 1,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/uniform-stability-spherical-laughlin-gap.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The linked formalization proves the uniform unperturbed gap estimate used in the paper's stability argument for the fermionic Laughlin state at filling $1/3$ on the sphere. At flux $q=3(N-1)$ and all sufficiently large particle numbers…",
+        "This selected statement is the unperturbed Fock-space inequality. Stability under projected one-body potentials and uniqueness of the perturbed ground state are outside it.",
+        "The Laughlin spectral-gap problem asks for a positive gap that remains uniform as the system grows. The formalization includes the finite spherical $V_1$ bound of $1/100$ above the Laughlin state at flux $3(N-1)$ for all sufficiently large…",
+        "For the untruncated planar model, the formalization proves the corresponding inequality at the endpoint $\\gamma_*$ on every homogeneous particle sector. These statements use coefficient one for each pair projector."
+      ],
+      "base_toolkit_mapping": [
+        "M05",
+        "M06",
+        "M15"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 14,
+      "doc": "lean/docs/281.md",
+      "family_id": "281",
+      "title_line": "# QAOA attains the SK optimum in the thermodynamic-first limit",
+      "doc_sha256": "244155dd6e7310ab65b1b4ec342c499149057fe90ae0aba8340a0c5bd656a072",
+      "doc_bytes": 2330,
+      "doc_lines": 23,
+      "prior_cev_score": 0.7375,
+      "triage_bucket": "HIGH_VALUE_SCOPE_DIFF_QUEUE",
+      "yaml_pdf_count": 0,
+      "pdfs_missing_from_yaml": 2,
+      "unique_pdf_count": 2,
+      "matrix_counts": {
+        "YC": 0,
+        "-C": 2,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/Full-support-of-the-zero-temperature-Sherrington-Kirkpatrick-order-parameter-September-27-2026/main.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        },
+        {
+          "path": "preprints/QAOA-attains-the-SK-ground-state-energy-in-the-thermodynamic-first-limit-September-25-2026/QAOA-attains-the-SK-ground-state-energy-in-the-thermodynamic-first-limit-September-25-2026.pdf",
+          "in_yaml": false,
+          "in_contents": true,
+          "matrix_code": "-C"
+        }
+      ],
+      "scope_excerpts": [
+        "The linked formalization supplies variational identities for the Gaussian zero-field Sherrington–Kirkpatrick ground-state energy used in the paper's QAOA argument. Conditional on an admissible Parisi minimizer and its associated diffusion…",
+        "It also proves convergence of finite Gaussian coefficient sums to the curvature integral, which approaches the ground-state value as the terminal time tends to one. The selected statement covers these value and approximation results; it…",
+        "The formalization proves that every admissible integrable minimizer of the zero-temperature Parisi functional for the pure zero-field Sherrington–Kirkpatrick model has full relative Stieltjes support on $[0,1)$. Equivalently, the order…",
+        "The statement also constructs the associated diffusion and proves its selected self-consistency moment identities. It is conditional on the order parameter being a minimizer and does not separately assert existence of a minimizer."
+      ],
+      "base_toolkit_mapping": [
+        "M06",
+        "M17"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    },
+    {
+      "queue_rank": 15,
+      "doc": "lean/docs/379.md",
+      "family_id": "379",
+      "title_line": "# Euclidean tensor geometry and its applications to complexity and combinatorics",
+      "doc_sha256": "46db2c1905f4687a732cba2eb11f50777fb5b64aefc99b9f5a3b4824cb7e1a8c",
+      "doc_bytes": 9679,
+      "doc_lines": 94,
+      "prior_cev_score": 0.735,
+      "triage_bucket": "COMPACT_COVERAGE_CHECK",
+      "yaml_pdf_count": 7,
+      "pdfs_missing_from_yaml": 0,
+      "unique_pdf_count": 7,
+      "matrix_counts": {
+        "YC": 7,
+        "-C": 0,
+        "Y-": 0,
+        "--": 0
+      },
+      "pdfs": [
+        {
+          "path": "preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        },
+        {
+          "path": "preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+          "in_yaml": true,
+          "in_contents": true,
+          "matrix_code": "YC"
+        }
+      ],
+      "scope_excerpts": [
+        "Over every field, Lean constructs prices for tensors whose indices lie at sites in Euclidean space of any finite dimension. A bit shared by two sites costs their distance. On a finite-dimensional convex Euclidean chart in a CAT(0) space…",
+        "\\mathrm{VF}(F)\\subsetneq\\mathrm{VBP}(F)\\subsetneq\\mathrm{VP}(F)\\subsetneq\\mathrm{VNP}(F).",
+        "In all four classes, the number of variables and the total degree are polynomially bounded in the family index. VF, VBP, and VP use polynomial-size arithmetic formulas, branching programs with affine-linear edge labels, and exact circuits…",
+        "Lean proves the three separations using state sums on paths, complete binary trees, and square grids, respectively. For the square-grid family, Lean rules out polynomial-size degree-component border circuits. The paper’s explicit…"
+      ],
+      "base_toolkit_mapping": [
+        "M01",
+        "M04",
+        "M25"
+      ],
+      "formalized_in": [],
+      "queued_for": [
+        "M34 (Cycle 7 candidate — subject to scope review)"
+      ],
+      "points_weight": 0.0
+    }
+  ],
+  "honest_note": "Queue #6-#15 live read-only audit of mathpy lean/docs/*.md cross-referenced against lean/formalization.yaml (Y, 199 slugs) and CONTENTS.md (C, 748 slugs via balanced-paren regex capturing CAT(0)) at pinned SHA; formalized_in is [] for all 10 (none yet formalized in M33; 281.md maps to base M06/M17, related to 227.md SK model in M33), queued_for M34 candidate review. points_weight strictly 0.0.",
+  "receipt_sha256": "75a29b4cc12d04586ba422d681b68d6270d0dc60592fdd7ef71f8b2d3bcdb86a"
+}

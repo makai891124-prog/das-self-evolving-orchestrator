@@ -1,0 +1,66 @@
+{
+  "schema": "phase15_5agent_adversarial_audit.v1",
+  "cycle": 6,
+  "phase": 15,
+  "points_weight": 0.0,
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "round1_summary": "4/5 PASS (1 FAIL: #4 had 2 Moderate findings, both fixed before Round 2)",
+  "overall_verdict": "PASS",
+  "packed_benchmark_receipt_sha256": "aa089d0ab40ec5d7f3f83ab75a33ccbeb5ce592535eaa84cacd76071dd2f39f0",
+  "mathpy_next10_receipt_sha256": "75a29b4cc12d04586ba422d681b68d6270d0dc60592fdd7ef71f8b2d3bcdb86a",
+  "drift_29repo_receipt_sha256": "03b21371089cfd910b3a548736a5ef878baf2017051a5af9776cd50c78db01cf",
+  "agents": [
+    {
+      "agent_id": "#1",
+      "role": "Lean 4.36.0 Kernel & Axiom Purity",
+      "conversation_id": "145d008a10703d9a1b3c38ac6606fa31",
+      "round1_verdict": "PASS (0 Critical, 0 Moderate, 5 Minor)",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "29 Lean files, 0 imports, 202 M19 axiom lines, 124 M24-M33 literal [], 135 overall literal [], 13/13 M33 literal [], 61 jobs, leanchecker --fresh M08/M19 exit 0, 0 sorryAx/forbidden tokens; 3 docstring minors cleaned up post-R1 and verified via rebuild + leanchecker",
+      "final_verdict": "PASS (R1; 0 Critical, 0 Moderate; minors fixed post-R1 where noted)"
+    },
+    {
+      "agent_id": "#2",
+      "role": "Pure Math & Theorem Strength Breaker",
+      "conversation_id": "2c4694553e3f9678cf8bfc4a627b0137",
+      "round1_verdict": "PASS (0 Critical, 0 Moderate, 8 Minor)",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "All 13 M33 theorems verified mathematically valid & non-vacuous (CD3 Teichmuller Moufang universal, Vec_n/Mat_n arbitrary n, mathpy 140/238/227/376 finite cores, all-m half-int FSG Abel, inhomogeneous Markov envelope, all-n>=2 Mahler); docstring precision minors cleaned up",
+      "final_verdict": "PASS (R1; 0 Critical, 0 Moderate; minors fixed post-R1 where noted)"
+    },
+    {
+      "agent_id": "#3",
+      "role": "Python Engines, Streaming & Input Guards",
+      "conversation_id": "0c2ed43b7f269c3c3865a0abb20f4be9",
+      "round1_verdict": "PASS (0 Critical, 0 Moderate, 5 Minor)",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "Exact int/bool/tuple/list guards in M33 engine (plus post-R1 length caps weights<=256, swaps<=1024), strict validation & sorted deps in relabel_dag_shuffled_names, 65/65 toolkit tests OK post-fix, Phase 15 cycle tests OK",
+      "final_verdict": "PASS (R1; 0 Critical, 0 Moderate; minors fixed post-R1 where noted)"
+    },
+    {
+      "agent_id": "#4",
+      "role": "mathpy Queue #6-#15, 29-Repo Drift & Epistemic Honesty",
+      "conversation_id": "d1465c2959e9ec921976c34b4d99e7b8",
+      "round1_verdict": "FAIL (0 Critical, 2 Moderate, 5 Minor: CAT(0) regex regressed contents_pdf_count 747 vs 748; missing automated same-model AI review disclosure)",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "Balanced-paren CAT(0) regex restored yaml_pdf_count=199 & contents_pdf_count=748, 28 PDFs (13 YC / 15 -C / 0 Y- / 0 --), formalized_in=[], 281.md mapping ['M06','M17'], word-boundary trimmed excerpts, 16/16 rows x 9 numeric cols exact vs JSON, points_weight==0.0, automated same-model AI review disclosed across reports & READMEs, ledger 43 entries untouched",
+      "final_verdict": "PASS (R2 re-check; 0 Critical, 0 Moderate, 1 non-blocking Minor)"
+    },
+    {
+      "agent_id": "#5",
+      "role": "Hygiene, Secrets, Branches & PR Readiness",
+      "conversation_id": "355e2a31873e3713725d0aedc044e418",
+      "round1_verdict": "PASS (0 Critical, 0 Moderate, 4 Minor: flagged merged toolkit PR #6 & orchestrator PR #5 requiring rebase onto origin/main before PR #7/#6)",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "PYC_COUNT=0, scan_repo_hygiene clean=true, 0 secret/path hits, protected repos (goldbach-proofs, finite-simple-group-obstruction-forcing) and ledger untouched; flagged already-merged toolkit PR #6 & orchestrator PR #5",
+      "final_verdict": "PASS (R1; 0 Critical, 0 Moderate; minors fixed post-R1 where noted)"
+    }
+  ],
+  "final_summary": "5/5 PASS (0 Critical, 0 Moderate; R1 4/5 PASS, #4 R2 PASS)",
+  "receipt_sha256": "96dac70f7fca6d561d24781f11f687aad2c67c2e1b82b124c39539fed2350a73"
+}
