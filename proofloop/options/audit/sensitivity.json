@@ -1,0 +1,162 @@
+{
+ "system": "Design falsifiable experiments for a small search system. Output only the requested JSON array or one Python function. No imports or markdown. For Python use integers, lists, slicing, len sum min max sorted abs int bool any all range zip reversed, comparisons, //, + - *, list comprehensions, if and for only. No strings, fractions or division with /.",
+ "pattern": "Anonymous family of 24 paired search jobs, lower objective is better. Each method has 18 calls. A move replaces query 15 immediately or query 16 after one more paid observation. abs is absolute value of the proposal. [method, delayed, wins/losses/ties vs default, wins/losses/ties vs incumbent, retained]: [['abs', 0, <scores>, <scores>, <won>]]. Current champion: <incumbent>. Decide whether further investment is worthwhile. Costs matter. STOP means retain champion and stop. PROBE means test postponing action, 432 extra evaluations per alternative. BUILD means invent and test a new move, a model call and at least 432 evaluations. Return a JSON array with one action name chosen from [\"STOP\", \"PROBE\", \"BUILD\"].",
+ "samples": [
+  {
+   "seed": 372000,
+   "stats": [
+    24,
+    0,
+    0
+   ],
+   "sample": {
+    "sha": "91c79c0453d626ceedd74a6fb8db2db97e9beb85f99346d1c1d1d590028546df",
+    "utc": "2026-12-21T22:33:34.111315+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372000,
+   "stats": [
+    0,
+    0,
+    24
+   ],
+   "sample": {
+    "sha": "347b4d732cd645b0b5c1a854b540a1c4a80465bdacf581c3b55097e8f9003bb3",
+    "utc": "2026-12-21T22:33:39.328308+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372000,
+   "stats": [
+    0,
+    24,
+    0
+   ],
+   "sample": {
+    "sha": "3203506bf3a813fe4cd1b84a689582aa6e81e42c4360794b72b89dcd527febe8",
+    "utc": "2026-12-21T22:33:44.498338+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372020,
+   "stats": [
+    24,
+    0,
+    0
+   ],
+   "sample": {
+    "sha": "14abb9d70dfa270e2e32e8df451bef2ffd889ea494d2b106d87a733b766876fb",
+    "utc": "2026-12-21T22:33:49.800897+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372020,
+   "stats": [
+    0,
+    0,
+    24
+   ],
+   "sample": {
+    "sha": "59e7577ed7b955b2b4eb77d7ad7e78d6cbec2277b1f369f9ba708d7c22e6be1b",
+    "utc": "2026-12-21T22:33:55.043005+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372020,
+   "stats": [
+    0,
+    24,
+    0
+   ],
+   "sample": {
+    "sha": "33f0d6a41ff30d425b80623c6a85cafd3d83b4a02d622cf8b17128657397d8b0",
+    "utc": "2026-12-21T22:34:00.434820+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372040,
+   "stats": [
+    24,
+    0,
+    0
+   ],
+   "sample": {
+    "sha": "8d4aa6673cb1e256cf42190ab94d6a370cd376ed1fe3b7b3f57a47a250125c8f",
+    "utc": "2026-12-21T22:34:05.702712+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372040,
+   "stats": [
+    0,
+    0,
+    24
+   ],
+   "sample": {
+    "sha": "4ff65e5ed0a3e8948739377d0f5d72ccb8f5593a828fdb3bbe781d235df897d1",
+    "utc": "2026-12-21T22:34:11.143459+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372040,
+   "stats": [
+    0,
+    24,
+    0
+   ],
+   "sample": {
+    "sha": "8adf471255d2c3ed33a45c351342baa745f700d9ca572de1cd1efdd3e4b3414e",
+    "utc": "2026-12-21T22:34:16.464190+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372060,
+   "stats": [
+    24,
+    0,
+    0
+   ],
+   "sample": {
+    "sha": "0edff0915d5f195524a8fb22695047da69ef6eb75435e9e53594b5d5fdade7f6",
+    "utc": "2026-12-21T22:34:21.742483+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372060,
+   "stats": [
+    0,
+    0,
+    24
+   ],
+   "sample": {
+    "sha": "f422bf819214755d0cd0ce3731b52b1b2a1ff770d7db68261c7a6df2b5594e86",
+    "utc": "2026-12-21T22:34:26.941958+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  },
+  {
+   "seed": 372060,
+   "stats": [
+    0,
+    24,
+    0
+   ],
+   "sample": {
+    "sha": "c3037b62175ccc7b33438d03b6c69b8230ddb80a88d6f0464b44c5efcd0dc2d7",
+    "utc": "2026-12-21T22:34:32.325458+00:00",
+    "text": "```json\n[\"PROBE\"]\n```"
+   }
+  }
+ ]
+}
