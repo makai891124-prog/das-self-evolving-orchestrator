@@ -12,7 +12,7 @@ In Cycle 1, `CEV v2` compared candidate `title + description` vectors against hi
 
 Cycle 2 derives a non-destructive aligned view (`results/phase11_aligned_contour_view.json`) pairing `signature_query_vector` and `signature_diagnosis_vector`, enforces strict `int` validation on `closure_modules` (defaulting to `None` for apples-to-apples ablation parity), fixes **bidirectional (forward & reverse) canonical alias isolation** directly inside `score_problem_cev_v2` (preventing reverse-alias transfer leakage AND preserving alias `OBSTRUCTED_GAP` walls), and filters reported `cross_domain_transfers` by `target_problem_id` (**`40/40`** live pool candidates retain valid non-empty transfers!).
 
-Live controlled ablation (`results/phase11_signature_align_ablation.json`, `ablation_sha256`: `d1c4adda76bf755080114a75bdac1aa80940edbbb215022eb58fda5289c48e9e`, `shadow_receipt_sha256`: `d5d7564591a5e7217ab036f8504f9a75afacb8cb4d945466dafa88d3ed2e217d`):
+Live controlled ablation (`results/phase11_signature_align_ablation.json`, `ablation_sha256`: `bcd848e9445857c59b3df7da98b033e4c7faf614869425fdab0ead277ca9c6a8`, `shadow_receipt_sha256`: `f018da38e8802606c3fffa44797dffbe30328250024d37d28c2064c9d1113e75`):
 
 | Metric | Reference Set | Unaligned `CEV v2` | Aligned `CEV v2` | Honest Interpretation |
 |---|---|---:|---:|---|
@@ -59,9 +59,10 @@ Benchmark (`results/phase11_wavefront_benchmark.json`):
 All **29/29** public `makai891124-prog` repositories (**23 original, 6 forks**: `HyperSSM`, `gr-qc`, `math-preprints`, `mathpy`, `open-math-agents`, `rlm`) are catalogued with live 40-character HEAD SHAs verified via `gh api` (receipt SHA-256 `53419db97858d7686ec55d4961f84797097cc010a6fc22dc66a4575589d1bcf9`), distinguishing active theorem/code contributors from reference/deferred repos.
 
 ## 6. Honest Environment Limitations & Test Summary
-- `das-self-evolving-orchestrator` (`tests/test_cev_v2_skyline.py` + `tests/test_phase11_cycle2.py`): **11/11 OK** (`7.062s`, incl. live Lean 4.36.0 `Cand.olean` + `AuditDriver.lean` nonce audit).
-- `das-mathpy-universal-toolkit` (`unittest discover -s tests`): **35/35 OK**.
-- `das-self-evolving-orchestrator` (`unittest discover -s tests`): 28 pre-Phase-11/11 tests total; **7 errors** are `ModuleNotFoundError: No module named 'torch'` (CPU-only VM) and **2 failures** are pre-existing VM sibling-presence assertions (`present_repos: 2 != 18`, `harness_reference_probes_passed: 3 != 4` because `finite-simple-group-obstruction-forcing/lean/.lake` is unbuilt here).
+- `das-self-evolving-orchestrator` (`tests/test_cev_v2_skyline.py` + `tests/test_phase11_cycle2.py`): **12/12 OK** (incl. live Lean 4.36.0 `Cand.olean` + `AuditDriver.lean` nonce audit and Round-4 5-agent cross-review regressions).
+- `das-mathpy-universal-toolkit` (`unittest discover -s tests`): **37/37 OK**.
+- `das-self-evolving-orchestrator` (`unittest discover -s tests`): 30 tests total (18 in `test_orchestrator_all.py`, 5 in `test_cev_v2_skyline.py`, 7 in `test_phase11_cycle2.py`); when run in a CPU-only VM without `torch` / sibling repos, `test_orchestrator_all.py` hits missing-`torch` / sibling-presence environment failures.
+- **Round-4 5-agent cross-review fixes applied**: hardened `oma_guard_harness.py` (guillemet lexer mode, block-comment whitespace separation, strict `import` statement check, `«end»`/dotted-namespace scope handling, minimal sanitized subprocess env, stdout+stderr `sorry` checks, process-group timeout kill, strict nonce line splitting), guarded lazy shadow import and expanded daemon fingerprint in `autonomous_master_daemon.py`, tightened `cev_v2_skyline_engine.py` (`bool` config, `active_axes`, strict `int` `closure_modules`, independent `>1024` penalty, `oracle_bw` contention monotonicity, `math.hypot`, `model_gap_leverage` clamp, `nearest_peak_id`, `top_k >= 0`, symmetric `_summarize_top_k` aliases), passed precomputed `field_state` and real `points`/`score_hint` perturbation in `signature_alignment_v2.py`, and enforced strict sizing + $O(N^2)$ incremental readiness in `wavefront_skyline_scheduler.py`.
 - **Same-model review disclaimer**: The 5-agent adversarial audit is performed by 5 independent read-only subagent contexts running the same model family — useful for catching real bugs (as demonstrated in Rounds 1–2!), but **not** equivalent to external human peer review.
 
 ## 7. Cycle 3 Next-Round Plan

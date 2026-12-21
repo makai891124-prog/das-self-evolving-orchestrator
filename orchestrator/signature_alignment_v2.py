@@ -31,6 +31,7 @@ from orchestrator.cev_v2_skyline_engine import (
     _cosine,
     _parse_valid_sig_vec,
     _unit_vec as _unit_norm,
+    compute_peak_field_state,
     score_problem_cev_v2,
 )
 from orchestrator.gap_contour_transfer_engine import (
@@ -110,7 +111,8 @@ def build_aligned_card_vectors(card: Mapping[str, Any]) -> Dict[str, Any]:
         lean_statement=lean_stmt,
         top_k=5,
     )
-    d_vec = [float(x) for x in d_mapped["signature"]["vector"]]
+    raw_d_vec = [float(x) for x in d_mapped["signature"]["vector"]]
+    d_vec = _unit_norm(raw_d_vec) if any(x != 0.0 for x in raw_d_vec) else raw_d_vec
 
     stored_vec = _parse_valid_sig_vec(card.get("signature_vector"))
     drift_stored_vs_query: Optional[float] = None
@@ -203,6 +205,7 @@ def score_and_rank_aligned_shadow(
 
     view = build_aligned_ledger_view(ledger_cards)
     aligned_ledger = view["aligned_ledger_for_cev"]
+    aligned_field_state = compute_peak_field_state(aligned_ledger)
 
     scored: List[Dict[str, Any]] = []
     for cand in candidates:
@@ -213,11 +216,11 @@ def score_and_rank_aligned_shadow(
             cand_eval["closure_modules"] = _require_strict_int_modules(cand_eval["closure_modules"])
         elif mod_count is not None:
             cand_eval["closure_modules"] = mod_count
-        # Pass the full aligned ledger so exact/alias OBSTRUCTED_GAP walls and proved peaks stay intact;
-        # `score_problem_cev_v2` excludes the full bidirectional alias family from transfer credits.
+        # Pass precomputed field_state so scoring is O(|C| + |L|) instead of O(|C| * |L|).
         res = score_problem_cev_v2(
             cand_eval,
             ledger_cards=aligned_ledger,
+            field_state=aligned_field_state,
             config=cfg,
         )
         # Double-check reverse-alias isolation on reported transfer target cards (target_problem_id!).
@@ -369,8 +372,16 @@ def run_signature_alignment_ablation(
     unaligned_clone = next(r for r in unaligned_scores if r["problem_id"] == exact_wall_clone["problem_id"])
     aligned_clone = next(r for r in aligned_scores if r["problem_id"] == exact_wall_clone["problem_id"])
 
-    # Points perturbation invariance check (0 <-> 10^9)
-    perturbed_pool = [dict(c, points_metadata_only=10**9 if i % 2 == 0 else -10**9) for i, c in enumerate(eval_pool)]
+    # Points perturbation invariance check (0 <-> 10^9) across real `points`, `score_hint`, and metadata keys
+    perturbed_pool = [
+        dict(
+            c,
+            points=10**9 if i % 2 == 0 else -10**9,
+            score_hint=float("inf") if i % 2 == 0 else float("nan"),
+            points_metadata_only=10**9 if i % 2 == 0 else -10**9,
+        )
+        for i, c in enumerate(eval_pool)
+    ]
     pert_res = score_and_rank_aligned_shadow(perturbed_pool, ledger_cards=ledger_cards)
     max_delta = max(
         abs(float(a["cev_v2_score"]) - float(b["cev_v2_score"]))

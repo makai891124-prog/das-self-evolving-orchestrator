@@ -18,11 +18,13 @@ from __future__ import annotations
 import hashlib
 import json
 import threading
+from collections import deque
 from dataclasses import dataclass
-from typing import Any, Dict, List, Mapping, Set, Tuple
+from typing import Any, Deque, Dict, List, Mapping, Optional, Set, Tuple
 
 from orchestrator.wavefront_skyline_scheduler import (
     _validate_dag,
+    compute_hasse_redundant_edges,
     naive_lex_topo_pack,
     wavefront_skyline_pack,
 )
@@ -43,13 +45,17 @@ class _Reservation:
 class AtomicBudgetLedger:
     """Thread-safe atomic reservation ledger enforcing `spent + reserved <= budget`."""
 
-    def __init__(self, budget: int) -> None:
+    def __init__(self, budget: int, *, max_history: Optional[int] = None) -> None:
         self._budget = _require_nonneg_int(budget, "budget")
+        if max_history is not None:
+            _require_nonneg_int(max_history, "max_history")
         self._spent = 0
         self._reserved = 0
         self._lock = threading.Lock()
         self._reservations: Dict[str, _Reservation] = {}
-        self._history: List[Dict[str, Any]] = []
+        self._history: List[Dict[str, Any]] | Deque[Dict[str, Any]] = (
+            deque(maxlen=max_history) if max_history is not None else []
+        )
 
     @property
     def budget(self) -> int:
@@ -68,8 +74,8 @@ class AtomicBudgetLedger:
     def reserve(self, token_id: str, cost: int) -> bool:
         """Atomically reserve `cost` units if `spent + reserved + cost <= budget`."""
         c = _require_nonneg_int(cost, "cost")
-        if type(token_id) is not str or not token_id.strip():
-            raise ValueError("token_id must be a non-empty non-whitespace string")
+        if type(token_id) is not str or not token_id or token_id != token_id.strip():
+            raise ValueError("token_id must be a non-empty string without leading/trailing whitespace")
         with self._lock:
             if token_id in self._reservations:
                 raise ValueError(f"Duplicate reservation token_id: {token_id!r}")
@@ -85,27 +91,31 @@ class AtomicBudgetLedger:
             )
             return True
 
+    def _settle_locked(self, token_id: str, actual: int, *, op: str) -> None:
+        rec = self._reservations.get(token_id)
+        if rec is None or rec.settled:
+            raise KeyError(f"Active reservation not found: {token_id!r}")
+        if actual > rec.amount:
+            raise ValueError(
+                f"Settlement actual ({actual}) exceeds reserved amount ({rec.amount}) for {token_id!r}"
+            )
+        rec.settled = True
+        self._reserved -= rec.amount
+        self._spent += actual
+        self._history.append(
+            {"op": op, "token_id": token_id, "reserved_cost": rec.amount, "actual": actual, "spent": self._spent, "reserved": self._reserved}
+        )
+
     def settle(self, token_id: str, actual: int) -> None:
         """Settle an active reservation with `0 <= actual <= reserved_cost`."""
         act = _require_nonneg_int(actual, "actual")
         with self._lock:
-            rec = self._reservations.get(token_id)
-            if rec is None or rec.settled:
-                raise KeyError(f"Active reservation not found: {token_id!r}")
-            if act > rec.amount:
-                raise ValueError(
-                    f"Settlement actual ({act}) exceeds reserved amount ({rec.amount}) for {token_id!r}"
-                )
-            rec.settled = True
-            self._reserved -= rec.amount
-            self._spent += act
-            self._history.append(
-                {"op": "settle", "token_id": token_id, "reserved_cost": rec.amount, "actual": act, "spent": self._spent, "reserved": self._reserved}
-            )
+            self._settle_locked(token_id, act, op="settle")
 
     def release(self, token_id: str) -> None:
         """Cancel an unsettled reservation and return its reserved budget immediately."""
-        self.settle(token_id, 0)
+        with self._lock:
+            self._settle_locked(token_id, 0, op="release")
 
     def audit_log(self) -> List[Dict[str, Any]]:
         with self._lock:
@@ -150,10 +160,19 @@ def simulate_streaming_wavefront_liveness(
     for u, sz in sizes.items():
         if type(sz) is not int or sz < 0:
             raise ValueError(f"Node size for {u!r} must be a non-negative exact int (bool rejected), got {sz!r}")
-    nodes, dep_map, _ = _validate_dag(deps, sizes)
+    nodes, dep_map, _, node_size = _validate_dag(deps, sizes)
     node_set = set(nodes)
-    node_size = {u: int(sizes.get(u, 0)) for u in nodes}
-    chunks: List[List[str]] = [list(c) for c in packing["chunks"]]
+    raw_chunks = packing["chunks"]
+    if not isinstance(raw_chunks, (list, tuple)):
+        raise ValueError("packing['chunks'] must be a list or tuple of chunks")
+    chunks: List[List[str]] = []
+    for idx, ch in enumerate(raw_chunks):
+        if not isinstance(ch, (list, tuple)):
+            raise ValueError(f"Chunk {idx} must be a list or tuple of node IDs, got {type(ch).__name__}")
+        ch_list = list(ch)
+        if not ch_list:
+            raise ValueError(f"Chunk {idx} must be non-empty")
+        chunks.append(ch_list)
 
     owner: Dict[str, str] = {}
     chunk_bytes: Dict[str, int] = {}
@@ -181,23 +200,10 @@ def simulate_streaming_wavefront_liveness(
                 chunk_deps[cu].add(cd)
                 chunk_rdeps[cd].add(cu)
 
-    # Validate chunk DAG acyclicity and compute exact transitive-reduction Hasse edge count
-    _validate_dag({c: sorted(ds) for c, ds in chunk_deps.items()}, chunk_bytes)
+    # Validate chunk DAG acyclicity and compute exact transitive-reduction Hasse edge count iteratively
+    redundant_edges = compute_hasse_redundant_edges(chunk_deps)
     cids = [f"chunk_{i:02d}" for i in range(len(chunks))]
-    ancestors: Dict[str, Set[str]] = {}
-    def _get_anc(cid: str) -> Set[str]:
-        if cid not in ancestors:
-            acc: Set[str] = set()
-            for p in chunk_deps[cid]:
-                acc.add(p)
-                acc.update(_get_anc(p))
-            ancestors[cid] = acc
-        return ancestors[cid]
-    minimal_hasse_edges = 0
-    for cid in cids:
-        for p in chunk_deps[cid]:
-            if not any(p in _get_anc(other) for other in chunk_deps[cid] if other != p):
-                minimal_hasse_edges += 1
+    minimal_hasse_edges = sum(len(ds) for ds in chunk_deps.values()) - len(redundant_edges)
 
     seen_order: Set[str] = set()
     packing_order_valid = True
@@ -268,8 +274,10 @@ def simulate_streaming_wavefront_liveness(
             }
         )
 
-    assert resident_bytes == 0 and not resident, "Memory leak after final eviction"
+    if resident_bytes != 0 or resident:
+        raise RuntimeError("Memory leak after final eviction")
     total_dag_bytes = sum(node_size.values())
+    saving_pct = round(100.0 * (1.0 - peak_bytes / total_dag_bytes), 2) if total_dag_bytes > 0 else 0.0
     out = {
         "method": packing.get("method", "unknown"),
         "chunk_count": len(chunks),
@@ -278,8 +286,8 @@ def simulate_streaming_wavefront_liveness(
         "total_loaded_bytes": total_loaded,
         "peak_resident_bytes": peak_bytes,
         "mean_resident_bytes": round(sum_resident / max(1, len(order)), 2),
-        "peak_vs_full_load_ratio": round(peak_bytes / max(1, total_dag_bytes), 4),
-        "peak_ram_saving_pct": round(100.0 * (1.0 - peak_bytes / max(1, total_dag_bytes)), 2),
+        "peak_vs_full_load_ratio": round(peak_bytes / total_dag_bytes, 4) if total_dag_bytes > 0 else 0.0,
+        "peak_ram_saving_pct": saving_pct,
         "max_live_chunks": max_live_chunks,
         "eviction_events": eviction_events,
         "zero_residual_leak": bool(resident_bytes == 0 and not resident),
@@ -341,6 +349,8 @@ def build_100node_multicone_dag() -> Tuple[Dict[str, List[str]], Dict[str, int]]
 
 def run_phase12_streaming_benchmark(max_chunk_bytes: int = 12000) -> Dict[str, Any]:
     """Run controlled 100-node DAG streaming liveness + atomic budget ledger benchmark."""
+    if type(max_chunk_bytes) is not int or max_chunk_bytes <= 0:
+        raise ValueError(f"max_chunk_bytes must be a positive exact int (bool rejected), got {max_chunk_bytes!r}")
     deps, sizes = build_100node_multicone_dag()
     wf_pack = wavefront_skyline_pack(deps, sizes, max_chunk_bytes=max_chunk_bytes)
     nv_pack = naive_lex_topo_pack(deps, sizes, max_chunk_bytes=max_chunk_bytes)
@@ -355,21 +365,32 @@ def run_phase12_streaming_benchmark(max_chunk_bytes: int = 12000) -> Dict[str, A
     reserve_barrier = threading.Barrier(20, timeout=5.0)
     admitted_count = 0
     count_lock = threading.Lock()
+    worker_errors: List[BaseException] = []
 
     def _worker(idx: int) -> None:
         nonlocal admitted_count
-        admitted = conc_ledger.reserve(f"w_{idx}", 15)
-        reserve_barrier.wait()
-        if admitted:
+        try:
+            admitted = conc_ledger.reserve(f"w_{idx}", 15)
+            reserve_barrier.wait()
+            if admitted:
+                with count_lock:
+                    admitted_count += 1
+                conc_ledger.settle(f"w_{idx}", 12)
+        except BaseException as exc:
             with count_lock:
-                admitted_count += 1
-            conc_ledger.settle(f"w_{idx}", 12)
+                worker_errors.append(exc)
+            try:
+                reserve_barrier.abort()
+            except Exception:
+                pass
 
     threads = [threading.Thread(target=_worker, args=(i,)) for i in range(20)]
     for t in threads:
         t.start()
     for t in threads:
         t.join()
+    if worker_errors:
+        raise RuntimeError(f"AtomicBudgetLedger barrier benchmark failed: {worker_errors[0]!r}") from worker_errors[0]
     conc_snap = conc_ledger.snapshot()
 
     payload = {
