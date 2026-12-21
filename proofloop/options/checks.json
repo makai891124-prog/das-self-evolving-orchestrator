@@ -1,0 +1,346 @@
+{
+ "gates": {
+  "keep1": {
+   "counts": {
+    "tests": 81,
+    "keep": 40,
+    "flips": 44,
+    "takes_loss": 25
+   },
+   "first": [
+    [
+     -1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     -1
+    ]
+   ]
+  },
+  "keep3": {
+   "counts": {
+    "tests": 81,
+    "keep": 40,
+    "flips": 44,
+    "takes_loss": 25
+   },
+   "first": [
+    [
+     -1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     -1
+    ]
+   ]
+  },
+  "law0": {
+   "counts": {
+    "tests": 81,
+    "keep": 16,
+    "dominated": 1,
+    "both": 1
+   },
+   "first": null
+  },
+  "law1": {
+   "counts": {
+    "tests": 81,
+    "keep": 16,
+    "dominated": 1,
+    "both": 1
+   },
+   "first": null
+  },
+  "law2": {
+   "counts": {
+    "tests": 81,
+    "keep": 16,
+    "dominated": 1,
+    "both": 1
+   },
+   "first": null
+  },
+  "law3": {
+   "counts": {
+    "tests": 81,
+    "keep": 16,
+    "dominated": 1,
+    "both": 1
+   },
+   "first": null
+  },
+  "law4": {
+   "counts": {
+    "tests": 81,
+    "keep": 31,
+    "takes_loss": 16
+   },
+   "first": null
+  }
+ },
+ "eligible": [
+  "law4"
+ ],
+ "changes": {
+  "pivot0": {
+   "bits": [
+    [
+     2,
+     2,
+     20
+    ],
+    [
+     0,
+     0,
+     24
+    ]
+   ],
+   "bbob": [
+    [
+     8,
+     2,
+     14
+    ],
+    [
+     1,
+     3,
+     20
+    ]
+   ],
+   "cuts": [
+    [
+     1,
+     3,
+     20
+    ],
+    [
+     1,
+     1,
+     22
+    ]
+   ],
+   "routes": [
+    [
+     2,
+     10,
+     12
+    ],
+    [
+     5,
+     2,
+     17
+    ]
+   ]
+  },
+  "pivot1": {
+   "error": "ZeroDivisionError integer division or modulo by zero"
+  },
+  "pivot2": {
+   "bits": [
+    [
+     2,
+     2,
+     20
+    ],
+    [
+     0,
+     0,
+     24
+    ]
+   ],
+   "bbob": [
+    [
+     8,
+     2,
+     14
+    ],
+    [
+     1,
+     3,
+     20
+    ]
+   ],
+   "cuts": [
+    [
+     1,
+     3,
+     20
+    ],
+    [
+     1,
+     1,
+     22
+    ]
+   ],
+   "routes": [
+    [
+     2,
+     10,
+     12
+    ],
+    [
+     5,
+     2,
+     17
+    ]
+   ]
+  },
+  "pivot3": {
+   "bits": [
+    [
+     18,
+     3,
+     3
+    ],
+    [
+     21,
+     1,
+     2
+    ]
+   ],
+   "bbob": [
+    [
+     3,
+     6,
+     15
+    ],
+    [
+     0,
+     4,
+     20
+    ]
+   ],
+   "cuts": [
+    [
+     0,
+     6,
+     18
+    ],
+    [
+     0,
+     3,
+     21
+    ]
+   ],
+   "routes": [
+    [
+     1,
+     9,
+     14
+    ],
+    [
+     2,
+     5,
+     17
+    ]
+   ]
+  },
+  "pivot4": {
+   "error": "ZeroDivisionError integer division or modulo by zero"
+  }
+ },
+ "paired": [
+  [
+   "closed0",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "open0",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "closed1",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "open1",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "closed2",
+   [
+    -11,
+    1
+   ]
+  ],
+  [
+   "open2",
+   [
+    2,
+    13
+   ]
+  ],
+  [
+   "closed3",
+   [
+    -14,
+    -6
+   ]
+  ],
+  [
+   "closed4",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "closed5",
+   [
+    -13,
+    -7
+   ]
+  ],
+  [
+   "open5",
+   [
+    -7,
+    1
+   ]
+  ],
+  [
+   "pivot0",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "pivot2",
+   [
+    -4,
+    1
+   ]
+  ],
+  [
+   "pivot3",
+   [
+    -2,
+    10
+   ]
+  ]
+ ]
+}

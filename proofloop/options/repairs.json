@@ -1,0 +1,52 @@
+{
+ "law0": {
+  "sha": "93ee2772b6b2343c3db4895d328eab4e06be537aad0a77272c5a93ac7c212fe8",
+  "utc": "2026-12-21T22:15:51.315098+00:00",
+  "text": "```python\ndef keep(W, L):\n    return all(w >= l for w, l in zip(W, L))\n```"
+ },
+ "pivot0": {
+  "sha": "cab03eefc5f28b67266f66bf58a53ca895afdf63897d60e6b5b425ed03573ddd",
+  "utc": "2026-12-21T22:15:57.134084+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + u[i] - v[i] for i in range(len(q))]\n```"
+ },
+ "law1": {
+  "sha": "36133a074efab492fbaa102ea4ddae510052da12092c599e4d8e95f23028ef2f",
+  "utc": "2026-12-21T22:16:03.360159+00:00",
+  "text": "```python\ndef keep(W, L):\n    return all(w >= l for w, l in zip(W, L))\n```"
+ },
+ "pivot1": {
+  "sha": "00879d62b9135cbcef416c32c4b23aabb33dba0e88d116059b20101af2131bc0",
+  "utc": "2026-12-21T22:16:09.235784+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + u[i] - v[i] + (q[i] - v[i]) // abs(q[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "law2": {
+  "sha": "307f8e97a0492274922c58bdc3409679dc3ae619d8a53e1a1c6e59306504e89e",
+  "utc": "2026-12-21T22:16:15.099245+00:00",
+  "text": "```python\ndef keep(W, L):\n    return all(w >= l for w, l in zip(W, L))\n```"
+ },
+ "pivot2": {
+  "sha": "138f087e73b4a8ecc4a0e17ead746dd21a18c13628e97abd16741e53f0edfb23",
+  "utc": "2026-12-21T22:16:20.856322+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [min(max(q[i] + u[i] - v[i], -1000), 1000) for i in range(len(q))]\n```"
+ },
+ "law3": {
+  "sha": "3c1a55340cfc43870ad3e0e7708232cc48dcb4d0983b423126ff7a002b3589e4",
+  "utc": "2026-12-21T22:16:26.876392+00:00",
+  "text": "```python\ndef keep(W, L):\n    return all(w >= l for w, l in zip(W, L))\n```"
+ },
+ "pivot3": {
+  "sha": "1785e4898c4cb0af300fad0538ffa8bb1023abcbd928f9c356e7633eef15031b",
+  "utc": "2026-12-21T22:16:32.543779+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [(q[i] + u[i] - 2*v[i]) for i in range(len(q))]\n```"
+ },
+ "law4": {
+  "sha": "4f5d1a2944d64f71bd42fef272ac5bff06de2672d5104a70cb4af08e04be049e",
+  "utc": "2026-12-21T22:16:38.728540+00:00",
+  "text": "```python\ndef keep(W, L):\n    return sum(w - l for w, l in zip(W, L)) > 0\n```"
+ },
+ "pivot4": {
+  "sha": "9ac0ad2343dec3cddcbc0f4e143ac5c147fbf75dfa54f0747cd4cfe0280f9edc",
+  "utc": "2026-12-21T22:16:44.500866+00:00",
+  "text": "def move(q,u,v): return [q[i] + (u[i] - v[i]) * (abs(q[i]-v[i]) // (max(q[i],v[i])+1)) for i in range(len(q))]"
+ }
+}

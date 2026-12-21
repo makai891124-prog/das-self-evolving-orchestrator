@@ -1,0 +1,92 @@
+{
+ "closed0": {
+  "sha": "65624978e2eab92ed09db63fc0f520be584e4802cf622d9a2b4896ed1a005350",
+  "utc": "2026-12-21T22:12:44.635295+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + (u[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "open0": {
+  "sha": "65624978e2eab92ed09db63fc0f520be584e4802cf622d9a2b4896ed1a005350",
+  "utc": "2026-12-21T22:12:50.654506+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + (u[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "keep0": {
+  "sha": "7f4654dc2c92d38f9ce23eca9fa0d3e7136dccc2b3fa5badb10951139d582985",
+  "utc": "2026-12-21T22:12:56.732037+00:00",
+  "text": "```python\ndef keep(W, L):\n    return W > L and W > 0 and L < 10\n```"
+ },
+ "closed1": {
+  "sha": "4295332659c6d67baa678193ae33518b7d382e1afe951688791081fd5dfb3338",
+  "utc": "2026-12-21T22:13:02.258309+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + (u[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "open1": {
+  "sha": "8b6eaeb20c84280f31af5c5ab02e8695e4c994dca215c080d0289544032b9023",
+  "utc": "2026-12-21T22:13:08.254403+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + (u[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "keep1": {
+  "sha": "519fa9c68160c779466ea6f2666cb53cb7c10ce4cb1b7eadfef13ee156b9fb82",
+  "utc": "2026-12-21T22:13:14.098292+00:00",
+  "text": "```python\ndef keep(W, L):\n    return W > L\n```"
+ },
+ "closed2": {
+  "sha": "c24678eaf03beb9254619cf28085d56d5e1adba91d1818009530524573a99591",
+  "utc": "2026-12-21T22:13:19.738689+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + (u[i] - v[i]) * 2 for i in range(len(q))]\n```"
+ },
+ "open2": {
+  "sha": "8cc1cd7f407eff29f83c48bb82355a68304e40d446dda227fe6fbbd6b3ad6f6e",
+  "utc": "2026-12-21T22:13:25.653292+00:00",
+  "text": "```python\ndef move(q,u,v):\n    return [(x+y+z) % 2001 for x,y,z in zip(q,u,v)]\n```"
+ },
+ "keep2": {
+  "sha": "f92e870d468e4be5ce6205c71bc74c40f968f525e846f364fab292cfbca07a90",
+  "utc": "2026-12-21T22:13:31.561263+00:00",
+  "text": "```python\ndef keep(W, L):\n    return W > L and W - L > 2\n```"
+ },
+ "closed3": {
+  "sha": "966d4fba98ea55d4ca45feaaa371876433415cef88e780498494f328c014c3f5",
+  "utc": "2026-12-21T22:13:37.138476+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + abs(u[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "open3": {
+  "sha": "4c1de7aca0ba4dd3c33ef6e832c488ffa69f34016830660e992eb51a3ee3a8ae",
+  "utc": "2026-12-21T22:13:43.167862+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [x + abs(u[i] - v[i]) for i in range(len(q))]\n```"
+ },
+ "keep3": {
+  "sha": "4d0662d5a7a1dbe5b43d509881f33f2fdb3abb85a45b4c6a239abaaa0f8aafc6",
+  "utc": "2026-12-21T22:13:48.690807+00:00",
+  "text": "```python\ndef keep(W, L):\n    return W > L\n```"
+ },
+ "closed4": {
+  "sha": "2c645f9ddac3ee9b40e2c3a41f5c0dbdc4f646848d5cf856431a07d721d569c2",
+  "utc": "2026-12-21T22:13:54.430389+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + (u[i] - v[i]) if abs(u[i] - v[i]) > 2 else q[i] for i in range(len(q))]\n```"
+ },
+ "open4": {
+  "sha": "bae097fb0d3a5d0b70fea10e068d081edf4549d9118dea8790c8f53c5a12e385",
+  "utc": "2026-12-21T22:14:00.861192+00:00",
+  "text": "```python\ndef move(q,u,v):\n    return [x+(u[i]-v[i]) for i,x in enumerate(q)]\n\ndef multi_step_optimizer(q,k):\n    for _ in range(k):\n        u = max(q)\n        v = min(q)\n        q = move(q,u,v)\n    return q\n\ndef proactive_falsifier(q):\n    return [x if abs(x) < 100 else None for x in q]\n```"
+ },
+ "keep4": {
+  "sha": "6ae0d14edc3131dec51cc75937f7008d079f13052db3731c6972ff141bd32d9f",
+  "utc": "2026-12-21T22:14:06.469358+00:00",
+  "text": "```python\ndef keep(W, L):\n    return W > L and W > 0 and L < 10\n```"
+ },
+ "closed5": {
+  "sha": "4cfb0123acbc61661331af940d642e687e9a4697c17adb92e156d2fdcc089661",
+  "utc": "2026-12-21T22:14:12.158939+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [q[i] + max(0, abs(u[i] - v[i]) - 2) for i in range(len(q))]\n```"
+ },
+ "open5": {
+  "sha": "41d677f305ed01f3e1de25cebf05f102712084ea99cf14ee96cfe35d03cbfd8c",
+  "utc": "2026-12-21T22:14:18.412352+00:00",
+  "text": "```python\ndef move(q, u, v):\n    return [(q[i] + (u[i] - v[i]) // 2) for i in range(len(q))]\n```"
+ },
+ "keep5": {
+  "sha": "f3fde73fdc624fe25645d4859a0a0bf5abec40768eb0078ad7cd22665ff5d013",
+  "utc": "2026-12-21T22:14:24.760318+00:00",
+  "text": "def keep(W, L):\n    return (W + 2*L) / (W + L + 2) >= 0.5"
+ }
+}
