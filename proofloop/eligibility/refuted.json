@@ -1,0 +1,100 @@
+{
+ "witnesses": [
+  [
+   -17795,
+   -82541,
+   778,
+   49,
+   -48145,
+   3390,
+   -3390,
+   42553,
+   16923,
+   -2606,
+   37318,
+   -81622,
+   0,
+   -56108,
+   -31774,
+   8470,
+   25916,
+   9430
+  ],
+  [
+   0,
+   -56614,
+   0,
+   35,
+   0,
+   0,
+   0,
+   -32794,
+   1072,
+   3425,
+   37682,
+   1568,
+   33333,
+   15783,
+   -10912,
+   0,
+   -13465,
+   -29768
+  ]
+ ],
+ "proposals": [
+  {
+   "test": {
+    "correct": 107,
+    "wrong": 118,
+    "defer": 333,
+    "score": -11
+   },
+   "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain > 0:\n        return False\n    else:\n        return True\n```"
+  },
+  {
+   "test": {
+    "correct": 107,
+    "wrong": 118,
+    "defer": 333,
+    "score": -11
+   },
+   "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain > 0:\n        return False\n    else:\n        return True\n```"
+  },
+  {
+   "test": {
+    "correct": 107,
+    "wrong": 118,
+    "defer": 333,
+    "score": -11
+   },
+   "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain > 0:\n        return False\n    else:\n        return True\n```"
+  },
+  {
+   "test": {
+    "error": "reject([0, 0, 0, 0, 0]) should be True"
+   },
+   "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain >= 0:\n        return False\n    else:\n        return True\n```"
+  },
+  {
+   "test": {
+    "error": "reject([0, 0, 0, 0, 0]) should be True"
+   },
+   "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain >= 0:\n        return False\n    else:\n        return True\n```"
+  },
+  {
+   "test": {
+    "error": "reject([0, 0, 0, 0, 0]) should be True"
+   },
+   "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain >= 0:\n        return False\n    else:\n        return True\n```"
+  }
+ ],
+ "selected": {
+  "test": {
+   "correct": 107,
+   "wrong": 118,
+   "defer": 333,
+   "score": -11
+  },
+  "text": "```python\ndef reject(gains):\n    total_gain = sum(gains)\n    if total_gain > 0:\n        return False\n    else:\n        return True\n```"
+ }
+}

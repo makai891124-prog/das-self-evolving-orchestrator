@@ -1,0 +1,102 @@
+{
+ "design0": {
+  "text": "```json\n[\n    [\"all\", \"random\", \"knn neighbor tool\"],\n    [\"all\", \"old gravity\", \"field0\"],\n    [\"all\", \"field4\", \"field10\"],\n    [\"all\", \"local variants\", \"off retrained without tool\"]\n]\n```",
+  "sha": "83c40d9c5cb5ad38cc7b254e226b1daa13761ea94a71d7bac1333c132b031e80",
+  "utc": "2026-12-21T02:18:14.075660+00:00"
+ },
+ "match0": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5] and a[6] == b[6]\n```",
+  "sha": "3e35d1e8451990c527d2f600f99e4f19c765876ff85ebc88450356436134b5c2",
+  "utc": "2026-12-21T02:18:20.023702+00:00"
+ },
+ "veto0": {
+  "text": "```python\ndef veto(g):\n    return any(x < -10000 for x in g)\n```",
+  "sha": "efeccecd8e10c024e21d33f3845612daa5aefe43ddef4c651b29b5ad9cb91f93",
+  "utc": "2026-12-21T02:18:25.512511+00:00"
+ },
+ "rival0": {
+  "text": "```python\ndef rival(g):\n    return sum(abs(x) for x in g) // len(g)\n```",
+  "sha": "3501caf0dbb5d73d61aa9950b7edf3d6ee2b33821a57bcdb9b2425ab2ca3f4df",
+  "utc": "2026-12-21T02:18:31.125868+00:00"
+ },
+ "design1": {
+  "text": "```json\n[\n    [\"all\", \"random\", \"knn neighbor tool\"],\n    [\"all\", \"old gravity\", \"field0\"],\n    [\"all\", \"field4\", \"field10\"],\n    [\"all\", \"local variants\", \"off retrained without tool\"]\n]\n```",
+  "sha": "5232a671b84e654a57d5da6b7c6820c2292d61983ee97de0058522c0ba88b806",
+  "utc": "2026-12-21T02:18:36.673265+00:00"
+ },
+ "match1": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5] and a[6] == b[6]\n```",
+  "sha": "000f596ac2d1b8579eed2cf65485fde2b0fc54d3c861e5cfbb57ae913b13352c",
+  "utc": "2026-12-21T02:18:42.517590+00:00"
+ },
+ "veto1": {
+  "text": "```python\ndef veto(g):\n    return any(x < -10000 for x in g) or any(x > 10000 for x in g)\n```",
+  "sha": "551230ac16d883d373256829dda19ecd1d2baca9350027f76e0a629c1e23b61c",
+  "utc": "2026-12-21T02:18:48.007830+00:00"
+ },
+ "rival1": {
+  "text": "```python\ndef rival(g):\n    pos = [x for x in g if x > 0]\n    neg = [x for x in g if x < 0]\n    return (sum(abs(x) for x in pos) // len(pos)) + (sum(abs(x) for x in neg) // len(neg))\n```",
+  "sha": "fbcfbe9a207b7716242399140940f1f49cb80016318f26586baface1a7aac6d4",
+  "utc": "2026-12-21T02:18:53.871796+00:00"
+ },
+ "design2": {
+  "text": "```json\n[\n    [\"all\", \"random\", \"knn neighbor tool\"],\n    [\"all\", \"old gravity\", \"field0\"],\n    [\"all\", \"field4\", \"field10\"],\n    [\"all\", \"local variants\", \"off retrained without tool\"]\n]\n```",
+  "sha": "366e53343da13d4f0660307edf1e92fe011c8c9c835673bc2c9af1786d306244",
+  "utc": "2026-12-21T02:18:59.487720+00:00"
+ },
+ "match2": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5] and a[6] == b[6]\n```",
+  "sha": "d1254bdadcb00758b12311afd204abab63eec9dbcbc5b1c608b195650007acb7",
+  "utc": "2026-12-21T02:19:05.254333+00:00"
+ },
+ "veto2": {
+  "text": "```python\ndef veto(g):\n    return any(x < -20000 for x in g) or any(x > 20000 for x in g)\n```",
+  "sha": "5058b65cc6818074e0374fb823d17cfe3b56243b837ab19da06450451ab215f7",
+  "utc": "2026-12-21T02:19:10.658473+00:00"
+ },
+ "rival2": {
+  "text": "```python\ndef rival(g):\n    pos = [x for x in g if x > 0]\n    neg = [x for x in g if x < 0]\n    pos_avg = sum(abs(x) for x in pos) // max(1, len(pos))\n    neg_avg = sum(abs(x) for x in neg) // max(1, len(neg))\n    return pos_avg + neg_avg\n```",
+  "sha": "885d04ed6831e3e495347f7a900a591d24027deb33826cc74893d912ce5e7f76",
+  "utc": "2026-12-21T02:19:16.450531+00:00"
+ },
+ "design3": {
+  "text": "```json\n[\n    [\"all\", \"knn neighbor tool\", \"random\"],\n    [\"all\", \"old gravity\", \"local variants\"],\n    [\"all\", \"field4\", \"field10\"],\n    [\"all\", \"off retrained without tool\", \"local variants\"]\n]\n```",
+  "sha": "6252c31f05ec718543c5d9f1b1a243e4defdebff6b261499ac47432e1584c9e1",
+  "utc": "2026-12-21T02:19:22.026676+00:00"
+ },
+ "match3": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5] and a[6] == b[6]\n```",
+  "sha": "185a72f05f81f4f349fa576d7843cf4212939531224d0387e8f3aded8426bed9",
+  "utc": "2026-12-21T02:19:27.852653+00:00"
+ },
+ "veto3": {
+  "text": "```python\ndef veto(g):\n    return any(x < -15000 for x in g) or any(x > 15000 for x in g)\n```",
+  "sha": "66be9886f2074c121866856fc8811ea6f459ab27378de16ee47d6b87062eef82",
+  "utc": "2026-12-21T02:19:33.256569+00:00"
+ },
+ "rival3": {
+  "text": "```python\ndef rival(g):\n    pos = [x for x in g if x > 0]\n    neg = [x for x in g if x < 0]\n    pos_avg = sum(abs(x) for x in pos) // max(1, len(pos))\n    neg_avg = sum(abs(x) for x in neg) // max(1, len(neg))\n    return pos_avg + neg_avg + abs(len(pos) - len(neg))\n```",
+  "sha": "026cbdd013f8d1a3f03ffb6cd2d27942d91772b2baf9653cebc83c78fde5c5de",
+  "utc": "2026-12-21T02:19:39.161086+00:00"
+ },
+ "design4": {
+  "text": "```json\n[\n    [\"all\", \"knn neighbor tool\", \"random\"],\n    [\"all\", \"old gravity\", \"local variants\"],\n    [\"all\", \"field4\", \"field10\"],\n    [\"all\", \"off retrained without tool\", \"local variants\"]\n]\n```",
+  "sha": "c6bafc92b819e465ed0da545807aff907cc7104161ca6a1869eef8d340fbbf42",
+  "utc": "2026-12-21T02:19:44.795036+00:00"
+ },
+ "match4": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5] and a[6] == b[6]\n```",
+  "sha": "c1b5eeefe4509e91a3438635845ddfd9055abebccc8d7618fc2e4813cfbf56ad",
+  "utc": "2026-12-21T02:19:50.800430+00:00"
+ },
+ "veto4": {
+  "text": "```python\ndef veto(g):\n    return any(x < -10000 for x in g) or any(x > 10000 for x in g)\n```",
+  "sha": "16567beb0aaeed7ab5ddc612aa4b35cf204a664f5232b30984cde524bf14e170",
+  "utc": "2026-12-21T02:19:56.291135+00:00"
+ },
+ "rival4": {
+  "text": "```python\ndef rival(g):\n    pos = [x for x in g if x > 0]\n    neg = [x for x in g if x < 0]\n    pos_avg = sum(abs(x) for x in pos) // max(1, len(pos))\n    neg_avg = sum(abs(x) for x in neg) // max(1, len(neg))\n    imbalance = abs(len(pos) - len(neg)) * 2\n    return pos_avg + neg_avg + imbalance\n```",
+  "sha": "59158bc3635e04ab17f7839dff9993108b21e7732c5bfb0e238ace2f8fe0b43e",
+  "utc": "2026-12-21T02:20:02.242647+00:00"
+ }
+}

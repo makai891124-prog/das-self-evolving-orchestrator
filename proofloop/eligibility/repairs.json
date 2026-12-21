@@ -1,0 +1,82 @@
+{
+ "design0": {
+  "text": "```json\n[\n    [\"knn\", \"field4\", \"field10\"],\n    [\"field0\", \"field10\", \"knn\"],\n    [\"all\", \"field0\", \"field4\"],\n    [\"knn\", \"both\", \"field10\"],\n    [\"field10\", \"knn\", \"field0\"]\n]\n```",
+  "sha": "96c71dbaacc95716d9405989e5c3956d1bad4b8ed4dcd2e3868ff5472d025ae4",
+  "utc": "2026-12-21T02:20:51.102440+00:00"
+ },
+ "match0": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5]\n```",
+  "sha": "5c624faa749cec86692c31dfc3a689b03f86e2e95efc5cd697247c3128c3a93b",
+  "utc": "2026-12-21T02:20:56.951033+00:00"
+ },
+ "veto0": {
+  "text": "```python\ndef veto(g):\n    return any(x < 0 for x in g) and any(x > 0 for x in g)\n```",
+  "sha": "fffa85913f338efc22241617eb92133f1e99d3a8374b94e4329cb9766a218926",
+  "utc": "2026-12-21T02:21:02.514229+00:00"
+ },
+ "rival0": {
+  "text": "```python\ndef rival(g):\n    return sum(abs(x) for x in g) + len([x for x in g if x < 0])\n```",
+  "sha": "e79dff10a025d2831ca2a0f169db69de2e67fa4e972a0a0256e8310467f6b5d1",
+  "utc": "2026-12-21T02:21:07.819227+00:00"
+ },
+ "design1": {
+  "text": "```json\n[\n    [\"knn\", \"field0\", \"field4\"],\n    [\"field0\", \"field10\", \"knn\"],\n    [\"field10\", \"knn\", \"field0\"],\n    [\"knn\", \"both\", \"field10\"],\n    [\"knn\", \"field4\", \"field10\"]\n]\n```",
+  "sha": "d8e2e8b39e8cda9c5380601f5600ca18ca4383bc275af1cccd6bc0f76f24a88f",
+  "utc": "2026-12-21T02:21:13.514845+00:00"
+ },
+ "match1": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5] and a[6] == b[6] and a[7] == b[7] and a[8] == b[8]\n```",
+  "sha": "6073ed7d4bd36467bc008d74348a90b614bec1de6a73d747178a56cd28c8841d",
+  "utc": "2026-12-21T02:21:19.547566+00:00"
+ },
+ "veto1": {
+  "text": "```python\ndef veto(g):\n    return any(x < 0 for x in g) and len([x for x in g if x > 0]) > len([x for x in g if x < 0])\n```",
+  "sha": "a6c48d75a8de4a3724638d07f8b5298fd45530701c6ed7c2a11900840fef6655",
+  "utc": "2026-12-21T02:21:25.293950+00:00"
+ },
+ "rival1": {
+  "text": "```python\ndef rival(g):\n    return max(abs(x) for x in g) if any(g) else 0\n```",
+  "sha": "c27710c26c195caa657ff5c5790a4afb5cfb538dd10f7d003f8a44b02c6df595",
+  "utc": "2026-12-21T02:21:30.921171+00:00"
+ },
+ "design2": {
+  "text": "[\n  [\"knn\", \"both\", \"field10\"],\n  [\"field10\", \"field0\", \"knn\"],\n  [\"knn\", \"field4\", \"field10\"],\n  [\"field0\", \"knn\", \"field4\"],\n  [\"knn\", \"field0\", \"both\"]\n]",
+  "sha": "2f99c53d7b82478db3a710c12c2a2e2be46b49d6308aedb1bfecfe1cef8d8870",
+  "utc": "2026-12-21T02:21:37.110299+00:00"
+ },
+ "match2": {
+  "text": "```python\ndef match(a, b):\n    return a[1] == b[1] and a[3] == b[3] and a[4] == b[4] and a[6] == b[6]\n```",
+  "sha": "6f669abe170778dda7c3e95356c6cbf6c8f57ffd85dc0b3c39628e00cae57f67",
+  "utc": "2026-12-21T02:21:42.741063+00:00"
+ },
+ "veto2": {
+  "text": "```python\ndef veto(g):\n    return len([x for x in g if x < 0]) > len([x for x in g if x > 0])\n```",
+  "sha": "4ca86a6f67fc32f024286e812043182c4ca13b6e82ca57195ec7ff3eb7997a51",
+  "utc": "2026-12-21T02:21:48.612787+00:00"
+ },
+ "rival2": {
+  "text": "```python\ndef rival(g):\n    return sum(abs(x) for x in g)\n```",
+  "sha": "4cef3001cf08125f07d9c2be36f2cde69bf2a210cb4e6f32c54331e2039f10ef",
+  "utc": "2026-12-21T02:21:54.191700+00:00"
+ },
+ "design3": {
+  "text": "```json\n[\n    [\"knn\", \"field10\", \"field4\"],\n    [\"field0\", \"field10\", \"knn\"],\n    [\"knn\", \"field0\", \"both\"],\n    [\"knn\", \"field4\", \"both\"],\n    [\"field10\", \"knn\", \"both\"]\n]\n```",
+  "sha": "72b9c47ca6a7bc54b41fd84b2ae87fe4ab6a0243b2fa62f0bf79dc3716a3c2c4",
+  "utc": "2026-12-21T02:22:00.227500+00:00"
+ },
+ "match3": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5]\n```",
+  "sha": "16da5e0dbd7164d15492c91a879b01d9003d9cde5e97461d015e02b92ace9a49",
+  "utc": "2026-12-21T02:22:05.909158+00:00"
+ },
+ "veto3": {
+  "text": "def veto(g):\n    return any(x < 0 for x in g) and len([x for x in g if x > 0]) > len([x for x in g if x < 0])",
+  "sha": "e290db058a095125f2ae54a4153982383dc51d5d66e125288c9fe65cff0b1d4d",
+  "utc": "2026-12-21T02:22:11.561598+00:00"
+ },
+ "rival3": {
+  "text": "```python\ndef rival(g):\n    pos = sum(1 for x in g if x > 0)\n    neg = sum(1 for x in g if x < 0)\n    return abs(pos - neg)\n```",
+  "sha": "aaab418f0069d9411f504ce9b516ccd140f21c158935b3da6a8c389632e3fb53",
+  "utc": "2026-12-21T02:22:17.094651+00:00"
+ }
+}

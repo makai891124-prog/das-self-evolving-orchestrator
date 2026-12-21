@@ -1,0 +1,921 @@
+{
+ "history": {
+  "neighbor": [
+   [
+    218,
+    -39158,
+    10,
+    8
+   ],
+   [
+    181,
+    -36948,
+    18,
+    23
+   ],
+   [
+    195,
+    -30861,
+    14,
+    17
+   ]
+  ],
+  "exposure": [
+   [
+    143515,
+    56723
+   ],
+   [
+    32085,
+    -65616
+   ]
+  ]
+ },
+ "relation": {
+  "text": "```python\ndef match(a, b):\n    return a[0] == b[0] and a[1] == b[1] and a[2] == b[2] and a[3] == b[3] and a[4] == b[4] and a[5] == b[5]\n```",
+  "guards": [
+   [
+    5,
+    18
+   ],
+   [
+    4,
+    18
+   ]
+  ],
+  "before": 144,
+  "examples": 504,
+  "raw": [
+   [
+    36,
+    36,
+    0
+   ],
+   [
+    36,
+    36,
+    1
+   ],
+   [
+    36,
+    36,
+    2
+   ],
+   [
+    36,
+    36,
+    3
+   ],
+   [
+    36,
+    36,
+    4
+   ],
+   [
+    0,
+    144,
+    5
+   ],
+   [
+    36,
+    36,
+    6
+   ],
+   [
+    36,
+    36,
+    7
+   ],
+   [
+    0,
+    144,
+    8
+   ]
+  ]
+ },
+ "stages": [
+  {
+   "domains": 6,
+   "rules": {
+    "veto": {
+     "text": "```python\ndef veto(g):\n    return len([x for x in g if x < 0]) > len([x for x in g if x > 0])\n```",
+     "index": 7,
+     "reflect": true,
+     "correct": 94,
+     "wrong": 91,
+     "abstain": 247
+    },
+    "rival": {
+     "text": "```python\ndef rival(g):\n    return sum(abs(x) for x in g) + len([x for x in g if x < 0])\n```",
+     "index": 5,
+     "contrast": true,
+     "correct": 188,
+     "wrong": 182,
+     "abstain": 62
+    },
+    "survived": [
+     1,
+     1
+    ]
+   },
+   "experiments": [
+    {
+     "plan": [
+      "all",
+      "field0",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -99144
+    },
+    {
+     "plan": [
+      "all",
+      "field4",
+      "field10"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "field10",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "off"
+     ],
+     "floor": 17306
+    },
+    {
+     "plan": [
+      "field0",
+      "field10",
+      "knn"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "knn",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "knn",
+      "field4",
+      "on"
+     ],
+     "floor": -17096
+    },
+    {
+     "plan": [
+      "field0",
+      "knn",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -78251
+    },
+    {
+     "plan": [
+      "field10",
+      "field0",
+      "knn"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "knn",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "knn",
+      "field4",
+      "on"
+     ],
+     "floor": -88933
+    },
+    {
+     "plan": [
+      "field10",
+      "knn",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "floor": -122566
+    },
+    {
+     "plan": [
+      "field10",
+      "knn",
+      "field0"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field0",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -122566
+    },
+    {
+     "plan": [
+      "knn",
+      "both",
+      "field10"
+     ],
+     "adaptive": "on",
+     "controls": [
+      "field10",
+      "on"
+     ],
+     "refuted_by": [
+      "field10",
+      "on"
+     ],
+     "floor": -144264
+    },
+    {
+     "plan": [
+      "knn",
+      "field0",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -76198
+    },
+    {
+     "plan": [
+      "knn",
+      "field0",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -76198
+    },
+    {
+     "plan": [
+      "knn",
+      "field10",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -75397
+    },
+    {
+     "plan": [
+      "knn",
+      "field4",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -47994
+    },
+    {
+     "plan": [
+      "knn",
+      "field4",
+      "field10"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -47994
+    }
+   ],
+   "nominee": {
+    "plan": [
+     "all",
+     "field4",
+     "field10"
+    ],
+    "adaptive": "off",
+    "controls": [
+     "field10",
+     "off",
+     "on"
+    ],
+    "refuted_by": [
+     "off"
+    ],
+    "floor": 17306
+   }
+  },
+  {
+   "domains": 12,
+   "rules": {
+    "veto": {
+     "text": "```python\ndef veto(g):\n    return len([x for x in g if x < 0]) > len([x for x in g if x > 0])\n```",
+     "index": 7,
+     "reflect": true,
+     "correct": 225,
+     "wrong": 183,
+     "abstain": 456
+    },
+    "rival": {
+     "text": "```python\ndef rival(g):\n    return sum(abs(x) for x in g) + len([x for x in g if x < 0])\n```",
+     "index": 5,
+     "contrast": true,
+     "correct": 450,
+     "wrong": 366,
+     "abstain": 48
+    },
+    "survived": [
+     1,
+     1
+    ]
+   },
+   "experiments": [
+    {
+     "plan": [
+      "all",
+      "field0",
+      "field4"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "field4",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "off",
+      "on"
+     ],
+     "floor": -180246
+    },
+    {
+     "plan": [
+      "all",
+      "field4",
+      "field10"
+     ],
+     "adaptive": "field10",
+     "controls": [
+      "field10",
+      "on"
+     ],
+     "refuted_by": [
+      "field10"
+     ],
+     "floor": 47135
+    },
+    {
+     "plan": [
+      "field0",
+      "field10",
+      "knn"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "knn",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4"
+     ],
+     "floor": -56366
+    },
+    {
+     "plan": [
+      "field0",
+      "knn",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -140835
+    },
+    {
+     "plan": [
+      "field10",
+      "field0",
+      "knn"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "knn",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "knn",
+      "off",
+      "on"
+     ],
+     "floor": -120976
+    },
+    {
+     "plan": [
+      "field10",
+      "knn",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "both",
+      "field4"
+     ],
+     "floor": -167108
+    },
+    {
+     "plan": [
+      "field10",
+      "knn",
+      "field0"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field0",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4"
+     ],
+     "floor": -167108
+    },
+    {
+     "plan": [
+      "knn",
+      "both",
+      "field10"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "floor": -182223
+    },
+    {
+     "plan": [
+      "knn",
+      "field0",
+      "both"
+     ],
+     "adaptive": "field10",
+     "controls": [
+      "both",
+      "field10",
+      "on"
+     ],
+     "refuted_by": [
+      "field10",
+      "on"
+     ],
+     "floor": -105399
+    },
+    {
+     "plan": [
+      "knn",
+      "field0",
+      "field4"
+     ],
+     "adaptive": "field10",
+     "controls": [
+      "field4",
+      "field10",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "field10",
+      "on"
+     ],
+     "floor": -152534
+    },
+    {
+     "plan": [
+      "knn",
+      "field10",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -112251
+    },
+    {
+     "plan": [
+      "knn",
+      "field4",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -47587
+    },
+    {
+     "plan": [
+      "knn",
+      "field4",
+      "field10"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "floor": -47587
+    }
+   ],
+   "nominee": {
+    "plan": [
+     "all",
+     "field4",
+     "field10"
+    ],
+    "adaptive": "field10",
+    "controls": [
+     "field10",
+     "on"
+    ],
+    "refuted_by": [
+     "field10"
+    ],
+    "floor": 47135
+   }
+  },
+  {
+   "domains": 18,
+   "rules": {
+    "veto": {
+     "text": "```python\ndef veto(g):\n    return len([x for x in g if x < 0]) > len([x for x in g if x > 0])\n```",
+     "index": 7,
+     "reflect": true,
+     "correct": 381,
+     "wrong": 247,
+     "abstain": 668
+    },
+    "rival": {
+     "text": "```python\ndef rival(g):\n    return sum(abs(x) for x in g) + len([x for x in g if x < 0])\n```",
+     "index": 5,
+     "contrast": true,
+     "correct": 762,
+     "wrong": 494,
+     "abstain": 40
+    },
+    "survived": [
+     1,
+     1
+    ]
+   },
+   "experiments": [
+    {
+     "plan": [
+      "all",
+      "field0",
+      "field4"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "field4",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "off",
+      "on"
+     ],
+     "floor": -257777
+    },
+    {
+     "plan": [
+      "all",
+      "field4",
+      "field10"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "field10",
+      "off",
+      "on"
+     ],
+     "refuted_by": [],
+     "floor": 14360
+    },
+    {
+     "plan": [
+      "field0",
+      "field10",
+      "knn"
+     ],
+     "adaptive": "own",
+     "controls": [
+      "knn",
+      "own",
+      "on"
+     ],
+     "refuted_by": [
+      "own",
+      "on"
+     ],
+     "floor": 8254
+    },
+    {
+     "plan": [
+      "field0",
+      "knn",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -275088
+    },
+    {
+     "plan": [
+      "field10",
+      "field0",
+      "knn"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "knn",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "off",
+      "on"
+     ],
+     "floor": -232600
+    },
+    {
+     "plan": [
+      "field10",
+      "knn",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4"
+     ],
+     "floor": -253979
+    },
+    {
+     "plan": [
+      "field10",
+      "knn",
+      "field0"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field0",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4"
+     ],
+     "floor": -253979
+    },
+    {
+     "plan": [
+      "knn",
+      "both",
+      "field10"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -547999
+    },
+    {
+     "plan": [
+      "knn",
+      "field0",
+      "both"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "both",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "off",
+      "on"
+     ],
+     "floor": -199781
+    },
+    {
+     "plan": [
+      "knn",
+      "field0",
+      "field4"
+     ],
+     "adaptive": "off",
+     "controls": [
+      "field4",
+      "off",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "off",
+      "on"
+     ],
+     "floor": -214141
+    },
+    {
+     "plan": [
+      "knn",
+      "field10",
+      "field4"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -377099
+    },
+    {
+     "plan": [
+      "knn",
+      "field4",
+      "both"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "both",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field4",
+      "on"
+     ],
+     "floor": -98568
+    },
+    {
+     "plan": [
+      "knn",
+      "field4",
+      "field10"
+     ],
+     "adaptive": "field4",
+     "controls": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "refuted_by": [
+      "field10",
+      "field4",
+      "on"
+     ],
+     "floor": -98568
+    }
+   ],
+   "nominee": {
+    "plan": [
+     "all",
+     "field4",
+     "field10"
+    ],
+    "adaptive": "off",
+    "controls": [
+     "field10",
+     "off",
+     "on"
+    ],
+    "refuted_by": [],
+    "floor": 14360
+   }
+  }
+ ]
+}
