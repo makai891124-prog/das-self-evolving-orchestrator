@@ -16,6 +16,32 @@ from proofloop.consequence.economy import (
 
 
 class TestConsequence(unittest.TestCase):
+    def test_replayed_operating_points(self):
+        from proofloop.consequence_confirm import seal
+        from proofloop.consequence_review import evolve
+
+        self.assertEqual(seal(), read(HERE / "confirmation_lock.json"))
+        self.assertEqual(evolve(), read(HERE / "revision.json"))
+        for tag in ("r", "p", "s", "confirmation"):
+            report = read(HERE / (tag + ".json"))
+            self.assertEqual(report["n"], 6 * 64 * 31)
+            for name, row in report["strategies"].items():
+                if "_off_" in name:
+                    self.assertEqual(row["totals"][2], 0)
+                self.assertEqual(row["totals"], [sum(c) for c in zip(*row["domains"])])
+                if "limited" in row:
+                    for steps, cost in row["limited"]["usage"]:
+                        self.assertLessEqual(steps, 64 * 31 * 6)
+                        self.assertLessEqual(cost, row["limited"]["limit"])
+            if tag == "confirmation":
+                v = report["verdict"]
+                for mode in ("on", "off"):
+                    for context in ("same", "next"):
+                        base = v[mode + "_" + context + "_hold"]["total"]
+                        for phase in ("before", "revised"):
+                            t = v[mode + "_" + context + "_" + phase]["total"]
+                            self.assertEqual(base[0] - t[0], t[4] + t[6])
+
     def test_integrity(self):
         self.assertEqual(lock(), read(HERE / "lock.json"))
         self.assertTrue(set(EARLY).isdisjoint(LATE))

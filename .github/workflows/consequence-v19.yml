@@ -1,0 +1,86 @@
+name: Replay costs and withdrawal on new search problems
+on:
+  push:
+    branches: [research/consequence-v19]
+    paths:
+      - 'proofloop/consequence/**'
+      - 'proofloop/consequence_review.py'
+      - 'proofloop/consequence_replay.py'
+      - 'proofloop/consequence_confirm.py'
+      - 'proofloop/Recourse.lean'
+      - 'tests/test_consequence.py'
+      - 'tests/test_joint.py'
+      - 'combinatorics/joint.py'
+      - '.github/workflows/consequence-v19.yml'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check query conservation and opportunity costs in Lean 4.36.0
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/proofloop/Recourse.lean" | tee kernel.log
+          test "$(grep -c 'Recourse[.].*does not depend on any axioms' kernel.log)" = 5
+      - name: Smoke test an independent Latin trade
+        run: python3 -B -m unittest discover -s tests -p 'test_joint.py' -v
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Replay three archived collections and infer the challengers
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m unittest discover -s tests -p 'test_boundary.py' -v
+          export CACHE="$RUNNER_TEMP/episodes"
+          python -B -m proofloop.eligibility.blind r "$CACHE" &
+          one=$!
+          python -B -m proofloop.eligibility.blind p "$CACHE" &
+          two=$!
+          python -B -m proofloop.eligibility_confirm "$CACHE"
+          wait "$one"
+          wait "$two"
+          python -B -m proofloop.consequence.meter "$CACHE" "$RUNNER_TEMP/history"
+          python -B -m proofloop.consequence.fit "$RUNNER_TEMP/history"
+          python -B -m proofloop.consequence.economy "$RUNNER_TEMP/history"
+          python -B -m proofloop.consequence.unseen seal
+          python -B -m unittest discover -s tests -p 'test_consequence.py' -v
+      - name: Repeat three collections, reselect the veto and run the fourth
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/py/bin/activate"
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -B -m proofloop.consequence.unseen r "$RUNNER_TEMP/new" &
+          one=$!
+          python -B -m proofloop.consequence.unseen p "$RUNNER_TEMP/new" &
+          two=$!
+          python -B -m proofloop.consequence.unseen s "$RUNNER_TEMP/new"
+          wait "$one"
+          wait "$two"
+          python -B -m proofloop.consequence_review
+          python -B -m proofloop.consequence_confirm seal
+          python -B -m proofloop.consequence_replay "$RUNNER_TEMP/four"
+          git diff --exit-code -- proofloop/consequence proofloop/eligibility
