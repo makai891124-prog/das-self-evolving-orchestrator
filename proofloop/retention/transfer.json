@@ -1,0 +1,912 @@
+{
+ "False": {
+  "total": {
+   "n": 144,
+   "mean": {
+    "learned": 12.70526808,
+    "frozen": 12.70526808,
+    "stress": 12.5691804,
+    "original": 12.51335,
+    "near": 12.49516539,
+    "far": 12.61222849,
+    "equal": 12.53119218,
+    "unconditional": 12.72128427,
+    "chosen": 12.69487032
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "frozen": [
+     0,
+     0
+    ],
+    "stress": [
+     3,
+     8
+    ],
+    "original": [
+     4,
+     61
+    ],
+    "near": [
+     8,
+     83
+    ],
+    "far": [
+     47,
+     30
+    ],
+    "equal": [
+     4,
+     66
+    ],
+    "unconditional": [
+     5,
+     0
+    ],
+    "chosen": [
+     5,
+     7
+    ]
+   },
+   "v28_fuel_exhausted": 144,
+   "v28_matched": null
+  },
+  "checks": {
+   "revision_vs_frozen": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "shift0": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "shift1": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "single_packet": {
+    "total": 5,
+    "original": 4,
+    "revised": 4
+   },
+   "order": {
+    "n": 144,
+    "path": 144,
+    "positive": 3,
+    "negative": 8
+   },
+   "old_hostile_shift0": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "new_hostile_shift0": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "old_hostile_shift1": {
+    "n": 144,
+    "path": 144,
+    "positive": 10,
+    "negative": 8
+   },
+   "new_hostile_shift1": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "carry": {
+    "n": 96,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "same": {
+    "n": 48,
+    "path": 47,
+    "positive": 0,
+    "negative": 4
+   },
+   "changed": {
+    "n": 48,
+    "path": 31,
+    "positive": 5,
+    "negative": 2
+   }
+  },
+  "families": {
+   "19": {
+    "n": 24,
+    "mean": {
+     "learned": 6.7463393,
+     "frozen": 6.7463393,
+     "stress": 6.74930957,
+     "original": 6.74170685,
+     "near": 6.74236089,
+     "far": 6.74236089,
+     "equal": 6.74071676,
+     "unconditional": 6.74930957,
+     "chosen": 6.74930957
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      0
+     ],
+     "original": [
+      1,
+      8
+     ],
+     "near": [
+      1,
+      12
+     ],
+     "far": [
+      3,
+      7
+     ],
+     "equal": [
+      1,
+      10
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      0
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "20": {
+    "n": 24,
+    "mean": {
+     "learned": 6.27640521,
+     "frozen": 6.27640521,
+     "stress": 6.27640521,
+     "original": 6.26088178,
+     "near": 6.26583223,
+     "far": 6.27476108,
+     "equal": 6.25989169,
+     "unconditional": 6.27640521,
+     "chosen": 6.27541513
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      0,
+      0
+     ],
+     "original": [
+      0,
+      11
+     ],
+     "near": [
+      0,
+      14
+     ],
+     "far": [
+      12,
+      4
+     ],
+     "equal": [
+      0,
+      12
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      1
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "21": {
+    "n": 24,
+    "mean": {
+     "learned": 5.83120531,
+     "frozen": 5.83120531,
+     "stress": 5.8321954,
+     "original": 5.82076425,
+     "near": 5.81829805,
+     "far": 5.82719081,
+     "equal": 5.82326655,
+     "unconditional": 5.8321954,
+     "chosen": 5.8321954
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      0
+     ],
+     "original": [
+      0,
+      13
+     ],
+     "near": [
+      2,
+      20
+     ],
+     "far": [
+      1,
+      6
+     ],
+     "equal": [
+      0,
+      11
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      0
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "22": {
+    "n": 24,
+    "mean": {
+     "learned": 33.63340154,
+     "frozen": 33.63340154,
+     "stress": 32.93703118,
+     "original": 32.96775314,
+     "near": 32.68778427,
+     "far": 33.3795458,
+     "equal": 33.09847411,
+     "unconditional": 33.72514225,
+     "chosen": 33.56814368
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      2
+     ],
+     "original": [
+      1,
+      11
+     ],
+     "near": [
+      1,
+      13
+     ],
+     "far": [
+      11,
+      5
+     ],
+     "equal": [
+      1,
+      13
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      4
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "23": {
+    "n": 24,
+    "mean": {
+     "learned": 16.56611843,
+     "frozen": 16.56611843,
+     "stress": 16.44220039,
+     "original": 16.11105508,
+     "near": 16.27953828,
+     "far": 16.27031639,
+     "equal": 16.08729294,
+     "unconditional": 16.56611843,
+     "chosen": 16.56611843
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      0,
+      4
+     ],
+     "original": [
+      0,
+      14
+     ],
+     "near": [
+      2,
+      18
+     ],
+     "far": [
+      6,
+      4
+     ],
+     "equal": [
+      0,
+      14
+     ],
+     "unconditional": [
+      0,
+      0
+     ],
+     "chosen": [
+      0,
+      0
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "24": {
+    "n": 24,
+    "mean": {
+     "learned": 7.1781387,
+     "frozen": 7.1781387,
+     "stress": 7.17794068,
+     "original": 7.17793887,
+     "near": 7.1771786,
+     "far": 7.179196,
+     "equal": 7.17751104,
+     "unconditional": 7.17853473,
+     "chosen": 7.17803969
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      0,
+      2
+     ],
+     "original": [
+      2,
+      4
+     ],
+     "near": [
+      2,
+      6
+     ],
+     "far": [
+      14,
+      4
+     ],
+     "equal": [
+      2,
+      6
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "chosen": [
+      2,
+      2
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   }
+  }
+ },
+ "True": {
+  "total": {
+   "n": 144,
+   "mean": {
+    "learned": 12.68433425,
+    "frozen": 12.68433425,
+    "stress": 12.70221823,
+    "original": 12.525379,
+    "near": 12.49516539,
+    "far": 12.81260826,
+    "equal": 12.56843865,
+    "unconditional": 12.72145525,
+    "chosen": 12.68766021
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "frozen": [
+     0,
+     0
+    ],
+    "stress": [
+     6,
+     7
+    ],
+    "original": [
+     7,
+     58
+    ],
+    "near": [
+     8,
+     78
+    ],
+    "far": [
+     46,
+     21
+    ],
+    "equal": [
+     7,
+     59
+    ],
+    "unconditional": [
+     10,
+     0
+    ],
+    "chosen": [
+     10,
+     10
+    ]
+   },
+   "v28_fuel_exhausted": 144,
+   "v28_matched": null
+  },
+  "checks": {
+   "revision_vs_frozen": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "shift0": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "shift1": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "single_packet": {
+    "total": 12,
+    "original": 10,
+    "revised": 12
+   },
+   "order": {
+    "n": 144,
+    "path": 144,
+    "positive": 6,
+    "negative": 7
+   },
+   "old_hostile_shift0": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "new_hostile_shift0": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "old_hostile_shift1": {
+    "n": 144,
+    "path": 144,
+    "positive": 6,
+    "negative": 8
+   },
+   "new_hostile_shift1": {
+    "n": 144,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "carry": {
+    "n": 96,
+    "path": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "same": {
+    "n": 48,
+    "path": 46,
+    "positive": 2,
+    "negative": 4
+   },
+   "changed": {
+    "n": 48,
+    "path": 34,
+    "positive": 4,
+    "negative": 2
+   }
+  },
+  "families": {
+   "19": {
+    "n": 24,
+    "mean": {
+     "learned": 6.74732939,
+     "frozen": 6.74732939,
+     "stress": 6.74930957,
+     "original": 6.7456672,
+     "near": 6.74236089,
+     "far": 6.74336903,
+     "equal": 6.74269694,
+     "unconditional": 6.74930957,
+     "chosen": 6.74930957
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      2,
+      0
+     ],
+     "original": [
+      1,
+      6
+     ],
+     "near": [
+      2,
+      12
+     ],
+     "far": [
+      3,
+      3
+     ],
+     "equal": [
+      1,
+      9
+     ],
+     "unconditional": [
+      2,
+      0
+     ],
+     "chosen": [
+      2,
+      0
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "20": {
+    "n": 24,
+    "mean": {
+     "learned": 6.27343495,
+     "frozen": 6.27343495,
+     "stress": 6.27442504,
+     "original": 6.26600025,
+     "near": 6.26583223,
+     "far": 6.26915659,
+     "equal": 6.26781241,
+     "unconditional": 6.27442504,
+     "chosen": 6.27046468
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      0
+     ],
+     "original": [
+      1,
+      11
+     ],
+     "near": [
+      0,
+      11
+     ],
+     "far": [
+      9,
+      6
+     ],
+     "equal": [
+      0,
+      9
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      4
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "21": {
+    "n": 24,
+    "mean": {
+     "learned": 5.83714585,
+     "frozen": 5.83714585,
+     "stress": 5.83615576,
+     "original": 5.82590077,
+     "near": 5.81829805,
+     "far": 5.82625487,
+     "equal": 5.82920709,
+     "unconditional": 5.83813594,
+     "chosen": 5.83813594
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      2
+     ],
+     "original": [
+      0,
+      13
+     ],
+     "near": [
+      0,
+      17
+     ],
+     "far": [
+      3,
+      4
+     ],
+     "equal": [
+      0,
+      11
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      0
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "22": {
+    "n": 24,
+    "mean": {
+     "learned": 33.5262933,
+     "frozen": 33.5262933,
+     "stress": 33.69237771,
+     "original": 32.83570603,
+     "near": 32.68778427,
+     "far": 34.34949416,
+     "equal": 33.11544446,
+     "unconditional": 33.7248062,
+     "chosen": 33.52678834
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      2
+     ],
+     "original": [
+      1,
+      10
+     ],
+     "near": [
+      1,
+      14
+     ],
+     "far": [
+      13,
+      0
+     ],
+     "equal": [
+      1,
+      12
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      4
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "23": {
+    "n": 24,
+    "mean": {
+     "learned": 16.54326726,
+     "frozen": 16.54326726,
+     "stress": 16.48250658,
+     "original": 16.30093005,
+     "near": 16.27953828,
+     "far": 16.50870573,
+     "equal": 16.2771679,
+     "unconditional": 16.56292599,
+     "chosen": 16.56292599
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      1,
+      3
+     ],
+     "original": [
+      1,
+      14
+     ],
+     "near": [
+      3,
+      18
+     ],
+     "far": [
+      6,
+      2
+     ],
+     "equal": [
+      1,
+      14
+     ],
+     "unconditional": [
+      1,
+      0
+     ],
+     "chosen": [
+      1,
+      0
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   },
+   "24": {
+    "n": 24,
+    "mean": {
+     "learned": 7.17853473,
+     "frozen": 7.17853473,
+     "stress": 7.17853473,
+     "original": 7.17806968,
+     "near": 7.1771786,
+     "far": 7.17866915,
+     "equal": 7.17830311,
+     "unconditional": 7.17912879,
+     "chosen": 7.17833672
+    },
+    "new_vs": {
+     "learned": [
+      0,
+      0
+     ],
+     "frozen": [
+      0,
+      0
+     ],
+     "stress": [
+      0,
+      0
+     ],
+     "original": [
+      3,
+      4
+     ],
+     "near": [
+      2,
+      6
+     ],
+     "far": [
+      12,
+      6
+     ],
+     "equal": [
+      4,
+      4
+     ],
+     "unconditional": [
+      4,
+      0
+     ],
+     "chosen": [
+      4,
+      2
+     ]
+    },
+    "v28_fuel_exhausted": 24,
+    "v28_matched": null
+   }
+  }
+ }
+}
