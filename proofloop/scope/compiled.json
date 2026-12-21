@@ -1,0 +1,271 @@
+{
+ "selected": "A[-1] != B[-1]",
+ "all": {
+  "any((A[i] != B[i] for i in range(len(A) - 1))) or any((A[i] != B[i] for i in range(1, len(A))))": {
+   "origin": "reject0",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "miss": 6,
+     "false": 146
+    },
+    "first": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     false
+    ]
+   }
+  },
+  "any((A[i] != B[i] for i in range(len(A) - 1)))": {
+   "origin": "reject0",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "miss": 36,
+     "false": 146
+    },
+    "first": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     false
+    ]
+   }
+  },
+  "any((A[i] != B[i] for i in range(1, len(A))))": {
+   "origin": "reject0",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "miss": 6,
+     "false": 116
+    },
+    "first": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     false
+    ]
+   }
+  },
+  "A[i] != B[i]": {
+   "origin": "reject0",
+   "result": {
+    "error": "KeyError"
+   }
+  },
+  "range(len(A) - 1)": {
+   "origin": "reject0",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "range(1, len(A))": {
+   "origin": "reject0",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "len(A)": {
+   "origin": "reject0",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "any((A[i] != B[i] for i in range(len(A) - 1))) or A[-1] != B[-1]": {
+   "origin": "reject1",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "false": 146
+    },
+    "first": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     true
+    ]
+   }
+  },
+  "A[-1] != B[-1]": {
+   "origin": "reject1",
+   "result": {
+    "counts": {
+     "audits": 370
+    },
+    "first": null
+   }
+  },
+  "-1": {
+   "origin": "reject1",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "any((abs(a - b) > 1 for (a, b) in zip(A, B)))": {
+   "origin": "reject2",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "miss": 140,
+     "false": 22
+    },
+    "first": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     false
+    ]
+   }
+  },
+  "abs(a - b) > 1": {
+   "origin": "reject2",
+   "result": {
+    "error": "KeyError"
+   }
+  },
+  "abs(a - b)": {
+   "origin": "reject2",
+   "result": {
+    "error": "KeyError"
+   }
+  },
+  "zip(A, B)": {
+   "origin": "reject2",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "any((abs(A[i] - B[i]) > 1 for i in range(len(A))))": {
+   "origin": "reject3",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "miss": 140,
+     "false": 22
+    },
+    "first": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     false
+    ]
+   }
+  },
+  "abs(A[i] - B[i]) > 1": {
+   "origin": "reject3",
+   "result": {
+    "error": "KeyError"
+   }
+  },
+  "abs(A[i] - B[i])": {
+   "origin": "reject3",
+   "result": {
+    "error": "KeyError"
+   }
+  },
+  "range(len(A))": {
+   "origin": "reject3",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "any((A[i] != B[i] for i in [3, 6, 9]))": {
+   "origin": "reject4",
+   "result": {
+    "error": "IndexError"
+   }
+  },
+  "len(A) != len(B) or any((a != b for (a, b) in zip(A, B)))": {
+   "origin": "judge0",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "false": 146
+    },
+    "first": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     true
+    ]
+   }
+  },
+  "len(A) != len(B)": {
+   "origin": "judge0",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "miss": 190
+    },
+    "first": [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     false
+    ]
+   }
+  },
+  "any((a != b for (a, b) in zip(A, B)))": {
+   "origin": "judge0",
+   "result": {
+    "counts": {
+     "audits": 370,
+     "false": 146
+    },
+    "first": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     true
+    ]
+   }
+  },
+  "len(B)": {
+   "origin": "judge0",
+   "result": {
+    "error": "ValueError"
+   }
+  },
+  "a != b": {
+   "origin": "judge0",
+   "result": {
+    "error": "KeyError"
+   }
+  }
+ }
+}

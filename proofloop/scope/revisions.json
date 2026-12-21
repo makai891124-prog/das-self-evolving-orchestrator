@@ -1,0 +1,42 @@
+{
+ "judge0": {
+  "sha": "c29b94eb4b6543b612771984af6c6802b4c5a5ad403ebd08b03a5f711f54bff9",
+  "utc": "2026-12-21T21:36:42.462045+00:00",
+  "text": "```python\ndef reject(A,B):\n    return len(A) != len(B) or any(a != b for a, b in zip(A, B))\n```"
+ },
+ "probe0": {
+  "sha": "5c3eb55ebe9c82cc1bce6c1a164b864757c1e03aba4df07ea8a6c21237ff14db",
+  "utc": "2026-12-21T21:36:47.846577+00:00",
+  "text": "```python\ndef alter(q,t):\n    return [x + (t % 2) * 2 for x in q]\n```"
+ },
+ "judge1": {
+  "sha": "c98d59615848dce3d4ef560ad2b97a367b49ca33b70ecc9f96d03a5d131b5357",
+  "utc": "2026-12-21T21:36:53.393802+00:00",
+  "text": "```python\ndef reject(A,B):\n    return any(a != b for a, b in zip(A, B))\n```"
+ },
+ "probe1": {
+  "sha": "0dd35ed8bb4017ccfa3fc1fed68d5a54660517eecb919a177fb78005df84a987",
+  "utc": "2026-12-21T21:36:59.141045+00:00",
+  "text": "```python\ndef alter(q,t):\n    if t % 2 == 0:\n        return [x + 1 if x % 2 == 0 else x - 1 for x in q]\n    else:\n        return [x * 2 for x in q]\n```"
+ },
+ "judge2": {
+  "sha": "e2f05b93ab48da07df548d7e8f841edaa7ad295932d72f2bf84ceff636485ddf",
+  "utc": "2026-12-21T21:37:04.754400+00:00",
+  "text": "```python\ndef reject(A, B):\n    return any(a != b for a, b in zip(A, B))\n```"
+ },
+ "probe2": {
+  "sha": "24588dfc356eb6dedf9517637982efe844852c784b09fa7478a8ca1208afff14",
+  "utc": "2026-12-21T21:37:10.240253+00:00",
+  "text": "```python\ndef alter(q, t):\n    return [x * (t + 1) for x in q]\n```"
+ },
+ "judge3": {
+  "sha": "fbc0e940ce1a833df4efc329c76c8692fbcbdef6f829e46910c2474c707628bd",
+  "utc": "2026-12-21T21:37:15.947777+00:00",
+  "text": "```python\ndef reject(A,B):\n    return len(A) != len(B) or any(a != b for a, b in zip(A, B))\n```"
+ },
+ "probe3": {
+  "sha": "0e68496254df045c794b7698c46cbe3f1937a2eb99fd0992debc4ab782b8bd20",
+  "utc": "2026-12-21T21:37:21.749477+00:00",
+  "text": "```python\ndef alter(q,t):\n    if t == 0:\n        q = [x*3 for x in q]\n    return q\n```"
+ }
+}

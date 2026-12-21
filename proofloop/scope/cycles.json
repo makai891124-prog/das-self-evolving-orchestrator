@@ -1,0 +1,159 @@
+{
+ "alter0": {
+  "changed": 97
+ },
+ "schedule0": {
+  "words": [
+   [
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  "breaks": 10,
+  "new": 10,
+  "late": 4,
+  "hidden": 0
+ },
+ "reject0": {
+  "n": 36,
+  "false": 0,
+  "miss": 2
+ },
+ "signal0": {
+  "distinct": 4
+ },
+ "alter1": {
+  "error": "KeyError <class 'ast.Pow'>"
+ },
+ "schedule1": {
+  "error": "ValueError action unavailable"
+ },
+ "reject1": {
+  "n": 0,
+  "false": 0,
+  "miss": 0
+ },
+ "signal1": {
+  "distinct": 6
+ },
+ "alter2": {
+  "changed": 97
+ },
+ "schedule2": {
+  "words": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    2,
+    2
+   ],
+   [
+    1,
+    2,
+    2,
+    2
+   ]
+  ],
+  "breaks": 8,
+  "new": 0,
+  "late": 2,
+  "hidden": 0
+ },
+ "reject2": {
+  "n": 36,
+  "false": 0,
+  "miss": 4
+ },
+ "signal2": {
+  "distinct": 6
+ },
+ "alter3": {
+  "changed": 108
+ },
+ "schedule3": {
+  "words": [
+   [
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    2,
+    2
+   ]
+  ],
+  "breaks": 8,
+  "new": 0,
+  "late": 2,
+  "hidden": 0
+ },
+ "reject3": {
+  "n": 36,
+  "false": 0,
+  "miss": 8
+ },
+ "signal3": {
+  "distinct": 4
+ },
+ "alter4": {
+  "changed": 36
+ },
+ "schedule4": {
+  "words": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  ],
+  "breaks": 8,
+  "new": 0,
+  "late": 2,
+  "hidden": 0
+ },
+ "reject4": {
+  "error": "IndexError list index out of range"
+ },
+ "signal4": {
+  "distinct": 1
+ }
+}

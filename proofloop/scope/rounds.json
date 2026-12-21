@@ -1,0 +1,90 @@
+{
+ "4_halton": {
+  "solver": 960,
+  "pairs": 204,
+  "online": {
+   "base_picks": 495,
+   "base_balance": 243,
+   "generated_picks": 449,
+   "generated_balance": 220,
+   "joint_picks": 504,
+   "joint_balance": 229,
+   "alarm": 121,
+   "breaks": 95,
+   "miss": 23
+  },
+  "cut": -7245,
+  "updates": {
+   "base": 138,
+   "generated": 161,
+   "joint": 136,
+   "risk": 80
+  }
+ },
+ "4_random": {
+  "solver": 960,
+  "pairs": 201,
+  "online": {
+   "base_picks": 472,
+   "base_balance": 269,
+   "generated_picks": 447,
+   "generated_balance": 229,
+   "joint_picks": 513,
+   "joint_balance": 261,
+   "alarm": 110,
+   "breaks": 92,
+   "miss": 18
+  },
+  "cut": -15472,
+  "updates": {
+   "base": 260,
+   "generated": 331,
+   "joint": 271,
+   "risk": 143
+  }
+ },
+ "5_halton": {
+  "solver": 960,
+  "pairs": 221,
+  "online": {
+   "base_picks": 448,
+   "base_balance": 249,
+   "generated_picks": 446,
+   "generated_balance": 213,
+   "joint_picks": 467,
+   "joint_balance": 251,
+   "alarm": 132,
+   "breaks": 104,
+   "miss": 18
+  },
+  "cut": -21257,
+  "updates": {
+   "base": 344,
+   "generated": 474,
+   "joint": 360,
+   "risk": 216
+  }
+ },
+ "5_random": {
+  "solver": 960,
+  "pairs": 216,
+  "online": {
+   "base_picks": 435,
+   "base_balance": 259,
+   "generated_picks": 407,
+   "generated_balance": 236,
+   "joint_picks": 421,
+   "joint_balance": 267,
+   "alarm": 126,
+   "breaks": 101,
+   "miss": 16
+  },
+  "cut": -28309,
+  "updates": {
+   "base": 431,
+   "generated": 624,
+   "joint": 444,
+   "risk": 274
+  }
+ }
+}

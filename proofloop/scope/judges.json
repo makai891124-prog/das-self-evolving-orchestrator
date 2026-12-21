@@ -1,0 +1,22 @@
+{
+ "scope0": {
+  "sha": "ca00a7450eff7ebdb4c5ef512f2b6b86855a8546f82b6c6bf7378e61a175ae46",
+  "utc": "2026-12-21T21:38:05.015545+00:00",
+  "text": "```python\ndef reject(A,B):\n    return len(A) != len(B) or any(a != b for a, b in zip(A, B))\n```"
+ },
+ "scope1": {
+  "sha": "8b7adbf261eb0c4bd85d8a1093e5ddc8b8932f782381b88ec3b79bf6aa27a99f",
+  "utc": "2026-12-21T21:38:10.507107+00:00",
+  "text": "```python\ndef reject(A,B):\n    return len(A) != len(B) or any(a != b for a, b in zip(A, B))\n```"
+ },
+ "scope2": {
+  "sha": "afaf9ed8993c7db90e01aaec5eef4f39fd3344d53b7f83d7e6bfda36c1730b99",
+  "utc": "2026-12-21T21:38:15.986981+00:00",
+  "text": "```python\ndef reject(A,B):\n    return any(a != b for a, b in zip(A, B))\n```"
+ },
+ "scope3": {
+  "sha": "f12149ff6ad9b696630d0359f1b52d99fe5c0ded5f7e23f1742a9fa2983b7951",
+  "utc": "2026-12-21T21:38:21.435420+00:00",
+  "text": "```python\ndef reject(A,B):\n    return any(a != b for a, b in zip(A, B))\n```"
+ }
+}

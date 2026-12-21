@@ -1,0 +1,772 @@
+[
+ {
+  "loc": [
+   "bits",
+   6,
+   false,
+   "9",
+   1,
+   1,
+   1
+  ],
+  "kind": "pass_bad",
+  "first": 32767,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   6,
+   false,
+   "9",
+   1,
+   2,
+   1
+  ],
+  "kind": "pass_bad",
+  "first": 32767,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   6,
+   true,
+   "9",
+   1,
+   1,
+   1
+  ],
+  "kind": "pass_bad",
+  "first": 32767,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   6,
+   true,
+   "9",
+   1,
+   2,
+   1
+  ],
+  "kind": "pass_bad",
+  "first": 32767,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   6,
+   true,
+   "12",
+   0,
+   0,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   6,
+   true,
+   "12",
+   0,
+   1,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   6,
+   true,
+   "12",
+   0,
+   2,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   7,
+   false,
+   "2",
+   0,
+   1,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   7,
+   false,
+   "2",
+   0,
+   2,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   7,
+   false,
+   "11",
+   0,
+   0,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "bits",
+   7,
+   true,
+   "11",
+   0,
+   0,
+   1
+  ],
+  "kind": "pass_ok",
+  "first": 0,
+  "counter": null,
+  "remaining": 2
+ },
+ {
+  "loc": [
+   "routes",
+   6,
+   false,
+   "pr226",
+   0,
+   0,
+   1
+  ],
+  "kind": "pass_bad",
+  "first": 32767,
+  "counter": null,
+  "remaining": 1
+ },
+ {
+  "loc": [
+   "routes",
+   6,
+   true,
+   "pr226",
+   0,
+   0,
+   1
+  ],
+  "kind": "pass_bad",
+  "first": 32767,
+  "counter": null,
+  "remaining": 1
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "6",
+   0,
+   1,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "10",
+   0,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "attack0"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "11",
+   0,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "attack0"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "12",
+   1,
+   1,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "attack0"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "13",
+   1,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "16",
+   0,
+   1,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate3"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "22",
+   0,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate3"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   false,
+   "23",
+   1,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   true,
+   "10",
+   0,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "attack0"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   true,
+   "11",
+   0,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "attack0"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   true,
+   "13",
+   1,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   true,
+   "16",
+   0,
+   1,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate3"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   true,
+   "22",
+   0,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate3"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   4,
+   true,
+   "23",
+   1,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    0,
+    1
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   false,
+   "1",
+   1,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate4"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   false,
+   "15",
+   0,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   false,
+   "19",
+   1,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate3"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   true,
+   "1",
+   1,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate4"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   true,
+   "15",
+   0,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate1"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   true,
+   "19",
+   1,
+   2,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "mutate3"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "bbob",
+   5,
+   true,
+   "23",
+   0,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "expand1"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "routes",
+   5,
+   false,
+   "pr152",
+   2,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "change0"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ },
+ {
+  "loc": [
+   "routes",
+   5,
+   true,
+   "pr152",
+   2,
+   0,
+   0
+  ],
+  "kind": "late",
+  "first": 0,
+  "counter": {
+   "prefix": [
+    "stay",
+    "stay",
+    "change0"
+   ],
+   "ranks": [
+    1,
+    0
+   ]
+  },
+  "remaining": 3
+ }
+]
