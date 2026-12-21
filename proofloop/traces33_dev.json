@@ -1,0 +1,145 @@
+{
+ "selected": [
+  15,
+  13
+ ],
+ "counts": {
+  "all": {
+   "cases": 804,
+   "changes": 66,
+   "paths": 154,
+   "prefix_miss": 10,
+   "skipped": 652,
+   "miss": 0,
+   "excess": 86,
+   "complete_skip": 612,
+   "complete_miss": 0,
+   "complete_excess": 126
+  },
+  "bits": {
+   "cases": 342,
+   "changes": 28,
+   "paths": 78,
+   "prefix_miss": 9,
+   "skipped": 266,
+   "miss": 0,
+   "excess": 48,
+   "complete_skip": 241,
+   "complete_miss": 0,
+   "complete_excess": 73
+  },
+  "visible": {
+   "cases": 438,
+   "changes": 22,
+   "paths": 79,
+   "prefix_miss": 2,
+   "skipped": 361,
+   "miss": 0,
+   "excess": 55,
+   "complete_skip": 336,
+   "complete_miss": 0,
+   "complete_excess": 80
+  },
+  "step0": {
+   "cases": 268,
+   "changes": 10,
+   "paths": 27,
+   "prefix_miss": 4,
+   "skipped": 241,
+   "miss": 0,
+   "excess": 17,
+   "complete_skip": 238,
+   "complete_miss": 0,
+   "complete_excess": 20
+  },
+  "step1": {
+   "cases": 268,
+   "changes": 27,
+   "paths": 62,
+   "prefix_miss": 4,
+   "skipped": 209,
+   "miss": 0,
+   "excess": 32,
+   "complete_skip": 192,
+   "complete_miss": 0,
+   "complete_excess": 49
+  },
+  "step2": {
+   "cases": 268,
+   "changes": 29,
+   "paths": 65,
+   "prefix_miss": 2,
+   "skipped": 202,
+   "miss": 0,
+   "excess": 37,
+   "complete_skip": 182,
+   "complete_miss": 0,
+   "complete_excess": 57
+  },
+  "hidden": {
+   "cases": 366,
+   "changes": 44,
+   "paths": 75,
+   "prefix_miss": 8,
+   "skipped": 291,
+   "miss": 0,
+   "excess": 31,
+   "complete_skip": 276,
+   "complete_miss": 0,
+   "complete_excess": 46
+  },
+  "bbob": {
+   "cases": 288,
+   "changes": 23,
+   "paths": 38,
+   "prefix_miss": 1,
+   "skipped": 248,
+   "miss": 0,
+   "excess": 17,
+   "complete_skip": 242,
+   "complete_miss": 0,
+   "complete_excess": 23
+  },
+  "cuts": {
+   "cases": 102,
+   "changes": 5,
+   "paths": 24,
+   "prefix_miss": 0,
+   "skipped": 80,
+   "miss": 0,
+   "excess": 17,
+   "complete_skip": 74,
+   "complete_miss": 0,
+   "complete_excess": 23
+  },
+  "routes": {
+   "cases": 72,
+   "changes": 10,
+   "paths": 14,
+   "prefix_miss": 0,
+   "skipped": 58,
+   "miss": 0,
+   "excess": 4,
+   "complete_skip": 55,
+   "complete_miss": 0,
+   "complete_excess": 7
+  }
+ },
+ "sample": {
+  "tag": "bits",
+  "name": "7",
+  "off": false,
+  "regime": 0,
+  "hidden": true,
+  "edit": "edit0",
+  "context": 0,
+  "flags": [
+   15,
+   16,
+   17,
+   18
+  ],
+  "first": 16,
+  "effect": true
+ }
+}
