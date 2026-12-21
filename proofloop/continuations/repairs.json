@@ -1,0 +1,83 @@
+{
+ "chooseRepair0": {
+  "role": "choose",
+  "results": {
+   "usage": {
+    "1": 207,
+    "2": 33
+   },
+   "comparison": [
+    [
+     3,
+     47,
+     70
+    ],
+    [
+     9,
+     38,
+     73
+    ]
+   ]
+  }
+ },
+ "admitRepair0": {
+  "role": "admit",
+  "results": {
+   "error": "SyntaxError '[' was never closed (<unknown>, line 9)"
+  }
+ },
+ "chooseRepair1": {
+  "role": "choose",
+  "results": {
+   "usage": {
+    "1": 207,
+    "2": 33
+   },
+   "comparison": [
+    [
+     3,
+     47,
+     70
+    ],
+    [
+     9,
+     38,
+     73
+    ]
+   ]
+  }
+ },
+ "admitRepair1": {
+  "role": "admit",
+  "results": {
+   "error": "SyntaxError '[' was never closed (<unknown>, line 9)"
+  }
+ },
+ "chooseRepair2": {
+  "role": "choose",
+  "results": {
+   "usage": {
+    "1": 207,
+    "2": 33
+   },
+   "comparison": [
+    [
+     3,
+     47,
+     70
+    ],
+    [
+     9,
+     38,
+     73
+    ]
+   ]
+  }
+ },
+ "admitRepair2": {
+  "role": "admit",
+  "results": {
+   "error": "SyntaxError expected ':' (<unknown>, line 9)"
+  }
+ }
+}

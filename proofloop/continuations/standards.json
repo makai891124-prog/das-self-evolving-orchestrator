@@ -1,0 +1,22 @@
+{
+ "standard0": {
+  "sha": "bb1585a0859e45c5dafc6217c9d7eaa367b5c492f6fd3bc6c8f1f9754b24074a",
+  "utc": "2026-12-21T18:36:18.999879+00:00",
+  "text": "def standard(w,l,t,u,v,r):\n    return (u + v + r) > (w + l + t)"
+ },
+ "standard1": {
+  "sha": "d14735df61ee3ae8e7b7793410abc1ee57b7d2f04a3fb1d3ec9a752b006f9a01",
+  "utc": "2026-12-21T18:36:24.495568+00:00",
+  "text": "def standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t)"
+ },
+ "standard2": {
+  "sha": "f7f315c9cf6433ed3511d9e5e24134b491552e59b7388d58425b7f9186dd779f",
+  "utc": "2026-12-21T18:36:30.056037+00:00",
+  "text": "```python\ndef standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t)\n```"
+ },
+ "standard3": {
+  "sha": "fa75264eb630f03a8df5f1f017b5ef43e9a38c681f0b8d991da87fb520749b8a",
+  "utc": "2026-12-21T18:36:35.595261+00:00",
+  "text": "def standard(w,l,t,u,v,r):\n    return (u > w) and (v > l) and (r > t)"
+ }
+}

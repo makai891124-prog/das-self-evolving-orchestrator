@@ -1,0 +1,77 @@
+{
+ "key0": {
+  "sha": "26b647cd303589f00f6ea05cdb5ca5d6e7c2c820230495f82f17e655b84993f1",
+  "utc": "2026-12-21T18:32:02.194110+00:00",
+  "text": "```python\ndef key(X, Y, u, s):\n    # Calculate the average score of the current records\n    avg_score = sum(Y) / len(Y)\n    \n    # Calculate the difference between the historical score and the average score\n    score_diff = abs(s - avg_score)\n    \n    # Calculate the number of coordinates that are different from the historical point\n    diff_coords = sum(1 for x, y in zip(X[0], u) if x != y)\n    \n    # Calculate the total number of coordinates\n    total_coords = len(X[0])\n    \n    # Calculate the ratio of different coordinates to total coordinates\n    diff_ratio = diff_coords / total_coords\n    \n    # Calculate the key as a combination of the score difference and the difference ratio\n    key = int(score_diff * 1000 + diff_ratio * 100)\n    \n    return key\n```"
+ },
+ "choose0": {
+  "sha": "65b792f07075a4f6051e4a65aabdbff049f827d3c4885a427172c59e6e13ad1c",
+  "utc": "2026-12-21T18:32:10.402237+00:00",
+  "text": "```python\ndef choose(X, Y, u, s):\n    # Calculate the average score of the current points\n    avg_score = sum(Y) / len(Y)\n    \n    # Calculate the difference between the historical point's score and the average score\n    score_diff = abs(s - avg_score)\n    \n    # If the historical point's score is significantly higher than the average, reuse it\n    if score_diff > 100:\n        return 1\n    \n    # If the historical point's score is close to the average, pay to check it\n    elif score_diff > 50:\n        return 2\n    \n    # If the historical point's score is lower than the average, perform a local search\n    else:\n        return 3\n```"
+ },
+ "admit0": {
+  "sha": "dbcdb595eb12c9009c637fef6cc24090ae0da98d06f0e4cf4f5c9c0586853e41",
+  "utc": "2026-12-21T18:32:18.944970+00:00",
+  "text": "```python\ndef admit(z):\n    stable, changed = z\n    stable_wins, stable_losses, stable_ties = sum(stable, [])\n    changed_wins, changed_losses, changed_ties = sum(changed, [])\n    \n    if changed_wins > stable_wins and changed_losses < stable_losses and changed_ties < stable_ties:\n        return True\n    else:\n        return False\n```"
+ },
+ "key1": {
+  "sha": "5539f6b9ac8da7ef36f9b48e9f516a7a0b51b591fbc768eadf876baea2126be3",
+  "utc": "2026-12-21T18:32:26.151341+00:00",
+  "text": "```python\ndef key(X, Y, u, s):\n    summary = 0\n    for i in range(14):\n        if X[i] == u:\n            summary += s * (1 + abs(Y[i] - s))\n        else:\n            summary += abs(Y[i] - s)\n    return summary\n```"
+ },
+ "choose1": {
+  "sha": "7a3cb23523dd7a5b1e1860a034ba815f4a97324c1664cbd289736d728a43b130",
+  "utc": "2026-12-21T18:32:34.580277+00:00",
+  "text": "```python\ndef choose(X, Y, u, s):\n    # Calculate the average score of the current points\n    avg_score = sum(Y) / len(Y)\n    \n    # Calculate the difference between the historical point's score and the average score\n    score_diff = abs(s - avg_score)\n    \n    # If the historical point's score is significantly higher than the average, reuse it\n    if score_diff > 100:\n        return 1\n    \n    # If the historical point's score is close to the average, pay to check it\n    elif score_diff > 50:\n        return 2\n    \n    # If the historical point's score is lower than the average, perform a local search\n    else:\n        return 3\n```"
+ },
+ "admit1": {
+  "sha": "9de2b185b7fa7aa191fa70658d3711328aaeb379792a83dfad301a3ebae35c18",
+  "utc": "2026-12-21T18:32:43.525539+00:00",
+  "text": "```python\ndef admit(z):\n    stable, changed = z\n    stable_wins, stable_losses, stable_ties = sum(stable, key=sum)\n    changed_wins, changed_losses, changed_ties = sum(changed, key=sum)\n    return changed_wins > stable_wins and changed_losses < stable_losses\n```"
+ },
+ "key2": {
+  "sha": "35ed1e33f7ea95a2eed1c64ab5b9ce76135f87cf07d473faa33096ad8b29af51",
+  "utc": "2026-12-21T18:32:52.341895+00:00",
+  "text": "```python\ndef key(X, Y, u, s):\n    score_diff = abs(s - sum(Y))\n    coord_diff = sum(abs(x - u[i]) for i, x in enumerate(X[0]))\n    return score_diff + coord_diff\n```"
+ },
+ "choose2": {
+  "sha": "0a297f0e8b893859b2d3ca45b90f0d6a0b33340e06f352240bb6ad88115c1e44",
+  "utc": "2026-12-21T18:33:01.913746+00:00",
+  "text": "```python\ndef choose(X, Y, u, s):\n    # Calculate the average score of the current points\n    avg_score = sum(Y) / len(Y)\n    \n    # Calculate the difference between the historical point's score and the average score\n    score_diff = abs(s - avg_score)\n    \n    # Check if the historical point's score is higher than the average score\n    if s > avg_score:\n        # If the score difference is less than 10, reuse the point and score\n        if score_diff < 10:\n            return 1\n        # If the score difference is greater than or equal to 10, pay to check the old point\n        else:\n            return 2\n    # If the historical point's score is not higher than the average score, perform a local search\n    else:\n        return 3\n```"
+ },
+ "admit2": {
+  "sha": "ff507b99d8c2e4e8326ec627b5866c7c430a01fca4462aea318f6dd7fecfa4b1",
+  "utc": "2026-12-21T18:33:11.084332+00:00",
+  "text": "```python\ndef admit(z):\n    stable, changed = z\n    stable_wins, stable_losses, stable_ties = sum(stable, [])\n    changed_wins, changed_losses, changed_ties = sum(changed, [])\n    \n    if changed_wins > stable_wins and changed_losses < stable_losses and changed_ties < stable_ties:\n        return True\n    return False\n```"
+ },
+ "key3": {
+  "sha": "1e3031287494c794bb52c2114ee56531b01fda4cc0b35abee1bc44ea55bc7aa6",
+  "utc": "2026-12-21T18:33:17.732352+00:00",
+  "text": "```python\ndef key(X, Y, u, s):\n    # Calculate the difference in scores for the current and historical points\n    score_diff = s - Y[u[0]]\n    \n    # Calculate the average score of the current coordinates\n    avg_score = sum(Y[i] for i in range(len(X[0]))) / len(X[0])\n    \n    # Calculate the difference between the historical score and the average score\n    avg_diff = score_diff - avg_score\n    \n    # Calculate the sum of the absolute differences between the historical point and the current coordinates\n    sum_abs_diff = sum(abs(u[i] - X[0][i]) for i in range(len(X[0])))\n    \n    # Return a summary integer that combines the differences and sum of absolute differences\n    return int(score_diff + avg_diff + sum_abs_diff)\n```"
+ },
+ "choose3": {
+  "sha": "216d9ecb5b340ad7f0de04aa49548702c308da7644c06c75a12889e829614140",
+  "utc": "2026-12-21T18:33:24.797512+00:00",
+  "text": "```python\ndef choose(X, Y, u, s):\n    # Calculate the average score of the current points\n    avg_current_score = sum(Y) / len(Y)\n    \n    # Calculate the difference between the historical point's score and the average score\n    score_diff = abs(s - avg_current_score)\n    \n    # If the historical point's score is significantly higher than the average, reuse it\n    if score_diff > 100:\n        return 1\n    \n    # If the historical point's score is close to the average, pay to check it\n    elif score_diff > 50:\n        return 2\n    \n    # If the historical point's score is lower, perform a local search\n    else:\n        return 3\n```"
+ },
+ "admit3": {
+  "sha": "4ec41023d181c91af98c3db9059492517271a332def9e5a79102a871358efcf0",
+  "utc": "2026-12-21T18:33:32.172083+00:00",
+  "text": "```python\ndef admit(z):\n    stable, changed = z\n    stable_total = sum(sum(sublist) for sublist in stable)\n    changed_total = sum(sum(sublist) for sublist in changed)\n    return changed_total > stable_total\n```"
+ },
+ "key4": {
+  "sha": "b01022dd8a8e1e4bc43938985e839116bbafdaaaa178d6a3fed21226f0df3799",
+  "utc": "2026-12-21T18:33:42.215565+00:00",
+  "text": "```python\ndef key(X, Y, u, s):\n    return sum(abs(x - u[i]) * y for i, x in enumerate(X[0])) + s\n```"
+ },
+ "choose4": {
+  "sha": "0ed302974745c55b7867e7b70d3e19cdb405a5e6fa391d7a7b27b16f2c73bbcd",
+  "utc": "2026-12-21T18:33:50.838649+00:00",
+  "text": "```python\ndef choose(X, Y, u, s):\n    # Calculate the average score of the current points\n    avg_score = sum(Y) / len(Y)\n    \n    # Calculate the difference between the historical score and the average score\n    score_diff = abs(s - avg_score)\n    \n    # Check if the historical point is better than the average score\n    if s > avg_score:\n        # If the historical point is better, reuse it\n        return 1\n    elif score_diff < 100:\n        # If the difference is small, pay to check the historical point\n        return 2\n    else:\n        # Otherwise, perform a local search\n        return 3\n```"
+ },
+ "admit4": {
+  "sha": "69c4f1fdf447b6fa10015ff3ff990ba8e0a45872838e7a6f8da13236721005bd",
+  "utc": "2026-12-21T18:33:58.049655+00:00",
+  "text": "```python\ndef admit(z):\n    stable, changed = z\n    if len(stable) != len(changed):\n        return False\n    for i in range(len(stable)):\n        if len(stable[i]) != 3 or len(changed[i]) != 3:\n            return False\n    if sum(stable[0]) != sum(changed[0]) or sum(stable[1]) != sum(changed[1]):\n        return False\n    if any(s[1] > c[1] for s, c in zip(stable, changed)):\n        return False\n    return True\n```"
+ }
+}

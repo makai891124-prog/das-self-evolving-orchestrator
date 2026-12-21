@@ -1,0 +1,203 @@
+{
+ "edit0": {
+  "role": "edit",
+  "observation": {
+   "n": 240,
+   "move": 0,
+   "score": 118,
+   "any_change": 6,
+   "best_changed": 0,
+   "set_changed": 6,
+   "incompatible": 0
+  }
+ },
+ "signature0": {
+  "role": "signature",
+  "observation": {
+   "error": "ValueError unsupported signature"
+  }
+ },
+ "equivalent0": {
+  "role": "equivalent",
+  "observation": {
+   "rows": 240,
+   "accepted": {
+    "n": 234,
+    "move": 0,
+    "score": 112,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ },
+ "edit1": {
+  "role": "edit",
+  "observation": {
+   "error": "ValueError bad vector length, integer or coordinate"
+  }
+ },
+ "signature1": {
+  "role": "signature",
+  "observation": {
+   "error": "ValueError unsupported signature"
+  }
+ },
+ "equivalent1": {
+  "role": "equivalent",
+  "observation": {
+   "rows": 240,
+   "accepted": {
+    "n": 234,
+    "move": 0,
+    "score": 112,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ },
+ "edit2": {
+  "role": "edit",
+  "observation": {
+   "n": 240,
+   "move": 240,
+   "score": 240,
+   "any_change": 106,
+   "best_changed": 23,
+   "set_changed": 62,
+   "incompatible": 2
+  }
+ },
+ "signature2": {
+  "role": "signature",
+  "observation": {
+   "error": "ValueError unsupported signature"
+  }
+ },
+ "equivalent2": {
+  "role": "equivalent",
+  "observation": {
+   "rows": 480,
+   "accepted": {
+    "n": 368,
+    "move": 134,
+    "score": 246,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ },
+ "edit3": {
+  "role": "edit",
+  "observation": {
+   "n": 240,
+   "move": 240,
+   "score": 235,
+   "any_change": 125,
+   "best_changed": 53,
+   "set_changed": 101,
+   "incompatible": 23
+  }
+ },
+ "signature3": {
+  "role": "signature",
+  "observation": {
+   "error": "ValueError unsupported signature"
+  }
+ },
+ "equivalent3": {
+  "role": "equivalent",
+  "observation": {
+   "rows": 720,
+   "accepted": {
+    "n": 483,
+    "move": 249,
+    "score": 357,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ },
+ "edit4": {
+  "role": "edit",
+  "observation": {
+   "n": 240,
+   "move": 0,
+   "score": 118,
+   "any_change": 0,
+   "best_changed": 0,
+   "set_changed": 0,
+   "incompatible": 0
+  }
+ },
+ "signature4": {
+  "role": "signature",
+  "observation": {
+   "classes": 225,
+   "covered": {
+    "n": 246,
+    "move": 2,
+    "score": 0,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ },
+ "equivalent4": {
+  "role": "equivalent",
+  "observation": {
+   "rows": 960,
+   "accepted": {
+    "n": 723,
+    "move": 249,
+    "score": 475,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ },
+ "edit5": {
+  "role": "edit",
+  "observation": {
+   "n": 240,
+   "move": 240,
+   "score": 226,
+   "any_change": 127,
+   "best_changed": 56,
+   "set_changed": 102,
+   "incompatible": 23
+  }
+ },
+ "signature5": {
+  "role": "signature",
+  "observation": {
+   "error": "ValueError unsupported signature"
+  }
+ },
+ "equivalent5": {
+  "role": "equivalent",
+  "observation": {
+   "rows": 1200,
+   "accepted": {
+    "n": 836,
+    "move": 362,
+    "score": 580,
+    "any_change": 0,
+    "best_changed": 0,
+    "set_changed": 0,
+    "incompatible": 0
+   }
+  }
+ }
+}

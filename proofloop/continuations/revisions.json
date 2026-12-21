@@ -1,0 +1,96 @@
+{
+ "key0": {
+  "role": "key",
+  "results": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "choose0": {
+  "role": "choose",
+  "results": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "admit0": {
+  "role": "admit",
+  "results": {
+   "error": "ValueError non-numeric sum"
+  }
+ },
+ "key1": {
+  "role": "key",
+  "results": {
+   "matched": 17,
+   "falsified": 13,
+   "conflicts": 5
+  }
+ },
+ "choose1": {
+  "role": "choose",
+  "results": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "admit1": {
+  "role": "admit",
+  "results": {
+   "error": "ValueError Call"
+  }
+ },
+ "key2": {
+  "role": "key",
+  "results": {
+   "matched": 117,
+   "falsified": 70,
+   "conflicts": 0
+  }
+ },
+ "choose2": {
+  "role": "choose",
+  "results": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "admit2": {
+  "role": "admit",
+  "results": {
+   "error": "ValueError non-numeric sum"
+  }
+ },
+ "key3": {
+  "role": "key",
+  "results": {
+   "error": "IndexError list index out of range"
+  }
+ },
+ "choose3": {
+  "role": "choose",
+  "results": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "admit3": {
+  "role": "admit",
+  "results": {
+   "error": "TypeError 'int' object is not iterable"
+  }
+ },
+ "key4": {
+  "role": "key",
+  "results": {
+   "error": "KeyError 'y'"
+  }
+ },
+ "choose4": {
+  "role": "choose",
+  "results": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "admit4": {
+  "role": "admit",
+  "results": {
+   "error": "TypeError object of type 'int' has no len()"
+  }
+ }
+}

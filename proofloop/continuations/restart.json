@@ -1,0 +1,22 @@
+{
+ "reset0": {
+  "sha": "9813a80216a23e612f8026096629f156cac7501a2bccef729b8f06a143d24993",
+  "utc": "2026-12-21T18:38:18.774047+00:00",
+  "text": "```python\ndef promote(winsBefore, lossesBefore, winsAfter, lossesAfter):\n    return (winsAfter + lossesAfter) > (winsBefore + lossesBefore) and winsAfter > winsBefore\n```"
+ },
+ "reset1": {
+  "sha": "f07f4670f1c8c8ca3a77636003b129d3bf93ed49ae4cebab46d3023e892cc039",
+  "utc": "2026-12-21T18:38:24.281088+00:00",
+  "text": "def promote(winsBefore, lossesBefore, winsAfter, lossesAfter):\n    return (winsAfter + lossesAfter) > (winsBefore + lossesBefore) and winsAfter > winsBefore"
+ },
+ "reset2": {
+  "sha": "f363bf2cc74f370a7b80fc7f74860d39f80d3c71aa056f6f6efc87e507f1a673",
+  "utc": "2026-12-21T18:38:29.852249+00:00",
+  "text": "```python\ndef promote(winsBefore, lossesBefore, winsAfter, lossesAfter):\n    return (winsAfter + lossesAfter) > (winsBefore + lossesBefore)\n```"
+ },
+ "reset3": {
+  "sha": "ef58f327d38c09a2cc642308a2f9d0748bcf30d8eaa34e1c39857fb2bb439d37",
+  "utc": "2026-12-21T18:38:35.492997+00:00",
+  "text": "```python\ndef promote(winsBefore, lossesBefore, winsAfter, lossesAfter):\n    improvement = (winsAfter - winsBefore) - (lossesAfter - lossesBefore)\n    return improvement > 0\n```"
+ }
+}

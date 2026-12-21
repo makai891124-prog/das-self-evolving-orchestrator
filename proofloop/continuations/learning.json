@@ -1,0 +1,2784 @@
+{
+ "probes": [
+  "s == 500",
+  "s < 500",
+  "s > 500",
+  "u[0] == 1000",
+  "u[0] < 1000",
+  "u[0] > 1000",
+  "s == max(Y)",
+  "s < max(Y)",
+  "s > max(Y)",
+  "s % 2 == 0",
+  "s % 2 < 0",
+  "s % 2 > 0",
+  "signature4",
+  "key1",
+  "key2",
+  "chooseRepair0",
+  "chooseRepair1",
+  "chooseRepair2"
+ ],
+ "rules": {
+  "balanced": {
+   "rule": {
+    "keys": [],
+    "checks": 2
+   },
+   "dev": {
+    "n": 956,
+    "yes": 469,
+    "wrong": 71,
+    "miss": 0,
+    "joint_failure": 11,
+    "switched_failure": 71,
+    "pairs_replayed": 1548
+   }
+  },
+  "cautious": {
+   "rule": {
+    "keys": [
+     "signature4"
+    ],
+    "checks": 0
+   },
+   "dev": {
+    "n": 956,
+    "yes": 2,
+    "wrong": 0,
+    "miss": 396,
+    "joint_failure": 0,
+    "switched_failure": 0,
+    "pairs_replayed": 0
+   }
+  },
+  "unpaid": {
+   "rule": {
+    "keys": [
+     "chooseRepair0",
+     "s > max(Y)"
+    ],
+    "checks": 0
+   },
+   "dev": {
+    "n": 956,
+    "yes": 469,
+    "wrong": 140,
+    "miss": 69,
+    "joint_failure": 26,
+    "switched_failure": 101,
+    "pairs_replayed": 0
+   }
+  }
+ },
+ "folds": {
+  "bbob": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 378,
+     "yes": 172,
+     "wrong": 49,
+     "miss": 0,
+     "joint_failure": 11,
+     "switched_failure": 49,
+     "pairs_replayed": 608
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 378,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 123,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 378,
+     "yes": 188,
+     "wrong": 76,
+     "miss": 11,
+     "joint_failure": 17,
+     "switched_failure": 54,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "bits": {
+   "balanced": {
+    "rule": {
+     "keys": [
+      "chooseRepair0"
+     ],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 392,
+     "yes": 188,
+     "wrong": 10,
+     "miss": 26,
+     "joint_failure": 0,
+     "switched_failure": 10,
+     "pairs_replayed": 647
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 392,
+     "yes": 1,
+     "wrong": 0,
+     "miss": 203,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "field2"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 392,
+     "yes": 104,
+     "wrong": 14,
+     "miss": 114,
+     "joint_failure": 0,
+     "switched_failure": 6,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "cuts": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 92,
+     "yes": 44,
+     "wrong": 6,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 6,
+     "pairs_replayed": 145
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 92,
+     "yes": 1,
+     "wrong": 0,
+     "miss": 37,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 92,
+     "yes": 36,
+     "wrong": 9,
+     "miss": 11,
+     "joint_failure": 2,
+     "switched_failure": 4,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "routes": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 94,
+     "yes": 36,
+     "wrong": 3,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 3,
+     "pairs_replayed": 148
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 94,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 33,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 94,
+     "yes": 44,
+     "wrong": 12,
+     "miss": 1,
+     "joint_failure": 2,
+     "switched_failure": 6,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "edit0": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 118,
+     "yes": 104,
+     "wrong": 5,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 5,
+     "pairs_replayed": 230
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 118,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 99,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 118,
+     "yes": 101,
+     "wrong": 11,
+     "miss": 9,
+     "joint_failure": 0,
+     "switched_failure": 4,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "edit2": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 112,
+     "wrong": 18,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 18,
+     "pairs_replayed": 374
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 94,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "field2"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 94,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "edit3": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 70,
+     "wrong": 24,
+     "miss": 0,
+     "joint_failure": 6,
+     "switched_failure": 24,
+     "pairs_replayed": 355
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "field2",
+      "field3"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 46,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 62,
+     "wrong": 41,
+     "miss": 25,
+     "joint_failure": 11,
+     "switched_failure": 35,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "edit4": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 118,
+     "yes": 111,
+     "wrong": 4,
+     "miss": 0,
+     "joint_failure": 0,
+     "switched_failure": 4,
+     "pairs_replayed": 236
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "signature4"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 118,
+     "yes": 0,
+     "wrong": 0,
+     "miss": 107,
+     "joint_failure": 0,
+     "switched_failure": 0,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 118,
+     "yes": 117,
+     "wrong": 11,
+     "miss": 1,
+     "joint_failure": 0,
+     "switched_failure": 4,
+     "pairs_replayed": 0
+    }
+   }
+  },
+  "edit5": {
+   "balanced": {
+    "rule": {
+     "keys": [],
+     "checks": 2
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 72,
+     "wrong": 20,
+     "miss": 0,
+     "joint_failure": 5,
+     "switched_failure": 20,
+     "pairs_replayed": 353
+    }
+   },
+   "cautious": {
+    "rule": {
+     "keys": [
+      "field3",
+      "u[0] < 1000"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 12,
+     "wrong": 9,
+     "miss": 49,
+     "joint_failure": 4,
+     "switched_failure": 6,
+     "pairs_replayed": 0
+    }
+   },
+   "unpaid": {
+    "rule": {
+     "keys": [
+      "chooseRepair0",
+      "s > max(Y)"
+     ],
+     "checks": 0
+    },
+    "unseen": {
+     "n": 240,
+     "yes": 72,
+     "wrong": 43,
+     "miss": 23,
+     "joint_failure": 15,
+     "switched_failure": 36,
+     "pairs_replayed": 0
+    }
+   }
+  }
+ },
+ "policy": {
+  "selected": {
+   "rule": {
+    "key": "chooseRepair0",
+    "match": 2,
+    "action": 3
+   },
+   "score": [
+    [
+     0,
+     0,
+     120
+    ],
+    [
+     8,
+     4,
+     108
+    ]
+   ],
+   "votes": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false
+   }
+  },
+  "direct": {
+   "rule": {
+    "key": "chooseRepair0"
+   },
+   "score": [
+    [
+     3,
+     47,
+     70
+    ],
+    [
+     9,
+     38,
+     73
+    ]
+   ],
+   "votes": {
+    "standard0": false,
+    "standard1": false,
+    "standard2": false,
+    "standard3": false
+   }
+  },
+  "trials": [
+   {
+    "rule": null,
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "constant",
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "constant",
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "constant",
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      14,
+      106
+     ],
+     [
+      8,
+      10,
+      102
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "constant",
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      66,
+      40
+     ],
+     [
+      38,
+      45,
+      37
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      14,
+      30,
+      76
+     ],
+     [
+      16,
+      8,
+      96
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      40,
+      77
+     ],
+     [
+      2,
+      29,
+      89
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      10,
+      110
+     ],
+     [
+      4,
+      8,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      55,
+      51
+     ],
+     [
+      32,
+      36,
+      52
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      1,
+      11,
+      108
+     ],
+     [
+      2,
+      4,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      7,
+      113
+     ],
+     [
+      0,
+      4,
+      116
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      4,
+      116
+     ],
+     [
+      4,
+      2,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] == 1000",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      11,
+      109
+     ],
+     [
+      6,
+      9,
+      105
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      1,
+      11,
+      108
+     ],
+     [
+      2,
+      4,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      7,
+      113
+     ],
+     [
+      0,
+      4,
+      116
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      4,
+      116
+     ],
+     [
+      4,
+      2,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      11,
+      109
+     ],
+     [
+      6,
+      9,
+      105
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      14,
+      30,
+      76
+     ],
+     [
+      16,
+      8,
+      96
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      40,
+      77
+     ],
+     [
+      2,
+      29,
+      89
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      10,
+      110
+     ],
+     [
+      4,
+      8,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "u[0] < 1000",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      55,
+      51
+     ],
+     [
+      32,
+      36,
+      52
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      10,
+      110
+     ],
+     [
+      8,
+      10,
+      102
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      65,
+      41
+     ],
+     [
+      36,
+      42,
+      42
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      4,
+      116
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s == max(Y)",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      1,
+      119
+     ],
+     [
+      2,
+      3,
+      115
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      4,
+      116
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      6,
+      50,
+      64
+     ],
+     [
+      24,
+      30,
+      66
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      10,
+      110
+     ],
+     [
+      8,
+      10,
+      102
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s < max(Y)",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      8,
+      16,
+      96
+     ],
+     [
+      14,
+      15,
+      91
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      14,
+      106
+     ],
+     [
+      8,
+      10,
+      102
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      8,
+      17,
+      95
+     ],
+     [
+      16,
+      18,
+      86
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s > max(Y)",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      6,
+      49,
+      65
+     ],
+     [
+      22,
+      27,
+      71
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      6,
+      114
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      2,
+      118
+     ],
+     [
+      2,
+      3,
+      115
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      8,
+      112
+     ],
+     [
+      8,
+      10,
+      102
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 == 0",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      64,
+      42
+     ],
+     [
+      36,
+      42,
+      42
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 0,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 0,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 0,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      8,
+      112
+     ],
+     [
+      8,
+      10,
+      102
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 0,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      64,
+      42
+     ],
+     [
+      36,
+      42,
+      42
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      6,
+      114
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "s % 2 > 0",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      2,
+      118
+     ],
+     [
+      2,
+      3,
+      115
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0"
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      9,
+      38,
+      73
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      14,
+      106
+     ],
+     [
+      1,
+      5,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      66,
+      40
+     ],
+     [
+      30,
+      41,
+      49
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 2,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 2,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 2,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      7,
+      5,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair0",
+     "match": 2,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      8,
+      4,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1"
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      9,
+      38,
+      73
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      14,
+      106
+     ],
+     [
+      1,
+      5,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      66,
+      40
+     ],
+     [
+      30,
+      41,
+      49
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 2,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 2,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 2,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      7,
+      5,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair1",
+     "match": 2,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      8,
+      4,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2"
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      9,
+      38,
+      73
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 1,
+     "action": 0
+    },
+    "score": [
+     [
+      15,
+      41,
+      64
+     ],
+     [
+      18,
+      12,
+      90
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 1,
+     "action": 1
+    },
+    "score": [
+     [
+      3,
+      47,
+      70
+     ],
+     [
+      2,
+      33,
+      85
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 1,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      14,
+      106
+     ],
+     [
+      1,
+      5,
+      114
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 1,
+     "action": 3
+    },
+    "score": [
+     [
+      14,
+      66,
+      40
+     ],
+     [
+      30,
+      41,
+      49
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 2,
+     "action": 0
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 2,
+     "action": 1
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      0,
+      0,
+      120
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 2,
+     "action": 2
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      7,
+      5,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   },
+   {
+    "rule": {
+     "key": "chooseRepair2",
+     "match": 2,
+     "action": 3
+    },
+    "score": [
+     [
+      0,
+      0,
+      120
+     ],
+     [
+      8,
+      4,
+      108
+     ]
+    ],
+    "votes": {
+     "standard0": false,
+     "standard1": false,
+     "standard2": false,
+     "standard3": false
+    }
+   }
+  ]
+ }
+}

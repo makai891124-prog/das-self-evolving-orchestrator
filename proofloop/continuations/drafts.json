@@ -1,0 +1,92 @@
+{
+ "edit0": {
+  "sha": "d623957cbf9ea53b392c5636a91047c1a61bd10870e22c870054cb5e033dc11e",
+  "utc": "2026-12-21T18:26:45.547529+00:00",
+  "text": "```python\ndef edit(X, Y, u, s):\n    # Change the score of the historical point u to a random value\n    new_s = s + (1 if s < 500 else -1)\n    return (u, new_s)\n```"
+ },
+ "signature0": {
+  "sha": "e0044aac068d12a1a14b134a7d43a01811032642057a649ec03ade1644e24a3e",
+  "utc": "2026-12-21T18:26:52.072770+00:00",
+  "text": "```python\ndef interchangeable_records(X, Y, u, s):\n    ties = sum(1 for x, y in zip(X, Y) if x == u and y == s)\n    different_later = sum(1 for x, y in zip(X, Y) if x == u and y == s and any(x != u for x, y in zip(X, Y)))\n    return int(different_later / ties * 100)\n```"
+ },
+ "equivalent0": {
+  "sha": "198d1dc89f68415cf1b73ba480251f92549e50bbbacf91cf10033c568df31eab",
+  "utc": "2026-12-21T18:26:57.483995+00:00",
+  "text": "```python\ndef equivalent(A, B):\n    return A == B\n```"
+ },
+ "edit1": {
+  "sha": "a7936a164dbf31138971c97e87d0e89f8efaa9e4833bea5aa85aee5fb9a21921",
+  "utc": "2026-12-21T18:27:03.411025+00:00",
+  "text": "```python\ndef edit(X, Y, u, s):\n    for i in range(len(X[0])):\n        if u[i] % 2 == 0:\n            u[i] += 1\n        else:\n            u[i] -= 1\n    return u, s + 1 if s < 100 else s - 1\n```"
+ },
+ "signature1": {
+  "sha": "c81d9b1cc304cf195109f70964403e07b905773e63ff963c78b02403357204cd",
+  "utc": "2026-12-21T18:27:09.041141+00:00",
+  "text": "```python\ndef interchangeable_records(X, Y, u, s):\n    return sum(1 for x, y in zip(X, Y) if x == u and y == s)\n```"
+ },
+ "equivalent1": {
+  "sha": "a5f0772ce341bf3e70c9a2f19415361ec641427bd1d22ef7bcdac31d3cc7f964",
+  "utc": "2026-12-21T18:27:14.439071+00:00",
+  "text": "```python\ndef equivalent(A, B):\n    return A == B\n```"
+ },
+ "edit2": {
+  "sha": "0b678e4edb9c2af5472192dc495014828b65461baba5de558b1c92de2c58eb44",
+  "utc": "2026-12-21T18:27:20.229408+00:00",
+  "text": "def edit(X, Y, u, s):\n    altered_u = u[:]\n    altered_u[0] += 1 if u[0] < 1000 else -1\n    return altered_u, s + 1 if s < max(Y) else s - 1"
+ },
+ "signature2": {
+  "sha": "8c9b1134b9a1440468f95def9fba4401e0b0d523d57c137734f10519b519255f",
+  "utc": "2026-12-21T18:27:26.352236+00:00",
+  "text": "def interchangeable_records(X, Y, u, s):\n    return sum(1 for x, y in zip(X, Y) if x == u and y == s)"
+ },
+ "equivalent2": {
+  "sha": "fa6bb5c679f112cbb5a8d8fedf4af317ff5f3088e6338c0feab9c7952ce04d46",
+  "utc": "2026-12-21T18:27:31.743592+00:00",
+  "text": "```python\ndef equivalent(A, B):\n    return A == B\n```"
+ },
+ "edit3": {
+  "sha": "65724e86c76b805172a1f8c182a51bff92483653a7ad1722a3eaabdec2fdc49c",
+  "utc": "2026-12-21T18:27:37.537362+00:00",
+  "text": "def edit(X, Y, u, s):\n    changed = False\n    for i in range(len(u)):\n        if u[i] != X[0][i]:\n            u[i] = X[0][i]\n            changed = True\n    if changed:\n        s = Y[0]\n    return u, s"
+ },
+ "signature3": {
+  "sha": "c263ca641d62fe3c9d00c06fe688ad134fd58d869c048e40fe97bfc402cf6431",
+  "utc": "2026-12-21T18:27:44.162216+00:00",
+  "text": "```python\ndef count_interchangeable_records(X, Y, u, s):\n    count = 0\n    for x, y in zip(X, Y):\n        if x == u and y == s:\n            count += 1\n    return count\n```"
+ },
+ "equivalent3": {
+  "sha": "6960a2d36636ca09bfcf8a598ec77b64ef4bf667e6861c4052e364e72ec66753",
+  "utc": "2026-12-21T18:27:49.522013+00:00",
+  "text": "```python\ndef equivalent(A, B):\n    return A == B\n```"
+ },
+ "edit4": {
+  "sha": "ebf58fb76e56a52ed72421e747ac10a80a39271bde60fd4fcde5b13d15415f5b",
+  "utc": "2026-12-21T18:27:55.289353+00:00",
+  "text": "```python\ndef edit(X,Y,u,s):\n    # Change the score of the historical point u to a random value\n    new_s = s + (1 if s % 2 == 0 else -1)\n    return (u, new_s)\n```"
+ },
+ "signature4": {
+  "sha": "96854bd45bc1bf20358f31c0faa571b5ca4ab0bd22a4fc7645c05ee3dcd74a41",
+  "utc": "2026-12-21T18:28:01.287703+00:00",
+  "text": "def signature(X, Y, u, s):\n    return sum(abs(sum(x) - sum(u)) * abs(y - s) for x, y in zip(X, Y))"
+ },
+ "equivalent4": {
+  "sha": "d59d9725312bc5cb23e1b81afc2cbb384e8eeda579f52f677c247c13f017f1af",
+  "utc": "2026-12-21T18:28:07.462451+00:00",
+  "text": "def equivalent(A, B):\n    return A == B"
+ },
+ "edit5": {
+  "sha": "90ae9ce7ef68fb1f49ea625d89ab7d97911da8dc2d6c75c0e699b7074678d3ad",
+  "utc": "2026-12-21T18:28:13.523004+00:00",
+  "text": "def edit(X, Y, u, s):\n    altered_index = s % len(X)\n    altered_point = X[altered_index].copy()\n    for i in range(len(altered_point)):\n        altered_point[i] += 1 if altered_point[i] < 1000 else -1\n    altered_score = Y[altered_index] + 1\n    return (altered_point, altered_score)"
+ },
+ "signature5": {
+  "sha": "ba5696ca40486e6f7aaf2524f5bdddfd5c8f4bbf4c1d964ff698774b82f33151",
+  "utc": "2026-12-21T18:28:19.896109+00:00",
+  "text": "def interchangeable(X,Y,u,s):\n    n = sum(1 for x,y in zip(X,Y) if x==u and y==s)\n    return n * 2"
+ },
+ "equivalent5": {
+  "sha": "d4c161ba321274971cbc5516722e438a86918d6345451336b8b8d77e14203407",
+  "utc": "2026-12-21T18:28:25.267796+00:00",
+  "text": "def equivalent(A, B): return A == B"
+ }
+}

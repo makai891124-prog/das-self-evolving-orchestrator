@@ -1,0 +1,134 @@
+{
+ "False": {
+  "counts": {
+   "trials": 96,
+   "affected": 96,
+   "tied": 52,
+   "old_action_change": 3,
+   "record_changed": 85,
+   "same_any_change": 62,
+   "same_tied_any_change": 27,
+   "same_best_changed": 22,
+   "same_tied_best_changed": 7,
+   "same_set_changed": 61,
+   "same_tied_set_changed": 26,
+   "same_incompatible": 5,
+   "same_tied_incompatible": 2,
+   "other_any_change": 38,
+   "other_tied_any_change": 19,
+   "other_best_changed": 10,
+   "other_tied_best_changed": 4,
+   "other_set_changed": 33,
+   "other_tied_set_changed": 15,
+   "other_incompatible": 3,
+   "other_tied_incompatible": 0,
+   "tie_later_changed": 33
+  },
+  "examples": {
+   "same": {
+    "family": "petersen_graph",
+    "regime": 0,
+    "round": 0,
+    "shift": 100000,
+    "now": -0.7333333333333333,
+    "nextA": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333
+    ],
+    "nextB": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.8,
+     -0.7333333333333333
+    ]
+   },
+   "other": {
+    "family": "petersen_graph",
+    "regime": 1,
+    "round": 2,
+    "shift": 100000,
+    "now": -0.8,
+    "nextA": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.8,
+     -0.7333333333333333
+    ],
+    "nextB": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333
+    ]
+   }
+  }
+ },
+ "True": {
+  "counts": {
+   "trials": 96,
+   "affected": 96,
+   "tied": 53,
+   "old_action_change": 5,
+   "record_changed": 79,
+   "same_any_change": 53,
+   "same_tied_any_change": 21,
+   "same_best_changed": 15,
+   "same_tied_best_changed": 3,
+   "same_set_changed": 52,
+   "same_tied_set_changed": 20,
+   "same_incompatible": 5,
+   "same_tied_incompatible": 2,
+   "other_any_change": 35,
+   "other_tied_any_change": 18,
+   "other_best_changed": 9,
+   "other_tied_best_changed": 4,
+   "other_set_changed": 29,
+   "other_tied_set_changed": 14,
+   "other_incompatible": 2,
+   "other_tied_incompatible": 0,
+   "tie_later_changed": 28
+  },
+  "examples": {
+   "same": {
+    "family": "petersen_graph",
+    "regime": 0,
+    "round": 2,
+    "shift": 100000,
+    "now": -0.7333333333333333,
+    "nextA": [
+     -0.7333333333333333,
+     -0.6666666666666666,
+     -0.7333333333333333,
+     -0.7333333333333333
+    ],
+    "nextB": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333
+    ]
+   },
+   "other": {
+    "family": "petersen_graph",
+    "regime": 1,
+    "round": 2,
+    "shift": 100000,
+    "now": -0.8,
+    "nextA": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.8,
+     -0.7333333333333333
+    ],
+    "nextB": [
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333,
+     -0.7333333333333333
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "False": {
+  "counts": {
+   "trials": 384,
+   "affected": 236,
+   "tied": 148,
+   "old_action_change": 42,
+   "record_changed": 211,
+   "same_any_change": 100,
+   "same_tied_any_change": 46,
+   "same_best_changed": 55,
+   "same_tied_best_changed": 27,
+   "same_set_changed": 78,
+   "same_tied_set_changed": 34,
+   "same_incompatible": 9,
+   "same_tied_incompatible": 3,
+   "other_any_change": 90,
+   "other_tied_any_change": 40,
+   "other_best_changed": 56,
+   "other_tied_best_changed": 26,
+   "other_set_changed": 59,
+   "other_tied_set_changed": 25,
+   "other_incompatible": 8,
+   "other_tied_incompatible": 4,
+   "tie_later_changed": 47
+  },
+  "examples": {
+   "same": {
+    "family": "1",
+    "regime": 1,
+    "round": 1,
+    "shift": -100000,
+    "now": -4.401227135518207,
+    "nextA": [
+     -4.242423517010373,
+     -4.3694664118166395,
+     -4.401227135518207,
+     -4.210662793308805
+    ],
+    "nextB": [
+     -4.242423517010373,
+     -4.401227135518207,
+     -4.401227135518207,
+     -4.210662793308805
+    ]
+   },
+   "other": {
+    "family": "2",
+    "regime": 0,
+    "round": 2,
+    "shift": 100000,
+    "now": 3.7054923314583106,
+    "nextA": [
+     -14.43044101816739,
+     -14.43044101816739,
+     -14.504983469082209,
+     -14.43044101816739
+    ],
+    "nextB": [
+     -14.43044101816739,
+     -14.43044101816739,
+     -14.43044101816739,
+     -14.43044101816739
+    ]
+   }
+  }
+ },
+ "True": {
+  "counts": {
+   "trials": 384,
+   "affected": 237,
+   "tied": 139,
+   "old_action_change": 41,
+   "record_changed": 212,
+   "same_any_change": 98,
+   "same_tied_any_change": 34,
+   "same_best_changed": 49,
+   "same_tied_best_changed": 18,
+   "same_set_changed": 77,
+   "same_tied_set_changed": 25,
+   "same_incompatible": 11,
+   "same_tied_incompatible": 3,
+   "other_any_change": 84,
+   "other_tied_any_change": 28,
+   "other_best_changed": 51,
+   "other_tied_best_changed": 17,
+   "other_set_changed": 55,
+   "other_tied_set_changed": 17,
+   "other_incompatible": 7,
+   "other_tied_incompatible": 3,
+   "tie_later_changed": 34
+  },
+  "examples": {
+   "same": {
+    "family": "1",
+    "regime": 1,
+    "round": 1,
+    "shift": -100000,
+    "now": -4.401227135518207,
+    "nextA": [
+     -4.242423517010373,
+     -4.3694664118166395,
+     -4.401227135518207,
+     -4.210662793308805
+    ],
+    "nextB": [
+     -4.242423517010373,
+     -4.401227135518207,
+     -4.401227135518207,
+     -4.210662793308805
+    ]
+   },
+   "other": {
+    "family": "2",
+    "regime": 0,
+    "round": 3,
+    "shift": 100000,
+    "now": 3.7368478832414134,
+    "nextA": [
+     -14.28135611633775,
+     -14.28135611633775,
+     -14.43044101816739,
+     -14.28135611633775
+    ],
+    "nextB": [
+     -14.28135611633775,
+     -14.28135611633775,
+     -14.35589856725257,
+     -14.28135611633775
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "judge0": {
+  "sha": "f1764fdadb61341c1c8ae153606b0e8bad3457de042b92c2de6320d883642d0d",
+  "utc": "2026-12-21T18:37:21.967491+00:00",
+  "text": "```python\ndef standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t) and (u > w) and (v > l) and (r > t)\n```"
+ },
+ "judge1": {
+  "sha": "785bd2c1f4fc14b411cc31937a8def2d8784a7b9fd1c3b44209a3cfa509b4efd",
+  "utc": "2026-12-21T18:37:27.658732+00:00",
+  "text": "```python\ndef standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t) and (u > w) and (v > l) and (r > t)\n```"
+ },
+ "judge2": {
+  "sha": "35a9d161db7a2ba7f7b96d5736cde753618dff8be71fb83656a53e6bca64a8ab",
+  "utc": "2026-12-21T18:37:33.467942+00:00",
+  "text": "```python\ndef standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t) and (u > w) and (v > l) and (r > t) and ((u + v + r) - (w + l + t)) > 2 * abs(r - t)\n```"
+ },
+ "judge3": {
+  "sha": "5ebfeefd54dc873b9923082f61adc928fd8a2d56e99b7d447ed1a80b3808ded6",
+  "utc": "2026-12-21T18:37:39.810806+00:00",
+  "text": "```python\ndef standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t) and (u > w) and (v > l) and (r > t) and ((u + v + r) - (w + l + t)) > 2 * abs(r - t)\n```\n\nThis function already incorporates the given rules and checks if the change in performance is significant. However, we can improve it by adding a condition to ensure that the change in performance is not just due to random chance. We can do this by checking if the difference"
+ },
+ "judge4": {
+  "sha": "b2e1543b2df51694d2f682cf7a0a04846718c7af6fede13424427f31579920db",
+  "utc": "2026-12-21T18:37:45.763671+00:00",
+  "text": "```python\ndef standard(w, l, t, u, v, r):\n    return (u + v + r) > (w + l + t) and (u > w) and (v > l) and (r > t) and ((u + v + r) - (w + l + t)) > 2 * abs(r - t) and (u + v + r - (w + l + t)) > 5\n```"
+ }
+}

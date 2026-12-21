@@ -1,0 +1,152 @@
+{
+ "total": {
+  "different": 956,
+  "accepted_now": 592,
+  "lost_same": 123,
+  "lost_other": 142,
+  "lost_either": 194,
+  "lost_after_two": 71,
+  "passed_two": 469,
+  "always": 398,
+  "now_hidden_conflict": 40,
+  "incompatible": 132
+ },
+ "by_edit": {
+  "edit0": {
+   "different": 118,
+   "accepted_now": 112,
+   "lost_same": 8,
+   "lost_other": 5,
+   "lost_either": 13,
+   "lost_after_two": 5,
+   "passed_two": 104,
+   "always": 99,
+   "now_hidden_conflict": 0,
+   "incompatible": 0
+  },
+  "edit2": {
+   "different": 240,
+   "accepted_now": 134,
+   "lost_same": 22,
+   "lost_other": 27,
+   "lost_either": 40,
+   "lost_after_two": 18,
+   "passed_two": 112,
+   "always": 94,
+   "now_hidden_conflict": 0,
+   "incompatible": 2
+  },
+  "edit3": {
+   "different": 240,
+   "accepted_now": 115,
+   "lost_same": 45,
+   "lost_other": 56,
+   "lost_either": 69,
+   "lost_after_two": 24,
+   "passed_two": 70,
+   "always": 46,
+   "now_hidden_conflict": 20,
+   "incompatible": 64
+  },
+  "edit4": {
+   "different": 118,
+   "accepted_now": 118,
+   "lost_same": 7,
+   "lost_other": 4,
+   "lost_either": 11,
+   "lost_after_two": 4,
+   "passed_two": 111,
+   "always": 107,
+   "now_hidden_conflict": 0,
+   "incompatible": 0
+  },
+  "edit5": {
+   "different": 240,
+   "accepted_now": 113,
+   "lost_same": 41,
+   "lost_other": 50,
+   "lost_either": 61,
+   "lost_after_two": 20,
+   "passed_two": 72,
+   "always": 52,
+   "now_hidden_conflict": 20,
+   "incompatible": 66
+  }
+ },
+ "witness": {
+  "edit": "edit3",
+  "real": true,
+  "same": [
+   true,
+   false,
+   false
+  ],
+  "choices": [
+   {
+    "any_change": false,
+    "best_changed": false,
+    "set_changed": false,
+    "incompatible": false
+   },
+   {
+    "any_change": true,
+    "best_changed": true,
+    "set_changed": true,
+    "incompatible": false
+   },
+   {
+    "any_change": true,
+    "best_changed": true,
+    "set_changed": true,
+    "incompatible": true
+   }
+  ],
+  "outcomes": [
+   [
+    [
+     -8.806803182208354,
+     -8.806803182208354,
+     -8.763222997632448,
+     -8.806803182208354
+    ],
+    [
+     -8.806803182208354,
+     -8.806803182208354,
+     -8.763222997632448,
+     -8.806803182208354
+    ]
+   ],
+   [
+    [
+     -8.588902259328824,
+     -8.719642813056542,
+     -8.719642813056542,
+     -8.545322074752917
+    ],
+    [
+     -8.588902259328824,
+     -8.588902259328824,
+     -8.545322074752917,
+     -8.545322074752917
+    ]
+   ],
+   [
+    [
+     -3.3213625296649356,
+     -3.416644700769636,
+     -3.416644700769636,
+     -3.2896018059633683
+    ],
+    [
+     -3.3213625296649356,
+     -3.2896018059633683,
+     -3.2896018059633683,
+     -3.2896018059633683
+    ]
+   ]
+  ],
+  "tag": "bits",
+  "name": "4",
+  "regime": 0
+ }
+}
