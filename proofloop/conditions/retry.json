@@ -1,0 +1,102 @@
+{
+ "r0": {
+  "sha": "c298fa918f635df15f185ccbe07fdfd3e491e5b37895573527425f1f81345499",
+  "utc": "2026-12-21T15:09:50.999771+00:00",
+  "text": "```json\n[\n    [\"group\", \"Divide the search system's performance data into two groups: one with the retained point u and score s, and another without. Measure the average score and number of wins in each group.\"],\n    [\"pair\", \"Create a counterfactual scenario where the system uses a different selective strategy that did not protect against downside but missed many wins. Compare the outcomes of this scenario with the original one.\"],\n    [\"check\", \"Develop an acceptance rule to compare the performance of the two groups and the counterfactual scenario. Ensure the rule can distinguish between beneficial and harmful conditions.\"]\n]\n```"
+ },
+ "next00": {
+  "sha": "b2b03e8ba77c76786b5dd893ddaaa8a421a66de8d2454e5340e4371774451a1b",
+  "utc": "2026-12-21T15:09:57.532866+00:00",
+  "text": "```python\ndef group(X,Y,u,s):\n    retained = [x for x,y in zip(X,Y) if x == u]\n    not_retained = [x for x,y in zip(X,Y) if x != u]\n    avg_retained = sum(retained) / len(retained) if retained else 0\n    avg_not_retained = sum(not_retained) / len(not_retained) if not_retained else 0\n    wins_retained = sum(1 for x,y in zip(X,Y) if x == u and y > 0)\n    wins_not_retained = sum(1 for x,y in zip(X,Y) if x != u and y > 0)\n    return (avg_retained > avg_not_retained) and (wins_retained > wins_not_retained)\n```"
+ },
+ "next01": {
+  "sha": "4ad2a0eef584368f7e02c8863fdd384fb838e80fe4cac5b0d44117d1f2778e6a",
+  "utc": "2026-12-21T15:10:03.190841+00:00",
+  "text": "```python\ndef pair(X,Y,u,s):\n    if s < 0:\n        return [0, 3]\n    else:\n        return [2, 1]\n```"
+ },
+ "next02": {
+  "sha": "6af9d5d0460386a093ee8ab9abea283e0008970a1613d9989dcc911f676f2b91",
+  "utc": "2026-12-21T15:10:09.173916+00:00",
+  "text": "```python\ndef check(z):\n    wins = sum(1 for x in z if x == 1)\n    losses = sum(1 for x in z if x == -1)\n    ties = sum(1 for x in z if x == 0)\n    if wins > losses and ties < len(z) // 2:\n        return True\n    return False\n```"
+ },
+ "next03": {
+  "sha": "46d20d33edd7a24731f9cc93b31d87fb175f1f3a5672bd8072da5e1bb24c7e21",
+  "utc": "2026-12-21T15:10:14.760716+00:00",
+  "text": "```python\ndef counter(X, Y, u, s):\n    # Falsify by discarding history and trusting the old record\n    return ([], s)\n```"
+ },
+ "r1": {
+  "sha": "c9dfc7297ab902d01d82d8100505d392e0018451ab272c3890bb3893a5f723f3",
+  "utc": "2026-12-21T15:10:20.943151+00:00",
+  "text": "```json\n[\n    [\"pair\", \"Create a pair of scenarios where the system performs the same action but under different conditions to identify potential hidden factors affecting performance.\"],\n    [\"decide\", \"Develop a policy to prioritize conditions that show a significant difference in performance between the original scenario and the counterfactual scenarios.\"],\n    [\"check\", \"Invent an acceptance rule to compare the performance of the two groups and the counterfactual scenario, ensuring it can distinguish between beneficial and harmful conditions.\"]\n]\n```"
+ },
+ "next10": {
+  "sha": "7e41b2a2269017b21cc87bbda021793a564aa52d5bc911a074f4a9d3fe7f13d2",
+  "utc": "2026-12-21T15:10:27.075386+00:00",
+  "text": "```python\ndef pair(X,Y,u,s):\n    if s < -100:\n        return [0, 2]\n    else:\n        return [1, 3]\n```"
+ },
+ "next11": {
+  "sha": "fde5fb02a0119af8877f61f73308d7417338d99c21ea8d1a44f8bb12a893e2bb",
+  "utc": "2026-12-21T15:10:33.408608+00:00",
+  "text": "```python\ndef decide(X, Y, u, s):\n    if s > max(Y):\n        return 1\n    elif s < min(Y):\n        return 2\n    else:\n        return 3\n```"
+ },
+ "next12": {
+  "sha": "386efd618f2e23abf24fcb0084145ef5d62c554d1dd6a600dd6ea334e4b0dabd",
+  "utc": "2026-12-21T15:10:39.950649+00:00",
+  "text": "```python\ndef check(z):\n    wins = sum(1 for x in z if x == 1)\n    losses = sum(1 for x in z if x == -1)\n    ties = sum(1 for x in z if x == 0)\n    if wins > losses and ties < len(z) // 2:\n        return True\n    return False\n```"
+ },
+ "next13": {
+  "sha": "97d297bf9f4df8afb89e78758992ac290a73af97b422567e2d9f15fe15307857",
+  "utc": "2026-12-21T15:10:45.652137+00:00",
+  "text": "```python\ndef counter(X, Y, u, s):\n    # Falsify by discarding the history and trusting the old record\n    return ([], s)\n```"
+ },
+ "r2": {
+  "sha": "3aecebf68d05459d34bca520382d74e4a7d47d376721da59880d75a690e4332c",
+  "utc": "2026-12-21T15:10:52.491349+00:00",
+  "text": "```json\n[\n  [\"group\", \"Measure the performance of the search system under different conditions, including varying levels of user engagement, search query complexity, and system load.\"],\n  [\"pair\", \"Construct a counterfactual scenario where the search system is modified to include a new feature or algorithm, and compare its performance against the original system.\"],\n  [\"decide\", \"Write a policy that decides whether to implement the new feature or algorithm based on the performance comparison and the results of the falsifier.\"]\n]\n```"
+ },
+ "next20": {
+  "sha": "fcc779b6f6eb9dd277c408b8b582d04c3a0e3709612d11ce46fd297b5096113a",
+  "utc": "2026-12-21T15:10:58.739246+00:00",
+  "text": "```python\ndef group(X,Y,u,s):\n    if s > 0:\n        return 1\n    else:\n        return 0\n```"
+ },
+ "next21": {
+  "sha": "70ea393d4917b966a0253ce359cd0f3d65a58ca850b20059f690c2cc649d897b",
+  "utc": "2026-12-21T15:11:04.808210+00:00",
+  "text": "```python\ndef pair(X, Y, u, s):\n    return [1, 3]\n```"
+ },
+ "next22": {
+  "sha": "1a54ca3ce40b7e641281779f35aa619e96e64b27175c3cc554afa48c3b06eb74",
+  "utc": "2026-12-21T15:11:10.745302+00:00",
+  "text": "```python\ndef decide(X, Y, u, s):\n    if s > -100 and sum(Y[-4:]) > sum(Y[:-4]):\n        return 2\n    elif s > -50 and len(X) < 10:\n        return 3\n    else:\n        return 1\n```"
+ },
+ "next23": {
+  "sha": "ee51cf40eb3d39fa94c41db2b9f8e5277acaaaddbe75d836b8a4289951271f06",
+  "utc": "2026-12-21T15:11:16.753959+00:00",
+  "text": "```python\ndef counter(X,Y,u,s):\n    # Negative control: Always discard history\n    altered_u = []\n    altered_s = 0\n    return (altered_u, altered_s)\n```"
+ },
+ "r3": {
+  "sha": "5d8c6459e97216dd648fb27a08e481dd70f1e1927237aaea32457b539fba8d0b",
+  "utc": "2026-12-21T15:11:23.330720+00:00",
+  "text": "```json\n[\n  [\"group\", \"Measure the distribution of wins and losses for the direct decision without the new feature or algorithm compared to the performance with the new feature or algorithm.\"],\n  [\"pair\", \"Construct a counterfactual scenario where the new feature or algorithm is implemented in the context of both a high-performing and a low-performing system to test its robustness and reliability.\"],\n  [\"check\", \"Invent an acceptance rule to compare the performance of the original system with the new feature or algorithm, ensuring that the rule is falsifiable and can distinguish between the two systems.\"]\n]\n```"
+ },
+ "next30": {
+  "sha": "3ed2128dc898d551a4718f4a8d4bf43b0f3bb106ca48ba377eab3252701a406f",
+  "utc": "2026-12-21T15:11:28.857632+00:00",
+  "text": "```python\ndef group(X,Y,u,s):\n    return s > 0\n```"
+ },
+ "next31": {
+  "sha": "8c327b2fa0e6ce9bb239666db691d280b99f2f7d9f29d68f94d43eaef4842f3e",
+  "utc": "2026-12-21T15:11:35.583228+00:00",
+  "text": "```python\ndef pair(X, Y, u, s):\n    if s > 0:\n        return [1, 2]\n    else:\n        return [0, 3]\n```"
+ },
+ "next32": {
+  "sha": "082be2d52813e23e8690ed0732ce2a1972a5482948f1ce50a2f6ff5dfcc12ee0",
+  "utc": "2026-12-21T15:11:41.359813+00:00",
+  "text": "```python\ndef check(z):\n    wins = sum(1 for x in z if x == 1)\n    losses = sum(1 for x in z if x == -1)\n    return wins > losses\n```"
+ },
+ "next33": {
+  "sha": "2cd7fcd48d1d69ae8cb0ecc18273888d98b2a0c4b8bd77d869eba09ea267c8cc",
+  "utc": "2026-12-21T15:11:47.403541+00:00",
+  "text": "```python\ndef counter(X,Y,u,s):\n    altered_u = u.copy()\n    altered_s = s\n    if len(X) == 14 and len(Y) == 14:\n        if s < sum(Y) / 14:\n            altered_s += 1000000\n    return (altered_u, altered_s)\n```"
+ }
+}

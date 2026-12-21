@@ -1,0 +1,72 @@
+{
+ "p0": {
+  "sha": "3bd661bf0cbcee0f8bb529a26746b509b9dc5844fc67d53dd1f9a3677a50029a",
+  "utc": "2026-12-21T15:07:44.725855+00:00",
+  "text": "```json\n[\n  [\"group\", \"Measure the distribution of scores s for both stable and shifted strategies to identify any significant differences.\"],\n  [\"pair\", \"Construct counterfactual scenarios where the previous selective strategy is replaced by a new one to see if the performance improves.\"],\n  [\"decide\", \"Write a policy that incorporates both the previous selective strategy and the new counterfactual scenarios to optimize performance.\"]\n]\n```"
+ },
+ "job00": {
+  "sha": "b1b38c640441e688289db76d0f3273f076a1c6e604cd4c7e4f0afa184464618a",
+  "utc": "2026-12-21T15:07:50.667975+00:00",
+  "text": "```python\ndef group(X,Y,u,s):\n    stable = sum(Y[i] for i in range(14) if u[i] == u[i-1])\n    shifted = sum(Y[i] for i in range(14) if u[i] == u[(i+1)%14])\n    return 1 if stable > shifted else 0\n```"
+ },
+ "job01": {
+  "sha": "1055dd955b4c46e4b60f9285415bd2b9d5a60242dbcf049a99c6770615ebfa63",
+  "utc": "2026-12-21T15:07:56.659335+00:00",
+  "text": "```python\ndef pair(X,Y,u,s):\n    if s > max(Y):\n        return [0, 3]\n    elif len([x for x in X if x == u]) > 1:\n        return [1, 2]\n    else:\n        return [2, 3]\n```"
+ },
+ "job02": {
+  "sha": "38182565b65521b2dad6a21e23a1daabefea67db32fbc13e577d2c3fca372a8f",
+  "utc": "2026-12-21T15:08:02.393879+00:00",
+  "text": "```python\ndef decide(X,Y,u,s):\n    if s > max(Y):\n        return 1\n    elif len(u) > 10:\n        return 2\n    else:\n        return 3\n```"
+ },
+ "p1": {
+  "sha": "89eab741577bd9faed73f169b6f82c0f5b1039140a29a49caa87e7a6738ce423",
+  "utc": "2026-12-21T15:08:08.472199+00:00",
+  "text": "[\n  [\"group\", \"Measure the distribution of scores s for both stable and shifted strategies to identify any significant differences.\"],\n  [\"pair\", \"Construct counterfactual scenarios where the previous selective strategy is replaced by a new one to see if the performance improves.\"],\n  [\"decide\", \"Write a policy that incorporates both the previous selective strategy and the new counterfactual scenarios to optimize performance.\"]\n]"
+ },
+ "job10": {
+  "sha": "df40a5c436d1ba1e69bdd50743803ce9c7f7f22cd3e2571883736820cdcec520",
+  "utc": "2026-12-21T15:08:14.214343+00:00",
+  "text": "```python\ndef group(X,Y,u,s):\n    stable = sum(s for _,s in zip(X,Y))\n    shifted = sum(s for _,s in zip(X[1:],Y[1:]))\n    return stable > shifted\n```"
+ },
+ "job11": {
+  "sha": "eb608dcd37f54c85f01df4fada17583c3844dba769e0a79f11194db5899b6ac3",
+  "utc": "2026-12-21T15:08:19.985294+00:00",
+  "text": "```python\ndef pair(X,Y,u,s):\n    if s > max(Y):\n        return [0, 3]\n    elif s > min(Y):\n        return [2, 3]\n    else:\n        return [1, 3]\n```"
+ },
+ "job12": {
+  "sha": "fc2210906ce6af17f043fb2dc88480519b99feddfb038e01f03a5a9e5d2f9822",
+  "utc": "2026-12-21T15:08:25.704277+00:00",
+  "text": "```python\ndef decide(X,Y,u,s):\n    if s > max(Y):\n        return 1\n    elif len(u) > 10:\n        return 2\n    elif any(x in u for x in X):\n        return 1\n    else:\n        return 3\n```"
+ },
+ "p2": {
+  "sha": "f2bfba6420417093ec5704022bf1f932adec412725fa59c5985e950d4e3b8e2a",
+  "utc": "2026-12-21T15:08:32.295138+00:00",
+  "text": "```json\n[\n    [\"group\", \"Measure the distribution of scores s for both stable and shifted strategies to identify any significant differences.\", {\"classes\": 2, \"net_verify_below_elsewhere\": [0, 46]}],\n    [\"pair\", \"Construct counterfactual scenarios where the previous selective strategy is replaced by a new one to see if the performance improves.\", {\"classes\": 3, \"first_vs_second\": [162, 110]}],\n    [\"decide\", \"Write a policy that incorporates both the previous selective strategy and the new counterfactual scenarios to optimize performance.\", {\"classes\": 3, \"vs_forget\": [113, 138]}]\n]\n```"
+ },
+ "p3": {
+  "sha": "1e45d33e01cef0a6dcf84b9bb1f961ac57bb0ddf5a7867d67307200b774b76ee",
+  "utc": "2026-12-21T15:08:38.886764+00:00",
+  "text": "```json\n[\n    [\"group\", \"Measure the distribution of scores s for both stable and shifted strategies to identify any significant differences.\", {\"classes\": 2, \"net_verify_below_elsewhere\": [0, 46]}],\n    [\"pair\", \"Construct counterfactual scenarios where the previous selective strategy is replaced by a new one to see if the performance improves.\", {\"classes\": 3, \"first_vs_second\": [162, 110]}],\n    [\"decide\", \"Write a policy that incorporates both the previous selective strategy and the new counterfactual scenarios to optimize performance.\", {\"classes\": 3, \"vs_forget\": [113, 138]}]\n]\n```"
+ },
+ "p4": {
+  "sha": "17a860122955aa44ec2c6082ea2236f3df34730736a222ec840955f638e27f27",
+  "utc": "2026-12-21T15:08:45.218016+00:00",
+  "text": "```json\n[\n  [\"pair\", \"Create a pair of experiments to compare the effectiveness of binary search versus direct local search in a small search system. Use the provided data to inform the design of these experiments.\"],\n  [\"group\", \"Group the observations from the previous experiments based on the conditions under which the search strategy was stable versus shifted. Analyze the differences in outcomes between these groups.\"],\n  [\"decide\", \"Write a policy to decide when to use binary search and when to use direct local search based on the conditions under which the search strategy was stable versus shifted. Test this policy using the provided data and evaluate its effectiveness.\"]\n]\n```"
+ },
+ "job40": {
+  "sha": "261427e2eef83e0a2de60c36a2413ce58981bfc1ef7245131892a9d153f9c6f1",
+  "utc": "2026-12-21T15:08:51.190482+00:00",
+  "text": "```python\ndef pair(X, Y, u, s):\n    if s > 0:\n        return [2, 1]  # Use old record if score is positive\n    else:\n        return [3, 1]  # Switch to local search if score is negative\n```"
+ },
+ "job41": {
+  "sha": "4e497df1063621b80540fef8519e7e7d1e5f872ec34219df5672ce4b9ef9919b",
+  "utc": "2026-12-21T15:08:56.632645+00:00",
+  "text": "```python\ndef group(X,Y,u,s):\n    stable = all(y >= max(Y) - 1 for y in Y)\n    return 1 if stable else 2\n```"
+ },
+ "job42": {
+  "sha": "69b9d5b6847583ebba6097a4b36c2ed855282c583e8bc1f7662637aad8a60859",
+  "utc": "2026-12-21T15:09:02.372569+00:00",
+  "text": "```python\ndef decide(X, Y, u, s):\n    if len(u) < 4:\n        return 2\n    if abs(s - sum(Y) / len(Y)) < 5:\n        return 1\n    return 3\n```"
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "334": {
+  "counts": {
+   "endpoints": {
+    "different": 8400
+   },
+   "22": {
+    "unreachable": 1799
+   },
+   "23": {
+    "unreachable": 1776,
+    "early": 8,
+    "incompatible": 12,
+    "late": 3
+   },
+   "32": {
+    "unreachable": 1796,
+    "incompatible": 3
+   },
+   "33": {
+    "early": 1656,
+    "late": 115,
+    "either": 28
+   },
+   "branches33": {
+    "2": 142,
+    "3": 1
+   },
+   "branches23": {
+    "2": 3
+   },
+   "separation": {
+    "early_agrees_late_changes": 3
+   }
+  },
+  "swap": {
+   "('unreachable', 'unreachable')": 1773,
+   "('early', 'unreachable')": 8,
+   "('incompatible', 'unreachable')": 12,
+   "('late', 'unreachable')": 3,
+   "('unreachable', 'incompatible')": 3
+  },
+  "witness": {
+   "('early', 'unreachable')": {
+    "start": 981,
+    "goal": [
+     285,
+     276,
+     280,
+     281
+    ],
+    "initial": [
+     277,
+     272,
+     272,
+     273
+    ],
+    "equal_terminals": false
+   },
+   "('incompatible', 'unreachable')": {
+    "start": 981,
+    "goal": [
+     284,
+     277,
+     280,
+     278
+    ],
+    "initial": [
+     277,
+     272,
+     272,
+     273
+    ],
+    "equal_terminals": false
+   },
+   "('late', 'unreachable')": {
+    "start": 983,
+    "goal": [
+     283,
+     277,
+     280,
+     279
+    ],
+    "initial": [
+     277,
+     272,
+     272,
+     273
+    ],
+    "equal_terminals": false
+   },
+   "('unreachable', 'incompatible')": {
+    "start": 5478,
+    "goal": [
+     285,
+     276,
+     280,
+     279
+    ],
+    "initial": [
+     274,
+     268,
+     271,
+     271
+    ],
+    "equal_terminals": false
+   }
+  }
+ },
+ "336": {
+  "counts": {
+   "endpoints": {
+    "different": 8400
+   },
+   "22": {
+    "unreachable": 1799
+   },
+   "23": {
+    "unreachable": 1776,
+    "incompatible": 12,
+    "early": 8,
+    "late": 3
+   },
+   "32": {
+    "unreachable": 1796,
+    "incompatible": 3
+   },
+   "33": {
+    "early": 1656,
+    "either": 28,
+    "late": 115
+   },
+   "branches33": {
+    "2": 142,
+    "3": 1
+   },
+   "branches23": {
+    "2": 3
+   },
+   "separation": {
+    "early_agrees_late_changes": 3
+   }
+  },
+  "swap": {
+   "('unreachable', 'unreachable')": 1773,
+   "('incompatible', 'unreachable')": 12,
+   "('early', 'unreachable')": 8,
+   "('unreachable', 'incompatible')": 3,
+   "('late', 'unreachable')": 3
+  },
+  "witness": {
+   "('incompatible', 'unreachable')": {
+    "start": 872,
+    "goal": [
+     285,
+     277,
+     279,
+     280
+    ],
+    "initial": [
+     274,
+     268,
+     268,
+     268
+    ],
+    "equal_terminals": false
+   },
+   "('early', 'unreachable')": {
+    "start": 1278,
+    "goal": [
+     285,
+     279,
+     281,
+     280
+    ],
+    "initial": [
+     275,
+     268,
+     271,
+     270
+    ],
+    "equal_terminals": false
+   },
+   "('unreachable', 'incompatible')": {
+    "start": 2658,
+    "goal": [
+     285,
+     276,
+     279,
+     280
+    ],
+    "initial": [
+     274,
+     268,
+     271,
+     271
+    ],
+    "equal_terminals": false
+   },
+   "('late', 'unreachable')": {
+    "start": 6081,
+    "goal": [
+     285,
+     278,
+     280,
+     280
+    ],
+    "initial": [
+     274,
+     266,
+     270,
+     270
+    ],
+    "equal_terminals": false
+   }
+  }
+ },
+ "341": {
+  "counts": {
+   "endpoints": {
+    "different": 8400
+   },
+   "22": {
+    "unreachable": 1799
+   },
+   "23": {
+    "unreachable": 1776,
+    "early": 8,
+    "incompatible": 12,
+    "late": 3
+   },
+   "32": {
+    "unreachable": 1796,
+    "incompatible": 3
+   },
+   "33": {
+    "early": 1656,
+    "late": 115,
+    "either": 28
+   },
+   "branches33": {
+    "2": 142,
+    "3": 1
+   },
+   "branches23": {
+    "2": 3
+   },
+   "separation": {
+    "early_agrees_late_changes": 3
+   }
+  },
+  "swap": {
+   "('unreachable', 'unreachable')": 1773,
+   "('early', 'unreachable')": 8,
+   "('incompatible', 'unreachable')": 12,
+   "('unreachable', 'incompatible')": 3,
+   "('late', 'unreachable')": 3
+  },
+  "witness": {
+   "('early', 'unreachable')": {
+    "start": 999,
+    "goal": [
+     285,
+     276,
+     281,
+     280
+    ],
+    "initial": [
+     277,
+     272,
+     273,
+     272
+    ],
+    "equal_terminals": false
+   },
+   "('incompatible', 'unreachable')": {
+    "start": 999,
+    "goal": [
+     284,
+     277,
+     278,
+     280
+    ],
+    "initial": [
+     277,
+     272,
+     273,
+     272
+    ],
+    "equal_terminals": false
+   },
+   "('unreachable', 'incompatible')": {
+    "start": 2773,
+    "goal": [
+     285,
+     276,
+     279,
+     280
+    ],
+    "initial": [
+     272,
+     266,
+     268,
+     268
+    ],
+    "equal_terminals": false
+   },
+   "('late', 'unreachable')": {
+    "start": 7366,
+    "goal": [
+     283,
+     277,
+     279,
+     280
+    ],
+    "initial": [
+     277,
+     272,
+     273,
+     272
+    ],
+    "equal_terminals": false
+   }
+  }
+ }
+}

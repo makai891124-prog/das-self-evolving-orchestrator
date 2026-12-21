@@ -1,0 +1,57 @@
+{
+ "law0": {
+  "sha": "c0c29a42541037ef0419f39cbf44e99c8acd3aac3e959a286985421d3e3d8aaf",
+  "utc": "2026-12-21T15:16:26.854575+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2]\n```"
+ },
+ "law1": {
+  "sha": "686c9e2e5cddb4dd2474911b80c0b651afb380ca71393febc6cddc82c9507fb7",
+  "utc": "2026-12-21T15:16:32.604743+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0]\n```"
+ },
+ "law2": {
+  "sha": "ab772c49f12f7988fa7439443ec9330dd44805ddf1f318211609231b400540e7",
+  "utc": "2026-12-21T15:16:38.514358+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1]\n```"
+ },
+ "law3": {
+  "sha": "8b9e9941b1f8c0fcd47c482a4c509e25ef86577d519008f9e655de7792b90119",
+  "utc": "2026-12-21T15:16:44.338146+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + B[1]\n```"
+ },
+ "law4": {
+  "sha": "6ce37b88096aba85bce737d5c91636c08e7bd302213286d158c80a57b15564bb",
+  "utc": "2026-12-21T15:16:50.246121+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1]\n```"
+ },
+ "law5": {
+  "sha": "442558baa3489d341c9cb398596cf42ef0f0a0fa4cfa9f1274338b57230018c6",
+  "utc": "2026-12-21T15:16:56.360738+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```"
+ },
+ "law6": {
+  "sha": "21ad74a2859d2645ac9b199e119a5823d52643328d0d556ae65235f635810c2d",
+  "utc": "2026-12-21T15:17:21.736667+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```"
+ },
+ "law7": {
+  "sha": "c07d9e01ac78be83f9650caca1492efd1a45b184945fe7d8696581b57121b85c",
+  "utc": "2026-12-21T15:17:27.565585+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```"
+ },
+ "law8": {
+  "sha": "54c5f46eac6b9741a3b26803a6bf53079ede9cfbfc5f1f6728c7ceffae2b22d6",
+  "utc": "2026-12-21T15:17:33.334532+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] > B[0] + B[1] and A[1] < B[1] * 0.5\n```"
+ },
+ "law9": {
+  "sha": "d94bff888ba350f4708329c999351220b039fbe2512aa05c4fb0f68fb0e90d23",
+  "utc": "2026-12-21T15:17:39.840897+00:00",
+  "text": "```python\ndef allow(A, B):\n    # Define the tradeoff parameters\n    win_threshold = 50\n    loss_threshold = 10\n    tie_threshold = 5\n\n    # Calculate the differences\n    win_diff = A[0] - B[0]\n    loss_diff = A[1] - B[1]\n    tie_diff = A[2] - B[2]\n\n    # Apply the tradeoff logic\n    if win_diff > win_threshold and loss_diff < -loss_threshold and tie_diff < -tie_threshold:\n        return True\n    else:\n        return False\n```"
+ },
+ "law10": {
+  "sha": "ae3d3512acaf4f3d1d9333a85296cc92494801788670a85db79d7d3f52324e29",
+  "utc": "2026-12-21T15:17:47.122542+00:00",
+  "text": "```python\ndef allow(A, B):\n    win_diff = A[0] - B[0]\n    loss_diff = A[1] - B[1]\n    tie_diff = A[2] - B[2]\n    \n    # If the candidate action is better than the incumbent in all three categories\n    if win_diff > 0 and loss_diff < 0 and tie_diff == 0:\n        return True\n    \n    # If the candidate action is worse than the incumbent in all three categories\n    if win_diff < 0 and loss_diff > 0 and tie_diff == 0:\n        return False\n    \n    # If there is a tie in wins, we prioritize fewer losses\n    if win_diff == 0 and loss_diff < 0:\n        return True\n    \n    # If there is a tie in wins and losses, we prioritize fewer ties\n    if win_diff == 0 and loss_diff == 0 and tie_diff < 0:\n        return True\n    \n    # Otherwise, we do not replace the incumbent\n    return False\n```"
+ }
+}

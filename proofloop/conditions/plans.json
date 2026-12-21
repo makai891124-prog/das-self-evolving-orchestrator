@@ -1,0 +1,187 @@
+{
+ "stages": [
+  [
+   [
+    "group",
+    "Measure the distribution of scores s for both stable and shifted strategies to identify any significant differences.",
+    {
+     "error": "IndexError list index out of range"
+    }
+   ],
+   [
+    "pair",
+    "Construct counterfactual scenarios where the previous selective strategy is replaced by a new one to see if the performance improves.",
+    {
+     "classes": 2,
+     "first_vs_second": [
+      162,
+      112
+     ]
+    }
+   ],
+   [
+    "decide",
+    "Write a policy that incorporates both the previous selective strategy and the new counterfactual scenarios to optimize performance.",
+    {
+     "classes": 3,
+     "vs_forget": [
+      113,
+      138
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "group",
+    "Measure the distribution of scores s for both stable and shifted strategies to identify any significant differences.",
+    {
+     "classes": 2,
+     "net_verify_below_elsewhere": [
+      0,
+      46
+     ]
+    }
+   ],
+   [
+    "pair",
+    "Construct counterfactual scenarios where the previous selective strategy is replaced by a new one to see if the performance improves.",
+    {
+     "classes": 3,
+     "first_vs_second": [
+      162,
+      110
+     ]
+    }
+   ],
+   [
+    "decide",
+    "Write a policy that incorporates both the previous selective strategy and the new counterfactual scenarios to optimize performance.",
+    {
+     "classes": 3,
+     "vs_forget": [
+      113,
+      138
+     ]
+    }
+   ]
+  ],
+  [],
+  [],
+  [
+   [
+    "pair",
+    "Create a pair of experiments to compare the effectiveness of binary search versus direct local search in a small search system. Use the provided data to inform the design of these experiments.",
+    {
+     "classes": 2,
+     "first_vs_second": [
+      121,
+      119
+     ]
+    }
+   ],
+   [
+    "group",
+    "Group the observations from the previous experiments based on the conditions under which the search strategy was stable versus shifted. Analyze the differences in outcomes between these groups.",
+    {
+     "classes": 1,
+     "net_verify_below_elsewhere": [
+      0,
+      46
+     ]
+    }
+   ],
+   [
+    "decide",
+    "Write a policy to decide when to use binary search and when to use direct local search based on the conditions under which the search strategy was stable versus shifted. Test this policy using the provided data and evaluate its effectiveness.",
+    {
+     "error": "KeyError <class 'ast.Div'>"
+    }
+   ]
+  ]
+ ],
+ "programs": {
+  "job00": {
+   "role": "group",
+   "report": {
+    "error": "IndexError list index out of range"
+   }
+  },
+  "job01": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     162,
+     112
+    ]
+   }
+  },
+  "job02": {
+   "role": "decide",
+   "report": {
+    "classes": 3,
+    "vs_forget": [
+     113,
+     138
+    ]
+   }
+  },
+  "job10": {
+   "role": "group",
+   "report": {
+    "classes": 2,
+    "net_verify_below_elsewhere": [
+     0,
+     46
+    ]
+   }
+  },
+  "job11": {
+   "role": "pair",
+   "report": {
+    "classes": 3,
+    "first_vs_second": [
+     162,
+     110
+    ]
+   }
+  },
+  "job12": {
+   "role": "decide",
+   "report": {
+    "classes": 3,
+    "vs_forget": [
+     113,
+     138
+    ]
+   }
+  },
+  "job40": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     121,
+     119
+    ]
+   }
+  },
+  "job41": {
+   "role": "group",
+   "report": {
+    "classes": 1,
+    "net_verify_below_elsewhere": [
+     0,
+     46
+    ]
+   }
+  },
+  "job42": {
+   "role": "decide",
+   "report": {
+    "error": "KeyError <class 'ast.Div'>"
+   }
+  }
+ }
+}

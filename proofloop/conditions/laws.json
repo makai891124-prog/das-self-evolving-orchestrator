@@ -1,0 +1,32 @@
+{
+ "law0": {
+  "sha": "c0c29a42541037ef0419f39cbf44e99c8acd3aac3e959a286985421d3e3d8aaf",
+  "utc": "2026-12-21T15:16:26.854575+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2]\n```"
+ },
+ "law1": {
+  "sha": "686c9e2e5cddb4dd2474911b80c0b651afb380ca71393febc6cddc82c9507fb7",
+  "utc": "2026-12-21T15:16:32.604743+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0]\n```"
+ },
+ "law2": {
+  "sha": "ab772c49f12f7988fa7439443ec9330dd44805ddf1f318211609231b400540e7",
+  "utc": "2026-12-21T15:16:38.514358+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1]\n```"
+ },
+ "law3": {
+  "sha": "8b9e9941b1f8c0fcd47c482a4c509e25ef86577d519008f9e655de7792b90119",
+  "utc": "2026-12-21T15:16:44.338146+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + B[1]\n```"
+ },
+ "law4": {
+  "sha": "6ce37b88096aba85bce737d5c91636c08e7bd302213286d158c80a57b15564bb",
+  "utc": "2026-12-21T15:16:50.246121+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1]\n```"
+ },
+ "law5": {
+  "sha": "442558baa3489d341c9cb398596cf42ef0f0a0fa4cfa9f1274338b57230018c6",
+  "utc": "2026-12-21T15:16:56.360738+00:00",
+  "text": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```"
+ }
+}

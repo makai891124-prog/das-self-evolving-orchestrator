@@ -1,0 +1,188 @@
+{
+ "334": {
+  "counts": {
+   "early": 4124,
+   "23": 4161,
+   "23_regret": 3762,
+   "23_improves_on_early": 1021,
+   "32_loses_early": 3526,
+   "exclusive_23": 3579,
+   "32": 2050,
+   "32_improves_on_early": 499,
+   "32_regret": 760,
+   "exclusive_32": 56
+  },
+  "examples": {
+   "23": {
+    "start": 0,
+    "goal": [
+     278,
+     273,
+     272,
+     274
+    ],
+    "pivot": 2402,
+    "initial": [
+     268,
+     263,
+     263,
+     265
+    ],
+    "observed": [
+     270,
+     264,
+     265,
+     267
+    ],
+    "terminal_count": 152
+   },
+   "32": {
+    "start": 248,
+    "goal": [
+     280,
+     273,
+     276,
+     273
+    ],
+    "pivot": 592,
+    "initial": [
+     274,
+     267,
+     270,
+     270
+    ],
+    "observed": [
+     280,
+     273,
+     276,
+     272
+    ],
+    "terminal_count": 172
+   }
+  }
+ },
+ "336": {
+  "counts": {
+   "early": 4124,
+   "23": 4161,
+   "23_regret": 3762,
+   "23_improves_on_early": 1021,
+   "32_loses_early": 3526,
+   "exclusive_23": 3579,
+   "32": 2050,
+   "32_regret": 760,
+   "32_improves_on_early": 499,
+   "exclusive_32": 56
+  },
+  "examples": {
+   "23": {
+    "start": 1,
+    "goal": [
+     278,
+     273,
+     274,
+     272
+    ],
+    "pivot": 3,
+    "initial": [
+     268,
+     263,
+     264,
+     263
+    ],
+    "observed": [
+     269,
+     264,
+     266,
+     265
+    ],
+    "terminal_count": 174
+   },
+   "32": {
+    "start": 9,
+    "goal": [
+     277,
+     272,
+     275,
+     274
+    ],
+    "pivot": 3504,
+    "initial": [
+     270,
+     266,
+     266,
+     266
+    ],
+    "observed": [
+     276,
+     270,
+     273,
+     272
+    ],
+    "terminal_count": 155
+   }
+  }
+ },
+ "341": {
+  "counts": {
+   "early": 4124,
+   "23": 4161,
+   "23_regret": 3762,
+   "23_improves_on_early": 1021,
+   "32": 2050,
+   "32_regret": 760,
+   "32_improves_on_early": 499,
+   "exclusive_32": 56,
+   "32_loses_early": 3526,
+   "exclusive_23": 3579
+  },
+  "examples": {
+   "32": {
+    "start": 2,
+    "goal": [
+     281,
+     275,
+     278,
+     277
+    ],
+    "pivot": 2878,
+    "initial": [
+     273,
+     267,
+     269,
+     267
+    ],
+    "observed": [
+     280,
+     275,
+     278,
+     276
+    ],
+    "terminal_count": 152
+   },
+   "23": {
+    "start": 4,
+    "goal": [
+     280,
+     274,
+     277,
+     274
+    ],
+    "pivot": 4,
+    "initial": [
+     272,
+     267,
+     270,
+     267
+    ],
+    "observed": [
+     272,
+     267,
+     270,
+     267
+    ],
+    "terminal_count": 152
+   }
+  }
+ }
+}

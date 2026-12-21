@@ -1,0 +1,442 @@
+{
+ "programs": {
+  "job00": {
+   "role": "group",
+   "report": {
+    "error": "IndexError list index out of range"
+   }
+  },
+  "job01": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     162,
+     112
+    ]
+   }
+  },
+  "job02": {
+   "role": "decide",
+   "report": {
+    "classes": 3,
+    "vs_forget": [
+     113,
+     138
+    ]
+   }
+  },
+  "job10": {
+   "role": "group",
+   "report": {
+    "classes": 2,
+    "net_verify_below_elsewhere": [
+     0,
+     46
+    ]
+   }
+  },
+  "job11": {
+   "role": "pair",
+   "report": {
+    "classes": 3,
+    "first_vs_second": [
+     162,
+     110
+    ]
+   }
+  },
+  "job12": {
+   "role": "decide",
+   "report": {
+    "classes": 3,
+    "vs_forget": [
+     113,
+     138
+    ]
+   }
+  },
+  "job40": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     121,
+     119
+    ]
+   }
+  },
+  "job41": {
+   "role": "group",
+   "report": {
+    "classes": 1,
+    "net_verify_below_elsewhere": [
+     0,
+     46
+    ]
+   }
+  },
+  "job42": {
+   "role": "decide",
+   "report": {
+    "error": "KeyError <class 'ast.Div'>"
+   }
+  },
+  "next00": {
+   "role": "group",
+   "report": {
+    "error": "ValueError non-numeric sum"
+   }
+  },
+  "next01": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     150,
+     82
+    ]
+   }
+  },
+  "next02": {
+   "role": "check",
+   "report": {
+    "accept": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  "next03": {
+   "role": "counter",
+   "report": {
+    "error": "ValueError memory shape"
+   }
+  },
+  "next10": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     83,
+     118
+    ]
+   }
+  },
+  "next11": {
+   "role": "decide",
+   "report": {
+    "classes": 3,
+    "vs_forget": [
+     115,
+     138
+    ]
+   }
+  },
+  "next12": {
+   "role": "check",
+   "report": {
+    "accept": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  "next13": {
+   "role": "counter",
+   "report": {
+    "error": "ValueError memory shape"
+   }
+  },
+  "next20": {
+   "role": "group",
+   "report": {
+    "classes": 2,
+    "net_verify_below_elsewhere": [
+     0,
+     46
+    ]
+   }
+  },
+  "next21": {
+   "role": "pair",
+   "report": {
+    "classes": 1,
+    "first_vs_second": [
+     147,
+     120
+    ]
+   }
+  },
+  "next22": {
+   "role": "decide",
+   "report": {
+    "classes": 2,
+    "vs_forget": [
+     77,
+     84
+    ]
+   }
+  },
+  "next23": {
+   "role": "counter",
+   "report": {
+    "error": "ValueError memory shape"
+   }
+  },
+  "next30": {
+   "role": "group",
+   "report": {
+    "classes": 2,
+    "net_verify_below_elsewhere": [
+     0,
+     46
+    ]
+   }
+  },
+  "next31": {
+   "role": "pair",
+   "report": {
+    "classes": 2,
+    "first_vs_second": [
+     127,
+     110
+    ]
+   }
+  },
+  "next32": {
+   "role": "check",
+   "report": {
+    "accept": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  "next33": {
+   "role": "counter",
+   "report": {
+    "error": "KeyError <class 'ast.Div'>"
+   }
+  }
+ },
+ "stages": [
+  [
+   {
+    "id": "next00",
+    "role": "group",
+    "goal": "Divide the search system's performance data into two groups: one with the retained point u and score s, and another without. Measure the average score and number of wins in each group.",
+    "source": "planner",
+    "result": {
+     "error": "ValueError non-numeric sum"
+    }
+   },
+   {
+    "id": "next01",
+    "role": "pair",
+    "goal": "Create a counterfactual scenario where the system uses a different selective strategy that did not protect against downside but missed many wins. Compare the outcomes of this scenario with the original one.",
+    "source": "planner",
+    "result": {
+     "classes": 2,
+     "first_vs_second": [
+      150,
+      82
+     ]
+    }
+   },
+   {
+    "id": "next02",
+    "role": "check",
+    "goal": "Develop an acceptance rule to compare the performance of the two groups and the counterfactual scenario. Ensure the rule can distinguish between beneficial and harmful conditions.",
+    "source": "planner",
+    "result": {
+     "accept": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "id": "next03",
+    "role": "counter",
+    "goal": "Define your own falsifier of unwarranted confidence.",
+    "source": "missing",
+    "result": {
+     "error": "ValueError memory shape"
+    }
+   }
+  ],
+  [
+   {
+    "id": "next10",
+    "role": "pair",
+    "goal": "Create a pair of scenarios where the system performs the same action but under different conditions to identify potential hidden factors affecting performance.",
+    "source": "planner",
+    "result": {
+     "classes": 2,
+     "first_vs_second": [
+      83,
+      118
+     ]
+    }
+   },
+   {
+    "id": "next11",
+    "role": "decide",
+    "goal": "Develop a policy to prioritize conditions that show a significant difference in performance between the original scenario and the counterfactual scenarios.",
+    "source": "planner",
+    "result": {
+     "classes": 3,
+     "vs_forget": [
+      115,
+      138
+     ]
+    }
+   },
+   {
+    "id": "next12",
+    "role": "check",
+    "goal": "Invent an acceptance rule to compare the performance of the two groups and the counterfactual scenario, ensuring it can distinguish between beneficial and harmful conditions.",
+    "source": "planner",
+    "result": {
+     "accept": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "id": "next13",
+    "role": "counter",
+    "goal": "Define your own falsifier of unwarranted confidence.",
+    "source": "missing",
+    "result": {
+     "error": "ValueError memory shape"
+    }
+   }
+  ],
+  [
+   {
+    "id": "next20",
+    "role": "group",
+    "goal": "Measure the performance of the search system under different conditions, including varying levels of user engagement, search query complexity, and system load.",
+    "source": "planner",
+    "result": {
+     "classes": 2,
+     "net_verify_below_elsewhere": [
+      0,
+      46
+     ]
+    }
+   },
+   {
+    "id": "next21",
+    "role": "pair",
+    "goal": "Construct a counterfactual scenario where the search system is modified to include a new feature or algorithm, and compare its performance against the original system.",
+    "source": "planner",
+    "result": {
+     "classes": 1,
+     "first_vs_second": [
+      147,
+      120
+     ]
+    }
+   },
+   {
+    "id": "next22",
+    "role": "decide",
+    "goal": "Write a policy that decides whether to implement the new feature or algorithm based on the performance comparison and the results of the falsifier.",
+    "source": "planner",
+    "result": {
+     "classes": 2,
+     "vs_forget": [
+      77,
+      84
+     ]
+    }
+   },
+   {
+    "id": "next23",
+    "role": "counter",
+    "goal": "Define your own falsifier of unwarranted confidence.",
+    "source": "missing",
+    "result": {
+     "error": "ValueError memory shape"
+    }
+   }
+  ],
+  [
+   {
+    "id": "next30",
+    "role": "group",
+    "goal": "Measure the distribution of wins and losses for the direct decision without the new feature or algorithm compared to the performance with the new feature or algorithm.",
+    "source": "planner",
+    "result": {
+     "classes": 2,
+     "net_verify_below_elsewhere": [
+      0,
+      46
+     ]
+    }
+   },
+   {
+    "id": "next31",
+    "role": "pair",
+    "goal": "Construct a counterfactual scenario where the new feature or algorithm is implemented in the context of both a high-performing and a low-performing system to test its robustness and reliability.",
+    "source": "planner",
+    "result": {
+     "classes": 2,
+     "first_vs_second": [
+      127,
+      110
+     ]
+    }
+   },
+   {
+    "id": "next32",
+    "role": "check",
+    "goal": "Invent an acceptance rule to compare the performance of the original system with the new feature or algorithm, ensuring that the rule is falsifiable and can distinguish between the two systems.",
+    "source": "planner",
+    "result": {
+     "accept": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "id": "next33",
+    "role": "counter",
+    "goal": "Define your own falsifier of unwarranted confidence.",
+    "source": "missing",
+    "result": {
+     "error": "KeyError <class 'ast.Div'>"
+    }
+   }
+  ]
+ ]
+}

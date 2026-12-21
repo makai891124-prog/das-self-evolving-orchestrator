@@ -1,0 +1,173 @@
+{
+ "selected": {
+  "keys": [
+   "job01"
+  ],
+  "menu": null,
+  "gate": "next32",
+  "leaves": {}
+ },
+ "ranked": [],
+ "observations": [
+  {
+   "stable": [
+    [
+     5,
+     20,
+     95
+    ],
+    [
+     48,
+     45,
+     27
+    ],
+    [
+     68,
+     17,
+     35
+    ],
+    [
+     29,
+     72,
+     19
+    ]
+   ],
+   "shifted": [
+    [
+     5,
+     0,
+     107
+    ],
+    [
+     11,
+     53,
+     48
+    ],
+    [
+     9,
+     12,
+     91
+    ],
+    [
+     33,
+     46,
+     33
+    ]
+   ]
+  },
+  {
+   "stable": [
+    [
+     1,
+     0,
+     103
+    ],
+    [
+     1,
+     0,
+     103
+    ],
+    [
+     6,
+     13,
+     85
+    ],
+    [
+     19,
+     25,
+     60
+    ]
+   ],
+   "shifted": [
+    [
+     0,
+     1,
+     111
+    ],
+    [
+     0,
+     1,
+     111
+    ],
+    [
+     7,
+     12,
+     93
+    ],
+    [
+     27,
+     31,
+     54
+    ]
+   ]
+  }
+ ],
+ "attempts": {
+  "law0": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2]\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law1": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0]\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law2": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1]\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law3": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + B[1]\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law4": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1]\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law5": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law6": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] + A[2] > B[0] + B[2] and A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law7": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] > B[0] + 2 * B[1] and A[1] < B[1] * 0.5\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law8": {
+   "code": "```python\ndef allow(A, B):\n    return A[0] > B[0] + B[1] and A[1] < B[1] * 0.5\n```",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law9": {
+   "code": "```python\ndef allow(A, B):\n    # Define the tradeoff parameters\n    win_threshold = 50\n    loss_threshold = 10\n    tie_threshold = 5\n\n    # Calculate the differences\n    win_diff = A[0] - B[0]\n    loss_diff = A[1] - B[1]\n    tie_diff = A[2] - B[2]\n\n ",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  },
+  "law10": {
+   "code": "```python\ndef allow(A, B):\n    win_diff = A[0] - B[0]\n    loss_diff = A[1] - B[1]\n    tie_diff = A[2] - B[2]\n    \n    # If the candidate action is better than the incumbent in all three categories\n    if win_diff > 0 and loss_diff < 0 and tie_diff ==",
+   "outcome": {
+    "error": "ValueError unanimous or tie control"
+   }
+  }
+ }
+}
