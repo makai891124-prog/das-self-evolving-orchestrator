@@ -1,0 +1,812 @@
+{
+ "labels": {
+  "def move(b, u, v, r, t):\n    return [(b[i] + b[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 0,
+  "def move(b, u, v, r, t):\n    return [(b[i] + b[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 0,
+  "def move(b, u, v, r, t):\n    return [(b[i] + r[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 1,
+  "def move(b, u, v, r, t):\n    return [(b[i] + r[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 1,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + b[i] + r[i]) // 2 for i in range(len(b))]": 2,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + b[i] + r[i]) // 3 for i in range(len(b))]": 2,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 2 for i in range(len(b))]": 3,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + r[i] + r[i]) // 3 for i in range(len(b))]": 3,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + u[i] + r[i]) // 2 for i in range(len(b))]": 4,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + u[i] + r[i]) // 3 for i in range(len(b))]": 4,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + b[i]) // 2 for i in range(len(b))]": 5,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + b[i]) // 3 for i in range(len(b))]": 5,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 1 for i in range(len(b))]": 6,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 6,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 6,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 4 for i in range(len(b))]": 6,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + r[i]) // 6 for i in range(len(b))]": 6,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + u[i]) // 2 for i in range(len(b))]": 7,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + u[i]) // 3 for i in range(len(b))]": 7,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + v[i]) // 2 for i in range(len(b))]": 8,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] + v[i]) // 3 for i in range(len(b))]": 8,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] - r[i]) // 2 for i in range(len(b))]": 9,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] + v[i] - r[i]) // 3 for i in range(len(b))]": 9,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] - v[i] + r[i]) // 2 for i in range(len(b))]": 10,
+  "def move(b, u, v, r, t):\n    return [(b[i] + u[i] - v[i] + r[i]) // 3 for i in range(len(b))]": 10,
+  "def move(b, u, v, r, t):\n    return [(b[i] + v[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 11,
+  "def move(b, u, v, r, t):\n    return [(b[i] + v[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 11,
+  "def move(b, u, v, r, t):\n    return [(b[i] - u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 12,
+  "def move(b, u, v, r, t):\n    return [(b[i] - u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 12,
+  "def move(b, u, v, r, t):\n    return [(r[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 13,
+  "def move(b, u, v, r, t):\n    return [(r[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 13,
+  "def move(b, u, v, r, t):\n    return [(u[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 14,
+  "def move(b, u, v, r, t):\n    return [(u[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 14,
+  "def move(b, u, v, r, t):\n    return [(v[i] + u[i] + v[i] + r[i]) // 2 for i in range(len(b))]": 15,
+  "def move(b, u, v, r, t):\n    return [(v[i] + u[i] + v[i] + r[i]) // 3 for i in range(len(b))]": 15
+ },
+ "classes": [
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-++": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+--": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-++": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "+--": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-++": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+--": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "-++": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "+--": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-+-": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1,
+    "changes": [
+     -999
+    ],
+    "first": 1
+   },
+   "-+-": {
+    "positive": 1,
+    "changes": [
+     -999
+    ],
+    "first": 1
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 1,
+    "changes": [
+     -999
+    ],
+    "first": 1
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "--+": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-++": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+--": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+-+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-+-": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "--+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-+-": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "-++": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+--": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "++-": {
+    "positive": 1001,
+    "changes": [
+     0
+    ],
+    "first": 0
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-+-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "++-": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  },
+  {
+   "---": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "--+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "-+-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "-++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "+--": {
+    "positive": 0,
+    "changes": [],
+    "first": 0
+   },
+   "+-+": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   },
+   "++-": {
+    "positive": 1,
+    "changes": [
+     1000
+    ],
+    "first": 0
+   },
+   "+++": {
+    "positive": 2001,
+    "changes": [],
+    "first": 1
+   }
+  }
+ ],
+ "ancestor": 6,
+ "deployed": [
+  6,
+  3
+ ],
+ "blocked": {
+  "++-": [
+   0,
+   0
+  ],
+  "+++": [
+   0,
+   0
+  ]
+ }
+}
