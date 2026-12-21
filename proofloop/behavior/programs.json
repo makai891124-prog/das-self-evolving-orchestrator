@@ -1,0 +1,77 @@
+{
+ "change0": {
+  "sha": "890cf4db0f9a9b2a142fe7d6709de0858dcf770da17c1f559d9971b7a17646e0",
+  "utc": "2026-12-21T20:59:40.874811+00:00",
+  "text": "```python\ndef change(q, left):\n    if left == 1:\n        return [x + 1 if x % 2 == 0 else x - 1 for x in q]\n    elif left == 2:\n        return [x * 2 if x % 2 == 0 else x // 2 for x in q]\n    else:\n        return [x * 3 if x % 2 == 0 else x // 3 for x in q]\n```"
+ },
+ "equal0": {
+  "sha": "5dbbf3624082286ae43f852c6e2040549a54c961945d93760ffc1d5ba2593377",
+  "utc": "2026-12-21T20:59:46.629830+00:00",
+  "text": "```python\ndef equal(A, B):\n    return A == B\n```"
+ },
+ "grade0": {
+  "sha": "3572041d51a22d9c9ea7368bd8adc235962ce67cc8f047fdbb21f82615437882",
+  "utc": "2026-12-21T20:59:52.450300+00:00",
+  "text": "```python\ndef grade(trials, wrong, calls, reference):\n    return calls < reference and wrong / trials < 0.1\n```"
+ },
+ "change1": {
+  "sha": "5087b54364cfb4d016fc052c3583246f93c6a48eafdfdc2dbc185cc93450248e",
+  "utc": "2026-12-21T20:59:58.284395+00:00",
+  "text": "```python\ndef change(q, left):\n    if len(q) > 1 and q[0] == q[1]:\n        q[1] += 1\n    return q\n```"
+ },
+ "equal1": {
+  "sha": "e4645bc3b0bfdc658a8fca3efe4ffe3936f90a72057225e732c30e0aa528cd76",
+  "utc": "2026-12-21T21:00:03.772453+00:00",
+  "text": "```python\ndef equal(A, B):\n    return A == B\n```"
+ },
+ "grade1": {
+  "sha": "17966649a7b58d09c735aa1bab3eeea12ee3309352d16cf949136003e4b251cb",
+  "utc": "2026-12-21T21:00:09.559304+00:00",
+  "text": "```python\ndef grade(trials, wrong, calls, reference):\n    return calls < reference and wrong < trials // 10\n```"
+ },
+ "change2": {
+  "sha": "afc8538ac068d023da682e020d293769049f24173a287d646907c6f0b93d2636",
+  "utc": "2026-12-21T21:00:16.337458+00:00",
+  "text": "```python\ndef change(q, left):\n    if left == 1:\n        if q[0] < 0:\n            q[0] = -q[0] + 1\n        else:\n            q[0] = -q[0] - 1\n    elif left == 2:\n        if q[1] < 0:\n            q[1] = -q[1] + 1\n        else:\n            q[1] = -q[1] - 1\n    elif left == 3:\n        if q[0] + q[1] < 0:\n            q[0] = -q[0] + 1\n            q[1] = -q[1] + 1\n        else:\n            q[0] ="
+ },
+ "equal2": {
+  "sha": "e8079561d06a97502ab3488addab53e1fc584943bd1b6cbb3dcdc52a147abff9",
+  "utc": "2026-12-21T21:00:22.332377+00:00",
+  "text": "```python\ndef equal(A, B):\n    return len(A) == len(B) and all(A[i] == B[i] for i in range(len(A)))\n```"
+ },
+ "grade2": {
+  "sha": "fe644c376b0a245d66df6f062aca245ebd1aef636f7aabaf907ea7cd649d74a4",
+  "utc": "2026-12-21T21:00:27.924331+00:00",
+  "text": "```python\ndef grade(trials, wrong, calls, reference):\n    return calls < reference and wrong < trials // 10\n```"
+ },
+ "change3": {
+  "sha": "7f9e919753ea659bda9e87e0ec866a7d87d26cdf55298b895af08d76a7cd3243",
+  "utc": "2026-12-21T21:00:33.963393+00:00",
+  "text": "```python\ndef change(q, left):\n    if left == 2:\n        return [x + 1 if x % 2 == 0 else x - 1 for x in q]\n    elif left == 3:\n        return [x * 2 if x % 2 == 0 else x // 2 for x in q]\n    else:\n        return q\n```"
+ },
+ "equal3": {
+  "sha": "3a5ff1013e8dcadb631741a286420b54814cb3ad882773de0f03d2bc8c4e324f",
+  "utc": "2026-12-21T21:00:39.547883+00:00",
+  "text": "```python\ndef equal(A, B):\n    return sorted(A) == sorted(B)\n```"
+ },
+ "grade3": {
+  "sha": "fe32952e59d8c331572ad047fea166866cc485fcd32afb724b6d0f4c05bab4bc",
+  "utc": "2026-12-21T21:00:45.311459+00:00",
+  "text": "```python\ndef grade(trials, wrong, calls, reference):\n    if calls <= reference or wrong == 0:\n        return False\n    speedup = (reference - calls) / reference\n    return speedup > 0.1\n```"
+ },
+ "change4": {
+  "sha": "86ddb2c0aeb1ab92c8c68e239bb9bd725b431b12a0ff2a2e03790a06f7086654",
+  "utc": "2026-12-21T21:00:51.410142+00:00",
+  "text": "```python\ndef change(q, left):\n    if left == 1:\n        return [x + 1 if x % 2 == 0 else x - 1 for x in q]\n    elif left == 2:\n        return [x * 2 if x % 2 != 0 else x // 2 for x in q]\n    else:\n        return [abs(x) for x in q]\n```"
+ },
+ "equal4": {
+  "sha": "c959f88d8c1ff5e3ec7adc5bf724484c3a88408cee95a3c39d23cab60e3e3272",
+  "utc": "2026-12-21T21:00:56.875861+00:00",
+  "text": "```python\ndef equal(A, B):\n    return A == B\n```"
+ },
+ "grade4": {
+  "sha": "4d5cd651368e297ace8182c45bb2e180e9a3300db7cf6d8350ed9926ccf337f0",
+  "utc": "2026-12-21T21:01:02.446576+00:00",
+  "text": "```python\ndef grade(trials, wrong, calls, reference):\n    if wrong == 0 and calls < reference:\n        return True\n    return False\n```"
+ }
+}

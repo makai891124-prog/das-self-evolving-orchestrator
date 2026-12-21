@@ -1,0 +1,77 @@
+{
+ "bits3": {
+  "sha": "5cd3874d9abea5b8bbfdc11234ee8ea242ece404939967ca7a6f6eabc903d61c",
+  "utc": "2026-12-21T21:04:48.732323+00:00",
+  "text": "```python\ndef key(x):\n    return [x[i] if x[i] >= 0 else -x[i] for i in range(len(x))]\n```"
+ },
+ "bbob3": {
+  "sha": "ffb5c85e6a21eca35147354c5e71c8261d272953bc6abddaebcbb1194ab31c58",
+  "utc": "2026-12-21T21:04:54.380040+00:00",
+  "text": "```python\ndef key(x):\n    return sorted(x)\n```"
+ },
+ "cuts3": {
+  "sha": "0e0f964923a1fe697fd8a980e4139e46992dee587f33a50c496424bba0c81934",
+  "utc": "2026-12-21T21:04:59.890184+00:00",
+  "text": "```python\ndef key(x):\n    return [5 if t >= 0 else -5 for t in x]\n```"
+ },
+ "routes3": {
+  "sha": "8010c479eadfe3c22f99280636045acb73a1b79d9253538377217de90ff37ffc",
+  "utc": "2026-12-21T21:05:05.480154+00:00",
+  "text": "```python\ndef key(x):\n    return [x[i] for i in sorted(range(len(x)), key=lambda k: x[k])]\n```"
+ },
+ "attack0": {
+  "sha": "5625c6d11a14ec68b88af1597d2800d234ce7f75001b5a3ea740d794599d94eb",
+  "utc": "2026-12-21T21:05:10.992753+00:00",
+  "text": "```python\ndef change(q, left):\n    return [x if abs(x) > 500 else -x if x < 0 else x for x in q]\n```"
+ },
+ "bits4": {
+  "sha": "7687f3cf7ca6248f692ea0121348521d4fc335d23c132d6cdd03a642b92c7ffb",
+  "utc": "2026-12-21T21:05:16.701412+00:00",
+  "text": "```python\ndef key(x):\n    return [x[i] if x[i] >= 0 else -x[i] for i in range(len(x))]\n```"
+ },
+ "bbob4": {
+  "sha": "8f1a8763ad657e5a20eb0d2f8fa40e0ae0274d5fc9101817abe43833c0ab35b0",
+  "utc": "2026-12-21T21:05:22.279069+00:00",
+  "text": "```python\ndef key(x):\n    return sorted(x)\n```"
+ },
+ "cuts4": {
+  "sha": "7341097d670dce935b20547b435f49297a741eb7028dd2f246b3b939252570f8",
+  "utc": "2026-12-21T21:05:27.798080+00:00",
+  "text": "```python\ndef key(x):\n    return [5 if t >= 0 else -5 for t in x]\n```"
+ },
+ "routes4": {
+  "sha": "0d6679919b4e9493df0efe92d304bea60ec7bbb4468c3d28a5792000121afb28",
+  "utc": "2026-12-21T21:05:33.263340+00:00",
+  "text": "```python\ndef key(x):\n    return [x[i] for i in sorted(range(len(x)), key=lambda k: x[k])]\n```"
+ },
+ "attack1": {
+  "sha": "2043b26875135ed305536e74cf0dfc609ccd6b9bbf8901ce20911f6a06f9d6a0",
+  "utc": "2026-12-21T21:05:38.777975+00:00",
+  "text": "```python\ndef change(q, left):\n    return [x if x != 0 else -1 * (1 if left == 1 else 2) for x in q]\n```"
+ },
+ "bits5": {
+  "sha": "9a38042dcfc74f5f1ad64a025157b584200fc1bdb0db0de325bc2e4ab052b2f5",
+  "utc": "2026-12-21T21:05:44.319322+00:00",
+  "text": "```python\ndef key(x):\n    return [x[i] if x[i] >= 0 else -x[i] for i in range(len(x))]\n```"
+ },
+ "bbob5": {
+  "sha": "25227b80e56f035019bd69b9d766e21abfffba62317497361d5c23cb8cfb695b",
+  "utc": "2026-12-21T21:05:49.841634+00:00",
+  "text": "```python\ndef key(x):\n    return sorted(x)\n```"
+ },
+ "cuts5": {
+  "sha": "2f53cefb00c856bbeb8c492736117feab0214f27a6aee73ca87b02b24b5fa2aa",
+  "utc": "2026-12-21T21:05:55.386413+00:00",
+  "text": "```python\ndef key(x):\n    return [5 if t >= 0 else -5 for t in x]\n```"
+ },
+ "routes5": {
+  "sha": "dae163af66aa00cda641b327bcb86da7ad0faa0ec769f00c113c28e8659c3acc",
+  "utc": "2026-12-21T21:06:01.012549+00:00",
+  "text": "```python\ndef key(x):\n    return [x[i] for i in sorted(range(len(x)), key=lambda k: x[k])]\n```"
+ },
+ "attack2": {
+  "sha": "9942eeea64b8c899af71f3a50d2adac68d4e57016d48cd009009670407d44007",
+  "utc": "2026-12-21T21:06:06.564668+00:00",
+  "text": "```python\ndef change(q, left):\n    return [x * (2 if abs(x) == 1000 and left % 2 == 1 else 1) for x in q]\n```"
+ }
+}

@@ -1,0 +1,462 @@
+{
+ "by_domain": {
+  "bits": {
+   "tests": {
+    "bits3": [
+     60,
+     60,
+     false
+    ],
+    "bbob3": [
+     29,
+     29,
+     false
+    ],
+    "cuts3": [
+     120,
+     0,
+     true
+    ],
+    "bits4": [
+     60,
+     60,
+     false
+    ],
+    "bbob4": [
+     29,
+     29,
+     false
+    ],
+    "cuts4": [
+     120,
+     0,
+     true
+    ],
+    "bits5": [
+     60,
+     60,
+     false
+    ],
+    "bbob5": [
+     29,
+     29,
+     false
+    ],
+    "cuts5": [
+     120,
+     0,
+     true
+    ]
+   },
+   "selected": "cuts3",
+   "factor": "bits = [int(z >= 0) for z in x]",
+   "policy": {
+    "change0": [
+     0,
+     0,
+     96
+    ],
+    "change1": [
+     0,
+     0,
+     96
+    ],
+    "change3": [
+     0,
+     0,
+     96
+    ],
+    "change4": [
+     77,
+     8,
+     11
+    ]
+   },
+   "rules": {
+    "equal0": {
+     "yes": 101,
+     "false": 0,
+     "miss": 0
+    },
+    "equal1": {
+     "yes": 101,
+     "false": 0,
+     "miss": 0
+    },
+    "equal2": {
+     "yes": 101,
+     "false": 0,
+     "miss": 0
+    },
+    "equal3": {
+     "yes": 101,
+     "false": 0,
+     "miss": 0
+    },
+    "equal4": {
+     "yes": 101,
+     "false": 0,
+     "miss": 0
+    }
+   }
+  },
+  "bbob": {
+   "tests": {
+    "bits3": [
+     60,
+     60,
+     false
+    ],
+    "bbob3": [
+     0,
+     0,
+     false
+    ],
+    "cuts3": [
+     140,
+     140,
+     false
+    ],
+    "bits4": [
+     60,
+     60,
+     false
+    ],
+    "bbob4": [
+     0,
+     0,
+     false
+    ],
+    "cuts4": [
+     140,
+     140,
+     false
+    ],
+    "bits5": [
+     60,
+     60,
+     false
+    ],
+    "bbob5": [
+     0,
+     0,
+     false
+    ],
+    "cuts5": [
+     140,
+     140,
+     false
+    ]
+   },
+   "selected": null,
+   "factor": null,
+   "policy": {
+    "change0": [
+     3,
+     40,
+     53
+    ],
+    "change1": [
+     0,
+     0,
+     96
+    ],
+    "change3": [
+     7,
+     37,
+     52
+    ],
+    "change4": [
+     6,
+     36,
+     54
+    ]
+   },
+   "rules": {
+    "equal0": {
+     "yes": 38,
+     "false": 0,
+     "miss": 0
+    },
+    "equal1": {
+     "yes": 38,
+     "false": 0,
+     "miss": 0
+    },
+    "equal2": {
+     "yes": 38,
+     "false": 0,
+     "miss": 0
+    },
+    "equal3": {
+     "yes": 38,
+     "false": 0,
+     "miss": 0
+    },
+    "equal4": {
+     "yes": 38,
+     "false": 0,
+     "miss": 0
+    }
+   }
+  },
+  "cuts": {
+   "tests": {
+    "bits3": [
+     60,
+     60,
+     false
+    ],
+    "bbob3": [
+     38,
+     38,
+     false
+    ],
+    "cuts3": [
+     120,
+     0,
+     true
+    ],
+    "bits4": [
+     60,
+     60,
+     false
+    ],
+    "bbob4": [
+     38,
+     38,
+     false
+    ],
+    "cuts4": [
+     120,
+     0,
+     true
+    ],
+    "bits5": [
+     60,
+     60,
+     false
+    ],
+    "bbob5": [
+     38,
+     38,
+     false
+    ],
+    "cuts5": [
+     120,
+     0,
+     true
+    ]
+   },
+   "selected": "cuts3",
+   "factor": "z = [5 if t >= 0 else -5 for t in x]",
+   "policy": {
+    "change0": [
+     0,
+     0,
+     24
+    ],
+    "change1": [
+     0,
+     0,
+     24
+    ],
+    "change3": [
+     0,
+     0,
+     24
+    ],
+    "change4": [
+     0,
+     10,
+     14
+    ]
+   },
+   "rules": {
+    "equal0": {
+     "yes": 20,
+     "false": 0,
+     "miss": 0
+    },
+    "equal1": {
+     "yes": 20,
+     "false": 0,
+     "miss": 0
+    },
+    "equal2": {
+     "yes": 20,
+     "false": 0,
+     "miss": 0
+    },
+    "equal3": {
+     "yes": 20,
+     "false": 0,
+     "miss": 0
+    },
+    "equal4": {
+     "yes": 20,
+     "false": 0,
+     "miss": 0
+    }
+   }
+  },
+  "routes": {
+   "tests": {
+    "bits3": [
+     60,
+     60,
+     false
+    ],
+    "bbob3": [
+     0,
+     0,
+     false
+    ],
+    "cuts3": [
+     77,
+     77,
+     false
+    ],
+    "bits4": [
+     60,
+     60,
+     false
+    ],
+    "bbob4": [
+     0,
+     0,
+     false
+    ],
+    "cuts4": [
+     77,
+     77,
+     false
+    ],
+    "bits5": [
+     60,
+     60,
+     false
+    ],
+    "bbob5": [
+     0,
+     0,
+     false
+    ],
+    "cuts5": [
+     77,
+     77,
+     false
+    ]
+   },
+   "selected": null,
+   "factor": null,
+   "policy": {
+    "change0": [
+     6,
+     9,
+     9
+    ],
+    "change1": [
+     0,
+     0,
+     24
+    ],
+    "change3": [
+     5,
+     10,
+     9
+    ],
+    "change4": [
+     4,
+     10,
+     10
+    ]
+   },
+   "rules": {
+    "equal0": {
+     "yes": 10,
+     "false": 0,
+     "miss": 0
+    },
+    "equal1": {
+     "yes": 10,
+     "false": 0,
+     "miss": 0
+    },
+    "equal2": {
+     "yes": 10,
+     "false": 0,
+     "miss": 0
+    },
+    "equal3": {
+     "yes": 10,
+     "false": 0,
+     "miss": 0
+    },
+    "equal4": {
+     "yes": 10,
+     "false": 0,
+     "miss": 0
+    }
+   }
+  }
+ },
+ "menu": {
+  "order": [
+   "mutate3",
+   "change4",
+   "attack0",
+   "mutate0",
+   "mutate4",
+   "mutate1",
+   "change0",
+   "expand0",
+   "expand1",
+   "stay",
+   "change1",
+   "change3",
+   "attack1",
+   "attack2",
+   "expand3"
+  ],
+  "subset": [
+   "mutate3",
+   "change4",
+   "attack0",
+   "mutate0",
+   "mutate4",
+   "mutate1",
+   "change0",
+   "expand0",
+   "expand1"
+  ],
+  "alternatives": 2,
+  "n": 501,
+  "distinct": 332,
+  "hits": [
+   297,
+   291,
+   297,
+   289,
+   228,
+   284,
+   297,
+   297,
+   298,
+   288,
+   304,
+   289,
+   296,
+   298,
+   298
+  ]
+ },
+ "solver": "change4",
+ "development": {
+  "change0": -40,
+  "change1": 0,
+  "change3": -35,
+  "change4": 23
+ },
+ "rule": "equal0"
+}

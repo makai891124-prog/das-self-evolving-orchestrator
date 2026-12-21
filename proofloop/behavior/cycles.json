@@ -1,0 +1,128 @@
+{
+ "change0": {
+  "role": "change",
+  "result": {
+   "tests": 60,
+   "breaks": 1,
+   "different": 34
+  }
+ },
+ "equal0": {
+  "role": "equal",
+  "result": {
+   "trials": 60,
+   "yes": 25,
+   "broken": 1
+  }
+ },
+ "grade0": {
+  "role": "grade",
+  "result": {
+   "error": "KeyError <class 'ast.Div'>"
+  }
+ },
+ "change1": {
+  "role": "change",
+  "result": {
+   "tests": 60,
+   "breaks": 0,
+   "different": 35
+  }
+ },
+ "equal1": {
+  "role": "equal",
+  "result": {
+   "trials": 60,
+   "yes": 24,
+   "broken": 0
+  }
+ },
+ "grade1": {
+  "role": "grade",
+  "result": {
+   "answers": [
+    true,
+    true
+   ]
+  }
+ },
+ "change2": {
+  "role": "change",
+  "result": {
+   "error": "SyntaxError invalid syntax (<unknown>, line 17)"
+  }
+ },
+ "equal2": {
+  "role": "equal",
+  "result": {
+   "trials": 60,
+   "yes": 24,
+   "broken": 0
+  }
+ },
+ "grade2": {
+  "role": "grade",
+  "result": {
+   "answers": [
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "change3": {
+  "role": "change",
+  "result": {
+   "tests": 60,
+   "breaks": 0,
+   "different": 33
+  }
+ },
+ "equal3": {
+  "role": "equal",
+  "result": {
+   "trials": 60,
+   "yes": 24,
+   "broken": 0
+  }
+ },
+ "grade3": {
+  "role": "grade",
+  "result": {
+   "answers": [
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "change4": {
+  "role": "change",
+  "result": {
+   "tests": 60,
+   "breaks": 5,
+   "different": 28
+  }
+ },
+ "equal4": {
+  "role": "equal",
+  "result": {
+   "trials": 60,
+   "yes": 24,
+   "broken": 4
+  }
+ },
+ "grade4": {
+  "role": "grade",
+  "result": {
+   "answers": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  }
+ }
+}
