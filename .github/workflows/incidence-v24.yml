@@ -1,0 +1,27 @@
+name: Verify fixed borders and common transversals
+on:
+  push:
+    branches: [research/relations-v24]
+    paths:
+      - 'incidence/**'
+      - 'tests/test_incidence.py'
+      - '.github/workflows/incidence-v24.yml'
+permissions:
+  contents: read
+jobs:
+  common:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Count by rows in C sharp
+        shell: pwsh
+        run: ./incidence/CommonLines.ps1 "$env:RUNNER_TEMP/lines.csv"
+      - name: Check by columns and reconstruct the five triples
+        run: |
+          set -eu
+          python3 -B -m unittest discover -s tests -p 'test_incidence.py' -v
+          python3 -B -m incidence.lines "$RUNNER_TEMP/lines.csv"
+          git diff --exit-code -- incidence
