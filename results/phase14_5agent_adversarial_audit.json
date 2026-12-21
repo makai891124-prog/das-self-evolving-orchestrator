@@ -1,0 +1,71 @@
+{
+  "schema": "phase14_5agent_adversarial_audit.v1",
+  "cycle": 5,
+  "phase": 14,
+  "points_weight": 0.0,
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "round1_summary": "0/5 PASS (all findings fixed before Round 2)",
+  "round2_summary": "5/5 PASS (0 Critical, 0 Moderate)",
+  "overall_verdict": "PASS",
+  "lazy_benchmark_receipt_sha256": "c5860067069512a688af259e96f9a329e4a549c2f5eeb9b578e2c011fc99f216",
+  "harvest_29repo_receipt_sha256": "6cd07543bb9c9104dfd0843aa324c81c938cadc092d60b179837b933e721f76f",
+  "mathpy_top5_receipt_sha256": "0683d5b9cd80fecdd718cf8f1f49045f260f9c0f642e4558958d6b1ee018cfb9",
+  "agents": [
+    {
+      "agent_id": "#1",
+      "role": "Lean 4.36.0 Kernel & Axiom Purity",
+      "conversation_id": "145d008a10703d9a1b3c38ac6606fa31",
+      "round1_verdict": "FAIL (1 Moderate: vacuous Int equality in M32 Theorem 8 grqc_dirac_ratio_pointwise_lt_one_sup_one)",
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "28 Lean files, 0 imports, 189 M19 axiom lines, 111 M24-M32 literal [], 122 overall literal [], 14/14 M32 literal [], 59 jobs, leanchecker --fresh M08/M19 exit 0, 0 sorryAx/forbidden tokens"
+    },
+    {
+      "agent_id": "#2",
+      "role": "Pure Math & Theorem Strength Breaker",
+      "conversation_id": "2c4694553e3f9678cf8bfc4a627b0137",
+      "round1_verdict": "FAIL (1 Critical: vacuous Int equality & invalid 2D+1 real surrogate in Theorem 8)",
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "Revised Thm 8 verified non-vacuous over 192 Int tuples and soundly implies R bounds (upgraded in Wave 5 to floor bracket E^2<=1+p^2<(E+1)^2 + explicit 0<2D^2-q); 2,109 lines & 14/14 anchors exact; 6/6 receipts exact"
+    },
+    {
+      "agent_id": "#3",
+      "role": "Python Engines, Streaming & Input Guards",
+      "conversation_id": "0c2ed43b7f269c3c3865a0abb20f4be9",
+      "round1_verdict": "FAIL (2 Moderate: lazy scheduler empty-chunk oversized crash; M32 verify_grqc float64 collapse/overflow)",
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "60/60 oversized random DAG fuzz trials + whitespace-key guards pass; verify_grqc exact int/isqrt tested up to 10^200; 61/61 toolkit & 34/34 orchestrator (Phases 10-14) tests OK post-Wave-5; all receipts exact"
+    },
+    {
+      "agent_id": "#4",
+      "role": "29-Repo Harvest, mathpy Top-5 & Epistemic Honesty",
+      "conversation_id": "d1465c2959e9ec921976c34b4d99e7b8",
+      "round1_verdict": "FAIL (1 Moderate: M32 misattributed to 4 families queued for M33)",
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "29/29 uniform is_fork/is_private live match, 61/61 HTTP-200, top-5 27 PDFs (11 YC / 15 -C / 1 --) with base/formalized_in/queued_for, scope_excerpts & cev_v2_score (+ provenance), points_weight==0.0, ledger 43 entries untouched"
+    },
+    {
+      "agent_id": "#5",
+      "role": "Hygiene, Secrets, Branches & Stacked PR Readiness",
+      "conversation_id": "355e2a31873e3713725d0aedc044e418",
+      "round1_verdict": "FAIL (1 Moderate: stale v0.9.0 counts & missing M32 row in toolkit/README.md)",
+      "round2_verdict": "PASS",
+      "round2_critical": 0,
+      "round2_moderate": 0,
+      "key_checks": "PYC_COUNT=0, scan_repo_hygiene clean=true on orchestrator, 0 secret/path hits in all 25 changed/new files (17 toolkit + 8 orchestrator), protected repos/files untouched, README.md & audit header synced to v0.10.0/28/189/111/122/31/30"
+    }
+  ],
+  "wave5_cross_review_fixes": [
+    "lazy_root_cone_scheduler.py: cached Hasse reduction (compute_hasse_redundant_edges), incremental cone_desc_mask bitmask, strict whitespace-key rejection, RuntimeError replacing assert",
+    "phase14_mathpy_top5_scope_audit.json: renamed prior_cev_score -> cev_v2_score with cev_v2_score_provenance; tightened 087.md formalized_in to 2D baseline ratio and queued_for=['M33']",
+    "test_phase14_cycle5.py: added live 9-config benchmark parity, crown-chain/many-cone/empty/zero/permutation tests, strict invalid-input matrix, harvest bool/sha assertions"
+  ],
+  "receipt_sha256": "629db423b2b8a6ab8c93f8d62d765c9ea11f20242890f9e89993a49bab37ef16"
+}
