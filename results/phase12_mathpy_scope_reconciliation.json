@@ -1,0 +1,113 @@
+{
+  "schema": "phase12_mathpy_scope_reconciliation.v1",
+  "source_repo": "makai891124-prog/mathpy",
+  "head_sha": "eeea77e048669beec288e19728f15686a17872ba",
+  "verified_via": "live_gh_api_2026_12_21",
+  "live_counts": {
+    "lean_docs_md_files": 252,
+    "lean_docs_min_family": 3,
+    "lean_docs_max_family": 384,
+    "formalization_yaml_bytes": 104953,
+    "formalization_yaml_unique_pdfs": 199,
+    "contents_md_linked_pdfs": 747,
+    "stale_yaml_pdf_checks": {
+      "preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf": {
+        "exists_at_head": true
+      },
+      "preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf": {
+        "exists_at_head": true
+      }
+    },
+    "formalization_yaml_id_pdf_entries": 199,
+    "yaml_contents_intersection_pdfs": 197,
+    "yaml_contents_union_pdfs": 749
+  },
+  "prior_cycle3_harvester_overlap_audit_note": "Harvester subagent 0cb0d7f1 partitioned 748 manuscripts/PDFs (NOT families; mathpy README reports 748 active PDFs / 379 families): 196 PDFs in both formalization.yaml & lean/docs/, 1 YAML-only PDF, 174 lean/docs/-only PDFs, 377 neither (196+1+174+377=748); 146/252 lean/docs/*.md files contain scope qualifiers. Live GitHub API counts at eeea77e0 record 199 unique id PDFs in formalization.yaml and 747 unique linked PDFs in CONTENTS.md (197 overlap, 749 union, with the 2 YAML-only PDFs being the Taming-implies-compatibility and VP-and-VNP preprints, both verified exists_at_head=true).",
+  "family_032_withdrawals": {
+    "count": 3,
+    "date_logged": "2026-10-07",
+    "history_md_excerpt": "**Withdrawals**\n\nIn \u201cAlgebraicity of Weil classes on split abelian eightfolds\u201d a sign error invalidates a stabilization-trace cancellation argument and the construction used by two dependent papers. As a result, we have withdrawn the following three manuscripts:\n\n- Algebraicity of Weil classes on split abelian eightfolds\n- Algebraicity of Kuga\u2013Satake Correspondences for K3 Surfaces\n- The rational Hodge conjecture for products of K3 surfaces\n\nThe withdrawn papers now carry notices explaining the gap and linking to the archived manuscripts.\n\n**Fixes**"
+  },
+  "key_family_scope_exclusions": {
+    "032": {
+      "file": "lean/docs/032.md",
+      "sha256": "14165b08face95c3497cb67370cc01705bd887ef87c53c1a692e0463b2e171e2",
+      "bytes": 1808,
+      "paper_pdfs": [
+        "preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+      ],
+      "has_scope_qualifier": true,
+      "scope_excerpt": "The formalization proves that every rational Hodge class on a complex CM abelian variety is algebraic. For a smooth integral projective group scheme $X$ over $\\mathbb C$ with the stated complex-multiplication data and every $p\\ge0$, each rational Hodge class of degree $2p$ is a rational linear combination of cycle classes of codimension-$p$ algebraic subvarieties. The result applies in every dimension and codimension.\n\nThe complex-multiplication hypothesis is expressed on geometric rational $H^1$: it is a finite direct sum of rank-one vector spaces over CM number fields, and their diagonal action preserves the holomorphic Hodge filtration under the rational-to-de Rham comparison. The fields may differ among the summands.\n\nThe paper's consequences for the Tate conjecture over finite fields and the Hodge standard conjecture in arbitrary characteristic are outside this selected statement.\n\n"
+    },
+    "379": {
+      "file": "lean/docs/379.md",
+      "sha256": "46db2c1905f4687a732cba2eb11f50777fb5b64aefc99b9f5a3b4824cb7e1a8c",
+      "bytes": 9679,
+      "paper_pdfs": [
+        "preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+        "preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+        "preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf",
+        "preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+        "preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf",
+        "preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+        "preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+      ],
+      "has_scope_qualifier": true,
+      "scope_excerpt": "### Euclidean tensor geometry\n\nOver every field, Lean constructs prices for tensors whose indices lie at sites in Euclidean space of any finite dimension. A bit shared by two sites costs their distance. On a finite-dimensional convex Euclidean chart in a CAT(0) space with jointly convex diagonal prices, Lean proves that a bit shared among a nonempty finite set of sites costs the normalized mean width of their convex hull. For three sites this is half the perimeter of their triangle. The paper\u2019s extension to infinite-dimensional real Hilbert spaces remains unformalized.\n\n### Valiant\u2019s arithmetic hierarchy\n\nOver every field $F$,\n\n$$\n\\mathrm{VF}(F)\\subsetneq\\mathrm{VBP}(F)\\subsetneq\\mathrm{VP}(F)\\subsetneq\\mathrm{VNP}(F).\n$$\n\nIn all four classes, the number of variables and the total degree are polynomially bounded in the family index. VF, VBP, and VP use polynomial-size arithmetic formulas"
+    },
+    "382": {
+      "file": "lean/docs/382.md",
+      "sha256": "261dd4017a88163863643474f11802241f4a58c1850d114142d40609b10ce56a",
+      "bytes": 7353,
+      "paper_pdfs": [
+        "preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+        "preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf",
+        "preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf",
+        "preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf",
+        "preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+        "preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+        "preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf"
+      ],
+      "has_scope_qualifier": true,
+      "scope_excerpt": "Lean proves Schanuel\u2019s conjecture over $\\mathbb C$ and, for every prime $p$, on the open disk of convergence of the $p$-adic exponential. The transcendence degree over $\\mathbb Q$ of a finite tuple together with its exponentials is at least the rational rank of the tuple. That rank equals the dimension of the span of the differentials $dz-d(\\exp z)/\\exp z$. In particular, the complex conjecture gives algebraic independence of $e$ and $\\pi$.\n\nLean proves the four exponentials conjecture in its complex, strong complex, and $p$-adic forms. Rationally independent logarithms of nonzero algebraic numbers are algebraically independent over the algebraic numbers, for both complex and normalized $p$-adic logarithms. For every number field and every prime, Lean proves Leopoldt\u2019s regulator rank formula and the Gross\u2013Kuz\u2019min formula for local norms of $p$-units.\n\nThe numbers $\\pi,\\zeta(3),\\zeta(5),\\"
+    },
+    "383": {
+      "file": "lean/docs/383.md",
+      "sha256": "efd54b3d954716cce5e3d9d98b8c755f35125f9f3f8de86f54cc1289140f31ea",
+      "bytes": 5211,
+      "paper_pdfs": [
+        "preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+        "preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+      ],
+      "has_scope_qualifier": true,
+      "scope_excerpt": "For every real $\\varepsilon>0$, Lean gives an explicit bound $c\\le K_\\varepsilon\\mathrm{rad}(abc)^{1+\\varepsilon}$ for coprime positive integers with $a+b=c$. The least possible $K_\\varepsilon$ is attained below an explicit cutoff. For rational $\\varepsilon=p/q>0$, primitive recursive functions list all maximizing triples and compute both $K_\\varepsilon^q$ exactly and $K_\\varepsilon$ to any precision. Lean also proves $abc$ over every number field, a higher-dimensional version outside an exceptional hypersurface, and computability of the smallest closed exceptional locus in the four-term case for rational radical coefficient greater than one.\n\nLean proves Vojta\u2019s truncated height inequality for points of bounded degree on smooth proper integral varieties over number fields with a normal crossings boundary. Each prime of contact outside the excluded set counts once, and the logarithmic ro"
+    },
+    "384": {
+      "file": "lean/docs/384.md",
+      "sha256": "6767a0a01636c6dd8c0a048f5a831a11c3aaea1796c72c71974d01efd052248f",
+      "bytes": 1948,
+      "paper_pdfs": [
+        "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+      ],
+      "has_scope_qualifier": false,
+      "scope_excerpt": "For every number field $K$, every zero of the analytic continuation of $\\zeta_K(s)$ in $0<\\mathrm{Re}(s)<1$ has real part $1/2$. Lean also proves the classical Riemann hypothesis and the generalized Riemann hypothesis for primitive Dirichlet characters.\n\nFor finite-order Hecke characters over number fields, Lean constructs meromorphic continuations of their $L$-functions. They are holomorphic throughout the open critical strip, and every zero there lies on the critical line. For finite-dimensional complex representations of finite Galois groups over number fields, the Artin $L$-functions have meromorphic continuations whose zeros and poles in the open strip all lie on the critical line. Both statements allow any finite set of Euler factors to be omitted.\n\n## Comparator links\n\n| Result | Comparator statement |\n| --- | --- |\n| Extended Riemann hypothesis for Dedekind zeta functions of all "
+    }
+  },
+  "toolkit_m01_to_m30_coverage_boundary": {
+    "toolkit_version": "0.8.0",
+    "lean_files": 26,
+    "headline_theorems": 157,
+    "literal_zero_axiom_m24_to_m30": 79,
+    "literal_zero_axiom_overall": 90,
+    "disciplines_covered": "17/17",
+    "explicit_non_claims": [
+      "Does NOT claim to formalize mathpy's 211k Mathlib-dependent .lean files or unrefereed preprints",
+      "Family 032 withdrawn Weil-class stabilization-trace papers are excluded as negative provenance",
+      "Unrefereed mathpy claims (including Family 383 abc and Family 384 Extended Riemann Hypothesis) are NOT claimed or imported by M01-M30",
+      "All toolkit modules M01-M30 remain strictly Mathlib-free standalone Lean 4.36.0 kernels"
+    ]
+  },
+  "receipt_sha256": "f116742b0eeb2f2b92a671e01f8b677aaa918b2207e6aa2bd0311c397a233a65"
+}

@@ -27,6 +27,7 @@ import re
 import secrets
 import subprocess
 import tempfile
+import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
@@ -40,8 +41,14 @@ FORBIDDEN_LEAN_TOKENS = (
     "ofReduceNat",
     "trustCompiler",
     "unsafe",
+    "unsafeCast",
     "extern",
     "implemented_by",
+    "implementedBy",
+    "lcProof",
+    "lcUnreachable",
+    "panic!",
+    "partial",
     "CSimp",
     "csimp",
     "command_elab",
@@ -83,11 +90,13 @@ _AXIOMS_LINE_RX = re.compile(
 _PRINT_SPOOF_RX = re.compile(
     r"(?<![A-Za-z0-9_])("
     r"IO\.println|IO\.eprintln|IO\.print|IO\.eprint|IO\.getStdout|IO\.getStderr|IO\.FS|IO\.Process"
-    r"|putStrLn|putStr|dbg_trace|dbgTrace"
+    r"|println|eprintln|eprint|putStrLn|putStr|dbg_trace|dbgTrace|panic!"
     r"|#eval|#print|#reduce|#check|#exit"
     r"|elab_rules|elab|macro_rules|macro|syntax|run_cmd|run_elab|run_tac|run_meta"
     r"|Lean\.logInfo|logInfo|Lean\.logAt|logAt|Lean\.logError|logError|Lean\.logWarning|logWarning|Lean\.log"
+    r"|Lean\.Kernel\.Environment\.add|Lean\.Elab\.runFrontend|Environment\.add"
     r"|MessageLog\.add|MessageLog\.append|messages\.add|addDecl|addDeclWithoutChecking|setEnv"
+    r"|unsafeCast|lcProof|lcUnreachable|implementedBy"
     r"|System\.[A-Za-z0-9_]+"
     r")(?![A-Za-z0-9_])"
 )
@@ -98,9 +107,175 @@ _IMPORT_RX = re.compile(
 _AXIOM_DECL_RX = re.compile(rf"(?<![A-Za-z0-9_])axiom(?:\s+|(?=«))({_DOTTED_IDENT_PAT})")
 _ATTR_RX = re.compile(r"@\[([^\]]*)\]")
 
+_DECL_KEYWORDS = {
+    "theorem", "lemma", "def", "abbrev", "axiom", "constant", "opaque",
+    "inductive", "structure", "class", "instance",
+}
+_MODIFIER_KEYWORDS = {"private", "protected", "noncomputable", "partial", "nonrec", "unsafe"}
+_ALL_HEAD_KEYWORDS = _DECL_KEYWORDS | _MODIFIER_KEYWORDS | {"namespace", "section", "mutual", "end", "export"}
+_OPEN_STOP_KEYWORDS = _ALL_HEAD_KEYWORDS | {"example", "variable", "universe", "attribute", "open", "local", "scoped"}
+
+
+def _is_lean_ident_start(ch: str) -> bool:
+    if ch == "_" or ch.isalpha() or ch.isdigit():
+        return True
+    if ch in ("«", "»"):
+        return False
+    if ord(ch) > 127:
+        cat = unicodedata.category(ch)
+        return cat[0] in ("L", "M", "N")
+    return False
+
+
+def _is_lean_ident_cont(ch: str) -> bool:
+    if ch in ("'", "!", "?"):
+        return True
+    return _is_lean_ident_start(ch)
+
 
 def _normalize_ident(raw: str) -> str:
     return raw.replace("«", "").replace("»", "").removeprefix("_root_.")
+
+
+def _split_dotted_segments(raw: str) -> List[str]:
+    """Split a dotted Lean identifier on unquoted dots, keeping `«A.B»` as one segment."""
+    segs: List[str] = []
+    cur: List[str] = []
+    in_g = False
+    for ch in raw:
+        if ch == "«":
+            in_g = True
+        elif ch == "»":
+            in_g = False
+        elif ch == "." and not in_g:
+            if cur:
+                segs.append("".join(cur))
+                cur = []
+            continue
+        else:
+            cur.append(ch)
+    if cur:
+        segs.append("".join(cur))
+    if segs and segs[0] == "_root_":
+        segs = segs[1:]
+    return segs
+
+
+def _scan_lean_code_tokens(cleaned: str) -> List[Tuple[str, str, int, int]]:
+    """Guillemet-aware Lean token scanner returning (kind, text, line, col).
+
+    Kinds: 'ident', 'attr', 'hash_cmd', 'lparen', 'rparen', 'pipe', 'assign', 'arrow', 'punct'.
+    Handles Unicode letters/numbers/marks without merging math operators (`→`, `∀`, `≤`, `⟨`, `⟩`)
+    into identifiers, and preserves identifier suffixes `'`, `!`, `?`.
+    """
+    tokens: List[Tuple[str, str, int, int]] = []
+    i = 0
+    n = len(cleaned)
+    line = 1
+    col = 1
+
+    def _adv(k: int = 1) -> None:
+        nonlocal i, line, col
+        for _ in range(k):
+            if cleaned[i] == "\n":
+                line += 1
+                col = 1
+            else:
+                col += 1
+            i += 1
+
+    while i < n:
+        ch = cleaned[i]
+        if ch.isspace():
+            _adv()
+            continue
+        if ch == "@" and i + 1 < n and cleaned[i + 1] == "[":
+            tok_line, tok_col = line, col
+            start = i
+            depth = 1
+            _adv(2)
+            while i < n and depth > 0:
+                if cleaned[i] == "[":
+                    depth += 1
+                elif cleaned[i] == "]":
+                    depth -= 1
+                _adv()
+            tokens.append(("attr", cleaned[start:i], tok_line, tok_col))
+            continue
+        if ch == "#" and i + 1 < n and (cleaned[i + 1].isalpha() or cleaned[i + 1] == "_"):
+            tok_line, tok_col = line, col
+            start = i
+            _adv()
+            while i < n and _is_lean_ident_cont(cleaned[i]):
+                _adv()
+            tokens.append(("hash_cmd", cleaned[start:i], tok_line, tok_col))
+            continue
+        if ch == "(":
+            tokens.append(("lparen", "(", line, col))
+            _adv()
+            continue
+        if ch == ")":
+            tokens.append(("rparen", ")", line, col))
+            _adv()
+            continue
+        if ch == "|":
+            tokens.append(("pipe", "|", line, col))
+            _adv()
+            continue
+        if ch == ":" and i + 1 < n and cleaned[i + 1] == "=":
+            tokens.append(("assign", ":=", line, col))
+            _adv(2)
+            continue
+        if ch == "=" and i + 1 < n and cleaned[i + 1] == ">":
+            tokens.append(("arrow", "=>", line, col))
+            _adv(2)
+            continue
+        if ch == "-" and i + 1 < n and cleaned[i + 1] == ">":
+            tokens.append(("arrow", "->", line, col))
+            _adv(2)
+            continue
+        if ch in ":;,{}[]<>\"'`":
+            tokens.append(("punct", ch, line, col))
+            _adv()
+            continue
+        if ch == "«" or _is_lean_ident_start(ch):
+            tok_line, tok_col = line, col
+            buf: List[str] = []
+            while i < n:
+                cur = cleaned[i]
+                if cur == "«":
+                    if buf and not buf[-1].endswith("."):
+                        break
+                    buf.append(cur)
+                    _adv()
+                    while i < n and cleaned[i] != "»":
+                        buf.append(cleaned[i])
+                        _adv()
+                    if i < n and cleaned[i] == "»":
+                        buf.append("»")
+                        _adv()
+                    if i < n and cleaned[i] == "." and i + 1 < n and (
+                        cleaned[i + 1] == "«" or _is_lean_ident_start(cleaned[i + 1])
+                    ):
+                        buf.append(".")
+                        _adv()
+                        continue
+                    break
+                elif _is_lean_ident_cont(cur):
+                    buf.append(cur)
+                    _adv()
+                elif cur == "." and i + 1 < n and (
+                    cleaned[i + 1] == "«" or _is_lean_ident_start(cleaned[i + 1])
+                ):
+                    buf.append(".")
+                    _adv()
+                else:
+                    break
+            tokens.append(("ident", "".join(buf), tok_line, tok_col))
+            continue
+        tokens.append(("punct", ch, line, col))
+        _adv()
+    return tokens
 
 
 def strip_lean_comments_and_strings(source: str, *, strict_eof: bool = False) -> str:
@@ -279,13 +454,14 @@ def detect_namespace_shadowing(
     *,
     allowed_imports: Sequence[str] = (),
 ) -> Dict[str, Any]:
-    """Detect disallowed imports, shadowing, forbidden tokens, or spoof/meta primitives."""
+    """Detect disallowed imports, shadowing, export aliases, forbidden tokens, or spoof/meta primitives."""
     try:
         cleaned = strip_lean_comments_and_strings(lean_source, strict_eof=True)
     except ValueError as exc:
         return {
             "clean": False,
             "shadow_hits": [],
+            "export_hits": [],
             "forbidden_hits": ["unterminated_lexical_construct"],
             "spoof_primitive_hits": [],
             "disallowed_imports": [],
@@ -304,12 +480,14 @@ def detect_namespace_shadowing(
     # Strip guillemet identifiers when finding command keywords so `«import»` never triggers,
     # while still keeping real `import «Lean»` visible!
     cleaned_no_guillemet_kw = re.sub(r"«[^»]+»", lambda m: "«" + ("_" * (len(m.group(0)) - 2)) + "»", cleaned)
-    # Match `import` statements including newline-separated `import\n  Foo` and trailing extra tokens!
+    # Match `import` statements including prefix modifiers (`meta import Safe`), post modifiers,
+    # newline-separated `import\n  Foo`, and trailing extra tokens!
     _STRICT_IMPORT_MOD = re.compile(rf"(?<![A-Za-z0-9_])import(?![A-Za-z0-9_])")
     for m_kw in _STRICT_IMPORT_MOD.finditer(cleaned_no_guillemet_kw):
         pos = m_kw.end()
         tail = cleaned[pos:]
-        # Take tokens on same command up to `;` or end of declaration (allow leading newline/spaces before module)
+        prefix_ctx = cleaned_no_guillemet_kw[max(0, m_kw.start() - 24) : m_kw.start()]
+        m_prev_mod = re.search(r"(?<![A-Za-z0-9_])(meta|public|all)[ \t]+$", prefix_ctx)
         m_full = re.match(
             rf"(?:\s+|(?=«))((?:(?:all|meta|public)\s+)*)({_DOTTED_IDENT_PAT})([ \t]+[^\s;\n]+)?",
             tail,
@@ -320,7 +498,9 @@ def detect_namespace_shadowing(
         mods_prefix = (m_full.group(1) or "").strip()
         mod_name = _normalize_ident(m_full.group(2))
         extra_tok = (m_full.group(3) or "").strip()
-        if mods_prefix:
+        if m_prev_mod:
+            disallowed_imports.append(f"{m_prev_mod.group(1)} import {mod_name}")
+        elif mods_prefix:
             # Disallow `import all`, `import meta`, `import public` modifiers unconditionally.
             disallowed_imports.append(f"{mods_prefix} {mod_name}")
         elif mod_name not in allowed_norm:
@@ -341,8 +521,11 @@ def detect_namespace_shadowing(
             forbidden_hits.append(tok)
     if _AXIOM_DECL_RX.search(cleaned):
         forbidden_hits.append("axiom")
-    for m in _PRINT_SPOOF_RX.finditer(cleaned):
-        spoof_hits.append(m.group(1))
+    # Collapse whitespace around dots on masked code to catch `IO . FS . writeFile`, `IO . println`, etc.
+    collapsed_dots = re.sub(r"[ \t\r\n]*\.[ \t\r\n]*", ".", cleaned_no_guillemet_kw)
+    for view in (cleaned, collapsed_dots):
+        for m in _PRINT_SPOOF_RX.finditer(view):
+            spoof_hits.append(m.group(1))
     # Reject dangerous attributes inside `@[...]` using strict word boundaries (avoids `@[my_init_tag]` FP)
     for m_attr in _ATTR_RX.finditer(cleaned):
         body = m_attr.group(1)
@@ -362,76 +545,336 @@ def detect_namespace_shadowing(
         ):
             spoof_hits.append(f"@[{body.strip()}]")
 
-    # Track scopes accurately:
-    # - Mask `«...»` tokens so `«end»` / `«namespace»` NEVER pop or push scope!
-    # - Split dotted `namespace Foo.Bar` into individual `Foo`, `Bar` entries so `end Bar` pops only `Bar`.
-    # - `mutual` NEVER takes a name in Lean 4.
-    # - `section` takes an optional identifier strictly on the SAME horizontal line (never `\n theorem`).
-    # - Only recognize `namespace`/`section`/`mutual`/`end` in command-start position (BOL or after `;`).
-    _KW_GUARD = r"(?!(?:theorem|lemma|def|abbrev|axiom|constant|opaque|inductive|structure|class|instance|private|protected|noncomputable|partial|nonrec|unsafe|namespace|section|mutual|end)\b)"
-    token_rx = re.compile(
-        r"@\[[^\]]*\]"
-        + r"|«[^»]+»"
-        + rf"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])namespace(?![A-Za-z0-9_])(?:\s+|(?=«))({_DOTTED_IDENT_PAT})"
-        + rf"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])section(?![A-Za-z0-9_])(?:[ \t]+{_KW_GUARD}({_DOTTED_IDENT_PAT}))?"
-        + r"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])mutual(?![A-Za-z0-9_])"
-        + rf"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])end(?![A-Za-z0-9_])(?:(?:\s+|(?=«)){_KW_GUARD}({_DOTTED_IDENT_PAT}))?"
-        + rf"|(?<![A-Za-z0-9_])(?:theorem|lemma|def|abbrev|axiom|constant|opaque|inductive|structure|class|instance)(?![A-Za-z0-9_])(?:\s+|(?=«))({_DOTTED_IDENT_PAT})",
-        re.MULTILINE,
-    )
-
+    # Single-pass guillemet-aware token scanner tracking scopes, exports, inductive ctors, and structure/class fields.
+    tokens = _scan_lean_code_tokens(cleaned)
     scope_stack: List[Tuple[str, Optional[str]]] = []
     shadow_hits: List[Dict[str, str]] = []
+    export_hits: List[Dict[str, str]] = []
 
     def _active_ns() -> List[str]:
         return [nm for kind, nm in scope_stack if kind == "namespace" and nm]
 
-    for m in token_rx.finditer(cleaned):
-        frag = m.group(0).strip()
-        if frag.startswith("@[") or frag.startswith("«"):
+    def _record_decl(raw_arg: str, lineno: int, *, via: Optional[str] = None) -> None:
+        norm_decl = _normalize_ident(raw_arg)
+        is_rooted = raw_arg.replace("«", "").replace("»", "").startswith("_root_.")
+        active = _active_ns()
+        fq = norm_decl if is_rooted else (".".join(active + [norm_decl]) if active else norm_decl)
+        short = norm_decl.rsplit(".", 1)[-1]
+        if fq in target_set or (short in target_short and (active or is_rooted)):
+            matched = [fq] if fq in target_set else target_short[short]
+            hit: Dict[str, str] = {
+                "line": str(lineno),
+                "declared": fq,
+                "shadows_target": ",".join(matched),
+            }
+            if via is not None:
+                hit["via"] = via
+                export_hits.append(hit)
+            shadow_hits.append(hit)
+
+    active_inductive: Optional[str] = None
+    ind_delim_depth = 0
+    active_structure: Optional[str] = None
+    struct_state = "none"  # "none" | "header" | "body"
+    struct_base_col = 0
+    struct_delim_depth = 0
+    struct_group_active = False
+    struct_in_expr = False
+    struct_in_binder_stmt = False
+    struct_prev_was_cont = False
+    struct_last_line = 0
+    struct_field_names: List[Tuple[str, int]] = []
+    pending_decl_col: Optional[int] = None
+    idx = 0
+    ntok = len(tokens)
+
+    def _clear_block_states() -> None:
+        nonlocal active_inductive, ind_delim_depth, active_structure, struct_state
+        nonlocal struct_delim_depth, struct_group_active, struct_in_expr, struct_in_binder_stmt
+        nonlocal struct_prev_was_cont, struct_field_names
+        active_inductive = None
+        ind_delim_depth = 0
+        active_structure = None
+        struct_state = "none"
+        struct_delim_depth = 0
+        struct_group_active = False
+        struct_in_expr = False
+        struct_in_binder_stmt = False
+        struct_prev_was_cont = False
+        struct_field_names = []
+
+    def _is_expr_open(start_idx: int) -> bool:
+        if ind_delim_depth > 0 or struct_delim_depth > 0:
+            return True
+        depth = 0
+        for look in range(start_idx + 1, ntok):
+            lk, lt, _, _ = tokens[look]
+            if lk == "lparen" or (lk == "punct" and lt in ("{", "[")):
+                depth += 1
+            elif lk == "rparen" or (lk == "punct" and lt in ("}", "]")):
+                if depth == 0:
+                    return False
+                depth -= 1
+            elif depth == 0:
+                if lk == "ident" and lt == "in":
+                    return True
+                if lk == "punct" and lt == ";":
+                    return False
+                if lk == "hash_cmd":
+                    return False
+                if lk == "ident" and lt in _OPEN_STOP_KEYWORDS:
+                    return False
+        return False
+
+    while idx < ntok:
+        kind, text, lineno, col = tokens[idx]
+        if kind == "attr":
+            if pending_decl_col is None:
+                pending_decl_col = col
+            idx += 1
             continue
-        lineno = cleaned.count("\n", 0, m.start()) + 1
-        m_head = re.match(r"[a-z]+", frag)
-        head = m_head.group(0) if m_head else ""
-        if head == "namespace":
-            ns_name = _normalize_ident(m.group(1))
-            for seg in [s for s in ns_name.split(".") if s]:
-                scope_stack.append(("namespace", seg))
-        elif head == "section":
-            sec_name = _normalize_ident(m.group(2)) if m.group(2) else None
+
+        # Handle active structure/class state machine first so header/body/defaults/groups stay exact.
+        if active_structure is not None:
+            if struct_state == "body" and lineno > struct_last_line and struct_delim_depth == 0:
+                if not struct_prev_was_cont:
+                    struct_in_expr = False
+                    struct_in_binder_stmt = False
+                    struct_field_names = []
+            if kind == "hash_cmd" and struct_delim_depth == 0:
+                _clear_block_states()
+                pending_decl_col = None
+                idx += 1
+                continue
+            if kind == "ident" and struct_delim_depth == 0:
+                if text == "open" and _is_expr_open(idx):
+                    struct_prev_was_cont = False
+                    struct_last_line = lineno
+                    idx += 1
+                    continue
+                if text in ("deriving", "end", "namespace", "section", "mutual", "export", "open"):
+                    _clear_block_states()
+                    pending_decl_col = None
+                    # fall through to normal command dispatch
+                elif struct_state == "body" and text in (_DECL_KEYWORDS | _MODIFIER_KEYWORDS) and (not struct_in_expr or (col <= struct_base_col and lineno > struct_last_line)):
+                    _clear_block_states()
+                    # fall through to normal declaration/modifier dispatch
+                elif struct_state == "header":
+                    if text == "where":
+                        struct_state = "body"
+                        struct_in_expr = False
+                        struct_in_binder_stmt = False
+                        struct_field_names = []
+                        struct_prev_was_cont = False
+                        struct_last_line = lineno
+                    idx += 1
+                    continue
+                else:
+                    # struct_state == "body"
+                    if struct_in_expr:
+                        if text in ("let", "have"):
+                            struct_in_binder_stmt = True
+                        elif text == "in":
+                            struct_in_binder_stmt = False
+                        struct_prev_was_cont = text in ("in",)
+                        struct_last_line = lineno
+                        idx += 1
+                        continue
+                    if text not in _ALL_HEAD_KEYWORDS and text != "where" and col >= struct_base_col:
+                        struct_field_names.append((text, lineno))
+                    struct_prev_was_cont = False
+                    struct_last_line = lineno
+                    idx += 1
+                    continue
+            elif struct_state == "header":
+                if kind == "lparen" or (kind == "punct" and text in ("{", "[")):
+                    struct_delim_depth += 1
+                elif kind == "rparen" or (kind == "punct" and text in ("}", "]")):
+                    struct_delim_depth = max(0, struct_delim_depth - 1)
+                elif kind == "assign" and struct_delim_depth == 0:
+                    struct_state = "body"
+                    struct_in_expr = False
+                    struct_in_binder_stmt = False
+                    struct_field_names = []
+                struct_last_line = lineno
+                idx += 1
+                continue
+            else:
+                # struct_state == "body", non-ident token (or ident inside nested delimiter)
+                if kind == "ident":
+                    if struct_group_active and struct_delim_depth == 1 and not struct_in_expr:
+                        if text not in _ALL_HEAD_KEYWORDS and text != "where":
+                            struct_field_names.append((text, lineno))
+                    elif text in ("let", "have"):
+                        struct_in_binder_stmt = True
+                    elif text == "in":
+                        struct_in_binder_stmt = False
+                    struct_prev_was_cont = text in ("in",)
+                elif kind == "lparen" or (kind == "punct" and text in ("{", "[")):
+                    if struct_delim_depth == 0 and not struct_in_expr and text in ("(", "{") and not struct_field_names:
+                        struct_group_active = True
+                    struct_delim_depth += 1
+                    struct_prev_was_cont = False
+                elif kind == "rparen" or (kind == "punct" and text in ("}", "]")):
+                    struct_delim_depth = max(0, struct_delim_depth - 1)
+                    if struct_delim_depth == 0 and struct_group_active:
+                        struct_group_active = False
+                        struct_in_expr = False
+                        struct_field_names = []
+                    struct_prev_was_cont = False
+                elif kind == "punct" and text == ":":
+                    if (struct_delim_depth == 0 and not struct_in_expr) or (struct_group_active and struct_delim_depth == 1 and not struct_in_expr):
+                        for fnm, fln in struct_field_names:
+                            _record_decl(f"{active_structure}.{fnm}", fln)
+                        struct_field_names = []
+                        struct_in_expr = True
+                    struct_prev_was_cont = True
+                elif kind == "assign":
+                    if (struct_delim_depth == 0 and not struct_in_expr) or (struct_group_active and struct_delim_depth == 1 and not struct_in_expr):
+                        for fnm, fln in struct_field_names:
+                            _record_decl(f"{active_structure}.{fnm}", fln)
+                        struct_field_names = []
+                        struct_in_expr = True
+                    struct_prev_was_cont = True
+                elif kind == "punct" and text == ";":
+                    if struct_delim_depth == 0 and not struct_in_binder_stmt:
+                        struct_in_expr = False
+                        struct_field_names = []
+                    struct_prev_was_cont = False
+                elif kind in ("arrow", "pipe") or (kind == "punct" and text in ("→", "+", "*", ",")):
+                    struct_prev_was_cont = True
+                else:
+                    struct_prev_was_cont = False
+                struct_last_line = lineno
+                idx += 1
+                continue
+
+        if kind != "ident":
+            if active_inductive is not None:
+                if kind == "lparen" or (kind == "punct" and text in ("{", "[")):
+                    ind_delim_depth += 1
+                elif kind == "rparen" or (kind == "punct" and text in ("}", "]")):
+                    ind_delim_depth = max(0, ind_delim_depth - 1)
+                elif kind == "pipe" and ind_delim_depth == 0:
+                    if idx + 1 < ntok and tokens[idx + 1][0] == "ident":
+                        ctor_raw = tokens[idx + 1][1]
+                        _record_decl(f"{active_inductive}.{ctor_raw}", tokens[idx + 1][2])
+                        idx += 2
+                        continue
+            if kind == "hash_cmd":
+                _clear_block_states()
+                pending_decl_col = None
+            idx += 1
+            continue
+
+        if text == "deriving":
+            _clear_block_states()
+            pending_decl_col = None
+            idx += 1
+            continue
+        if text == "open":
+            if not _is_expr_open(idx):
+                _clear_block_states()
+                pending_decl_col = None
+            idx += 1
+            continue
+        if text in _MODIFIER_KEYWORDS:
+            if pending_decl_col is None:
+                pending_decl_col = col
+            idx += 1
+            continue
+        if text == "namespace" and idx + 1 < ntok and tokens[idx + 1][0] == "ident":
+            _clear_block_states()
+            pending_decl_col = None
+            ns_raw = tokens[idx + 1][1]
+            for seg in _split_dotted_segments(ns_raw):
+                if seg:
+                    scope_stack.append(("namespace", seg))
+            idx += 2
+            continue
+        if text == "section":
+            _clear_block_states()
+            pending_decl_col = None
+            sec_name: Optional[str] = None
+            if (
+                idx + 1 < ntok
+                and tokens[idx + 1][0] == "ident"
+                and tokens[idx + 1][2] == lineno
+                and tokens[idx + 1][1] not in _ALL_HEAD_KEYWORDS
+            ):
+                sec_name = _normalize_ident(tokens[idx + 1][1])
+                idx += 2
+            else:
+                idx += 1
             scope_stack.append(("section", sec_name))
-        elif head == "mutual":
+            continue
+        if text == "mutual":
+            _clear_block_states()
+            pending_decl_col = None
             scope_stack.append(("mutual", None))
-        elif head == "end":
-            end_name = _normalize_ident(m.group(3)) if m.group(3) else None
+            idx += 1
+            continue
+        if text == "end":
+            _clear_block_states()
+            pending_decl_col = None
+            end_raw: Optional[str] = None
+            if (
+                idx + 1 < ntok
+                and tokens[idx + 1][0] == "ident"
+                and tokens[idx + 1][1] not in _ALL_HEAD_KEYWORDS
+            ):
+                end_raw = tokens[idx + 1][1]
+                idx += 2
+            else:
+                idx += 1
             if scope_stack:
-                if end_name is not None:
-                    # Only pop if matching scope exists — mismatched `end WRONG` must NOT pop outer namespace!
-                    for idx in range(len(scope_stack) - 1, -1, -1):
-                        if scope_stack[idx][1] == end_name:
-                            del scope_stack[idx:]
+                if end_raw is not None:
+                    segs = _split_dotted_segments(end_raw)
+                    slen = len(segs)
+                    for s_idx in range(len(scope_stack) - slen, -1, -1):
+                        if [scope_stack[s_idx + k][1] for k in range(slen)] == segs:
+                            del scope_stack[s_idx:]
                             break
                 else:
                     scope_stack.pop()
-        else:
-            raw_arg = m.group(4)
-            if not raw_arg:
+            continue
+        if text == "export":
+            _clear_block_states()
+            pending_decl_col = None
+            if (
+                idx + 2 < ntok
+                and tokens[idx + 1][0] == "ident"
+                and tokens[idx + 2][0] == "lparen"
+            ):
+                j = idx + 3
+                while j < ntok and tokens[j][0] != "rparen":
+                    if tokens[j][0] == "ident":
+                        _record_decl(tokens[j][1], lineno, via="export")
+                    j += 1
+                idx = j + 1 if j < ntok else ntok
                 continue
-            norm_decl = _normalize_ident(raw_arg)
-            # Treat both `_root_.X` and `«_root_».X` as rooted!
-            is_rooted = raw_arg.replace("«", "").replace("»", "").startswith("_root_.")
-            active = _active_ns()
-            fq = norm_decl if is_rooted else (".".join(active + [norm_decl]) if active else norm_decl)
-            short = norm_decl.rsplit(".", 1)[-1]
-            if fq in target_set or (short in target_short and (active or is_rooted)):
-                matched = [fq] if fq in target_set else target_short[short]
-                shadow_hits.append(
-                    {
-                        "line": str(lineno),
-                        "declared": fq,
-                        "shadows_target": ",".join(matched),
-                    }
-                )
+            idx += 1
+            continue
+        if text in _DECL_KEYWORDS and idx + 1 < ntok and tokens[idx + 1][0] == "ident":
+            decl_col = pending_decl_col if pending_decl_col is not None else col
+            _clear_block_states()
+            pending_decl_col = None
+            raw_decl = tokens[idx + 1][1]
+            _record_decl(raw_decl, lineno)
+            if text == "inductive":
+                active_inductive = raw_decl
+            elif text in ("structure", "class"):
+                active_structure = raw_decl
+                struct_state = "header"
+                struct_base_col = decl_col
+                struct_last_line = lineno
+            idx += 2
+            continue
+        if text in ("example", "variable", "universe", "attribute", "local", "scoped"):
+            if text != "local" and text != "scoped":
+                _clear_block_states()
+            pending_decl_col = None
+        idx += 1
 
     return {
         "clean": (
@@ -441,6 +884,7 @@ def detect_namespace_shadowing(
             and (not disallowed_imports)
         ),
         "shadow_hits": shadow_hits,
+        "export_hits": export_hits,
         "forbidden_hits": sorted(set(forbidden_hits)),
         "spoof_primitive_hits": sorted(set(spoof_hits)),
         "disallowed_imports": sorted(set(disallowed_imports)),
@@ -463,7 +907,7 @@ def generate_nonce_audit_snippet(
     normalized: List[str] = []
     for raw in theorem_fq_names:
         name = raw.removeprefix("_root_.")
-        if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)*", name):
+        if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_'!?]*(?:\.[A-Za-z_][A-Za-z0-9_'!?]*)*", name):
             raise ValueError(f"Invalid Lean theorem name {raw!r}")
         if "_root_" in name.split("."):
             raise ValueError(f"Disallowed '_root_' segment in theorem name {raw!r}")
@@ -486,15 +930,30 @@ def parse_nonce_guarded_axioms(
             "error": "expected_targets must be non-empty",
             "axioms_by_target": {},
             "duplicate_targets": [],
+            "unexpected_targets": [],
             "sorry_warnings": [],
             "spoofed_lines_ignored": 0,
         }
-    if any(ch in stdout_text for ch in ("\u2028", "\u2029", "\x85", "\x0c", "\x0b")):
+    norm_list = [t.removeprefix("_root_.") for t in expected_targets]
+    if len(norm_list) != len(set(norm_list)):
         return {
             "passed": False,
-            "error": "Disallowed control/Unicode line separator detected in verifier output",
+            "error": "expected_targets contains duplicate entries",
+            "axioms_by_target": {},
+            "duplicate_targets": sorted({t for t in norm_list if norm_list.count(t) > 1}),
+            "unexpected_targets": [],
+            "sorry_warnings": [],
+            "spoofed_lines_ignored": 0,
+        }
+    if ("\r" in stdout_text.replace("\r\n", "\n")) or any(
+        ch in stdout_text for ch in ("\u2028", "\u2029", "\x85", "\x0c", "\x0b")
+    ):
+        return {
+            "passed": False,
+            "error": "Disallowed control/Unicode line separator or bare CR detected in verifier output",
             "axioms_by_target": {},
             "duplicate_targets": [],
+            "unexpected_targets": [],
             "sorry_warnings": [],
             "spoofed_lines_ignored": 0,
         }
@@ -509,6 +968,7 @@ def parse_nonce_guarded_axioms(
             ),
             "axioms_by_target": {},
             "duplicate_targets": [],
+            "unexpected_targets": [],
             "sorry_warnings": [],
             "spoofed_lines_ignored": 0,
         }
@@ -520,18 +980,39 @@ def parse_nonce_guarded_axioms(
     ]
     start_idx = nonce_positions[0]
     spoofed_before = sum(1 for ln in raw_lines[:start_idx] if _AXIOMS_LINE_RX.match(ln.strip()))
-    axioms_by_target: Dict[str, List[str]] = {}
-    duplicate_targets: List[str] = []
-    unexpected_lines: List[str] = []
+    # Fold Lean 4.36.0 wrapped multi-line `'foo' depends on axioms: [\n  a,\n  b]` blocks.
+    folded_post_lines: List[str] = []
+    pending = ""
     for ln_raw in raw_lines[start_idx + 1 :]:
         ln = ln_raw.strip()
         if not ln:
             continue
+        if pending:
+            pending = f"{pending} {ln}"
+            if "]" in ln:
+                folded_post_lines.append(pending)
+                pending = ""
+        elif "depends on axioms: [" in ln and "]" not in ln:
+            pending = ln
+        else:
+            folded_post_lines.append(ln)
+    if pending:
+        folded_post_lines.append(pending)
+
+    expected_norm = set(norm_list)
+    axioms_by_target: Dict[str, List[str]] = {}
+    duplicate_targets: List[str] = []
+    unexpected_targets: List[str] = []
+    unexpected_lines: List[str] = []
+    for ln in folded_post_lines:
         m = _AXIOMS_LINE_RX.match(ln)
         if not m:
             unexpected_lines.append(ln)
             continue
         tgt, status, raw_ax = m.group(1), m.group(2), m.group(3)
+        if tgt not in expected_norm:
+            unexpected_targets.append(tgt)
+            continue
         if tgt in axioms_by_target:
             duplicate_targets.append(tgt)
             continue
@@ -545,8 +1026,7 @@ def parse_nonce_guarded_axioms(
     disallowed: Dict[str, List[str]] = {}
     allowed_std = {"propext", "Classical.choice", "Quot.sound"}
 
-    for raw_t in expected_targets:
-        t = raw_t.removeprefix("_root_.")
+    for t in norm_list:
         if t not in axioms_by_target:
             missing.append(t)
             continue
@@ -562,6 +1042,7 @@ def parse_nonce_guarded_axioms(
         (not missing)
         and (not disallowed)
         and (not duplicate_targets)
+        and (not unexpected_targets)
         and (not sorry_warnings)
         and (not unexpected_lines)
     )
@@ -571,6 +1052,7 @@ def parse_nonce_guarded_axioms(
         "spoofed_lines_ignored": spoofed_before,
         "missing_targets": missing,
         "duplicate_targets": duplicate_targets,
+        "unexpected_targets": unexpected_targets,
         "sorry_warnings": sorry_warnings,
         "unexpected_lines": unexpected_lines,
         "disallowed_axioms": disallowed,
@@ -722,10 +1204,11 @@ def verify_lean_source_nonce_guarded(
                 "static": static,
             }
 
+    drv_combined = drv_out + "\n" + drv_err
     if (
-        "uses 'sorry'" in drv_err
-        or "uses `sorry`" in drv_err
-        or "declaration uses sorry" in drv_err
+        "uses 'sorry'" in drv_combined
+        or "uses `sorry`" in drv_combined
+        or "declaration uses sorry" in drv_combined
     ):
         return {
             "passed": False,

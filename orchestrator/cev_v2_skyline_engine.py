@@ -102,31 +102,65 @@ class CEVv2Config:
     points_weight: float = 0.0
 
     def __post_init__(self) -> None:
-        if isinstance(self.points_weight, bool) or (not math.isfinite(self.points_weight)) or self.points_weight != 0.0:
+        allowed_types: List[type] = [int, float]
+        np_mod = sys.modules.get("numpy")
+        if np_mod is not None:
+            for tname in ("float16", "float32", "float64", "int32", "int64"):
+                t_obj = getattr(np_mod, tname, None)
+                if isinstance(t_obj, type):
+                    allowed_types.append(t_obj)
+        allowed_tuple = tuple(allowed_types)
+
+        def _checked_finite_real(val: Any, name: str) -> float:
+            # Strict exact type identity prevents duck-typed __module__/__name__ spoofing, bool/np.bool_, and subclasses.
+            if type(val) not in allowed_tuple:
+                raise ValueError(
+                    f"CEVv2Config.{name} must be an exact int/float/numpy real scalar (bool/subclasses rejected), got {val!r}."
+                )
+            try:
+                fv = float(val)
+            except OverflowError as exc:
+                raise ValueError(f"CEVv2Config.{name} overflowed float64.") from exc
+            if not math.isfinite(fv):
+                raise ValueError(f"CEVv2Config.{name} must be finite, got {val!r}.")
+            return fv
+
+        pw = _checked_finite_real(self.points_weight, "points_weight")
+        if pw != 0.0:
             raise ValueError("CEVv2Config.points_weight MUST remain strictly 0.0.")
-        pos_weights = (
-            self.skyline_weight,
-            self.connection_weight,
-            self.info_gain_weight,
-            self.model_gap_weight,
-            self.oracle_bw_weight,
+        object.__setattr__(self, "points_weight", 0.0)
+
+        pos_names = (
+            "skyline_weight",
+            "connection_weight",
+            "info_gain_weight",
+            "model_gap_weight",
+            "oracle_bw_weight",
         )
-        for w in pos_weights:
-            if isinstance(w, bool) or not isinstance(w, (int, float)) or (not math.isfinite(w)) or w < 0.0:
+        pos_weights: List[float] = []
+        for name in pos_names:
+            w = _checked_finite_real(getattr(self, name), name)
+            if w < 0.0:
                 raise ValueError("CEV v2 positive axis weights must be finite and non-negative.")
+            object.__setattr__(self, name, w)
+            pos_weights.append(w)
         if abs(sum(pos_weights) - 1.0) > 1e-6:
             raise ValueError(f"CEV v2 positive axis weights must sum to 1.0, got {sum(pos_weights)}")
-        for kw in (
-            self.wall_kernel_weight,
-            self.exact_wall_penalty,
-            self.saturation_kernel_weight,
-            self.exact_proved_penalty,
+        for name in (
+            "wall_kernel_weight",
+            "exact_wall_penalty",
+            "saturation_kernel_weight",
+            "exact_proved_penalty",
         ):
-            if isinstance(kw, bool) or not isinstance(kw, (int, float)) or (not math.isfinite(kw)) or kw < 0.0:
+            kw = _checked_finite_real(getattr(self, name), name)
+            if kw < 0.0:
                 raise ValueError("Penalty weights must be finite and non-negative.")
-        for sig in (self.wall_kernel_sigma, self.saturation_kernel_sigma):
-            if isinstance(sig, bool) or not isinstance(sig, (int, float)) or (not math.isfinite(sig)) or sig <= 0.0:
+            object.__setattr__(self, name, kw)
+        for name in ("wall_kernel_sigma", "saturation_kernel_sigma"):
+            sig = _checked_finite_real(getattr(self, name), name)
+            if sig <= 0.0:
                 raise ValueError("Kernel bandwidths sigma must be finite and strictly positive.")
+            object.__setattr__(self, name, sig)
 
 
 DEFAULT_CEV_V2_CONFIG = CEVv2Config()

@@ -1,15 +1,20 @@
-# DAS Self-Evolving Orchestrator (v3.3.0)
+# DAS Self-Evolving Orchestrator (`v3.3.0` + Phases 10–12 Extensions)
 
-**Top-Level Verifiable Self-Evolution, Zero-Points-Weight Cognitive-Core Problem Capturer (`CEV`), Hash-Chained Success+Failure Problem-Contour Ledger, Dual Math–Theoretical Physics (`PhyslibAlpha`) Cross-Domain Verification, Local Multi-Tier GPU `H-LoRA v5` Consolidation & 24/7 Hardware-Governed Orchestrator**
+**Top-Level Verifiable Self-Evolution, Zero-Points-Weight Cognitive-Core Problem Capturer (`CEV` / `CEV v2`), Hash-Chained Success+Failure Problem-Contour Ledger, Dual Math–Theoretical Physics (`PhyslibAlpha`) Cross-Domain Verification, Local Multi-Tier GPU `H-LoRA v5` Consolidation & 24/7 Hardware-Governed Orchestrator**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0%20144%2F144%20Literal%20Zero--Axiom%20%5B%5D-brightgreen.svg)](lean/AuditOrchestrator.lean)
 [![Phase 9](https://img.shields.io/badge/Phase%208--9%20Cognitive%20Core%20%2B%20PhyslibAlpha-PASS-success.svg)](docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md)
 [![H-LoRA v5](https://img.shields.io/badge/H--LoRA%20v5%20External%20Lean%204-19%2F24%20(79.17%25)-0284C7)](results/phase9_cognitive_core_hlora_v5.json)
 
-> **What's New in `v3.3.0` (Phases 8–9 Cognitive-Core Expansion & Dual Math–Physics Verification)** — Full report: [`docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md`](docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md):
+> **What's New in Phases 10–12 (Cycles 1–3 Extensions, stacked PRs atop `v3.3.0`)**:
+> - **Phase 10 (`CEV v2` Skyline Engine)**: Smooth wall/saturation kernels, zero-`points_weight` epistemic lock (`points_weight == 0.0` strictly enforced), and apples-to-apples ablation (`orchestrator/cev_v2_skyline_engine.py`, `tests/test_cev_v2_skyline.py`).
+> - **Phase 11 (Signature Alignment, `OMA` Guard & Wavefront Packing)**: Signature alignment across toolkit/orchestrator, `open-math-agents` static/nonce-guarded Lean 4 verifier (`orchestrator/oma_guard_harness.py`), and multi-cone DAG wavefront packing (`tests/test_phase11_cycle2.py`).
+> - **Phase 12 (Streaming Liveness, `AtomicBudgetLedger`, Live `mathpy` Reconciliation & 11-Repo Harvest)**: Bounded-RAM `.olean` chunk eviction simulator (honestly reporting `naive` beating `wavefront` by `32,000` B peak RAM on the 100-node DAG), thread-safe `AtomicBudgetLedger` with deterministic 20-thread barrier stress receipt, guillemet-aware single-pass `OMA` token scanner + multi-line `#print axioms` folding, and live GitHub API reconciliation of `mathpy` @ `eeea77e0` (`docs/PHASE12_CYCLE3_M30_STREAMING_AND_CYCLE4_PLAN.md`, `tests/test_phase12_cycle3.py`; **17/17 CPU tests passing** across Phases 10–12).
+>
+> **Historical `v3.3.0` Milestone (Phases 8–9 Cognitive-Core Expansion & Dual Math–Physics Verification)** — Full report: [`docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md`](docs/PHASE9_COGNITIVE_CORE_EXPANSION_AND_CONTOUR_WHITEPAPER.md):
 > - **Zero-Points-Weight Capability-Driven Problem Capture (`orchestrator/capability_problem_capturer.py`)**: Replaces leaderboard point-sorting with a 5-axis Cognitive Expansion Value (`CEV`, `points_weight == 0.0` unit-test locked) across `goldbach.tech`, `Physlib`, `AxQM`, and `Lean4PHYS`, wired directly into the 24/7 self-healing `autonomous_master_daemon.py`.
-> - **Failure-as-Boundary-Definition Contour Ledger (`orchestrator/gap_contour_transfer_engine.py`, `datasets/problem_contour_ledger_v1.jsonl`)**: Hash-chained tamper-evident ledger of **33 verified real-problem contact cards** (`9 PROVED`, `14 OBSTRUCTED_GAP`, `10 PARTIAL_CONTOUR`) automatically discovering **132 cross-domain transfer edges** and synthesizing the `M27–M30` cognitive-core expansion roadmap.
+> - **Failure-as-Boundary-Definition Contour Ledger (`orchestrator/gap_contour_transfer_engine.py`, `datasets/problem_contour_ledger_v1.jsonl`)**: Hash-chained tamper-evident ledger (**33** contact cards at Phase 9 baseline; **`43` verified contact cards** currently on disk, head SHA-256 `99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6`).
 > - **Upstream-Verified Theoretical Physics Transfer (`research/physlib_alpha_verified/`, `Lean 4.37.0` + `Mathlib v4.37.0`)**: 4 zero-`sorry`, zero-warning `PhyslibAlpha` modules (**1,684 LOC, 15 primary theorems**) solving upstream `Physlib` Issues `#1893` (infinite-dim Hilbert-space Poisson Bracket Jacobi) & `#438` (Pati-Salam `SM/ℤ₃ ↪ PS`, `SM/ℤ₆ ↪ PS/ℤ₂`), plus constructive `Cl(3,0,ℝ) ≃ M₂(ℂ)` Pauli-Clifford equivalence and Fibonacci Quasicrystal Kohmoto invariant (`M24` transfer), alongside exact diagnosis of Mathlib's `Spin(n) →* SO(n)` gap (`PHYS-P9-05-GAP`).
 > - **Gap-Driven Local `4× H-LoRA` Progression (Strict External `lean.exe 4.36.0` Blind Oracle, `0.0%` Anchor Drop, `0.0` Poison Rollback)**: `v3 (8/24 = 33.3%)` → `v4_math_physics (18/24 = 75.0%)` → **`v5_cognitive_core (19/24 = 79.17% — 8/12 Math + 11/12 Physics, all Round-0, promoted)`**.
 
@@ -93,9 +98,9 @@ cd lean
 lake build
 lake env leanchecker --fresh AuditOrchestrator
 
-# 2. Run all 12 unit, governance, Lean-verifier, Cech-obstruction, cross-domain, uncertainty/hash & hygiene tests
+# 2. Run Phase 10-12 CPU tests (17 tests; full tests/ has 35 incl. 18 GPU/sibling tests)
 cd ..
-python -B -m unittest discover -s tests -v
+python -B -m unittest tests/test_cev_v2_skyline.py tests/test_phase11_cycle2.py tests/test_phase12_cycle3.py -v
 
 # 3. Reproduce individual autonomous evolution phases
 python -B -m orchestrator.phase1_code_evolution --temperature 0.3
