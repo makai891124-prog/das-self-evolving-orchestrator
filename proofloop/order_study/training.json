@@ -1,0 +1,753 @@
+{
+ "sources": {
+  "basketball": {
+   "sha": "a1c3660ad37b7cb932381779f3db3d76985d27152ba52e6534bb4b9749d6300f",
+   "shape": [
+    146,
+    22
+   ],
+   "target": "total_minutes"
+  },
+  "bike_users": {
+   "sha": "f610d079f293f4bb201786a7f5192a6ccd7591da1cf9b1d4c3dcbc5c7f96edbb",
+   "shape": [
+    534,
+    4
+   ],
+   "target": "rides"
+  },
+  "coffee_ratings_small": {
+   "sha": "24a806dfa52e7d6032d2438ff9a30a05c21ec77fa835aea74f31b5d63a04dc6a",
+   "shape": [
+    636,
+    9
+   ],
+   "target": "moisture"
+  },
+  "spotify": {
+   "sha": "5b24aca146478252be37fcdfd2dc497f11a68f8419c4fc638d397ff554df5611",
+   "shape": [
+    350,
+    12
+   ],
+   "target": "duration_ms"
+  },
+  "bikes": {
+   "sha": "913743368619a543c88e50277940f4d2f35e8c7d914d68fbd34a29c55da2520d",
+   "shape": [
+    500,
+    5
+   ],
+   "target": "rides"
+  },
+  "weather_WU": {
+   "sha": "0107c8d3b3612df58f3fd4c52e182bc60b95fe14904c92e96281c773cd60309b",
+   "shape": [
+    200,
+    10
+   ],
+   "target": "day_of_year"
+  },
+  "balcells": {
+   "sha": "1eeb725b7f6d2f4f17bc9d95cda78c2ec3dce50c45ac5c3d82898046d1a538a3",
+   "shape": [
+    264,
+    6
+   ],
+   "target": "f3"
+  },
+  "bruneau": {
+   "sha": "0cde34ec1c63eb071427c03fc58ba1f855c33b23bcae7ead9fce17d45a22c4a3",
+   "shape": [
+    123,
+    5
+   ],
+   "target": "condition"
+  },
+  "easton": {
+   "sha": "c450d606756793f44abe1c2fbfb83bb7bc70220c47568eea67ebea1da9817d53",
+   "shape": [
+    725,
+    4
+   ],
+   "target": "treatment_republican_profile"
+  },
+  "frijters": {
+   "sha": "ea7f1baf0d629298138034e610f94c0beca7c04a8164d10cc9b60f6d13f3c58a",
+   "shape": [
+    214,
+    2
+   ],
+   "target": "Current_BMI"
+  },
+  "murrar": {
+   "skip": "not enough complete columns murrar",
+   "sha": "a1f63cba9158363030896644c83a4d6694710e623d3b9e9a5c02825832b8d307"
+  },
+  "wrenlewis": {
+   "sha": "e99c90c2e3d7d36e29dcf15ba0f74701dfb59874ce8b180fed52e572b5d0ec1f",
+   "shape": [
+    102,
+    2
+   ],
+   "target": "tcl_area_L_from2001to2009"
+  }
+ },
+ "False": {
+  "all": {
+   "original": 0.095398932,
+   "equal": 0.093104208,
+   "peer": 0.092902601,
+   "near": 0.087149243,
+   "far": 0.101130567,
+   "chosen": 0.094645364,
+   "model": 0.092793651,
+   "shift": 0.093031746,
+   "unconditional": 0.097295159
+  },
+  "triggered": {
+   "original": 0.096986024,
+   "equal": 0.094080241,
+   "peer": 0.094080241,
+   "near": 0.086693879,
+   "far": 0.097239504,
+   "chosen": 0.096108854,
+   "model": 0.093953421,
+   "shift": 0.094230569,
+   "unconditional": 0.096108854
+  },
+  "cases": 378,
+  "tables": {
+   "basketball": {
+    "original": 0.12456462,
+    "equal": 0.126764436,
+    "peer": 0.129605866,
+    "near": 0.137305225,
+    "far": 0.127085243,
+    "chosen": 0.132813932,
+    "model": 0.118148488,
+    "shift": 0.077268561,
+    "unconditional": 0.139046746
+   },
+   "bike_users": {
+    "original": 0.235618893,
+    "equal": 0.222084691,
+    "peer": 0.216731813,
+    "near": 0.175461455,
+    "far": 0.272019544,
+    "chosen": 0.204147666,
+    "model": 0.23339848,
+    "shift": 0.236384365,
+    "unconditional": 0.209500543
+   },
+   "coffee_ratings_small": {
+    "original": 0.273214286,
+    "equal": 0.275,
+    "peer": 0.275,
+    "near": 0.275,
+    "far": 0.271428571,
+    "chosen": 0.275,
+    "model": 0.275,
+    "shift": 0.275,
+    "unconditional": 0.275
+   },
+   "spotify": {
+    "original": 0.193897644,
+    "equal": 0.190032567,
+    "peer": 0.190032567,
+    "near": 0.180002344,
+    "far": 0.201271289,
+    "chosen": 0.174649701,
+    "model": 0.186089352,
+    "shift": 0.191896734,
+    "unconditional": 0.179882206
+   },
+   "bikes": {
+    "original": 0.107035085,
+    "equal": 0.106316777,
+    "peer": 0.105367456,
+    "near": 0.100989027,
+    "far": 0.122393878,
+    "chosen": 0.121112475,
+    "model": 0.095563817,
+    "shift": 0.135262056,
+    "unconditional": 0.130746463
+   },
+   "weather_WU": {
+    "original": 0.054005525,
+    "equal": 0.046063536,
+    "peer": 0.04730663,
+    "near": 0.036464088,
+    "far": 0.062569061,
+    "chosen": 0.05711326,
+    "model": 0.053936464,
+    "shift": 0.05448895,
+    "unconditional": 0.05980663
+   },
+   "balcells": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.0,
+    "far": 0.0,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.0,
+    "unconditional": 0.0
+   },
+   "bruneau": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.0,
+    "far": 0.0,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.0,
+    "unconditional": 0.0
+   },
+   "easton": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.0,
+    "far": 0.0,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.0,
+    "unconditional": 0.0
+   },
+   "frijters": {
+    "original": 0.048509828,
+    "equal": 0.046699221,
+    "peer": 0.046699221,
+    "near": 0.041544169,
+    "far": 0.042799437,
+    "chosen": 0.057701104,
+    "model": 0.046884272,
+    "shift": 0.040453901,
+    "unconditional": 0.057701104
+   },
+   "wrenlewis": {
+    "original": 0.012542376,
+    "equal": 0.011185059,
+    "peer": 0.011185059,
+    "near": 0.011875361,
+    "far": 0.012869211,
+    "chosen": 0.01856087,
+    "model": 0.011709293,
+    "shift": 0.012594643,
+    "unconditional": 0.018563056
+   }
+  },
+  "failed": [],
+  "conflicts": 0,
+  "examples": [],
+  "evolution": {
+   "raw": 64,
+   "distinct": 15,
+   "winner": "model.0123",
+   "classes": [
+    [
+     0.093149388,
+     [
+      "model.0123",
+      "model.0213",
+      "model.0231",
+      "model.1023",
+      "model.1203",
+      "model.1230",
+      "model.2013",
+      "model.2031",
+      "model.2103",
+      "model.2130",
+      "model.2301",
+      "model.2310"
+     ]
+    ],
+    [
+     0.093208907,
+     [
+      "model.0132",
+      "model.0312",
+      "model.0321",
+      "model.1032",
+      "model.1302",
+      "model.1320",
+      "model.3012",
+      "model.3021",
+      "model.3102",
+      "model.3120",
+      "model.3201",
+      "model.3210"
+     ]
+    ],
+    [
+     0.093401787,
+     [
+      "0011",
+      "0101",
+      "0110",
+      "1001",
+      "1010",
+      "1100"
+     ]
+    ],
+    [
+     0.094476295,
+     [
+      "bare.1230",
+      "bare.1320",
+      "bare.2130",
+      "bare.2310",
+      "bare.3120",
+      "bare.3210"
+     ]
+    ],
+    [
+     0.095267896,
+     [
+      "bare.2301",
+      "bare.3201"
+     ]
+    ],
+    [
+     0.095557417,
+     [
+      "bare.3012",
+      "bare.3021"
+     ]
+    ],
+    [
+     0.095807396,
+     [
+      "bare.1302",
+      "bare.3102"
+     ]
+    ],
+    [
+     0.095958315,
+     [
+      "bare.2013",
+      "bare.2031"
+     ]
+    ],
+    [
+     0.096208294,
+     [
+      "bare.1203",
+      "bare.2103"
+     ]
+    ],
+    [
+     0.096247836,
+     [
+      "bare.0123",
+      "bare.0132",
+      "bare.0213",
+      "bare.0231",
+      "bare.0312",
+      "bare.0321"
+     ]
+    ],
+    [
+     0.096251667,
+     [
+      "1111"
+     ]
+    ],
+    [
+     0.096468563,
+     [
+      "0001",
+      "0010",
+      "0100",
+      "1000"
+     ]
+    ],
+    [
+     0.096468563,
+     [
+      "0111",
+      "1011",
+      "1101",
+      "1110"
+     ]
+    ],
+    [
+     0.096497815,
+     [
+      "bare.1023",
+      "bare.1032"
+     ]
+    ],
+    [
+     0.096662005,
+     [
+      "0000"
+     ]
+    ]
+   ]
+  }
+ },
+ "True": {
+  "all": {
+   "original": 0.097215881,
+   "equal": 0.094683437,
+   "peer": 0.095753859,
+   "near": 0.087149243,
+   "far": 0.105847237,
+   "chosen": 0.097698829,
+   "model": 0.098764283,
+   "shift": 0.094718494,
+   "unconditional": 0.097736721
+  },
+  "triggered": {
+   "original": 0.095860375,
+   "equal": 0.094324175,
+   "peer": 0.094131102,
+   "near": 0.085876494,
+   "far": 0.101236121,
+   "chosen": 0.096431603,
+   "model": 0.097691818,
+   "shift": 0.092906476,
+   "unconditional": 0.096431603
+  },
+  "cases": 372,
+  "tables": {
+   "basketball": {
+    "original": 0.136824015,
+    "equal": 0.133547204,
+    "peer": 0.142575619,
+    "near": 0.137305225,
+    "far": 0.140925756,
+    "chosen": 0.135059578,
+    "model": 0.124885426,
+    "shift": 0.095783685,
+    "unconditional": 0.130064161
+   },
+   "bike_users": {
+    "original": 0.255890337,
+    "equal": 0.230043431,
+    "peer": 0.23864278,
+    "near": 0.175461455,
+    "far": 0.291226927,
+    "chosen": 0.228132465,
+    "model": 0.279652552,
+    "shift": 0.252171553,
+    "unconditional": 0.229858849
+   },
+   "coffee_ratings_small": {
+    "original": 0.275,
+    "equal": 0.275,
+    "peer": 0.275,
+    "near": 0.275,
+    "far": 0.275,
+    "chosen": 0.275,
+    "model": 0.275,
+    "shift": 0.275,
+    "unconditional": 0.275
+   },
+   "spotify": {
+    "original": 0.18597033,
+    "equal": 0.18597033,
+    "peer": 0.18597033,
+    "near": 0.180002344,
+    "far": 0.188790998,
+    "chosen": 0.191343065,
+    "model": 0.191343065,
+    "shift": 0.184059279,
+    "unconditional": 0.191343065
+   },
+   "bikes": {
+    "original": 0.111106699,
+    "equal": 0.110951487,
+    "peer": 0.110070748,
+    "near": 0.100989027,
+    "far": 0.126905862,
+    "chosen": 0.124054288,
+    "model": 0.111204158,
+    "shift": 0.13103523,
+    "unconditional": 0.124350274
+   },
+   "weather_WU": {
+    "original": 0.049861878,
+    "equal": 0.047928177,
+    "peer": 0.042955801,
+    "near": 0.036464088,
+    "far": 0.083701657,
+    "chosen": 0.056767956,
+    "model": 0.053867403,
+    "shift": 0.054143646,
+    "unconditional": 0.056353591
+   },
+   "balcells": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.0,
+    "far": 0.0,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.0,
+    "unconditional": 0.0
+   },
+   "bruneau": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.0,
+    "far": 0.0,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.0,
+    "unconditional": 0.0
+   },
+   "easton": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.0,
+    "far": 0.0,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.0,
+    "unconditional": 0.0
+   },
+   "frijters": {
+    "original": 0.04133798,
+    "equal": 0.041442652,
+    "peer": 0.041442652,
+    "near": 0.041544169,
+    "far": 0.033559976,
+    "chosen": 0.045846887,
+    "model": 0.036065305,
+    "shift": 0.034649782,
+    "unconditional": 0.048825323
+   },
+   "wrenlewis": {
+    "original": 0.013383457,
+    "equal": 0.016634525,
+    "peer": 0.016634525,
+    "near": 0.011875361,
+    "far": 0.024208435,
+    "chosen": 0.018482875,
+    "model": 0.014389203,
+    "shift": 0.015060255,
+    "unconditional": 0.019308668
+   }
+  },
+  "failed": [
+   [
+    "weather_WU",
+    1,
+    4,
+    false,
+    0.0,
+    0.0718232044198895
+   ]
+  ],
+  "conflicts": 2,
+  "examples": [
+   [
+    "basketball",
+    -1,
+    1,
+    false,
+    {
+     "counts": [
+      3,
+      1
+     ],
+     "schedules": [
+      "0001",
+      "0010"
+     ],
+     "values": [
+      0.05224564619615032,
+      0.16681943171402383
+     ],
+     "changed": [
+      45,
+      107
+     ]
+    }
+   ],
+   [
+    "basketball",
+    -1,
+    1,
+    true,
+    {
+     "counts": [
+      1,
+      3
+     ],
+     "schedules": [
+      "0111",
+      "1110"
+     ],
+     "values": [
+      0.16681943171402383,
+      0.05224564619615032
+     ],
+     "changed": [
+      45,
+      107
+     ]
+    }
+   ]
+  ],
+  "evolution": {
+   "raw": 64,
+   "distinct": 16,
+   "winner": "0011",
+   "classes": [
+    [
+     0.093821468,
+     [
+      "0011",
+      "0101",
+      "0110",
+      "1001",
+      "1010",
+      "1100"
+     ]
+    ],
+    [
+     0.095421275,
+     [
+      "0001"
+     ]
+    ],
+    [
+     0.095421275,
+     [
+      "1110"
+     ]
+    ],
+    [
+     0.095537696,
+     [
+      "bare.1320",
+      "bare.3120",
+      "bare.3201",
+      "bare.3210"
+     ]
+    ],
+    [
+     0.095793268,
+     [
+      "0010",
+      "0100",
+      "1000"
+     ]
+    ],
+    [
+     0.095793268,
+     [
+      "0111",
+      "1011",
+      "1101"
+     ]
+    ],
+    [
+     0.095870558,
+     [
+      "bare.1302",
+      "bare.3012",
+      "bare.3021",
+      "bare.3102"
+     ]
+    ],
+    [
+     0.095876953,
+     [
+      "bare.1230",
+      "bare.2130"
+     ]
+    ],
+    [
+     0.096560977,
+     [
+      "bare.0123",
+      "bare.0132",
+      "bare.0213",
+      "bare.0231",
+      "bare.0312",
+      "bare.0321",
+      "bare.1023",
+      "bare.1032"
+     ]
+    ],
+    [
+     0.096567372,
+     [
+      "bare.1203",
+      "bare.2103"
+     ]
+    ],
+    [
+     0.096787592,
+     [
+      "bare.2301",
+      "bare.2310"
+     ]
+    ],
+    [
+     0.097069013,
+     [
+      "0000"
+     ]
+    ],
+    [
+     0.097069013,
+     [
+      "1111"
+     ]
+    ],
+    [
+     0.097083033,
+     [
+      "model.2013",
+      "model.2031",
+      "model.2301",
+      "model.3201"
+     ]
+    ],
+    [
+     0.09747801,
+     [
+      "bare.2013",
+      "bare.2031"
+     ]
+    ],
+    [
+     0.097487761,
+     [
+      "model.0123",
+      "model.0132",
+      "model.0213",
+      "model.0231",
+      "model.0312",
+      "model.0321",
+      "model.1023",
+      "model.1032",
+      "model.1203",
+      "model.1230",
+      "model.1302",
+      "model.1320",
+      "model.2103",
+      "model.2130",
+      "model.2310",
+      "model.3012",
+      "model.3021",
+      "model.3102",
+      "model.3120",
+      "model.3210"
+     ]
+    ]
+   ]
+  }
+ }
+}
