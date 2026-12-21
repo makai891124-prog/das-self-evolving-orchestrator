@@ -30,7 +30,7 @@ Controlled **4-way × 9-config** sweep across `{100, 200, 500}` nodes × `{8000,
 
 ## 3. Top-5 `mathpy` Scope-Diff Family Audit (`results/phase14_mathpy_top5_scope_audit.json`)
 
-Live read-only parse at pinned `mathpy@eeea77e0` (`YAML=199`, `CONTENTS.md=748`, `points_weight == 0.0`, `receipt_sha256` (`sort_keys=True`, excl. `receipt_sha256`): `d1a61ef1d6b3661de5a07d07e2bd20f2cce31e66aed6716df8db39280c32accc`):
+Live read-only parse at pinned `mathpy@eeea77e0` (`YAML=199`, `CONTENTS.md=748`, `points_weight == 0.0`, `receipt_sha256` (`sort_keys=True`, excl. `receipt_sha256`): `0683d5b9cd80fecdd718cf8f1f49045f260f9c0f642e4558958d6b1ee018cfb9`):
 
 | Doc | Topic | `cev_v2` | Unique PDFs | `YC` | `-C` | `Y-` | `--` | Base Toolkit | Formalized In | Queued For |
 |---|---|---:|---:|---:|---:|---:|---:|---|---|---|
@@ -38,7 +38,7 @@ Live read-only parse at pinned `mathpy@eeea77e0` (`YAML=199`, `CONTENTS.md=748`,
 | `lean/docs/238.md` | Optimal logarithmic mixing of the Thorp shuffle | 0.8350 | 10 | 3 | 7 | 0 | 0 | `M17`, `M12` | — | `M33` (Cycle 6) |
 | `lean/docs/227.md` | Critical SK autocorrelation processes | 0.7975 | 4 | 1 | 3 | 0 | 0 | `M06`, `M17` | — | `M33` (Cycle 6) |
 | `lean/docs/376.md` | Universal computation in forced Navier–Stokes flows | 0.7975 | 4 | 0 | 3 | 0 | 1 | `M16`, `M07` | — | `M33` (Cycle 6) |
-| `lean/docs/087.md` | Mahler conjectures & polar-product symplectic width | 0.7675 | 3 | 2 | 1 | 0 | 0 | `M04`, `M11` | `M32` (`L2013`) | — |
+| `lean/docs/087.md` | Mahler conjectures & polar-product symplectic width | 0.7675 | 3 | 2 | 1 | 0 | 0 | `M04`, `M11` | `M32` (`L2029`, 2D baseline ratio only) | `M33` (general `n`-dim open) |
 | **Total** | | | **27** | **11** | **15** | **0** | **1** | | | |
 
 ## 4. Cycle 6 (`M33 v0.11.0` + `Phase 15`) Concrete Execution Plan
@@ -49,4 +49,4 @@ Live read-only parse at pinned `mathpy@eeea77e0` (`YAML=199`, `CONTENTS.md=748`,
    - Full parametric `Mat_n` / `Mat4Z` delta-rule or intertwining-fold telescoping, OR constructive rational/integer proof of real-exponent monotonicity for `fsg` Abel witness (`p ∈ (1,2)` vs `p > 2` via `exp`/`log` rational sandwiches).
    - Next batch of `mathpy` scope-diff families (`140.md`, `238.md`, `227.md`, `376.md` constructive toy theorems: discrete Thorp-shuffle permutation parity / transition matrix, finite-dim Gaussian memory-tradeoff rank lemma, 2D incompressible box-transport permutation bijection).
 3. **GPU Host Queue (RTX 4070 Ti SUPER, outside CPU-only VM)**: Execute queued `QRLM-CUDA`, `hyperssm-massive-qsim`, `H2Q-Transformer`, and `H-LoRA v6` blind-oracle consolidation runs (requiring external `lean.exe 4.36.0`, `0.0%` anchor drop, exact SHA-256 rollback).
-4. **Epistemic Disclosure**: Automated 5-agent verification in Cycle 5 is same-model AI cross-verification, **not** external human peer review. Round 1 (`0/5 PASS`) → **Round 2 `5/5 PASS` (`0 Crit, 0 Mod`)**: [`results/phase14_5agent_adversarial_audit.json`](../results/phase14_5agent_adversarial_audit.json) (`receipt_sha256: 18632a3bd97ec66a19336e6f8c8be2c039ce15660bec5321bf1b622f2be495f6`).
+4. **Epistemic Disclosure**: Automated 5-agent verification in Cycle 5 is same-model AI cross-verification, **not** external human peer review. Round 1 (`0/5 PASS`) → **Round 2 `5/5 PASS` (`0 Crit, 0 Mod`)** + Wave 5 PR cross-review fixes applied: [`results/phase14_5agent_adversarial_audit.json`](../results/phase14_5agent_adversarial_audit.json) (`receipt_sha256: 629db423b2b8a6ab8c93f8d62d765c9ea11f20242890f9e89993a49bab37ef16`).

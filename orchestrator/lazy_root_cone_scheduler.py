@@ -27,6 +27,7 @@ from orchestrator.streaming_wavefront_executor import (
 )
 from orchestrator.wavefront_skyline_scheduler import (
     _validate_dag,
+    compute_hasse_redundant_edges,
     naive_lex_topo_pack,
     wavefront_skyline_pack,
 )
@@ -36,35 +37,34 @@ def _validate_inputs(
     deps: Mapping[str, List[str]],
     sizes: Mapping[str, int],
     max_chunk_bytes: int,
-) -> Tuple[List[str], Dict[str, Set[str]]]:
+) -> Tuple[List[str], Dict[str, Set[str]], Dict[str, Set[str]], Dict[str, int]]:
     if type(max_chunk_bytes) is not int or max_chunk_bytes <= 0:
         raise ValueError(f"max_chunk_bytes must be a positive exact int, got {max_chunk_bytes!r}")
     if not isinstance(deps, Mapping) or not isinstance(sizes, Mapping):
         raise ValueError("deps and sizes must be mappings")
     for u, sz in sizes.items():
-        if type(u) is not str or u.strip() == "":
-            raise ValueError(f"size node key must be a non-empty non-whitespace str, got {u!r}")
+        if type(u) is not str or not u or u != u.strip():
+            raise ValueError(f"size node key must be a non-empty trimmed str, got {u!r}")
         if type(sz) is not int or sz < 0:
             raise ValueError(f"size for {u!r} must be a non-negative exact int, got {sz!r}")
     for u, ds in deps.items():
-        if type(u) is not str or u.strip() == "":
-            raise ValueError(f"deps node key must be a non-empty non-whitespace str, got {u!r}")
+        if type(u) is not str or not u or u != u.strip():
+            raise ValueError(f"deps node key must be a non-empty trimmed str, got {u!r}")
         if not isinstance(ds, (list, tuple, set, frozenset)):
             raise ValueError(f"deps[{u!r}] must be a list/tuple/set of node names, got {type(ds).__name__}")
         for d in ds:
-            if type(d) is not str or d.strip() == "":
-                raise ValueError(f"dependency of {u!r} must be a non-empty non-whitespace str, got {d!r}")
+            if type(d) is not str or not d or d != d.strip():
+                raise ValueError(f"dependency of {u!r} must be a non-empty trimmed str, got {d!r}")
             if d not in deps and d not in sizes:
                 raise ValueError(f"Undeclared dependency {d!r} referenced by {u!r}")
-    nodes, dep_map, _, _ = _validate_dag(deps, sizes)
-    return nodes, dep_map
+    return _validate_dag(deps, sizes)
 
 
 def _compute_hasse_edges(chunks: List[List[str]], dep_map: Mapping[str, Set[str]]) -> Tuple[int, int]:
-    """Compute exact cross-chunk node edges and transitive-reduction Hasse chunk edges iteratively."""
-    owner = {u: idx for idx, ch in enumerate(chunks) for u in ch}
+    """Compute exact cross-chunk node edges and transitive-reduction Hasse chunk edges via cached helper."""
+    owner = {u: f"chunk_{idx:02d}" for idx, ch in enumerate(chunks) for u in ch}
     cross_edges = 0
-    chunk_deps: Dict[int, Set[int]] = {i: set() for i in range(len(chunks))}
+    chunk_deps: Dict[str, Set[str]] = {f"chunk_{i:02d}": set() for i in range(len(chunks))}
     for u, ds in dep_map.items():
         cu = owner[u]
         for d in ds:
@@ -72,32 +72,8 @@ def _compute_hasse_edges(chunks: List[List[str]], dep_map: Mapping[str, Set[str]
             if cu != cd:
                 cross_edges += 1
                 chunk_deps[cu].add(cd)
-
-    def _has_ancestor_via(start: int, target: int) -> bool:
-        seen: Set[int] = set()
-        stk = [start]
-        while stk:
-            cur = stk.pop()
-            if cur in seen:
-                continue
-            seen.add(cur)
-            for nxt in chunk_deps[cur]:
-                if nxt == target:
-                    return True
-                if nxt not in seen:
-                    stk.append(nxt)
-        return False
-
-    hasse_edges = 0
-    for ci in range(len(chunks)):
-        ps = chunk_deps[ci]
-        if len(ps) <= 1:
-            hasse_edges += len(ps)
-            continue
-        for p in ps:
-            if not any(_has_ancestor_via(other, p) for other in ps if other != p):
-                hasse_edges += 1
-    return cross_edges, hasse_edges
+    redundant = compute_hasse_redundant_edges(chunk_deps)
+    return cross_edges, sum(len(ds) for ds in chunk_deps.values()) - len(redundant)
 
 
 def lazy_root_cone_skyline_pack(
@@ -106,7 +82,7 @@ def lazy_root_cone_skyline_pack(
     max_chunk_bytes: int = 12000,
 ) -> Dict[str, Any]:
     """Pack DAG nodes lazily pulling only unscheduled roots/prereqs required by the active cone."""
-    nodes, dep_map = _validate_inputs(deps, sizes, max_chunk_bytes)
+    nodes, dep_map, rdeps_set, node_size = _validate_inputs(deps, sizes, max_chunk_bytes)
     if not nodes:
         return {
             "method": "lazy_root_cone_skyline_pack",
@@ -115,107 +91,119 @@ def lazy_root_cone_skyline_pack(
             "minimal_hasse_chunk_edges": 0,
         }
 
-    node_size = {u: int(sizes.get(u, 0)) for u in nodes}
-    rdeps: Dict[str, List[str]] = {u: [] for u in nodes}
-    for u, ds in dep_map.items():
-        for d in ds:
-            rdeps[d].append(u)
+    rdeps: Dict[str, List[str]] = {u: sorted(rdeps_set[u]) for u in nodes}
+    cone_of = _compute_cone_ids(nodes, dep_map)
+    cone_list = sorted(set(cone_of.values()))
+    cone_idx: Dict[str, int] = {c: i for i, c in enumerate(cone_list)}
+    n_cones = len(cone_list)
+    node_cone_i: Dict[str, int] = {u: cone_idx[cone_of[u]] for u in nodes}
 
-    # Longest remaining dependency depth computed iteratively (safe on deep chains).
+    # Single reverse-Kahn pass computes both longest height and descendant-cone bitmask `cone_desc_mask`.
     height_memo: Dict[str, int] = {}
+    cone_desc_mask: Dict[str, int] = {}
     outdeg = {u: len(rdeps[u]) for u in nodes}
     stack = [u for u in nodes if outdeg[u] == 0]
     while stack:
         u = stack.pop()
-        height_memo[u] = 0 if not rdeps[u] else 1 + max(height_memo[nxt] for nxt in rdeps[u])
+        mask = 1 << node_cone_i[u]
+        if not rdeps[u]:
+            height_memo[u] = 0
+        else:
+            best_h = 0
+            for nxt in rdeps[u]:
+                if height_memo[nxt] > best_h:
+                    best_h = height_memo[nxt]
+                mask |= cone_desc_mask[nxt]
+            height_memo[u] = 1 + best_h
+        cone_desc_mask[u] = mask
         for p in dep_map[u]:
             outdeg[p] -= 1
             if outdeg[p] == 0:
                 stack.append(p)
 
-    cone_of = _compute_cone_ids(nodes, dep_map)
     indeg = {u: len(dep_map[u]) for u in nodes}
     ready: Set[str] = {u for u in nodes if indeg[u] == 0}
-    scheduled: Set[str] = set()
     last_consumer_remaining: Dict[str, int] = {u: len(rdeps[u]) for u in nodes}
 
-    # Partition nodes by cone so we can lazily demand-pull transitive ancestors of a target cone.
-    cone_members: Dict[str, List[str]] = {}
+    # Incremental per-cone closure counters maintained via `cone_desc_mask` (zero repeated DFS).
+    remaining_in_cone = [0] * n_cones
+    remaining_nonroot_in_cone = [0] * n_cones
+    own_remaining_bytes = [0] * n_cones
+    started_cone = [False] * n_cones
+    closure_count = [0] * n_cones
+    closure_cost = [0] * n_cones
+    closure_ready_count = [0] * n_cones
     for u in nodes:
-        cone_members.setdefault(cone_of[u], []).append(u)
-    remaining_in_cone: Dict[str, int] = {c: len(ms) for c, ms in cone_members.items()}
-    started_cone: Dict[str, bool] = {c: False for c in cone_members}
-
-    def _unscheduled_prereqs(target_cone: str) -> Set[str]:
-        """Iteratively collect all unscheduled transitive prerequisites of target_cone."""
-        needed: Set[str] = set()
-        stk = [u for u in cone_members[target_cone] if u not in scheduled]
-        while stk:
-            cur = stk.pop()
-            if cur in needed or cur in scheduled:
-                continue
-            needed.add(cur)
-            for p in dep_map[cur]:
-                if p not in scheduled and p not in needed:
-                    stk.append(p)
-        return needed
+        ci = node_cone_i[u]
+        sz = node_size[u]
+        remaining_in_cone[ci] += 1
+        own_remaining_bytes[ci] += sz
+        if dep_map[u]:
+            remaining_nonroot_in_cone[ci] += 1
+        is_rdy = u in ready
+        m = cone_desc_mask[u]
+        while m:
+            lsb = m & -m
+            k = lsb.bit_length() - 1
+            m ^= lsb
+            closure_count[k] += 1
+            closure_cost[k] += sz
+            if is_rdy:
+                closure_ready_count[k] += 1
 
     chunks: List[List[str]] = []
     cur_chunk: List[str] = []
     cur_bytes = 0
     cur_chunk_set: Set[str] = set()
+    cur_chunk_cones: Set[str] = set()
     active_cone: str | None = None
-    active_demand: Set[str] = set()
+    active_cone_i = -1
+    active_bit = 0
 
     def _finish_chunk() -> None:
-        nonlocal cur_chunk, cur_bytes, cur_chunk_set
+        nonlocal cur_chunk, cur_bytes, cur_chunk_set, cur_chunk_cones
         if cur_chunk:
             chunks.append(cur_chunk)
             cur_chunk = []
             cur_bytes = 0
             cur_chunk_set = set()
+            cur_chunk_cones = set()
 
     def _eviction_gain(u: str) -> int:
         return sum(1 for d in dep_map[u] if last_consumer_remaining[d] == 1)
 
-    def _pick_next_target_cone() -> str:
+    def _pick_next_target_cone() -> int:
         # Consider non-root cones first so micro-roots stay dormant until demanded;
         # fall back to any remaining cone (e.g., isolated roots or pure apex).
-        candidates = [c for c, rem in remaining_in_cone.items() if rem > 0]
-        non_root_cands = [
-            c for c in candidates
-            if any(dep_map[u] for u in cone_members[c] if u not in scheduled)
-        ]
+        candidates = [i for i in range(n_cones) if remaining_in_cone[i] > 0]
+        non_root_cands = [i for i in candidates if remaining_nonroot_in_cone[i] > 0]
         pool = non_root_cands if non_root_cands else candidates
-        # Prefer cones with smallest unscheduled transitive closure (cheapest working set to finish),
-        # breaking ties by already-started cones, then fewest remaining cone nodes, then lexicographically.
-        def _rank(c: str) -> Tuple[int, int, int, int, str]:
-            closure = _unscheduled_prereqs(c)
-            # Count how many prerequisites are NOT yet scheduled AND belong to other cones (avoid pulling big foreign cones)
-            foreign_cost = sum(node_size[u] for u in closure if cone_of[u] != c)
-            ready_now = 0 if any(u in ready for u in closure) else 1
-            return (
-                ready_now,
-                0 if started_cone[c] else 1,
-                foreign_cost,
-                len(closure),
-                c,
-            )
-        return min(pool, key=_rank)
+        # Rank by: (1) has a ready node now, (2) already started, (3) foreign unscheduled bytes,
+        # (4) total unscheduled closure node count, (5) lexicographic cone ID.
+        return min(
+            pool,
+            key=lambda i: (
+                0 if closure_ready_count[i] > 0 else 1,
+                0 if started_cone[i] else 1,
+                closure_cost[i] - own_remaining_bytes[i],
+                closure_count[i],
+                cone_list[i],
+            ),
+        )
 
     while ready:
-        # Refresh active target cone when none is active or all members of active_cone are done
-        if active_cone is None or remaining_in_cone[active_cone] == 0:
-            active_cone = _pick_next_target_cone()
-            active_demand = _unscheduled_prereqs(active_cone)
+        if active_cone_i < 0 or remaining_in_cone[active_cone_i] == 0:
+            active_cone_i = _pick_next_target_cone()
+            active_cone = cone_list[active_cone_i]
+            active_bit = 1 << active_cone_i
 
-        # Restrict candidate pool to ready nodes inside the active cone's lazy demand closure
-        demand_ready = [u for u in ready if u in active_demand]
+        # A ready node belongs to active_cone's unscheduled prerequisite closure iff its bitmask includes active_bit.
+        demand_ready = [u for u in ready if cone_desc_mask[u] & active_bit]
         if not demand_ready:
-            # Defensive fallback (never reached on DAGs with exact prereq closure)
-            active_cone = _pick_next_target_cone()
-            active_demand = _unscheduled_prereqs(active_cone)
-            demand_ready = [u for u in ready if u in active_demand] or list(ready)
+            active_cone_i = _pick_next_target_cone()
+            active_cone = cone_list[active_cone_i]
+            active_bit = 1 << active_cone_i
+            demand_ready = [u for u in ready if cone_desc_mask[u] & active_bit] or list(ready)
 
         fitting = [u for u in demand_ready if cur_bytes + node_size[u] <= max_chunk_bytes]
         if cur_chunk and not fitting:
@@ -224,17 +212,13 @@ def lazy_root_cone_skyline_pack(
         elif not cur_chunk and not fitting:
             fitting = demand_ready
 
-        # Priority within the active lazy demand closure:
-        # 1. Nodes that complete the active cone immediately once prerequisites are ready
-        # 2. Micro-roots ONLY when demanded right now, scored by parents-in-chunk & eviction gain
-        # 3. Direct active-cone members ahead of foreign unscheduled nodes if both are ready
         pick = max(
             fitting,
             key=lambda u: (
                 1 if cone_of[u] == active_cone else 0,
                 sum(1 for d in dep_map[u] if d in cur_chunk_set),
                 _eviction_gain(u),
-                -sum(1 for nxt in rdeps[u] if nxt not in active_demand),
+                -sum(1 for nxt in rdeps[u] if not (cone_desc_mask[nxt] & active_bit)),
                 height_memo[u],
                 u,
             ),
@@ -245,7 +229,7 @@ def lazy_root_cone_skyline_pack(
             cur_chunk
             and dep_map[pick]
             and sum(1 for d in dep_map[pick] if d in cur_chunk_set) == 0
-            and all(cone_of[x] != cone_of[pick] for x in cur_chunk)
+            and cone_of[pick] not in cur_chunk_cones
         ):
             _finish_chunk()
 
@@ -255,19 +239,36 @@ def lazy_root_cone_skyline_pack(
             cur_chunk.append(pick)
             cur_bytes += node_size[pick]
             cur_chunk_set.add(pick)
+            cur_chunk_cones.add(cone_of[pick])
 
         ready.remove(pick)
-        scheduled.add(pick)
-        active_demand.discard(pick)
-        c_pick = cone_of[pick]
-        remaining_in_cone[c_pick] -= 1
-        started_cone[c_pick] = True
+        ci_pick = node_cone_i[pick]
+        sz_pick = node_size[pick]
+        remaining_in_cone[ci_pick] -= 1
+        own_remaining_bytes[ci_pick] -= sz_pick
+        if dep_map[pick]:
+            remaining_nonroot_in_cone[ci_pick] -= 1
+        started_cone[ci_pick] = True
+        m_pick = cone_desc_mask[pick]
+        while m_pick:
+            lsb = m_pick & -m_pick
+            k = lsb.bit_length() - 1
+            m_pick ^= lsb
+            closure_count[k] -= 1
+            closure_cost[k] -= sz_pick
+            closure_ready_count[k] -= 1
         for d in dep_map[pick]:
             last_consumer_remaining[d] -= 1
         for nxt in rdeps[pick]:
             indeg[nxt] -= 1
             if indeg[nxt] == 0:
                 ready.add(nxt)
+                m_nxt = cone_desc_mask[nxt]
+                while m_nxt:
+                    lsb = m_nxt & -m_nxt
+                    k = lsb.bit_length() - 1
+                    m_nxt ^= lsb
+                    closure_ready_count[k] += 1
 
     _finish_chunk()
     cross_edges, hasse_edges = _compute_hasse_edges(chunks, dep_map)
@@ -345,7 +346,8 @@ def build_500node_12cone_dag() -> Tuple[Dict[str, List[str]], Dict[str, int]]:
     deps["final_audit"] = ["meta_check", "top_r"]
     sizes["final_audit"] = 2800
 
-    assert len(deps) == 500 and len(sizes) == 500
+    if len(deps) != 500 or len(sizes) != 500:
+        raise RuntimeError(f"Expected 500-node DAG, got deps={len(deps)}, sizes={len(sizes)}")
     return deps, sizes
 
 

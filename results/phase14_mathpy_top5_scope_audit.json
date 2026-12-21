@@ -21,7 +21,8 @@
       "doc_sha256": "71f6b45431c698c92960574de306b727271ea53b7b9e6b6a099d22f5a2336dd3",
       "doc_bytes": 7886,
       "doc_lines": 49,
-      "prior_cev_score": 0.8575,
+      "cev_v2_score": 0.8575,
+      "cev_v2_score_provenance": "phase13_mathpy_complete_triage.json",
       "unique_pdf_count": 6,
       "matrix_counts": {
         "YC": 5,
@@ -91,7 +92,8 @@
       "doc_sha256": "90935144b3f4346476ff852911ad709fe354446bc383e291db4afb90a98aaa49",
       "doc_bytes": 9797,
       "doc_lines": 64,
-      "prior_cev_score": 0.835,
+      "cev_v2_score": 0.835,
+      "cev_v2_score_provenance": "phase13_mathpy_complete_triage.json",
       "unique_pdf_count": 10,
       "matrix_counts": {
         "YC": 3,
@@ -185,7 +187,8 @@
       "doc_sha256": "ecacd9dd0af0bf4f53804288815f2b6d286dcfd2abae45f11b0de7a99ab3f863",
       "doc_bytes": 4377,
       "doc_lines": 34,
-      "prior_cev_score": 0.7975,
+      "cev_v2_score": 0.7975,
+      "cev_v2_score_provenance": "phase13_mathpy_complete_triage.json",
       "unique_pdf_count": 4,
       "matrix_counts": {
         "YC": 1,
@@ -243,7 +246,8 @@
       "doc_sha256": "364be27f3ccd8f7b09e2ae9ab18ffcb5c5ad26665d44711abea51d2cd7b51bcc",
       "doc_bytes": 5001,
       "doc_lines": 37,
-      "prior_cev_score": 0.7975,
+      "cev_v2_score": 0.7975,
+      "cev_v2_score_provenance": "phase13_mathpy_complete_triage.json",
       "unique_pdf_count": 4,
       "matrix_counts": {
         "YC": 0,
@@ -301,7 +305,8 @@
       "doc_sha256": "85fdda35b4d2c609d330331cde9972b51dcda6127eef31d42e451c1bb644b0eb",
       "doc_bytes": 2474,
       "doc_lines": 30,
-      "prior_cev_score": 0.7675,
+      "cev_v2_score": 0.7675,
+      "cev_v2_score_provenance": "phase13_mathpy_complete_triage.json",
       "unique_pdf_count": 3,
       "matrix_counts": {
         "YC": 2,
@@ -341,11 +346,13 @@
         "M11"
       ],
       "formalized_in": [
-        "M32"
+        "M32 (2D arithmetic baseline ratio only; general n-dim Mahler open)"
       ],
-      "queued_for": []
+      "queued_for": [
+        "M33"
+      ]
     }
   ],
   "honest_note": "Read-only live parse at pinned mathpy@eeea77e0; unrefereed preprints are never imported as Lean axioms; zero points weight.",
-  "receipt_sha256": "d1a61ef1d6b3661de5a07d07e2bd20f2cce31e66aed6716df8db39280c32accc"
+  "receipt_sha256": "0683d5b9cd80fecdd718cf8f1f49045f260f9c0f642e4558958d6b1ee018cfb9"
 }

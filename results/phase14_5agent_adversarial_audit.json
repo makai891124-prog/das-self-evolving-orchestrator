@@ -9,7 +9,7 @@
   "overall_verdict": "PASS",
   "lazy_benchmark_receipt_sha256": "c5860067069512a688af259e96f9a329e4a549c2f5eeb9b578e2c011fc99f216",
   "harvest_29repo_receipt_sha256": "6cd07543bb9c9104dfd0843aa324c81c938cadc092d60b179837b933e721f76f",
-  "mathpy_top5_receipt_sha256": "d1a61ef1d6b3661de5a07d07e2bd20f2cce31e66aed6716df8db39280c32accc",
+  "mathpy_top5_receipt_sha256": "0683d5b9cd80fecdd718cf8f1f49045f260f9c0f642e4558958d6b1ee018cfb9",
   "agents": [
     {
       "agent_id": "#1",
@@ -29,7 +29,7 @@
       "round2_verdict": "PASS",
       "round2_critical": 0,
       "round2_moderate": 0,
-      "key_checks": "Revised Thm 8 verified non-vacuous over 192 Int tuples and soundly implies R bounds; 13/14 other theorems verified universal/exact; 2,053 lines & 14/14 anchors exact; 6/6 receipts exact"
+      "key_checks": "Revised Thm 8 verified non-vacuous over 192 Int tuples and soundly implies R bounds (upgraded in Wave 5 to floor bracket E^2<=1+p^2<(E+1)^2 + explicit 0<2D^2-q); 2,109 lines & 14/14 anchors exact; 6/6 receipts exact"
     },
     {
       "agent_id": "#3",
@@ -39,7 +39,7 @@
       "round2_verdict": "PASS",
       "round2_critical": 0,
       "round2_moderate": 0,
-      "key_checks": "60/60 oversized random DAG fuzz trials + whitespace-key guards pass; verify_grqc exact int/isqrt tested up to 10^200; 56/56 toolkit & 30/30 orchestrator tests OK; all receipts exact"
+      "key_checks": "60/60 oversized random DAG fuzz trials + whitespace-key guards pass; verify_grqc exact int/isqrt tested up to 10^200; 61/61 toolkit & 34/34 orchestrator (Phases 10-14) tests OK post-Wave-5; all receipts exact"
     },
     {
       "agent_id": "#4",
@@ -49,7 +49,7 @@
       "round2_verdict": "PASS",
       "round2_critical": 0,
       "round2_moderate": 0,
-      "key_checks": "29/29 uniform is_fork/is_private live match, 61/61 HTTP-200, top-5 27 PDFs (11 YC / 15 -C / 1 --) with base/formalized_in/queued_for & ## Scope & cev_v2_score, points_weight==0.0, ledger 43 entries untouched"
+      "key_checks": "29/29 uniform is_fork/is_private live match, 61/61 HTTP-200, top-5 27 PDFs (11 YC / 15 -C / 1 --) with base/formalized_in/queued_for, scope_excerpts & cev_v2_score (+ provenance), points_weight==0.0, ledger 43 entries untouched"
     },
     {
       "agent_id": "#5",
@@ -59,8 +59,13 @@
       "round2_verdict": "PASS",
       "round2_critical": 0,
       "round2_moderate": 0,
-      "key_checks": "PYC_COUNT=0, scan_repo_hygiene clean=true on orchestrator, 0 secret/path hits in all 23 changed/new files, protected repos/files untouched, README.md & audit header synced to v0.10.0/28/189/111/122/31/30"
+      "key_checks": "PYC_COUNT=0, scan_repo_hygiene clean=true on orchestrator, 0 secret/path hits in all 25 changed/new files (17 toolkit + 8 orchestrator), protected repos/files untouched, README.md & audit header synced to v0.10.0/28/189/111/122/31/30"
     }
   ],
-  "receipt_sha256": "18632a3bd97ec66a19336e6f8c8be2c039ce15660bec5321bf1b622f2be495f6"
+  "wave5_cross_review_fixes": [
+    "lazy_root_cone_scheduler.py: cached Hasse reduction (compute_hasse_redundant_edges), incremental cone_desc_mask bitmask, strict whitespace-key rejection, RuntimeError replacing assert",
+    "phase14_mathpy_top5_scope_audit.json: renamed prior_cev_score -> cev_v2_score with cev_v2_score_provenance; tightened 087.md formalized_in to 2D baseline ratio and queued_for=['M33']",
+    "test_phase14_cycle5.py: added live 9-config benchmark parity, crown-chain/many-cone/empty/zero/permutation tests, strict invalid-input matrix, harvest bool/sha assertions"
+  ],
+  "receipt_sha256": "629db423b2b8a6ab8c93f8d62d765c9ea11f20242890f9e89993a49bab37ef16"
 }
