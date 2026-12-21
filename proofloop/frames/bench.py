@@ -2,6 +2,7 @@
 
 from .tasks import *
 from .compose import *
+from .tasks import PANELS
 from collections import Counter, defaultdict
 
 DOCS = "advice assessment code composition dimensions display_test display ordered orientation policy responses revise roles rounds search_results search validator".split()
