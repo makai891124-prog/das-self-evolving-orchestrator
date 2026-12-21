@@ -1,0 +1,657 @@
+{
+ "sources": {
+  "acidiq": {
+   "sha": "51fde671a3f43368e71c5069a2f9b1fe41aca775751f4ca2b9a37c525004d28d",
+   "shape": [
+    180,
+    2
+   ],
+   "target": "rgr"
+  },
+  "auxins": {
+   "sha": "d7bbfce2b68bd47bebcadfa7835f451c103e5f20a6bc3b965ea6e0d533b14c76",
+   "shape": [
+    150,
+    4
+   ],
+   "target": "dose"
+  },
+  "etmotc": {
+   "sha": "5105e956d177ddee8740c79a002a094652bbc88689c2ea0f66c6302f581aca9a",
+   "shape": [
+    57,
+    2
+   ],
+   "target": "rgr1"
+  },
+  "germination": {
+   "sha": "b6f4c49c7b84af7ce865f7c1159ff458c6da145e499832dd0c6939678e301072",
+   "shape": [
+    192,
+    2
+   ],
+   "target": "germinated"
+  },
+  "glymet": {
+   "sha": "377bc076ecaf3f979efa480ffddae960871b83d4c5a7d96e8c6689cffb151d55",
+   "shape": [
+    113,
+    2
+   ],
+   "target": "rgr"
+  },
+  "spinach": {
+   "sha": "90a8e903a8c05ac276ee31fbec9b8624b2fcd839e46fafd2bc84ecc666ff60f7",
+   "shape": [
+    105,
+    2
+   ],
+   "target": "SLOPE"
+  },
+  "Dialyzer": {
+   "sha": "653b1de5209fd141cf3ff09e57670c29ee04279949e0e3f29f8b6fc30b8a3517",
+   "shape": [
+    140,
+    3
+   ],
+   "target": "rate"
+  },
+  "Earthquake": {
+   "sha": "07e4a1c1ea3dbf64b0ce58f8de706d05fe6660c3607442b87aad0c6576651cba",
+   "shape": [
+    182,
+    4
+   ],
+   "target": "accel"
+  },
+  "MathAchSchool": {
+   "sha": "3bb89d4125dc79d4ef3852c7cf7e023c2ba7719b712545923d2ee217163add7d",
+   "shape": [
+    160,
+    5
+   ],
+   "target": "MEANSES"
+  },
+  "Nitrendipene": {
+   "sha": "3f276d55937858a4e7afdab75077184d5e0d6f9ace81bee5be008b617b3ec06d",
+   "shape": [
+    89,
+    3
+   ],
+   "target": "log.NIF"
+  },
+  "Phenobarb": {
+   "sha": "149533596beac8ef9b1248706aeffe8a2c3837d3aa53aaf61c6160b264634173",
+   "shape": [
+    744,
+    3
+   ],
+   "target": "time"
+  },
+  "Wheat2": {
+   "sha": "63e6ff1bb80170e884db1e783c5b8de2d1ed4dccc618f017650749479fd99e89",
+   "shape": [
+    224,
+    3
+   ],
+   "target": "longitude"
+  }
+ },
+ "False": {
+  "all": {
+   "original": 0.136938797,
+   "equal": 0.139475043,
+   "peer": 0.138988723,
+   "near": 0.118476876,
+   "far": 0.170807663,
+   "chosen": 0.142937196,
+   "model": 0.131389037,
+   "shift": 0.125378217,
+   "unconditional": 0.142577637,
+   "ordered": 0.131389037
+  },
+  "triggered": {
+   "original": 0.112169553,
+   "equal": 0.114745914,
+   "peer": 0.114850656,
+   "near": 0.095099331,
+   "far": 0.128355418,
+   "chosen": 0.120014872,
+   "model": 0.104911013,
+   "shift": 0.09704945,
+   "unconditional": 0.120014872,
+   "ordered": 0.104911013
+  },
+  "cases": 367,
+  "tables": {
+   "acidiq": {
+    "original": 0.046043036,
+    "equal": 0.043680687,
+    "peer": 0.044192242,
+    "near": 0.04265492,
+    "far": 0.055050439,
+    "chosen": 0.042730264,
+    "model": 0.050290108,
+    "shift": 0.045193215,
+    "unconditional": 0.04224576,
+    "ordered": 0.050290108
+   },
+   "auxins": {
+    "original": 0.1734375,
+    "equal": 0.1734375,
+    "peer": 0.1859375,
+    "near": 0.0828125,
+    "far": 0.3171875,
+    "chosen": 0.28125,
+    "model": 0.125,
+    "shift": 0.08125,
+    "unconditional": 0.275,
+    "ordered": 0.125
+   },
+   "etmotc": {
+    "original": 0.009118961,
+    "equal": 0.007548242,
+    "peer": 0.007937487,
+    "near": 0.006535486,
+    "far": 0.019445541,
+    "chosen": 0.002412147,
+    "model": 0.006924732,
+    "shift": 0.009960388,
+    "unconditional": 0.002022901,
+    "ordered": 0.006924732
+   },
+   "germination": {
+    "original": 0.219117647,
+    "equal": 0.226470588,
+    "peer": 0.225,
+    "near": 0.188235294,
+    "far": 0.252941176,
+    "chosen": 0.251470588,
+    "model": 0.254411765,
+    "shift": 0.219117647,
+    "unconditional": 0.25,
+    "ordered": 0.254411765
+   },
+   "glymet": {
+    "original": 0.014256479,
+    "equal": 0.011064316,
+    "peer": 0.011980381,
+    "near": 0.013251861,
+    "far": 0.021526361,
+    "chosen": 0.020654887,
+    "model": 0.015497167,
+    "shift": 0.013192579,
+    "unconditional": 0.020609943,
+    "ordered": 0.015497167
+   },
+   "spinach": {
+    "original": 0.300646381,
+    "equal": 0.323717001,
+    "peer": 0.3043337,
+    "near": 0.226858413,
+    "far": 0.394677369,
+    "chosen": 0.210007766,
+    "model": 0.246915844,
+    "shift": 0.235349877,
+    "unconditional": 0.206641497,
+    "ordered": 0.246915844
+   },
+   "Dialyzer": {
+    "original": 0.057536808,
+    "equal": 0.059149334,
+    "peer": 0.059324609,
+    "near": 0.045524655,
+    "far": 0.073860715,
+    "chosen": 0.061883618,
+    "model": 0.056999299,
+    "shift": 0.048667913,
+    "unconditional": 0.057887357,
+    "ordered": 0.056999299
+   },
+   "Earthquake": {
+    "original": 0.249814126,
+    "equal": 0.251394052,
+    "peer": 0.251394052,
+    "near": 0.241511772,
+    "far": 0.268587361,
+    "chosen": 0.265799257,
+    "model": 0.23692689,
+    "shift": 0.265055762,
+    "unconditional": 0.277571252,
+    "ordered": 0.23692689
+   },
+   "MathAchSchool": {
+    "original": 0.101002972,
+    "equal": 0.102971768,
+    "peer": 0.102971768,
+    "near": 0.090143635,
+    "far": 0.115874195,
+    "chosen": 0.10230312,
+    "model": 0.102327885,
+    "shift": 0.093016345,
+    "unconditional": 0.10230312,
+    "ordered": 0.102327885
+   },
+   "Nitrendipene": {
+    "original": 0.0,
+    "equal": 0.0,
+    "peer": 0.0,
+    "near": 0.033333333,
+    "far": 0.033333333,
+    "chosen": 0.0,
+    "model": 0.0,
+    "shift": 0.016666667,
+    "unconditional": 0.0,
+    "ordered": 0.0
+   },
+   "Phenobarb": {
+    "original": 0.465148794,
+    "equal": 0.467124166,
+    "peer": 0.467650077,
+    "near": 0.438955875,
+    "far": 0.480541303,
+    "chosen": 0.471972807,
+    "model": 0.471850949,
+    "shift": 0.472306311,
+    "unconditional": 0.474268856,
+    "ordered": 0.471850949
+   },
+   "Wheat2": {
+    "original": 0.007142857,
+    "equal": 0.007142857,
+    "peer": 0.007142857,
+    "near": 0.011904762,
+    "far": 0.016666667,
+    "chosen": 0.004761905,
+    "model": 0.00952381,
+    "shift": 0.004761905,
+    "unconditional": 0.002380952,
+    "ordered": 0.00952381
+   }
+  },
+  "failed": [
+   [
+    "glymet",
+    -1,
+    0,
+    true,
+    0.03844033733494366,
+    0.0
+   ]
+  ],
+  "conflicts": 10,
+  "examples": [
+   [
+    "auxins",
+    -1,
+    3,
+    false,
+    {
+     "counts": [
+      3,
+      1
+     ],
+     "schedules": [
+      "0001",
+      "0010"
+     ],
+     "values": [
+      0.75,
+      0.875
+     ],
+     "changed": [
+      66,
+      85
+     ]
+    }
+   ],
+   [
+    "auxins",
+    -1,
+    3,
+    true,
+    {
+     "counts": [
+      1,
+      3
+     ],
+     "schedules": [
+      "0111",
+      "1110"
+     ],
+     "values": [
+      0.875,
+      0.75
+     ],
+     "changed": [
+      66,
+      85
+     ]
+    }
+   ],
+   [
+    "spinach",
+    -1,
+    2,
+    false,
+    {
+     "counts": [
+      2,
+      2
+     ],
+     "schedules": [
+      "0011",
+      "0110"
+     ],
+     "values": [
+      0.8359402078772218,
+      0.866139003084375
+     ],
+     "changed": [
+      33,
+      54
+     ]
+    }
+   ],
+   [
+    "spinach",
+    -1,
+    2,
+    true,
+    {
+     "counts": [
+      2,
+      2
+     ],
+     "schedules": [
+      "0011",
+      "0110"
+     ],
+     "values": [
+      0.866139003084375,
+      0.8359402078772218
+     ],
+     "changed": [
+      33,
+      54
+     ]
+    }
+   ]
+  ],
+  "refuted_classes": 5
+ },
+ "True": {
+  "all": {
+   "original": 0.126584903,
+   "equal": 0.136360034,
+   "peer": 0.128784537,
+   "near": 0.118476876,
+   "far": 0.163519515,
+   "chosen": 0.137923634,
+   "model": 0.128190625,
+   "shift": 0.12353941,
+   "unconditional": 0.143163147,
+   "ordered": 0.128784537
+  },
+  "triggered": {
+   "original": 0.089889864,
+   "equal": 0.092798471,
+   "peer": 0.092798471,
+   "near": 0.086123079,
+   "far": 0.107522776,
+   "chosen": 0.104883228,
+   "model": 0.092013132,
+   "shift": 0.085862765,
+   "unconditional": 0.104883228,
+   "ordered": 0.092798471
+  },
+  "cases": 363,
+  "tables": {
+   "acidiq": {
+    "original": 0.043921819,
+    "equal": 0.043765114,
+    "peer": 0.043762459,
+    "near": 0.04265492,
+    "far": 0.049972027,
+    "chosen": 0.043928041,
+    "model": 0.049608274,
+    "shift": 0.04723895,
+    "unconditional": 0.0439848,
+    "ordered": 0.043762459
+   },
+   "auxins": {
+    "original": 0.06171875,
+    "equal": 0.1609375,
+    "peer": 0.0984375,
+    "near": 0.0828125,
+    "far": 0.2796875,
+    "chosen": 0.2390625,
+    "model": 0.0828125,
+    "shift": 0.0390625,
+    "unconditional": 0.2765625,
+    "ordered": 0.0984375
+   },
+   "etmotc": {
+    "original": 0.007548242,
+    "equal": 0.007548242,
+    "peer": 0.007548242,
+    "near": 0.006535486,
+    "far": 0.018532304,
+    "chosen": 0.002022901,
+    "model": 0.007548242,
+    "shift": 0.009571143,
+    "unconditional": 0.002801392,
+    "ordered": 0.007548242
+   },
+   "germination": {
+    "original": 0.216176471,
+    "equal": 0.211764706,
+    "peer": 0.214705882,
+    "near": 0.188235294,
+    "far": 0.235294118,
+    "chosen": 0.229411765,
+    "model": 0.252941176,
+    "shift": 0.220588235,
+    "unconditional": 0.229411765,
+    "ordered": 0.214705882
+   },
+   "glymet": {
+    "original": 0.013524624,
+    "equal": 0.012379406,
+    "peer": 0.012379406,
+    "near": 0.013251861,
+    "far": 0.021393911,
+    "chosen": 0.02069983,
+    "model": 0.013266013,
+    "shift": 0.010871538,
+    "unconditional": 0.02069983,
+    "ordered": 0.012379406
+   },
+   "spinach": {
+    "original": 0.276468149,
+    "equal": 0.319081993,
+    "peer": 0.277279388,
+    "near": 0.226858413,
+    "far": 0.391165657,
+    "chosen": 0.198590423,
+    "model": 0.22697808,
+    "shift": 0.244496935,
+    "unconditional": 0.245392084,
+    "ordered": 0.277279388
+   },
+   "Dialyzer": {
+    "original": 0.053651554,
+    "equal": 0.050841318,
+    "peer": 0.049041832,
+    "near": 0.045524655,
+    "far": 0.065120355,
+    "chosen": 0.060014022,
+    "model": 0.051390512,
+    "shift": 0.041727039,
+    "unconditional": 0.059943912,
+    "ordered": 0.049041832
+   },
+   "Earthquake": {
+    "original": 0.263444857,
+    "equal": 0.256257745,
+    "peer": 0.264188352,
+    "near": 0.241511772,
+    "far": 0.267100372,
+    "chosen": 0.264436183,
+    "model": 0.235501859,
+    "shift": 0.251239157,
+    "unconditional": 0.263878563,
+    "ordered": 0.264188352
+   },
+   "MathAchSchool": {
+    "original": 0.084930659,
+    "equal": 0.084943041,
+    "peer": 0.084943041,
+    "near": 0.090143635,
+    "far": 0.102228826,
+    "chosen": 0.08880634,
+    "model": 0.102922239,
+    "shift": 0.09534423,
+    "unconditional": 0.08880634,
+    "ordered": 0.084943041
+   },
+   "Nitrendipene": {
+    "original": 0.033333333,
+    "equal": 0.016666667,
+    "peer": 0.033333333,
+    "near": 0.033333333,
+    "far": 0.033333333,
+    "chosen": 0.033333333,
+    "model": 0.033333333,
+    "shift": 0.05,
+    "unconditional": 0.0,
+    "ordered": 0.033333333
+   },
+   "Phenobarb": {
+    "original": 0.457157517,
+    "equal": 0.46975372,
+    "peer": 0.457414058,
+    "near": 0.438955875,
+    "far": 0.484120062,
+    "chosen": 0.46049256,
+    "model": 0.460556696,
+    "shift": 0.460428425,
+    "unconditional": 0.472190867,
+    "ordered": 0.457414058
+   },
+   "Wheat2": {
+    "original": 0.007142857,
+    "equal": 0.002380952,
+    "peer": 0.002380952,
+    "near": 0.011904762,
+    "far": 0.014285714,
+    "chosen": 0.014285714,
+    "model": 0.021428571,
+    "shift": 0.011904762,
+    "unconditional": 0.014285714,
+    "ordered": 0.002380952
+   }
+  },
+  "failed": [],
+  "conflicts": 6,
+  "examples": [
+   [
+    "spinach",
+    -1,
+    7,
+    false,
+    {
+     "counts": [
+      2,
+      2
+     ],
+     "schedules": [
+      "0011",
+      "1100"
+     ],
+     "values": [
+      0.8359402078772218,
+      0.7643414661969175
+     ],
+     "changed": [
+      51,
+      78
+     ]
+    }
+   ],
+   [
+    "spinach",
+    -1,
+    7,
+    true,
+    {
+     "counts": [
+      3,
+      1
+     ],
+     "schedules": [
+      "0001",
+      "0010"
+     ],
+     "values": [
+      0.8359402078772218,
+      0.7643414661969175
+     ],
+     "changed": [
+      51,
+      78
+     ]
+    }
+   ],
+   [
+    "Earthquake",
+    1,
+    7,
+    false,
+    {
+     "counts": [
+      2,
+      2
+     ],
+     "schedules": [
+      "0011",
+      "1100"
+     ],
+     "values": [
+      0.0012391573729863693,
+      0.0037174721189591076
+     ],
+     "changed": [
+      172,
+      174
+     ]
+    }
+   ],
+   [
+    "Earthquake",
+    1,
+    7,
+    true,
+    {
+     "counts": [
+      3,
+      1
+     ],
+     "schedules": [
+      "0001",
+      "0100"
+     ],
+     "values": [
+      0.0037174721189591076,
+      0.0012391573729863693
+     ],
+     "changed": [
+      138,
+      174
+     ]
+    }
+   ]
+  ],
+  "refuted_classes": 7
+ }
+}

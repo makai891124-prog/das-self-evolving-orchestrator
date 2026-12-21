@@ -1,0 +1,792 @@
+{
+ "334": {
+  "levels": {
+   "2": {
+    "anchors": 28930,
+    "nonzero": 50400,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 12,
+      "support": 7,
+      "return_paths": 6
+     },
+     {
+      "time": 2,
+      "walks": 166,
+      "support": 54,
+      "return_paths": 42
+     },
+     {
+      "time": 3,
+      "walks": 2524,
+      "support": 274,
+      "return_paths": 324
+     },
+     {
+      "time": 6,
+      "walks": 11839769,
+      "support": 3767,
+      "return_paths": 225564
+     },
+     {
+      "time": 12,
+      "walks": 369128282744329,
+      "support": 4632,
+      "return_paths": 646497860645
+     }
+    ],
+    "escapes": []
+   },
+   "3": {
+    "anchors": 804,
+    "nonzero": 33600,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 168,
+      "support": 159,
+      "return_paths": 4
+     },
+     {
+      "time": 2,
+      "walks": 29436,
+      "support": 6309,
+      "return_paths": 192
+     },
+     {
+      "time": 3,
+      "walks": 5223824,
+      "support": 8400,
+      "return_paths": 10648
+     },
+     {
+      "time": 6,
+      "walks": 29688375908876,
+      "support": 8400,
+      "return_paths": 6140843612
+     },
+     {
+      "time": 12,
+      "walks": 963119320871663738413632888,
+      "support": 8400,
+      "return_paths": 113105793837515776227456
+     }
+    ],
+    "escapes": [
+     {
+      "vertices": [
+       711,
+       5585,
+       5587,
+       4389,
+       6930
+      ],
+      "scores": [
+       277,
+       276,
+       276,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x1008004200080040040240008"
+       ],
+       [
+        "0x42080040021002000404002"
+       ],
+       [
+        "0x4008000402080101020002004"
+       ],
+       [
+        "0x400800a00200400040408100"
+       ]
+      ]
+     },
+     {
+      "vertices": [
+       5589,
+       5377,
+       4389,
+       6930
+      ],
+      "scores": [
+       277,
+       276,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x400100880800400102040008"
+       ],
+       [
+        "0x4008000402080101020002004"
+       ],
+       [
+        "0x400800a00200400040408100"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "twin": 343,
+  "same_scores": 2165
+ },
+ "336": {
+  "levels": {
+   "2": {
+    "anchors": 28930,
+    "nonzero": 50400,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 12,
+      "support": 7,
+      "return_paths": 6
+     },
+     {
+      "time": 2,
+      "walks": 166,
+      "support": 54,
+      "return_paths": 42
+     },
+     {
+      "time": 3,
+      "walks": 2524,
+      "support": 274,
+      "return_paths": 324
+     },
+     {
+      "time": 6,
+      "walks": 11839769,
+      "support": 3767,
+      "return_paths": 225564
+     },
+     {
+      "time": 12,
+      "walks": 369128282744329,
+      "support": 4632,
+      "return_paths": 646497860645
+     }
+    ],
+    "escapes": []
+   },
+   "3": {
+    "anchors": 804,
+    "nonzero": 33600,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 168,
+      "support": 159,
+      "return_paths": 4
+     },
+     {
+      "time": 2,
+      "walks": 29436,
+      "support": 6309,
+      "return_paths": 192
+     },
+     {
+      "time": 3,
+      "walks": 5223824,
+      "support": 8400,
+      "return_paths": 10648
+     },
+     {
+      "time": 6,
+      "walks": 29688375908876,
+      "support": 8400,
+      "return_paths": 6140843612
+     },
+     {
+      "time": 12,
+      "walks": 963119320871663738413632888,
+      "support": 8400,
+      "return_paths": 113105793837515776227456
+     }
+    ],
+    "escapes": [
+     {
+      "vertices": [
+       2035,
+       1997,
+       5405
+      ],
+      "scores": [
+       279,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x4002000402800042004004008"
+       ],
+       [
+        "0x1000180080020100102040002"
+       ]
+      ]
+     },
+     {
+      "vertices": [
+       6106,
+       4057,
+       7295,
+       5405
+      ],
+      "scores": [
+       279,
+       278,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x80400480801001002004008"
+       ],
+       [
+        "0x1000108100040800120002002"
+       ],
+       [
+        "0x4002000440800042000204008"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "twin": 339,
+  "same_scores": 2165
+ },
+ "339": {
+  "twin": 336,
+  "same_scores": 2165,
+  "levels": {
+   "2": {
+    "anchors": 28930,
+    "nonzero": 50400,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 12,
+      "support": 7,
+      "return_paths": 6
+     },
+     {
+      "time": 2,
+      "walks": 166,
+      "support": 54,
+      "return_paths": 42
+     },
+     {
+      "time": 3,
+      "walks": 2524,
+      "support": 274,
+      "return_paths": 324
+     },
+     {
+      "time": 6,
+      "walks": 11839769,
+      "support": 3767,
+      "return_paths": 225564
+     },
+     {
+      "time": 12,
+      "walks": 369128282744329,
+      "support": 4632,
+      "return_paths": 646497860645
+     }
+    ],
+    "escapes": []
+   },
+   "3": {
+    "anchors": 804,
+    "nonzero": 33600,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 168,
+      "support": 159,
+      "return_paths": 4
+     },
+     {
+      "time": 2,
+      "walks": 29436,
+      "support": 6309,
+      "return_paths": 192
+     },
+     {
+      "time": 3,
+      "walks": 5223824,
+      "support": 8400,
+      "return_paths": 10648
+     },
+     {
+      "time": 6,
+      "walks": 29688375908876,
+      "support": 8400,
+      "return_paths": 6140843612
+     },
+     {
+      "time": 12,
+      "walks": 963119320871663738413632888,
+      "support": 8400,
+      "return_paths": 113105793837515776227456
+     }
+    ],
+    "escapes": [
+     {
+      "vertices": [
+       1707,
+       1720,
+       5502,
+       5405
+      ],
+      "scores": [
+       277,
+       276,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x40408080041001020002002",
+        "0x1008000402800100202040004"
+       ],
+       [
+        "0x4000180040080042000204008"
+       ],
+       [
+        "0x80408100040800204000600"
+       ]
+      ]
+     },
+     {
+      "vertices": [
+       6106,
+       1665,
+       1720,
+       5502,
+       5405
+      ],
+      "scores": [
+       277,
+       276,
+       276,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x4002004040020800120000402"
+       ],
+       [
+        "0x1008000402800100202040004"
+       ],
+       [
+        "0x4000180040080042000204008"
+       ],
+       [
+        "0x80408100040800204000600"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "341": {
+  "levels": {
+   "2": {
+    "anchors": 28930,
+    "nonzero": 50400,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 12,
+      "support": 7,
+      "return_paths": 6
+     },
+     {
+      "time": 2,
+      "walks": 166,
+      "support": 54,
+      "return_paths": 42
+     },
+     {
+      "time": 3,
+      "walks": 2524,
+      "support": 274,
+      "return_paths": 324
+     },
+     {
+      "time": 6,
+      "walks": 11839769,
+      "support": 3767,
+      "return_paths": 225564
+     },
+     {
+      "time": 12,
+      "walks": 369128282744329,
+      "support": 4632,
+      "return_paths": 646497860645
+     }
+    ],
+    "escapes": []
+   },
+   "3": {
+    "anchors": 804,
+    "nonzero": 33600,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 168,
+      "support": 159,
+      "return_paths": 4
+     },
+     {
+      "time": 2,
+      "walks": 29436,
+      "support": 6309,
+      "return_paths": 192
+     },
+     {
+      "time": 3,
+      "walks": 5223824,
+      "support": 8400,
+      "return_paths": 10648
+     },
+     {
+      "time": 6,
+      "walks": 29688375908876,
+      "support": 8400,
+      "return_paths": 6140843612
+     },
+     {
+      "time": 12,
+      "walks": 963119320871663738413632888,
+      "support": 8400,
+      "return_paths": 113105793837515776227456
+     }
+    ],
+    "escapes": [
+     {
+      "vertices": [
+       7396,
+       6841,
+       6854
+      ],
+      "scores": [
+       279,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x1000180080020040402040002"
+       ],
+       [
+        "0x48004002081001020002004"
+       ]
+      ]
+     },
+     {
+      "vertices": [
+       7458,
+       4152,
+       4159,
+       6854
+      ],
+      "scores": [
+       279,
+       278,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x200101080801001002004002"
+       ],
+       [
+        "0x44004020402002000202004",
+        "0x4008000440080040420000808"
+       ],
+       [
+        "0x1000180080020100102040002"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "twin": 345,
+  "same_scores": 2165
+ },
+ "343": {
+  "twin": 334,
+  "same_scores": 2165,
+  "levels": {
+   "2": {
+    "anchors": 28930,
+    "nonzero": 50400,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 12,
+      "support": 7,
+      "return_paths": 6
+     },
+     {
+      "time": 2,
+      "walks": 166,
+      "support": 54,
+      "return_paths": 42
+     },
+     {
+      "time": 3,
+      "walks": 2524,
+      "support": 274,
+      "return_paths": 324
+     },
+     {
+      "time": 6,
+      "walks": 11839769,
+      "support": 3767,
+      "return_paths": 225564
+     },
+     {
+      "time": 12,
+      "walks": 369128282744329,
+      "support": 4632,
+      "return_paths": 646497860645
+     }
+    ],
+    "escapes": []
+   },
+   "3": {
+    "anchors": 804,
+    "nonzero": 33600,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 168,
+      "support": 159,
+      "return_paths": 4
+     },
+     {
+      "time": 2,
+      "walks": 29436,
+      "support": 6309,
+      "return_paths": 192
+     },
+     {
+      "time": 3,
+      "walks": 5223824,
+      "support": 8400,
+      "return_paths": 10648
+     },
+     {
+      "time": 6,
+      "walks": 29688375908876,
+      "support": 8400,
+      "return_paths": 6140843612
+     },
+     {
+      "time": 12,
+      "walks": 963119320871663738413632888,
+      "support": 8400,
+      "return_paths": 113105793837515776227456
+     }
+    ],
+    "escapes": [
+     {
+      "vertices": [
+       711,
+       740,
+       6941,
+       6930
+      ],
+      "scores": [
+       279,
+       278,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x40800880801001002004004"
+       ],
+       [
+        "0x402000600200400100240008",
+        "0x4000180040020102000408002"
+       ],
+       [
+        "0x48004002081001020002004"
+       ]
+      ]
+     },
+     {
+      "vertices": [
+       6689,
+       6688,
+       6930
+      ],
+      "scores": [
+       279,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x48004002021001020008004"
+       ],
+       [
+        "0x4002000440800042000204008"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "345": {
+  "twin": 341,
+  "same_scores": 2165,
+  "levels": {
+   "2": {
+    "anchors": 28930,
+    "nonzero": 50400,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 12,
+      "support": 7,
+      "return_paths": 6
+     },
+     {
+      "time": 2,
+      "walks": 166,
+      "support": 54,
+      "return_paths": 42
+     },
+     {
+      "time": 3,
+      "walks": 2524,
+      "support": 274,
+      "return_paths": 324
+     },
+     {
+      "time": 6,
+      "walks": 11839769,
+      "support": 3767,
+      "return_paths": 225564
+     },
+     {
+      "time": 12,
+      "walks": 369128282744329,
+      "support": 4632,
+      "return_paths": 646497860645
+     }
+    ],
+    "escapes": []
+   },
+   "3": {
+    "anchors": 804,
+    "nonzero": 33600,
+    "snapshots": [
+     {
+      "time": 1,
+      "walks": 168,
+      "support": 159,
+      "return_paths": 4
+     },
+     {
+      "time": 2,
+      "walks": 29436,
+      "support": 6309,
+      "return_paths": 192
+     },
+     {
+      "time": 3,
+      "walks": 5223824,
+      "support": 8400,
+      "return_paths": 10648
+     },
+     {
+      "time": 6,
+      "walks": 29688375908876,
+      "support": 8400,
+      "return_paths": 6140843612
+     },
+     {
+      "time": 12,
+      "walks": 963119320871663738413632888,
+      "support": 8400,
+      "return_paths": 113105793837515776227456
+     }
+    ],
+    "escapes": [
+     {
+      "vertices": [
+       6434,
+       8036,
+       8040,
+       6854
+      ],
+      "scores": [
+       277,
+       276,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x204000420801002000204004",
+        "0x4000104080080041020000808"
+       ],
+       [
+        "0x48080040020100102040002"
+       ],
+       [
+        "0x204001020402000400100880"
+       ]
+      ]
+     },
+     {
+      "vertices": [
+       7458,
+       6433,
+       8036,
+       8040,
+       6854
+      ],
+      "scores": [
+       277,
+       276,
+       276,
+       278,
+       285
+      ],
+      "common": [
+       [
+        "0x1002080002400102000102004"
+       ],
+       [
+        "0x4000104080080041020000808"
+       ],
+       [
+        "0x48080040020100102040002"
+       ],
+       [
+        "0x204001020402000400100880"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
