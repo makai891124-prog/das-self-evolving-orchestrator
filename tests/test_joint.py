@@ -1,75 +1,27 @@
-"""Regression checks on the frozen protocol. No external libraries needed."""
-
 import unittest
-from copy import deepcopy
-from proofloop.review39 import ROOT, STUDY, load, review, summarize
+from itertools import product
+from combinatorics.joint import best_triple
+from combinatorics.symbol_cover import score, trades
 
 
-class TestJointActions(unittest.TestCase):
-    @classmethod
-    def setUpClass(cls):
-        cls.data = review()
-
-    def test_full_replay(self):
-        self.assertEqual(load(ROOT / "review39.json"), self.data)
-        for name, n in [("native", 1232), ("mirror", 848)]:
-            group = self.data[name]["overall"]
-            self.assertEqual(group["n"], n)
-            self.assertEqual(group["calls"], 234 * n // 4)
-            self.assertEqual(sum(group["picks"].values()), n)
-            self.assertEqual(
-                sum(group["next"]["information"]), group["menu"]["opportunity"]
-            )
-            self.assertEqual(
-                group["cost"]["improved"],
-                group["cost"]["direct"] + group["cost"]["random"],
-            )
-            for score in group["paired"].values():
-                self.assertEqual(sum(score), n)
-
-    def test_no_promotion(self):
-        self.assertTrue(self.data["route_pass"])
-        self.assertFalse(self.data["solver_pass"])
-        self.assertEqual([k for k, v in self.data["gates"].items() if not v], ["local"])
-        panel = self.data["native"]["overall"]
-        self.assertEqual(panel["paired"]["v37"], [567, 119, 546])
-        self.assertEqual(panel["paired"]["local"], [224, 559, 449])
-        self.assertEqual(panel["menu"]["joint"], 41)
-        self.assertGreater(panel["menu"]["removed"], panel["menu"]["new_points"])
-        self.assertEqual(self.data["mirror"]["overall"]["menu"]["joint"], 6)
-
-    def test_corrupt_records(self):
-        panel = load(STUDY / "bits0.json")["0_0_0"]
-        idx = next(i for i, d in enumerate(panel) if d["next"].get("joint"))
-        for field, name, value in [
-            ("cost", "extra", 55),
-            ("next", "information", 0),
-            ("next", "random_first", 1),
+class JointTest(unittest.TestCase):
+    def test_three_way_against_cartesian_product(self):
+        q = tuple((a + b) % 4 for a in range(4) for b in range(4))
+        base = q, q, q
+        options = [q] + [r[0] for r in trades(base, 0, range(4), -50)]
+        self.assertGreater(len(options), 1)
+        for pools in [
+            (options, options, options),
+            (options, [q], options[:2]),
+            ([q], options[:-1], options),
         ]:
-            bad = deepcopy(panel)
-            bad[idx][field][name] = value
-            with self.assertRaises(AssertionError):
-                summarize(bad)
+            truth = [score(x) for x in product(*pools)]
+            got = best_triple(base, pools)
+            self.assertEqual(got["best"], max(truth))
+            self.assertEqual(score(got["choices"]), max(truth))
+            self.assertEqual(got["count"], truth.count(max(truth)))
 
-    def test_learning_and_intervention(self):
-        checkpoints = load(STUDY / "router.json")
-        self.assertEqual([s["stats"]["n"] for s in checkpoints], [148] * 4)
-        self.assertEqual([s["updates"] for s in checkpoints], [169, 330, 471, 637])
-        self.assertEqual(len(load(STUDY / "space.json")["moves"]), 2)
-        self.assertEqual(len(load(STUDY / "space.json")["sensors"]), 5)
-        for step in range(4):
-            self.assertEqual(sum(self.data["native"]["overall"]["stages"][step]), 1232)
-
-    def test_trust_limits(self):
-        for panel in ("334", "336", "341"):
-            d = load(ROOT.parent / "horizon10" / ("mixed" + panel + ".json"))
-            self.assertEqual(len(set(d["candidates"])), 9)
-            self.assertEqual(
-                [(r["trusted"], r["depth"]) for r in d["results"]], [(1, 6), (2, 5)]
-            )
-            self.assertEqual(len(d["results"][1]["policy"]), 57)
-            for r in d["results"]:
-                self.assertEqual(
-                    sorted(t for h, t, i, _ in r["excluded"] if h == r["depth"] - 1),
-                    sorted(d["candidates"]),
-                )
+    def test_guards_and_duplicates(self):
+        q = (0, 1, 1, 0)
+        self.assertRaises(ValueError, best_triple, (q, q, q), [[], [], [(1, 0, 0, 1)]])
+        self.assertEqual(best_triple((q, q, q), [[q, q], [], []])["count"], 1)
