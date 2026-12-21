@@ -55,7 +55,6 @@ from orchestrator.gap_contour_transfer_engine import (
     seed_historical_contour_ledger,
     verify_ledger_integrity,
 )
-from orchestrator.signature_alignment_v2 import score_and_rank_aligned_shadow
 from orchestrator.goldbach_trajectory_harvester import (
     discover_verified_proofs_root,
     harvest_verified_lean_corpus,
@@ -95,6 +94,10 @@ def compute_daemon_code_fingerprint(orchestrator_root: Path) -> str:
         orchestrator_root / "orchestrator" / "gap_contour_transfer_engine.py",
         orchestrator_root / "orchestrator" / "phase9_cognitive_core_hlora_v5.py",
         orchestrator_root / "orchestrator" / "fast_math_target_scout.py",
+        orchestrator_root / "orchestrator" / "signature_alignment_v2.py",
+        orchestrator_root / "orchestrator" / "cev_v2_skyline_engine.py",
+        orchestrator_root / "orchestrator" / "wavefront_skyline_scheduler.py",
+        orchestrator_root / "orchestrator" / "oma_guard_harness.py",
     )
     for fp in watched:
         h.update(fp.name.encode("utf-8"))
@@ -730,6 +733,8 @@ def run_autonomous_evolution_cycle(
     # Cycle 2 additive shadow ranker (respects EvolutionGovernanceNoGo: active lease selection remains CEV v1)
     shadow_top1 = "error"
     try:
+        from orchestrator.signature_alignment_v2 import score_and_rank_aligned_shadow
+
         cev_v2_shadow = score_and_rank_aligned_shadow(pool, ledger_cards=ledger_cards)
         _atomic_write_json(results_dir / "phase11_cev_v2_shadow_queue.json", cev_v2_shadow)
         shadow_top1 = cev_v2_shadow["ranked_queue"][0]["problem_id"] if cev_v2_shadow["ranked_queue"] else "none"

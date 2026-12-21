@@ -37,6 +37,7 @@ FORBIDDEN_LEAN_TOKENS = (
     "admit",
     "native_decide",
     "ofReduceBool",
+    "ofReduceNat",
     "trustCompiler",
     "unsafe",
     "extern",
@@ -46,8 +47,10 @@ FORBIDDEN_LEAN_TOKENS = (
     "command_elab",
     "term_elab",
     "addDeclCore",
+    "addDeclWithoutChecking",
     "addConstAsync",
     "modifyEnv",
+    "setEnv",
     "elabCommand",
     "initialize",
     "builtin_initialize",
@@ -59,6 +62,14 @@ FORBIDDEN_LEAN_TOKENS = (
     "register_option",
     "register_tactic_extension",
     "register_syntax_attr",
+    "run_tac",
+    "run_meta",
+    "deriving",
+    "notation",
+    "infixl",
+    "infixr",
+    "export",
+    "local",
 )
 
 # Dotted identifier allowing guillemet-quoted and unicode segments (e.g. «_root_».DAS.target)
@@ -71,13 +82,16 @@ _AXIOMS_LINE_RX = re.compile(
 # Non-identifier lookbehind so leading `#` in `#eval` / `#print axioms` matches at BOL / whitespace.
 _PRINT_SPOOF_RX = re.compile(
     r"(?<![A-Za-z0-9_])("
-    r"IO\.println|IO\.eprintln|IO\.print|IO\.getStdout|IO\.getStderr|IO\.FS|IO\.Process|putStrLn|putStr|dbg_trace"
-    r"|#eval|#print\s+axioms"
-    r"|elab_rules|elab|macro_rules|macro|syntax|run_cmd|run_elab"
-    r"|Lean\.logInfo|logInfo|Lean\.logAt|logAt|Lean\.log|MessageLog\.add|MessageLog\.append|messages\.add|addDecl"
+    r"IO\.println|IO\.eprintln|IO\.print|IO\.eprint|IO\.getStdout|IO\.getStderr|IO\.FS|IO\.Process"
+    r"|putStrLn|putStr|dbg_trace|dbgTrace"
+    r"|#eval|#print|#reduce|#check|#exit"
+    r"|elab_rules|elab|macro_rules|macro|syntax|run_cmd|run_elab|run_tac|run_meta"
+    r"|Lean\.logInfo|logInfo|Lean\.logAt|logAt|Lean\.logError|logError|Lean\.logWarning|logWarning|Lean\.log"
+    r"|MessageLog\.add|MessageLog\.append|messages\.add|addDecl|addDeclWithoutChecking|setEnv"
     r"|System\.[A-Za-z0-9_]+"
     r")(?![A-Za-z0-9_])"
 )
+_IMPORT_LINE_RX = re.compile(rf"(?<![A-Za-z0-9_])import(?![A-Za-z0-9_])([^;\n]*)")
 _IMPORT_RX = re.compile(
     rf"(?<![A-Za-z0-9_])import(?:(?:\s+)(?:all|meta|public))*(?:\s+|(?=«))({_DOTTED_IDENT_PAT})"
 )
@@ -102,8 +116,9 @@ def strip_lean_comments_and_strings(source: str, *, strict_eof: bool = False) ->
     # Mode stack:
     #   ("code", 0)            normal Lean code (or inside an interpolation brace)
     #   ("str", 0)             ordinary "..." string
-    #   ("istr", 0)            interpolated s!"..." / f!"..." / m!"..." string
-    #   ("raw", hash_count)    raw string r#*...#"..."#...#
+    #   ("istr", 0)            interpolated <prefix>!"..." (e.g. s!/f!/m!/c!)
+    #   ("raw", hash_count)    raw string r#+...+"..."+#...+ (hash_count >= 1)
+    #   ("guillemet", 0)       opaque Lean 4 guillemet identifier «...»
     modes: List[Tuple[str, int]] = [("code", 0)]
     interp_brace_depth: List[int] = []
 
@@ -118,11 +133,21 @@ def strip_lean_comments_and_strings(source: str, *, strict_eof: bool = False) ->
                 i += 2
             elif ch == "-" and nxt == "/":
                 block_depth -= 1
+                if block_depth == 0:
+                    # Emit a single space on close so `import/-x-/Lean` never merges tokens!
+                    out.append(" ")
                 i += 2
             else:
                 if ch == "\n":
                     out.append("\n")
                 i += 1
+            continue
+
+        if mode == "guillemet":
+            out.append(ch)
+            if ch == "»":
+                modes.pop()
+            i += 1
             continue
 
         if mode == "raw":
@@ -172,35 +197,43 @@ def strip_lean_comments_and_strings(source: str, *, strict_eof: bool = False) ->
             continue
 
         # mode == "code"
-        if ch == "/" and nxt == "-":
+        if ch == "«":
+            modes.append(("guillemet", 0))
+            out.append(ch)
+            i += 1
+        elif ch == "/" and nxt == "-":
             block_depth = 1
             i += 2
         elif ch == "-" and nxt == "-":
             while i < n and source[i] != "\n":
                 i += 1
         elif (
-            ch in ("s", "f", "m")
-            and nxt == "!"
-            and i + 2 < n
-            and source[i + 2] == '"'
+            (ch.isalpha() or ch == "_")
             and (i == 0 or not (source[i - 1].isalnum() or source[i - 1] == "_"))
         ):
-            modes.append(("istr", 0))
-            out.append(" ")
-            i += 3
-        elif ch == "r" and (i == 0 or not (source[i - 1].isalnum() or source[i - 1] == "_")):
-            j = i + 1
-            while j < n and source[j] == "#":
-                j += 1
-            if j < n and source[j] == '"':
-                modes.append(("raw", j - (i + 1)))
-                i = j + 1
+            # Check interpolated string `<ident>!"..."` or raw string `r#+..."...`
+            m_ip = re.match(r"[A-Za-z_][A-Za-z0-9_]*!", source[i:])
+            if m_ip and i + m_ip.end() < n and source[i + m_ip.end()] == '"':
+                modes.append(("istr", 0))
+                out.append(" ")
+                i += m_ip.end() + 1
+            elif ch == "r":
+                j = i + 1
+                while j < n and source[j] == "#":
+                    j += 1
+                if j - (i + 1) >= 1 and j < n and source[j] == '"':
+                    modes.append(("raw", j - (i + 1)))
+                    i = j + 1
+                else:
+                    out.append(ch)
+                    i += 1
             else:
                 out.append(ch)
                 i += 1
         elif ch == "'":
             if i + 2 < n and source[i + 1] == "\\":
-                k = i + 2
+                # Start past the escaped char (e.g. `'\''` skips `\'` so the real closing `'` terminates!)
+                k = i + 3
                 while k < n and source[k] not in ("'", "\n") and k - i <= 10:
                     k += 1
                 if k < n and source[k] == "'":
@@ -265,27 +298,56 @@ def detect_namespace_shadowing(
         target_short.setdefault(t.rsplit(".", 1)[-1], []).append(t)
 
     allowed_norm = {_normalize_ident(a) for a in allowed_imports}
+    if "Cand" in allowed_norm:
+        raise ValueError("'Cand' must never be listed in allowed_imports")
     disallowed_imports: List[str] = []
-    for m_imp in _IMPORT_RX.finditer(cleaned):
-        mod_name = _normalize_ident(m_imp.group(1))
-        if mod_name not in allowed_norm:
+    # Strip guillemet identifiers when finding command keywords so `«import»` never triggers,
+    # while still keeping real `import «Lean»` visible!
+    cleaned_no_guillemet_kw = re.sub(r"«[^»]+»", lambda m: "«" + ("_" * (len(m.group(0)) - 2)) + "»", cleaned)
+    # Match `import` statements including newline-separated `import\n  Foo` and trailing extra tokens!
+    _STRICT_IMPORT_MOD = re.compile(rf"(?<![A-Za-z0-9_])import(?![A-Za-z0-9_])")
+    for m_kw in _STRICT_IMPORT_MOD.finditer(cleaned_no_guillemet_kw):
+        pos = m_kw.end()
+        tail = cleaned[pos:]
+        # Take tokens on same command up to `;` or end of declaration (allow leading newline/spaces before module)
+        m_full = re.match(
+            rf"(?:\s+|(?=«))((?:(?:all|meta|public)\s+)*)({_DOTTED_IDENT_PAT})([ \t]+[^\s;\n]+)?",
+            tail,
+        )
+        if not m_full:
+            disallowed_imports.append("<malformed_import>")
+            continue
+        mods_prefix = (m_full.group(1) or "").strip()
+        mod_name = _normalize_ident(m_full.group(2))
+        extra_tok = (m_full.group(3) or "").strip()
+        if mods_prefix:
+            # Disallow `import all`, `import meta`, `import public` modifiers unconditionally.
+            disallowed_imports.append(f"{mods_prefix} {mod_name}")
+        elif mod_name not in allowed_norm:
             disallowed_imports.append(mod_name)
+        if extra_tok and extra_tok not in ("--",):
+            # Reject multi-module `import Safe Lean` trailing identifiers fail-closed.
+            extra_norm = _normalize_ident(extra_tok)
+            if extra_norm not in allowed_norm:
+                disallowed_imports.append(extra_norm)
+            else:
+                disallowed_imports.append(f"<multi_import:{extra_norm}>")
 
     forbidden_hits: List[str] = []
     spoof_hits: List[str] = []
 
     for tok in FORBIDDEN_LEAN_TOKENS:
-        if re.search(rf"(?<![A-Za-z0-9_]){re.escape(tok)}(?![A-Za-z0-9_])", cleaned):
+        if re.search(rf"(?<![A-Za-z0-9_]){re.escape(tok)}(?![A-Za-z0-9_])", cleaned_no_guillemet_kw):
             forbidden_hits.append(tok)
     if _AXIOM_DECL_RX.search(cleaned):
         forbidden_hits.append("axiom")
     for m in _PRINT_SPOOF_RX.finditer(cleaned):
         spoof_hits.append(m.group(1))
-    # Reject dangerous attributes inside `@[...]`
+    # Reject dangerous attributes inside `@[...]` using strict word boundaries (avoids `@[my_init_tag]` FP)
     for m_attr in _ATTR_RX.finditer(cleaned):
         body = m_attr.group(1)
         if any(
-            k in body
+            re.search(rf"\b{re.escape(k)}\b", body)
             for k in (
                 "command_elab",
                 "command_parser",
@@ -301,18 +363,21 @@ def detect_namespace_shadowing(
             spoof_hits.append(f"@[{body.strip()}]")
 
     # Track scopes accurately:
+    # - Mask `«...»` tokens so `«end»` / `«namespace»` NEVER pop or push scope!
+    # - Split dotted `namespace Foo.Bar` into individual `Foo`, `Bar` entries so `end Bar` pops only `Bar`.
     # - `mutual` NEVER takes a name in Lean 4.
     # - `section` takes an optional identifier strictly on the SAME horizontal line (never `\n theorem`).
-    # - `namespace` allows newlines/comments/guillemets (`namespace\n  DAS`, `namespace«DAS»`).
-    # - `end [ident]` allows newlines/guillemets while excluding declaration/scope keywords.
+    # - Only recognize `namespace`/`section`/`mutual`/`end` in command-start position (BOL or after `;`).
     _KW_GUARD = r"(?!(?:theorem|lemma|def|abbrev|axiom|constant|opaque|inductive|structure|class|instance|private|protected|noncomputable|partial|nonrec|unsafe|namespace|section|mutual|end)\b)"
     token_rx = re.compile(
         r"@\[[^\]]*\]"
-        + rf"|(?<![A-Za-z0-9_])namespace(?![A-Za-z0-9_])(?:\s+|(?=«))({_DOTTED_IDENT_PAT})"
-        + rf"|(?<![A-Za-z0-9_])section(?![A-Za-z0-9_])(?:[ \t]+{_KW_GUARD}({_DOTTED_IDENT_PAT}))?"
-        + r"|(?<![A-Za-z0-9_])mutual(?![A-Za-z0-9_])"
-        + rf"|(?<![A-Za-z0-9_])end(?![A-Za-z0-9_])(?:(?:\s+|(?=«)){_KW_GUARD}({_DOTTED_IDENT_PAT}))?"
-        + rf"|(?<![A-Za-z0-9_])(?:theorem|lemma|def|abbrev|axiom|constant|opaque|inductive|structure|class|instance)(?![A-Za-z0-9_])(?:\s+|(?=«))({_DOTTED_IDENT_PAT})"
+        + r"|«[^»]+»"
+        + rf"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])namespace(?![A-Za-z0-9_])(?:\s+|(?=«))({_DOTTED_IDENT_PAT})"
+        + rf"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])section(?![A-Za-z0-9_])(?:[ \t]+{_KW_GUARD}({_DOTTED_IDENT_PAT}))?"
+        + r"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])mutual(?![A-Za-z0-9_])"
+        + rf"|(?:^|(?<=;))[ \t]*(?<![A-Za-z0-9_])end(?![A-Za-z0-9_])(?:(?:\s+|(?=«)){_KW_GUARD}({_DOTTED_IDENT_PAT}))?"
+        + rf"|(?<![A-Za-z0-9_])(?:theorem|lemma|def|abbrev|axiom|constant|opaque|inductive|structure|class|instance)(?![A-Za-z0-9_])(?:\s+|(?=«))({_DOTTED_IDENT_PAT})",
+        re.MULTILINE,
     )
 
     scope_stack: List[Tuple[str, Optional[str]]] = []
@@ -323,14 +388,15 @@ def detect_namespace_shadowing(
 
     for m in token_rx.finditer(cleaned):
         frag = m.group(0).strip()
-        if frag.startswith("@["):
+        if frag.startswith("@[") or frag.startswith("«"):
             continue
         lineno = cleaned.count("\n", 0, m.start()) + 1
         m_head = re.match(r"[a-z]+", frag)
         head = m_head.group(0) if m_head else ""
         if head == "namespace":
             ns_name = _normalize_ident(m.group(1))
-            scope_stack.append(("namespace", ns_name))
+            for seg in [s for s in ns_name.split(".") if s]:
+                scope_stack.append(("namespace", seg))
         elif head == "section":
             sec_name = _normalize_ident(m.group(2)) if m.group(2) else None
             scope_stack.append(("section", sec_name))
@@ -397,8 +463,10 @@ def generate_nonce_audit_snippet(
     normalized: List[str] = []
     for raw in theorem_fq_names:
         name = raw.removeprefix("_root_.")
-        if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_.]*", name):
+        if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)*", name):
             raise ValueError(f"Invalid Lean theorem name {raw!r}")
+        if "_root_" in name.split("."):
+            raise ValueError(f"Disallowed '_root_' segment in theorem name {raw!r}")
         normalized.append(name)
         lines.append(f"#print axioms _root_.{name}")
     return {"nonce": tok, "targets": normalized, "snippet": "\n".join(lines) + "\n"}
@@ -412,7 +480,25 @@ def parse_nonce_guarded_axioms(
     require_zero_axioms: bool = True,
 ) -> Dict[str, Any]:
     """Parse `#print axioms` strictly AFTER the exact standalone `nonce` line."""
-    raw_lines = stdout_text.splitlines()
+    if not expected_targets:
+        return {
+            "passed": False,
+            "error": "expected_targets must be non-empty",
+            "axioms_by_target": {},
+            "duplicate_targets": [],
+            "sorry_warnings": [],
+            "spoofed_lines_ignored": 0,
+        }
+    if any(ch in stdout_text for ch in ("\u2028", "\u2029", "\x85", "\x0c", "\x0b")):
+        return {
+            "passed": False,
+            "error": "Disallowed control/Unicode line separator detected in verifier output",
+            "axioms_by_target": {},
+            "duplicate_targets": [],
+            "sorry_warnings": [],
+            "spoofed_lines_ignored": 0,
+        }
+    raw_lines = re.split(r"\r?\n", stdout_text)
     nonce_positions = [idx for idx, ln in enumerate(raw_lines) if ln == nonce]
     if len(nonce_positions) != 1:
         return {
@@ -492,6 +578,71 @@ def parse_nonce_guarded_axioms(
     }
 
 
+def _sanitized_lean_env(td_path: Path, *, include_td_in_lean_path: bool) -> Dict[str, str]:
+    """Build a minimal environment omitting secrets/tokens and untrusted inherited LEAN_PATH."""
+    keep_keys = (
+        "PATH",
+        "SYSTEMROOT",
+        "WINDIR",
+        "COMSPEC",
+        "TEMP",
+        "TMP",
+        "TMPDIR",
+        "HOME",
+        "USERPROFILE",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "ELAN_HOME",
+        "LANG",
+        "LC_ALL",
+    )
+    env: Dict[str, str] = {}
+    for k in keep_keys:
+        if k in os.environ:
+            env[k] = os.environ[k]
+    if include_td_in_lean_path:
+        env["LEAN_PATH"] = str(td_path)
+    return env
+
+
+def _run_lean_bounded(cmd: List[str], *, cwd: Path, env: Dict[str, str], timeout_s: float) -> Tuple[int, str, str]:
+    """Execute Lean subprocess and terminate its process group on timeout."""
+    import signal
+
+    kwargs: Dict[str, Any] = dict(
+        cwd=str(cwd),
+        env=env,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+    if os.name == "nt":
+        kwargs["creationflags"] = getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
+    else:
+        kwargs["start_new_session"] = True
+    proc = subprocess.Popen(cmd, **kwargs)
+    try:
+        out, err = proc.communicate(timeout=timeout_s)
+        return int(proc.returncode), out or "", err or ""
+    except subprocess.TimeoutExpired:
+        try:
+            if os.name == "nt":
+                subprocess.run(
+                    ["taskkill", "/F", "/T", "/PID", str(proc.pid)],
+                    capture_output=True,
+                    timeout=5,
+                    check=False,
+                )
+            else:
+                os.killpg(os.getpgid(proc.pid), signal.SIGKILL)
+        except Exception:
+            proc.kill()
+        out, err = proc.communicate()
+        raise subprocess.TimeoutExpired(cmd=cmd, timeout=timeout_s, output=out, stderr=err)
+
+
 def verify_lean_source_nonce_guarded(
     lean_source: str,
     theorem_fq_names: Sequence[str],
@@ -503,6 +654,8 @@ def verify_lean_source_nonce_guarded(
     timeout_s: float = 60.0,
 ) -> Dict[str, Any]:
     """Static allowlist guard + separate-module `Cand.olean` compilation + trusted nonce audit."""
+    if any(_normalize_ident(a) == "Cand" for a in allowed_imports):
+        raise ValueError("'Cand' must never be listed in allowed_imports")
     static = detect_namespace_shadowing(
         lean_source,
         upstream_targets,
@@ -515,68 +668,75 @@ def verify_lean_source_nonce_guarded(
     with tempfile.TemporaryDirectory() as td:
         td_path = Path(td)
         cand_file = td_path / "Cand.lean"
-        cand_olean = td_path / "Cand.olean"
         driver_file = td_path / "AuditDriver.lean"
         cand_file.write_text(lean_source.rstrip() + "\n", encoding="utf-8")
         driver_file.write_text("import Cand\n\n" + audit["snippet"], encoding="utf-8")
 
-        env = dict(os.environ)
-        prev_lp = env.get("LEAN_PATH", "")
-        env["LEAN_PATH"] = f"{td_path}{os.pathsep}{prev_lp}" if prev_lp else str(td_path)
+        cand_env = _sanitized_lean_env(td_path, include_td_in_lean_path=bool(allowed_imports))
+        drv_env = _sanitized_lean_env(td_path, include_td_in_lean_path=True)
 
-        p_cand = subprocess.run(
+        cand_rc, cand_out, cand_err = _run_lean_bounded(
             [lean_bin, "-o", "Cand.olean", "Cand.lean"],
-            capture_output=True,
-            text=True,
-            timeout=timeout_s,
-            check=False,
-            cwd=str(td_path),
-            env=env,
+            cwd=td_path,
+            env=cand_env,
+            timeout_s=timeout_s,
         )
-        if p_cand.returncode != 0:
+        if cand_rc != 0:
             return {
                 "passed": False,
                 "stage": "lean_compile",
-                "returncode": p_cand.returncode,
-                "stdout": p_cand.stdout[:2000],
-                "stderr": p_cand.stderr[:2000],
+                "returncode": cand_rc,
+                "stdout": cand_out[:2000],
+                "stderr": cand_err[:2000],
                 "static": static,
             }
-        # Reject any sorry warning emitted during candidate compilation too.
+        # Reject any sorry warning emitted during candidate compilation across BOTH stdout and stderr.
+        cand_combined = cand_out + "\n" + cand_err
         cand_sorry = (
-            "uses 'sorry'" in p_cand.stdout
-            or "uses `sorry`" in p_cand.stdout
-            or "declaration uses sorry" in p_cand.stdout
+            "uses 'sorry'" in cand_combined
+            or "uses `sorry`" in cand_combined
+            or "declaration uses sorry" in cand_combined
         )
         if cand_sorry:
             return {
                 "passed": False,
                 "stage": "candidate_sorry_warning",
-                "stdout": p_cand.stdout[:2000],
+                "stdout": cand_out[:2000],
+                "stderr": cand_err[:2000],
                 "static": static,
             }
 
-        p_drv = subprocess.run(
+        drv_rc, drv_out, drv_err = _run_lean_bounded(
             [lean_bin, "AuditDriver.lean"],
-            capture_output=True,
-            text=True,
-            timeout=timeout_s,
-            check=False,
-            cwd=str(td_path),
-            env=env,
+            cwd=td_path,
+            env=drv_env,
+            timeout_s=timeout_s,
         )
-        if p_drv.returncode != 0:
+        if drv_rc != 0:
             return {
                 "passed": False,
                 "stage": "driver_compile",
-                "returncode": p_drv.returncode,
-                "stdout": p_drv.stdout[:2000],
-                "stderr": p_drv.stderr[:2000],
+                "returncode": drv_rc,
+                "stdout": drv_out[:2000],
+                "stderr": drv_err[:2000],
                 "static": static,
             }
 
+    if (
+        "uses 'sorry'" in drv_err
+        or "uses `sorry`" in drv_err
+        or "declaration uses sorry" in drv_err
+    ):
+        return {
+            "passed": False,
+            "stage": "driver_sorry_warning",
+            "stdout": drv_out[:2000],
+            "stderr": drv_err[:2000],
+            "static": static,
+        }
+
     parsed = parse_nonce_guarded_axioms(
-        p_drv.stdout,
+        drv_out,
         audit["nonce"],
         audit["targets"],
         require_zero_axioms=require_zero_axioms,

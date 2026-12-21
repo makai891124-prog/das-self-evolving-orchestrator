@@ -281,6 +281,131 @@ class TestPhase11Cycle2(unittest.TestCase):
             self.assertFalse(detect_namespace_shadowing(bad_ns3, ["DAS.target"])["clean"], bad_ns3)
         self.assertFalse(detect_namespace_shadowing("builtin_initialize x := pure ()\n", [])["clean"])
 
+    def test_cross_review_oma_guard_cev_and_wavefront_regressions(self) -> None:
+        # 1. Guillemet-identifier lexer desync bypasses MUST fail closed
+        for guillemet_attack in (
+            'def «/-» := 0\naxiom bad : False\nsorry\ndef «-/» := 0\n',
+            'def «"» := 0\naxiom bad : False\nsorry\ndef «"» := 0\n',
+            'def «--» := 0; #eval IO.println "x"\n',
+        ):
+            self.assertFalse(detect_namespace_shadowing(guillemet_attack, [])["clean"], guillemet_attack)
+
+        # 2. Block-comment token-merging bypasses MUST preserve whitespace separation
+        for merge_attack in (
+            "import/-x-/Lean\n",
+            "public/-x-/meta/-x-/import/-x-/Lean\n",
+            "axiom/-x-/bad : False\n",
+            "#print/-x-/axioms DAS.target\n",
+            "theorem/-x-/DAS.target : True := trivial\n",
+            "namespace/-x-/DAS\ntheorem target : True := trivial\nend DAS\n",
+        ):
+            self.assertFalse(detect_namespace_shadowing(merge_attack, ["DAS.target"])["clean"], merge_attack)
+
+        # 3. Multi-module import & import modifiers MUST be rejected even with non-empty allowlist
+        self.assertFalse(detect_namespace_shadowing("import Safe Lean\n", [], allowed_imports=("Safe",))["clean"])
+        self.assertFalse(detect_namespace_shadowing("import all Safe\n", [], allowed_imports=("Safe",))["clean"])
+        with self.assertRaises(ValueError):
+            detect_namespace_shadowing("theorem ok : True := trivial\n", [], allowed_imports=("Cand",))
+
+        # 4. «end» token must NOT pop namespace stack; dotted namespace splits properly
+        g_end = "namespace DAS\ndef x := «end»\ntheorem target : True := trivial\nend DAS\n"
+        self.assertFalse(detect_namespace_shadowing(g_end, ["DAS.target"])["clean"])
+        dotted_ns = "namespace A.B\nend B\ntheorem target : True := trivial\nend A\n"
+        self.assertFalse(detect_namespace_shadowing(dotted_ns, ["A.target"])["clean"])
+
+        # 5. Interpolated prefix c!"{sorry}", escaped char literal, raw 0-hash, new primitives, @[my_init_tag]
+        from orchestrator.oma_guard_harness import strip_lean_comments_and_strings
+
+        self.assertFalse(detect_namespace_shadowing('def s := c!"{sorry}"\n', [])["clean"])
+        self.assertEqual(
+            strip_lean_comments_and_strings("def a := ['\\'', '\"', '\\'']\n"),
+            "def a := [' ', ' ', ' ']\n",
+        )
+        self.assertFalse(
+            detect_namespace_shadowing("def a := ['\\'', '\"', '\\'']\naxiom bad : False\n", [])["clean"]
+        )
+        # 0-hash r"\" must NOT act as raw string hiding the subsequent axiom
+        self.assertFalse(
+            detect_namespace_shadowing('def r := id; def s := r"\\" ; def u := " ; axiom bad : False -- "\n', [])["clean"]
+        )
+        self.assertFalse(detect_namespace_shadowing("run_tac pure ()\n", [])["clean"])
+        self.assertTrue(detect_namespace_shadowing("@[my_init_tag]\ntheorem ok : True := trivial\n", [])["clean"])
+
+        # 6. Nonce parser rejects Unicode line separators, empty targets, malformed theorem names
+        nonce = "DAS_AUDIT_NL"
+        self.assertFalse(parse_nonce_guarded_axioms(f"{nonce}\u2028't' does not depend on any axioms", nonce, ["t"])["passed"])
+        self.assertFalse(parse_nonce_guarded_axioms(f"{nonce}\n", nonce, [])["passed"])
+        for bad_name in ("foo..bar", "foo.", "A._root_.B"):
+            with self.assertRaises(ValueError):
+                generate_nonce_audit_snippet([bad_name])
+
+        # 7. CEV v2 hardening: bool config, active_axes, closure_modules float, ledger-present >1024, oracle_bw, top_k
+        from orchestrator.cev_v2_skyline_engine import (
+            _cosine,
+            _summarize_top_k,
+            capture_and_rank_cev_v2,
+            compute_peak_field_state,
+            score_problem_cev_v2,
+        )
+
+        with self.assertRaises(ValueError):
+            CEVv2Config(skyline_weight=True)  # type: ignore[arg-type]
+        with self.assertRaises(ValueError):
+            compute_peak_field_state(
+                [{"problem_id": "p", "outcome": "PROVED", "active_axes": "D1", "signature_vector": [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}]
+            )
+        self.assertAlmostEqual(_cosine([1e200, 0.0], [1e200, 0.0]), 1.0, places=12)
+        with self.assertRaises(ValueError):
+            score_problem_cev_v2({"problem_id": "c", "closure_modules": -0.5}, ledger_cards=[])  # type: ignore[arg-type]
+        with self.assertRaises(ValueError):
+            score_problem_cev_v2({"problem_id": "c", "closure_modules": 1024.9}, ledger_cards=[])  # type: ignore[arg-type]
+        r_huge_cl = score_problem_cev_v2(
+            {"problem_id": "part1", "closure_modules": 5000, "active_claims": 1},
+            ledger_cards=[
+                {
+                    "problem_id": "part1",
+                    "outcome": "PARTIAL_CONTOUR",
+                    "obstruction_class": "MODEL_TACTIC_GAP",
+                    "signature_vector": [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                }
+            ],
+        )
+        self.assertGreaterEqual(r_huge_cl["components"]["exact_penalty"], 0.70)
+        self.assertLessEqual(r_huge_cl["components"]["oracle_bandwidth"], 0.05)
+        with self.assertRaises(ValueError):
+            capture_and_rank_cev_v2([{"problem_id": "a"}], top_k=-1)
+        # Symmetric alias counting in _summarize_top_k
+        st_a = compute_peak_field_state([])
+        sum_a = _summarize_top_k(
+            [{"problem_id": "PHYS-P9-01", "domain": "physics", "geometry": {"nearest_wall_dist_7d": 1.0, "nearest_proved_dist_7d": 1.0}}],
+            1,
+            st_a,
+            [{"problem_id": "physlib-issue-1893-poisson-bracket-jacobi", "outcome": "PROVED"}],
+            {},
+        )
+        self.assertEqual(sum_a["exact_proved_stalls"], 1)
+
+        # 8. Wavefront oversized node, bool/float sizes, string deps, negative micro_root_bytes
+        with self.assertRaises(ValueError):
+            wavefront_skyline_pack({"a": [], "b": ["a"]}, {"a": 5000, "b": 100}, max_chunk_bytes=1000)
+        with self.assertRaises(ValueError):
+            naive_lex_topo_pack({"a": []}, {"a": 5000}, max_chunk_bytes=1000)
+        with self.assertRaises(ValueError):
+            wavefront_skyline_pack({"a": "bc"}, {"a": 10})  # type: ignore[dict-item]
+        with self.assertRaises(ValueError):
+            wavefront_skyline_pack({"a": []}, {"a": True})  # type: ignore[dict-item]
+        with self.assertRaises(ValueError):
+            wavefront_skyline_pack({"a": []}, {"a": 10}, micro_root_bytes=-1)
+
+        # 9. Daemon fingerprint includes Cycle 2 shadow modules
+        from orchestrator.autonomous_master_daemon import compute_daemon_code_fingerprint
+        import inspect, orchestrator.autonomous_master_daemon as amd
+
+        fp_src = inspect.getsource(compute_daemon_code_fingerprint)
+        for mod_name in ("signature_alignment_v2.py", "cev_v2_skyline_engine.py", "wavefront_skyline_scheduler.py", "oma_guard_harness.py"):
+            self.assertIn(mod_name, fp_src)
+        self.assertNotIn("from orchestrator.signature_alignment_v2 import", inspect.getsource(amd)[:3000])
+
 
 if __name__ == "__main__":
     unittest.main()
