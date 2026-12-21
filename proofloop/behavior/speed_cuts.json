@@ -1,0 +1,90 @@
+{
+ "6_halton": {
+  "direct": {
+   "n": 44,
+   "calls": 481,
+   "steps": 996
+  },
+  "effect": {
+   "n": 44,
+   "calls": 274,
+   "steps": 996
+  },
+  "raw_suffix": {
+   "n": 44,
+   "calls": 481,
+   "steps": 530
+  },
+  "generated": {
+   "n": 44,
+   "calls": 274,
+   "steps": 208
+  }
+ },
+ "6_random": {
+  "direct": {
+   "n": 42,
+   "calls": 456,
+   "steps": 992
+  },
+  "effect": {
+   "n": 42,
+   "calls": 261,
+   "steps": 992
+  },
+  "raw_suffix": {
+   "n": 42,
+   "calls": 456,
+   "steps": 526
+  },
+  "generated": {
+   "n": 42,
+   "calls": 261,
+   "steps": 208
+  }
+ },
+ "7_halton": {
+  "direct": {
+   "n": 47,
+   "calls": 561,
+   "steps": 1334
+  },
+  "effect": {
+   "n": 47,
+   "calls": 289,
+   "steps": 1334
+  },
+  "raw_suffix": {
+   "n": 47,
+   "calls": 561,
+   "steps": 674
+  },
+  "generated": {
+   "n": 47,
+   "calls": 289,
+   "steps": 238
+  }
+ },
+ "7_random": {
+  "direct": {
+   "n": 45,
+   "calls": 545,
+   "steps": 1278
+  },
+  "effect": {
+   "n": 45,
+   "calls": 284,
+   "steps": 1278
+  },
+  "raw_suffix": {
+   "n": 45,
+   "calls": 545,
+   "steps": 648
+  },
+  "generated": {
+   "n": 45,
+   "calls": 284,
+   "steps": 234
+  }
+ }
+}

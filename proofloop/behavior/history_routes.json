@@ -1,0 +1,558 @@
+{
+ "0_halton": {
+  "stats": {
+   "n": 57,
+   "raw": 4290,
+   "tie": 19,
+   "first5": 15,
+   "first8": 15,
+   "same": 10,
+   "active": 0,
+   "same_best": 10,
+   "same_order": 30,
+   "swap": 0,
+   "no_shared_best": 8,
+   "direct": 525,
+   "direct_wrong": 0,
+   "reverse": 498,
+   "reverse_wrong": 0,
+   "key_only": 525,
+   "key_only_wrong": 0,
+   "order_only": 482,
+   "order_only_wrong": 0,
+   "learned": 482,
+   "learned_wrong": 0,
+   "adapter": 482,
+   "adapter_wrong": 0,
+   "short": 462,
+   "short_wrong": 0,
+   "full": 1361,
+   "full_wrong": 0,
+   "extended": 7,
+   "extension_calls": 324,
+   "revoked": 0
+  },
+  "patterns": {
+   "32767": 38,
+   "1024": 2,
+   "1538": 2,
+   "0": 10,
+   "1026": 1,
+   "2096": 1,
+   "2048": 1,
+   "24576": 1,
+   "256": 1
+  },
+  "examples": {
+   "default_break": {
+    "case": [
+     "ch130",
+     0,
+     0,
+     2
+    ],
+    "step": 2,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   }
+  }
+ },
+ "0_random": {
+  "stats": {
+   "n": 62,
+   "raw": 4500,
+   "tie": 21,
+   "first5": 17,
+   "first8": 17,
+   "same": 12,
+   "active": 0,
+   "same_best": 12,
+   "same_order": 35,
+   "swap": 0,
+   "no_shared_best": 6,
+   "direct": 566,
+   "direct_wrong": 0,
+   "reverse": 551,
+   "reverse_wrong": 0,
+   "key_only": 566,
+   "key_only_wrong": 0,
+   "order_only": 523,
+   "order_only_wrong": 0,
+   "learned": 523,
+   "learned_wrong": 0,
+   "adapter": 523,
+   "adapter_wrong": 0,
+   "short": 499,
+   "short_wrong": 0,
+   "full": 1454,
+   "full_wrong": 0,
+   "extended": 7,
+   "extension_calls": 324,
+   "revoked": 0
+  },
+  "patterns": {
+   "32767": 40,
+   "1024": 2,
+   "1538": 2,
+   "0": 12,
+   "1026": 1,
+   "48": 1,
+   "32735": 1,
+   "2048": 1,
+   "24576": 1,
+   "256": 1
+  },
+  "examples": {
+   "default_break": {
+    "case": [
+     "ch130",
+     0,
+     0,
+     2
+    ],
+    "step": 2,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   }
+  }
+ },
+ "1_halton": {
+  "stats": {
+   "n": 49,
+   "raw": 3930,
+   "tie": 17,
+   "first5": 11,
+   "first8": 8,
+   "same": 2,
+   "active": 0,
+   "same_best": 2,
+   "same_order": 13,
+   "swap": 0,
+   "no_shared_best": 11,
+   "direct": 427,
+   "direct_wrong": 0,
+   "reverse": 455,
+   "reverse_wrong": 0,
+   "key_only": 427,
+   "key_only_wrong": 0,
+   "order_only": 397,
+   "order_only_wrong": 0,
+   "learned": 397,
+   "learned_wrong": 0,
+   "adapter": 396,
+   "adapter_wrong": 0,
+   "short": 390,
+   "short_wrong": 1,
+   "full": 1232,
+   "full_wrong": 0,
+   "extended": 2,
+   "extension_calls": 108,
+   "revoked": 0
+  },
+  "patterns": {
+   "24576": 1,
+   "27680": 1,
+   "32767": 26,
+   "3848": 1,
+   "29952": 1,
+   "0": 2,
+   "256": 1,
+   "264": 2,
+   "479": 2,
+   "32": 2,
+   "197": 1,
+   "4402": 1,
+   "453": 1,
+   "4096": 2,
+   "1485": 2,
+   "16": 1,
+   "28200": 1,
+   "3584": 1
+  },
+  "examples": {
+   "default_break": {
+    "case": [
+     "ch130",
+     0,
+     0,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "short_wrong": {
+    "case": [
+     "kroB150",
+     0,
+     0,
+     1
+    ],
+    "step": 1,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": false
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   }
+  }
+ },
+ "1_random": {
+  "stats": {
+   "n": 51,
+   "raw": 4020,
+   "tie": 17,
+   "first5": 12,
+   "first8": 9,
+   "same": 2,
+   "active": 0,
+   "same_best": 2,
+   "same_order": 14,
+   "swap": 0,
+   "no_shared_best": 13,
+   "direct": 433,
+   "direct_wrong": 0,
+   "reverse": 465,
+   "reverse_wrong": 0,
+   "key_only": 433,
+   "key_only_wrong": 0,
+   "order_only": 403,
+   "order_only_wrong": 0,
+   "learned": 403,
+   "learned_wrong": 0,
+   "adapter": 402,
+   "adapter_wrong": 0,
+   "short": 396,
+   "short_wrong": 1,
+   "full": 1285,
+   "full_wrong": 0,
+   "extended": 2,
+   "extension_calls": 108,
+   "revoked": 0
+  },
+  "patterns": {
+   "24576": 1,
+   "27680": 1,
+   "32767": 28,
+   "3608": 1,
+   "29952": 1,
+   "0": 2,
+   "256": 1,
+   "264": 2,
+   "479": 2,
+   "32": 2,
+   "197": 1,
+   "4402": 1,
+   "453": 1,
+   "4096": 2,
+   "1485": 2,
+   "16": 1,
+   "3584": 2
+  },
+  "examples": {
+   "default_break": {
+    "case": [
+     "ch130",
+     0,
+     0,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "short_wrong": {
+    "case": [
+     "kroB150",
+     0,
+     0,
+     1
+    ],
+    "step": 1,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": false
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   }
+  }
+ }
+}

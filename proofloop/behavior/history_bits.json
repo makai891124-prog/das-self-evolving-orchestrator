@@ -1,0 +1,518 @@
+{
+ "0_halton": {
+  "stats": {
+   "n": 206,
+   "raw": 16380,
+   "tie": 103,
+   "first5": 101,
+   "first8": 101,
+   "same": 101,
+   "active": 52,
+   "same_best": 167,
+   "same_order": 190,
+   "swap": 0,
+   "no_shared_best": 0,
+   "direct": 2319,
+   "direct_wrong": 0,
+   "reverse": 2338,
+   "reverse_wrong": 0,
+   "key_only": 1266,
+   "key_only_wrong": 0,
+   "order_only": 2318,
+   "order_only_wrong": 0,
+   "learned": 1266,
+   "learned_wrong": 0,
+   "adapter": 1266,
+   "adapter_wrong": 0,
+   "short": 1266,
+   "short_wrong": 0,
+   "full": 3656,
+   "full_wrong": 0,
+   "extended": 92,
+   "extension_calls": 4320,
+   "revoked": 0
+  },
+  "patterns": {
+   "32751": 65,
+   "0": 101,
+   "32767": 38,
+   "16": 2
+  },
+  "examples": {
+   "active": {
+    "case": [
+     "1",
+     0,
+     1,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "default_break": {
+    "case": [
+     "18",
+     0,
+     0,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   }
+  }
+ },
+ "0_random": {
+  "stats": {
+   "n": 207,
+   "raw": 16440,
+   "tie": 102,
+   "first5": 100,
+   "first8": 100,
+   "same": 100,
+   "active": 48,
+   "same_best": 171,
+   "same_order": 193,
+   "swap": 0,
+   "no_shared_best": 0,
+   "direct": 2291,
+   "direct_wrong": 0,
+   "reverse": 2310,
+   "reverse_wrong": 0,
+   "key_only": 1255,
+   "key_only_wrong": 0,
+   "order_only": 2290,
+   "order_only_wrong": 0,
+   "learned": 1255,
+   "learned_wrong": 0,
+   "adapter": 1255,
+   "adapter_wrong": 0,
+   "short": 1255,
+   "short_wrong": 0,
+   "full": 3652,
+   "full_wrong": 0,
+   "extended": 91,
+   "extension_calls": 4194,
+   "revoked": 0
+  },
+  "patterns": {
+   "32751": 70,
+   "0": 100,
+   "32767": 35,
+   "16": 2
+  },
+  "examples": {
+   "active": {
+    "case": [
+     "1",
+     0,
+     1,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "default_break": {
+    "case": [
+     "18",
+     0,
+     0,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   }
+  }
+ },
+ "1_halton": {
+  "stats": {
+   "n": 218,
+   "raw": 16950,
+   "tie": 107,
+   "first5": 107,
+   "first8": 107,
+   "same": 107,
+   "active": 49,
+   "same_best": 172,
+   "same_order": 203,
+   "swap": 0,
+   "no_shared_best": 0,
+   "direct": 2391,
+   "direct_wrong": 0,
+   "reverse": 2391,
+   "reverse_wrong": 0,
+   "key_only": 1291,
+   "key_only_wrong": 0,
+   "order_only": 2391,
+   "order_only_wrong": 0,
+   "learned": 1291,
+   "learned_wrong": 0,
+   "adapter": 1291,
+   "adapter_wrong": 0,
+   "short": 1291,
+   "short_wrong": 0,
+   "full": 3799,
+   "full_wrong": 0,
+   "extended": 94,
+   "extension_calls": 4374,
+   "revoked": 0
+  },
+  "patterns": {
+   "32751": 67,
+   "0": 107,
+   "32767": 44
+  },
+  "examples": {
+   "active": {
+    "case": [
+     "2",
+     1,
+     1,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   }
+  }
+ },
+ "1_random": {
+  "stats": {
+   "n": 214,
+   "raw": 16770,
+   "tie": 102,
+   "first5": 102,
+   "first8": 102,
+   "same": 102,
+   "active": 44,
+   "same_best": 172,
+   "same_order": 200,
+   "swap": 0,
+   "no_shared_best": 0,
+   "direct": 2311,
+   "direct_wrong": 0,
+   "reverse": 2311,
+   "reverse_wrong": 0,
+   "key_only": 1264,
+   "key_only_wrong": 0,
+   "order_only": 2311,
+   "order_only_wrong": 0,
+   "learned": 1264,
+   "learned_wrong": 0,
+   "adapter": 1264,
+   "adapter_wrong": 0,
+   "short": 1264,
+   "short_wrong": 0,
+   "full": 3739,
+   "full_wrong": 0,
+   "extended": 89,
+   "extension_calls": 4104,
+   "revoked": 0
+  },
+  "patterns": {
+   "32751": 72,
+   "0": 102,
+   "32767": 40
+  },
+  "examples": {
+   "active": {
+    "case": [
+     "2",
+     0,
+     0,
+     0
+    ],
+    "step": 0,
+    "ranks": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "votes": {
+   "short": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "learned": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   },
+   "direct": {
+    "grade1": false,
+    "grade2": false,
+    "grade3": false,
+    "grade4": false
+   },
+   "key_only": {
+    "grade1": true,
+    "grade2": true,
+    "grade3": false,
+    "grade4": true
+   }
+  }
+ }
+}

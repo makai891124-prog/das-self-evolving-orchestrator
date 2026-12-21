@@ -1,0 +1,74 @@
+{
+ "0_halton": {
+  "stats": {
+   "states": 106,
+   "edges": 1590,
+   "n": 20,
+   "words": 44820,
+   "projected": 119,
+   "memo": 689,
+   "classes": 50,
+   "same": 20,
+   "active": 0,
+   "length": 50,
+   "depth_1": 3,
+   "depth_2": 4,
+   "depth_3": 13
+  },
+  "counterexamples": []
+ },
+ "0_random": {
+  "stats": {
+   "states": 124,
+   "edges": 1860,
+   "n": 23,
+   "words": 51795,
+   "projected": 139,
+   "memo": 806,
+   "classes": 58,
+   "same": 23,
+   "active": 0,
+   "length": 58,
+   "depth_1": 3,
+   "depth_2": 5,
+   "depth_3": 15
+  },
+  "counterexamples": []
+ },
+ "1_halton": {
+  "stats": {
+   "states": 92,
+   "edges": 1380,
+   "n": 20,
+   "words": 31590,
+   "projected": 101,
+   "memo": 596,
+   "classes": 43,
+   "same": 20,
+   "active": 0,
+   "length": 43,
+   "depth_2": 5,
+   "depth_3": 9,
+   "depth_1": 6
+  },
+  "counterexamples": []
+ },
+ "1_random": {
+  "stats": {
+   "states": 110,
+   "edges": 1650,
+   "n": 23,
+   "words": 38565,
+   "projected": 121,
+   "memo": 705,
+   "classes": 51,
+   "same": 23,
+   "active": 0,
+   "length": 51,
+   "depth_2": 6,
+   "depth_3": 11,
+   "depth_1": 6
+  },
+  "counterexamples": []
+ }
+}

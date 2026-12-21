@@ -1,0 +1,174 @@
+name: Audit learned behavior, exhaustive continuations and four-way conflicts
+on:
+  push:
+    branches: [research/behavior-v35]
+    paths:
+      - 'proofloop/behavior/*.py'
+      - 'proofloop/behavior/*.json'
+      - 'proofloop/*35.*'
+      - 'tests/test_behavior*.py'
+      - 'horizon10/*.py'
+      - 'horizon10/*.json'
+      - 'horizon10/Four.lean'
+      - '.github/workflows/behavior-v35.yml'
+permissions:
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m horizon10.four "$RUNNER_TEMP/input.txt"
+          python -B -m horizon10.info "$RUNNER_TEMP/input.txt"
+          git diff --exit-code -- horizon10
+      - name: Verify zero-import lemmas
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum --check -
+          tar --zstd -xf lean.tar.zst
+          lean-4.36.0-linux/bin/lean "$GITHUB_WORKSPACE/horizon10/Four.lean" | tee kernel.log
+          test "$(grep -c 'Four[.].*does not depend on any axioms' kernel.log)" = 5
+  induction:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m unittest discover -s tests -p 'test_behavior*.py' -v
+          python -B -m proofloop.behavior.ask
+          for tag in bits bbob routes cuts; do
+            python -B -m proofloop.behavior.records "$tag" "$RUNNER_TEMP/old"
+          done
+          for f in forge keys repair train; do
+            python -B -m proofloop.behavior."$f" "$RUNNER_TEMP/old"
+          done
+          python -B -m proofloop.behavior.blind seal
+          python -B -m proofloop.reuse35 "$RUNNER_TEMP/old"
+          python -B -m proofloop.speed35 seal
+          python -B -m proofloop.review35
+          git diff --exit-code -- proofloop
+  bbob:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m proofloop.behavior.audit bbob "$RUNNER_TEMP/old"
+          python -B -m proofloop.behavior.blind bbob "$RUNNER_TEMP/new"
+          python -B -m proofloop.words35 bbob "$RUNNER_TEMP/old" old
+          python -B -m proofloop.words35 bbob "$RUNNER_TEMP/new"
+          python -B -m proofloop.speed35 bbob "$RUNNER_TEMP/new"
+          git diff --exit-code -- proofloop
+  bits:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m proofloop.behavior.audit bits "$RUNNER_TEMP/old"
+          python -B -m proofloop.behavior.blind bits "$RUNNER_TEMP/new"
+          python -B -m proofloop.words35 bits "$RUNNER_TEMP/old" old
+          python -B -m proofloop.words35 bits "$RUNNER_TEMP/new"
+          python -B -m proofloop.speed35 bits "$RUNNER_TEMP/new"
+          git diff --exit-code -- proofloop
+  routes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m proofloop.behavior.audit routes "$RUNNER_TEMP/old"
+          python -B -m proofloop.behavior.blind routes "$RUNNER_TEMP/new"
+          python -B -m proofloop.words35 routes "$RUNNER_TEMP/old" old
+          python -B -m proofloop.words35 routes "$RUNNER_TEMP/new"
+          python -B -m proofloop.speed35 routes "$RUNNER_TEMP/new"
+          git diff --exit-code -- proofloop
+
+  cuts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m proofloop.behavior.audit cuts "$RUNNER_TEMP/old"
+          python -B -m proofloop.behavior.blind cuts "$RUNNER_TEMP/new"
+          python -B -m proofloop.words35 cuts "$RUNNER_TEMP/old" old
+          python -B -m proofloop.words35 cuts "$RUNNER_TEMP/new"
+          python -B -m proofloop.speed35 cuts "$RUNNER_TEMP/new"
+          git diff --exit-code -- proofloop

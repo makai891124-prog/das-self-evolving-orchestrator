@@ -1,0 +1,22 @@
+{
+ "reuse0": {
+  "sha": "5dd79c5633506013fbe10bddf1e08bad17f4dbc26cff72e8e5f54946c6c3e914",
+  "utc": "2026-12-21T21:12:58.279400+00:00",
+  "text": "```python\ndef reuse(side, raw, effect, position, symbol):\n    return [side, position, effect]\n```"
+ },
+ "reuse1": {
+  "sha": "44be10efa88e92b51290d0c0e52f415852385f463365a5bc7aeb344b5a5e43da",
+  "utc": "2026-12-21T21:13:04.101071+00:00",
+  "text": "```python\ndef reuse(side,raw,effect,position,symbol): return ['side', 'position', 'effect']\n```"
+ },
+ "reuse2": {
+  "sha": "0a0de9446e45c617a47b08f691dc819f49e27da6224f107976f1cd981c8f891a",
+  "utc": "2026-12-21T21:13:09.954082+00:00",
+  "text": "```python\ndef reuse(side, raw, effect, position, symbol):\n    return ['side', 'position', 'effect']\n```"
+ },
+ "reuse3": {
+  "sha": "37feca3ee5ae47ab850364cc7ecbf8af3610aa1c7bc15dd79da4a4ffd641f1f8",
+  "utc": "2026-12-21T21:13:15.926026+00:00",
+  "text": "```python\ndef reuse(side, raw, effect, position, symbol):\n    return ['side', 'position', 'effect']\n```"
+ }
+}

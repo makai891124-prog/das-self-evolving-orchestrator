@@ -1,0 +1,953 @@
+{
+ "0_halton": {
+  "stats": {
+   "states": 191,
+   "edges": 2865,
+   "n": 38,
+   "words": 70500,
+   "projected": 1502,
+   "memo": 1502,
+   "classes": 123,
+   "same": 27,
+   "active": 2,
+   "length": 91,
+   "depth_2": 13,
+   "depth_3": 20,
+   "fail_2": 11,
+   "depth_1": 5
+  },
+  "counterexamples": [
+   [
+    [
+     "5",
+     0,
+     2,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "5",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "7",
+     1,
+     2,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "11",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "11",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "13",
+     0,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "13",
+     0,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "17",
+     1,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "17",
+     1,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "22",
+     0,
+     2,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "23",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ]
+  ]
+ },
+ "0_random": {
+  "stats": {
+   "states": 218,
+   "edges": 3270,
+   "n": 43,
+   "words": 81075,
+   "projected": 1722,
+   "memo": 1722,
+   "classes": 138,
+   "same": 32,
+   "active": 2,
+   "length": 104,
+   "depth_2": 15,
+   "depth_3": 23,
+   "fail_2": 11,
+   "depth_1": 5
+  },
+  "counterexamples": [
+   [
+    [
+     "4",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "5",
+     0,
+     2,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "5",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "11",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "11",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "13",
+     0,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "13",
+     0,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "17",
+     1,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "17",
+     1,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "expand0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "22",
+     0,
+     2,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "23",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ]
+  ]
+ },
+ "1_halton": {
+  "stats": {
+   "states": 233,
+   "edges": 3495,
+   "n": 41,
+   "words": 106455,
+   "projected": 1832,
+   "memo": 1832,
+   "classes": 153,
+   "same": 28,
+   "active": 1,
+   "length": 111,
+   "depth_1": 2,
+   "depth_3": 31,
+   "fail_2": 10,
+   "fail_3": 3,
+   "depth_2": 8
+  },
+  "counterexamples": [
+   [
+    [
+     "5",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "7",
+     0,
+     2,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "9",
+     0,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "mutate4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "10",
+     1,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "11",
+     0,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "12",
+     0,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "12",
+     0,
+     2,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change3"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "17",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "mutate4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "18",
+     1,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "18",
+     1,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "21",
+     0,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "23",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "mutate3"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "24",
+     0,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "attack0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ]
+  ]
+ },
+ "1_random": {
+  "stats": {
+   "states": 227,
+   "edges": 3405,
+   "n": 40,
+   "words": 103080,
+   "projected": 1774,
+   "memo": 1774,
+   "classes": 150,
+   "same": 27,
+   "active": 1,
+   "length": 108,
+   "depth_3": 30,
+   "depth_2": 8,
+   "fail_2": 11,
+   "depth_1": 2,
+   "fail_3": 2
+  },
+  "counterexamples": [
+   [
+    [
+     "10",
+     1,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "10",
+     1,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "11",
+     0,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "12",
+     0,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "12",
+     0,
+     2,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change3"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "16",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "16",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "17",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "mutate4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "18",
+     1,
+     0,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "18",
+     1,
+     1,
+     1
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate1"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "21",
+     0,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change4"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "23",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "mutate3"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ],
+   [
+    [
+     "24",
+     0,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "attack0"
+     ],
+     "ranks": [
+      0,
+      1
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "0_halton": {
+  "stats": {
+   "states": 42,
+   "edges": 630,
+   "n": 10,
+   "words": 14220,
+   "projected": 341,
+   "memo": 341,
+   "classes": 24,
+   "same": 9,
+   "active": 0,
+   "length": 21,
+   "depth_3": 4,
+   "depth_2": 3,
+   "depth_1": 3,
+   "fail_3": 1
+  },
+  "counterexamples": [
+   [
+    [
+     "kroB150",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "attack0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ]
+  ]
+ },
+ "0_random": {
+  "stats": {
+   "states": 46,
+   "edges": 690,
+   "n": 12,
+   "words": 14250,
+   "projected": 373,
+   "memo": 373,
+   "classes": 26,
+   "same": 11,
+   "active": 0,
+   "length": 23,
+   "depth_3": 4,
+   "depth_1": 5,
+   "depth_2": 3,
+   "fail_3": 1
+  },
+  "counterexamples": [
+   [
+    [
+     "kroB150",
+     1,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "attack0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ]
+  ]
+ },
+ "1_halton": {
+  "stats": {
+   "states": 12,
+   "edges": 180,
+   "n": 2,
+   "words": 6750,
+   "projected": 103,
+   "memo": 103,
+   "classes": 6,
+   "same": 2,
+   "active": 0,
+   "length": 6,
+   "depth_3": 2
+  },
+  "counterexamples": []
+ },
+ "1_random": {
+  "stats": {
+   "states": 12,
+   "edges": 180,
+   "n": 2,
+   "words": 6750,
+   "projected": 103,
+   "memo": 103,
+   "classes": 6,
+   "same": 2,
+   "active": 0,
+   "length": 6,
+   "depth_3": 2
+  },
+  "counterexamples": []
+ }
+}

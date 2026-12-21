@@ -1,0 +1,172 @@
+{
+ "4_halton": {
+  "stats": {
+   "states": 42,
+   "edges": 630,
+   "n": 8,
+   "words": 14400,
+   "projected": 342,
+   "memo": 342,
+   "classes": 26,
+   "same": 6,
+   "active": 0,
+   "length": 20,
+   "depth_3": 4,
+   "depth_2": 4,
+   "fail_2": 2
+  },
+  "counterexamples": [
+   [
+    [
+     "pr226",
+     0,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "change3"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ],
+   [
+    [
+     "kroA200",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate3"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ]
+  ]
+ },
+ "4_random": {
+  "stats": {
+   "states": 43,
+   "edges": 645,
+   "n": 9,
+   "words": 11475,
+   "projected": 347,
+   "memo": 347,
+   "classes": 24,
+   "same": 8,
+   "active": 0,
+   "length": 21,
+   "depth_3": 3,
+   "depth_2": 6,
+   "fail_2": 1
+  },
+  "counterexamples": [
+   [
+    [
+     "kroA200",
+     1,
+     1,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "mutate3"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ]
+  ]
+ },
+ "5_halton": {
+  "stats": {
+   "states": 52,
+   "edges": 780,
+   "n": 12,
+   "words": 14880,
+   "projected": 426,
+   "memo": 426,
+   "classes": 29,
+   "same": 11,
+   "active": 0,
+   "length": 26,
+   "depth_3": 4,
+   "fail_3": 1,
+   "depth_2": 6,
+   "depth_1": 2
+  },
+  "counterexamples": [
+   [
+    [
+     "pr152",
+     2,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ]
+  ]
+ },
+ "5_random": {
+  "stats": {
+   "states": 46,
+   "edges": 690,
+   "n": 11,
+   "words": 11505,
+   "projected": 372,
+   "memo": 372,
+   "classes": 26,
+   "same": 10,
+   "active": 0,
+   "length": 23,
+   "depth_3": 3,
+   "fail_3": 1,
+   "depth_2": 6,
+   "depth_1": 2
+  },
+  "counterexamples": [
+   [
+    [
+     "pr152",
+     2,
+     0,
+     0
+    ],
+    {
+     "prefix": [
+      "stay",
+      "stay",
+      "change0"
+     ],
+     "ranks": [
+      1,
+      0
+     ]
+    }
+   ]
+  ]
+ }
+}
