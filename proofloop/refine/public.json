@@ -1,0 +1,3251 @@
+{
+ "sources": {
+  "ssd_speed": {
+   "sha": "6a349da9c4b9c7fdecd2e40e92609739e17bf4fe0596306c59025018a74ba05d",
+   "target": "write",
+   "trace": "9ce64e9e4ea48fc9b64f8f95c6d0b608bc50a56d247ee212db5d593aadc7492a",
+   "isolated": "a17234a095b0afbfa76021103c69c7d815810c59380be923de1fba0f16e7dd09",
+   "shape": [
+    54,
+    3
+   ]
+  },
+  "starbucks": {
+   "sha": "2c7ebaea946878c4606a0216e2b10ec8ce68d6b26dac4d031139909ad12f35ba",
+   "target": "protein",
+   "trace": "36049f75308fcdc5fee9af57c4bcc8b1dc26a5f9217fd9ba0fb7673ce9989d50",
+   "isolated": "f416cee54cba0c5559c654a35f768e014a7d1fab4f8bcd9d3c9656d7a12e887b",
+   "shape": [
+    77,
+    4
+   ]
+  },
+  "exam_grades": {
+   "sha": "a6810bab8ff1d5faace6ff4cb53ee44236217262b931b9743e51c59703f897e4",
+   "target": "course_grade",
+   "trace": "e4072738694a46333ff70c061a17bb4c5da7419ca96eee0ca51c7c9f945314a2",
+   "isolated": "d15835890a785e1068c7cadfeb9b6bb8d236390b50c2461a87ad11367b6738db",
+   "shape": [
+    233,
+    2
+   ]
+  },
+  "duke_forest": {
+   "sha": "351c0131c18195b40ff09d010bde67b9b6e581b714782d467edd394dc628ae03",
+   "target": "year_built",
+   "trace": "5ff0959678d0f70c70e841857056ae30bf94dd667f1bcee4a7afb8093d72188d",
+   "isolated": "c7c56a0e3e5fa57ef993d0df59cd4e76001fe0436694d1a749b0cbf51b5e7ed7",
+   "shape": [
+    98,
+    4
+   ]
+  },
+  "cpu": {
+   "sha": "8ce0c9202a1addb45acc7c0d7a9609987520551c1aeedaca70ea39369e1a46cb",
+   "target": "tdp",
+   "trace": "f87479dc56f5c3ab15970c88f6fb105fda2faa8fadc3b17a4e9449bdfad4fc05",
+   "isolated": "b6e7ea05954d1db6af07f166c8de53b64651db92bded57cce7bd69181e2f050b",
+   "shape": [
+    875,
+    4
+   ]
+  },
+  "earthquakes": {
+   "sha": "92a330fd93fcf14a040de3261ffb3dfb1391e94bee9aa99068d97d6baa4e723b",
+   "target": "richter",
+   "trace": "f788d4a53f3f5175958896cae3e1ee6544d30c5acd3f18eeefe49fd81bf31f60",
+   "isolated": "ac8f2c0742c64993ca400e75535525218325af127550652e13e444d7a474ed20",
+   "shape": [
+    123,
+    2
+   ]
+  }
+ },
+ "telemetry": {
+  "ssd_speed": {
+   "cpu_ns": 2390625000,
+   "wall_ns": 2494585600,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1005527243,
+     15674515
+    ],
+    "features": [
+     64,
+     121196492,
+     1849083
+    ],
+    "field0": [
+     384,
+     139861737,
+     353536
+    ],
+    "field4": [
+     384,
+     138467914,
+     346280
+    ],
+    "field10": [
+     384,
+     136629466,
+     344465
+    ],
+    "own": [
+     384,
+     962841340,
+     2448753
+    ],
+    "random": [
+     384,
+     957688,
+     2177
+    ],
+    "both": [
+     384,
+     54488931,
+     102928
+    ],
+    "knn": [
+     384,
+     3119138949,
+     1010658
+    ]
+   }
+  },
+  "starbucks": {
+   "cpu_ns": 1390625000,
+   "wall_ns": 1406060800,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1118588175,
+     17498199
+    ],
+    "features": [
+     64,
+     126486600,
+     1924193
+    ],
+    "field0": [
+     384,
+     152553036,
+     384621
+    ],
+    "field4": [
+     384,
+     146379025,
+     366357
+    ],
+    "field10": [
+     384,
+     144650145,
+     364785
+    ],
+    "own": [
+     384,
+     1072268227,
+     2733832
+    ],
+    "random": [
+     384,
+     960111,
+     2177
+    ],
+    "both": [
+     384,
+     55385183,
+     95913
+    ],
+    "knn": [
+     384,
+     429141719,
+     1018036
+    ]
+   }
+  },
+  "exam_grades": {
+   "cpu_ns": 1171875000,
+   "wall_ns": 1198704600,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     913114455,
+     14218881
+    ],
+    "features": [
+     64,
+     120374997,
+     1838682
+    ],
+    "field0": [
+     384,
+     134814266,
+     341926
+    ],
+    "field4": [
+     384,
+     129944066,
+     325597
+    ],
+    "field10": [
+     384,
+     130581733,
+     330314
+    ],
+    "own": [
+     384,
+     847409805,
+     2157264
+    ],
+    "random": [
+     384,
+     979691,
+     2177
+    ],
+    "both": [
+     384,
+     51424539,
+     95067
+    ],
+    "knn": [
+     384,
+     428723723,
+     1022632
+    ]
+   }
+  },
+  "duke_forest": {
+   "cpu_ns": 1390625000,
+   "wall_ns": 1416670400,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1125481581,
+     17466149
+    ],
+    "features": [
+     64,
+     125001585,
+     1902060
+    ],
+    "field0": [
+     384,
+     154159000,
+     379420
+    ],
+    "field4": [
+     384,
+     147932966,
+     370591
+    ],
+    "field10": [
+     384,
+     144016864,
+     369502
+    ],
+    "own": [
+     384,
+     1061620732,
+     2704202
+    ],
+    "random": [
+     384,
+     1059527,
+     2177
+    ],
+    "both": [
+     384,
+     55121266,
+     99058
+    ],
+    "knn": [
+     384,
+     430270421,
+     989251
+    ]
+   }
+  },
+  "cpu": {
+   "cpu_ns": 1359375000,
+   "wall_ns": 1394800100,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     1111266573,
+     17371321
+    ],
+    "features": [
+     64,
+     125619638,
+     1911252
+    ],
+    "field0": [
+     384,
+     152180987,
+     381355
+    ],
+    "field4": [
+     384,
+     147471680,
+     368050
+    ],
+    "field10": [
+     384,
+     143024835,
+     363455
+    ],
+    "own": [
+     384,
+     1071373895,
+     2734558
+    ],
+    "random": [
+     384,
+     928417,
+     2177
+    ],
+    "both": [
+     384,
+     53991117,
+     101235
+    ],
+    "knn": [
+     384,
+     415880768,
+     976913
+    ]
+   }
+  },
+  "earthquakes": {
+   "cpu_ns": 1250000000,
+   "wall_ns": 1270032100,
+   "unit": "thread_cycles",
+   "actions": {
+    "prefix": [
+     64,
+     991777664,
+     15114879
+    ],
+    "features": [
+     64,
+     129802572,
+     1961325
+    ],
+    "field0": [
+     384,
+     141424651,
+     349908
+    ],
+    "field4": [
+     384,
+     135339661,
+     337450
+    ],
+    "field10": [
+     384,
+     133758616,
+     333701
+    ],
+    "own": [
+     384,
+     902860553,
+     2236486
+    ],
+    "random": [
+     384,
+     1060494,
+     2178
+    ],
+    "both": [
+     384,
+     57639207,
+     102807
+    ],
+    "knn": [
+     384,
+     437274901,
+     987073
+    ]
+   }
+  }
+ },
+ "jobs": {
+  "calls": {
+   "records": {
+    "(14, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": 263243,
+      "apparent": 263243
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66355,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -83927,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66355,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -83927,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ]
+    },
+    "(14, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 222,
+      "masked": 222,
+      "moved": 6,
+      "original": 6,
+      "fixed": 6,
+      "lost": 0,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3020305,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 823604292,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -221841,
+      "apparent": -221841
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        45,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3197025,
+       "tools": 1170,
+       "calls": 2304,
+       "cycles": 1578554784,
+       "totals": [
+        -2941,
+        46691,
+        -3800490
+       ],
+       "last": [
+        2,
+        37,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1169,
+       "calls": 2304,
+       "cycles": 1577895119,
+       "totals": [
+        0,
+        49632,
+        -4460155
+       ],
+       "last": [
+        0,
+        48,
+        2
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        45,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3197025,
+       "tools": 1170,
+       "calls": 2304,
+       "cycles": 1578554784,
+       "totals": [
+        -2941,
+        46691,
+        -3800490
+       ],
+       "last": [
+        2,
+        37,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1176,
+       "calls": 2304,
+       "cycles": 1582355274,
+       "totals": [
+        0,
+        49632,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3194084,
+       "tools": 1169,
+       "calls": 2304,
+       "cycles": 1577895119,
+       "totals": [
+        0,
+        49632,
+        -4460155
+       ],
+       "last": [
+        0,
+        48,
+        2
+       ]
+      }
+     ]
+    },
+    "(23, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -127595,
+      "apparent": -127595
+     },
+     "original": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822534636,
+       "totals": [
+        0,
+        27872,
+        21768
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3131484,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822604188,
+       "totals": [
+        14706,
+        42578,
+        91320
+       ],
+       "last": [
+        2,
+        37,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822512868,
+       "totals": [
+        0,
+        27872,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822512868,
+       "totals": [
+        0,
+        27872,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822512868,
+       "totals": [
+        0,
+        27872,
+        0
+       ],
+       "last": [
+        0,
+        45,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822600074,
+       "totals": [
+        0,
+        27872,
+        87206
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822534636,
+       "totals": [
+        0,
+        27872,
+        21768
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3131484,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822604188,
+       "totals": [
+        14706,
+        42578,
+        91320
+       ],
+       "last": [
+        2,
+        37,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822512868,
+       "totals": [
+        0,
+        27872,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822512868,
+       "totals": [
+        0,
+        27872,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822512868,
+       "totals": [
+        0,
+        27872,
+        0
+       ],
+       "last": [
+        0,
+        45,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3146190,
+       "tools": 0,
+       "calls": 2304,
+       "cycles": 822600074,
+       "totals": [
+        0,
+        27872,
+        87206
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      }
+     ]
+    }
+   },
+   "fixed": {
+    "knn": {
+     "loss": 3043024,
+     "cycles": 2305752192,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "field4": {
+     "loss": 3010809,
+     "cycles": 811900800,
+     "tools": 0,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 3272430,
+     "cycles": 229251072,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 3018565,
+     "cycles": 5765796480,
+     "tools": 0,
+     "calls": 2304
+    },
+    "random": {
+     "loss": 3783465,
+     "cycles": 5016192,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  },
+  "work": {
+   "records": {
+    "(14, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": 263243,
+      "apparent": 263243
+     },
+     "original": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66355,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -83927,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66355,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        46,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -66427,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3272430,
+       "tools": 2304,
+       "calls": 2304,
+       "cycles": 229251072,
+       "totals": [
+        0,
+        -83927,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      }
+     ]
+    },
+    "(14, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 222,
+      "masked": 222,
+      "moved": 6,
+      "original": 6,
+      "fixed": 6,
+      "lost": 0,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        0,
+        0,
+        0
+       ],
+       "joint": 0,
+       "legacy": null,
+       "loss": 3103982,
+       "tools": 0,
+       "calls": 2159,
+       "cycles": 770675032,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, False)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 0,
+      "gain": 0,
+      "shift": 0,
+      "apparent": 0
+     },
+     "original": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        5,
+        null,
+        5
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        5,
+        null,
+        5
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "partial": [
+        3,
+        null,
+        3
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3632734,
+       "tools": 358,
+       "calls": 1383,
+       "cycles": 724758714,
+       "totals": [
+        0,
+        0,
+        0
+       ],
+       "last": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "(23, True)": {
+     "contrast": {
+      "n": 6,
+      "paid": 0,
+      "masked": 222,
+      "moved": 6,
+      "original": 0,
+      "fixed": 0,
+      "lost": 6,
+      "witnessed": 6,
+      "gain": 0,
+      "shift": -516895,
+      "apparent": -516895
+     },
+     "original": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2150,
+       "cycles": 766584652,
+       "totals": [
+        0,
+        105732,
+        -1017072
+       ],
+       "last": [
+        0,
+        48,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3216886,
+       "tools": 0,
+       "calls": 2148,
+       "cycles": 765861259,
+       "totals": [
+        14706,
+        120438,
+        -1740465
+       ],
+       "last": [
+        2,
+        40,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2153,
+       "cycles": 767601724,
+       "totals": [
+        0,
+        105732,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2153,
+       "cycles": 767601724,
+       "totals": [
+        0,
+        105732,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2153,
+       "cycles": 767601724,
+       "totals": [
+        0,
+        105732,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2146,
+       "cycles": 765326780,
+       "totals": [
+        0,
+        105732,
+        -2274944
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      }
+     ],
+     "fixed": [
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2150,
+       "cycles": 766584652,
+       "totals": [
+        0,
+        105732,
+        -1017072
+       ],
+       "last": [
+        0,
+        48,
+        2
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3216886,
+       "tools": 0,
+       "calls": 2148,
+       "cycles": 765861259,
+       "totals": [
+        14706,
+        120438,
+        -1740465
+       ],
+       "last": [
+        2,
+        40,
+        2
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2153,
+       "cycles": 767601724,
+       "totals": [
+        0,
+        105732,
+        0
+       ],
+       "last": [
+        0,
+        48,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2153,
+       "cycles": 767601724,
+       "totals": [
+        0,
+        105732,
+        0
+       ],
+       "last": [
+        0,
+        44,
+        0
+       ]
+      },
+      {
+       "partial": [
+        1,
+        null,
+        1
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2153,
+       "cycles": 767601724,
+       "totals": [
+        0,
+        105732,
+        0
+       ],
+       "last": [
+        0,
+        47,
+        0
+       ]
+      },
+      {
+       "partial": [
+        2,
+        null,
+        2
+       ],
+       "joint": null,
+       "legacy": null,
+       "loss": 3231592,
+       "tools": 0,
+       "calls": 2146,
+       "cycles": 765326780,
+       "totals": [
+        0,
+        105732,
+        -2274944
+       ],
+       "last": [
+        0,
+        45,
+        2
+       ]
+      }
+     ]
+    }
+   },
+   "fixed": {
+    "knn": {
+     "loss": 3844589,
+     "cycles": 703135616,
+     "tools": 704,
+     "calls": 704
+    },
+    "field4": {
+     "loss": 3010809,
+     "cycles": 811900800,
+     "tools": 0,
+     "calls": 2304
+    },
+    "both": {
+     "loss": 3272430,
+     "cycles": 229251072,
+     "tools": 2304,
+     "calls": 2304
+    },
+    "own": {
+     "loss": 4622617,
+     "cycles": 0,
+     "tools": 0,
+     "calls": 0
+    },
+    "random": {
+     "loss": 3783465,
+     "cycles": 5016192,
+     "tools": 2304,
+     "calls": 2304
+    }
+   }
+  }
+ },
+ "perturbed": {
+  "walk": {
+   "paths": 4080,
+   "proof": 0,
+   "visits": 170064,
+   "after": 0,
+   "later": 4080,
+   "earlier": 0,
+   "lost_steps": 162305,
+   "saved_steps": 0
+  },
+  "+": {
+   "paths": 4080,
+   "proof": 4080,
+   "visits": 7759,
+   "after": 162305,
+   "later": 0,
+   "earlier": 0,
+   "lost_steps": 0,
+   "saved_steps": 0
+  },
+  "tree": {
+   "paths": 4080,
+   "proof": 3098,
+   "visits": 47797,
+   "after": 122267,
+   "later": 1356,
+   "earlier": 0,
+   "lost_steps": 40038,
+   "saved_steps": 0
+  },
+  "X": {
+   "paths": 4080,
+   "proof": 4080,
+   "visits": 7992,
+   "after": 162072,
+   "later": 239,
+   "earlier": 6,
+   "lost_steps": 239,
+   "saved_steps": 6
+  },
+  "X+": {
+   "paths": 4080,
+   "proof": 4080,
+   "visits": 7753,
+   "after": 162311,
+   "later": 0,
+   "earlier": 6,
+   "lost_steps": 0,
+   "saved_steps": 6
+  },
+  "Y": {
+   "paths": 4080,
+   "proof": 4080,
+   "visits": 7753,
+   "after": 162311,
+   "later": 0,
+   "earlier": 6,
+   "lost_steps": 0,
+   "saved_steps": 6
+  },
+  "Y+": {
+   "paths": 4080,
+   "proof": 4080,
+   "visits": 7753,
+   "after": 162311,
+   "later": 0,
+   "earlier": 6,
+   "lost_steps": 0,
+   "saved_steps": 6
+  }
+ },
+ "raw": {
+  "walk": {
+   "paths": 1584,
+   "proof": 0,
+   "visits": 76032,
+   "after": 0,
+   "later": 1020,
+   "earlier": 0,
+   "lost_steps": 42612,
+   "saved_steps": 0
+  },
+  "+": {
+   "paths": 1584,
+   "proof": 1020,
+   "visits": 33420,
+   "after": 42612,
+   "later": 0,
+   "earlier": 0,
+   "lost_steps": 0,
+   "saved_steps": 0
+  },
+  "tree": {
+   "paths": 1584,
+   "proof": 1020,
+   "visits": 33509,
+   "after": 42523,
+   "later": 69,
+   "earlier": 0,
+   "lost_steps": 89,
+   "saved_steps": 0
+  },
+  "X": {
+   "paths": 1584,
+   "proof": 1044,
+   "visits": 32347,
+   "after": 43685,
+   "later": 55,
+   "earlier": 24,
+   "lost_steps": 55,
+   "saved_steps": 1128
+  },
+  "X+": {
+   "paths": 1584,
+   "proof": 1044,
+   "visits": 32292,
+   "after": 43740,
+   "later": 0,
+   "earlier": 24,
+   "lost_steps": 0,
+   "saved_steps": 1128
+  },
+  "Y": {
+   "paths": 1584,
+   "proof": 1044,
+   "visits": 32292,
+   "after": 43740,
+   "later": 0,
+   "earlier": 24,
+   "lost_steps": 0,
+   "saved_steps": 1128
+  },
+  "Y+": {
+   "paths": 1584,
+   "proof": 1044,
+   "visits": 32292,
+   "after": 43740,
+   "later": 0,
+   "earlier": 24,
+   "lost_steps": 0,
+   "saved_steps": 1128
+  }
+ },
+ "timing": {
+  "walk": [
+   [
+    464882928,
+    195448800,
+    466436426,
+    195766400
+   ],
+   [
+    479255181,
+    201567200,
+    486972519,
+    204915500
+   ],
+   [
+    475949391,
+    199497500,
+    484494489,
+    201964700
+   ],
+   [
+    479744797,
+    201739700,
+    494744998,
+    208651300
+   ],
+   [
+    490943304,
+    205787700,
+    485746086,
+    203814100
+   ]
+  ],
+  "+": [
+   [
+    678632066,
+    285240200,
+    60899295,
+    25536800
+   ],
+   [
+    751080643,
+    313526500,
+    60243987,
+    24997700
+   ],
+   [
+    756275923,
+    315907900,
+    61572744,
+    25643300
+   ],
+   [
+    791480119,
+    332646100,
+    63271851,
+    26548300
+   ],
+   [
+    759450371,
+    318453400,
+    63231934,
+    26482900
+   ]
+  ],
+  "tree": [
+   [
+    724161519,
+    304105900,
+    692328447,
+    291420800
+   ],
+   [
+    735318183,
+    309281600,
+    714733948,
+    299881600
+   ],
+   [
+    735896331,
+    308105900,
+    784084749,
+    333178400
+   ],
+   [
+    723621850,
+    304306500,
+    726088491,
+    304356700
+   ],
+   [
+    742510352,
+    313395800,
+    720426827,
+    300232100
+   ]
+  ],
+  "X": [
+   [
+    162454476,
+    68196000,
+    47287097,
+    20677100
+   ],
+   [
+    59915486,
+    25032800,
+    47436347,
+    19911800
+   ],
+   [
+    65982583,
+    27532700,
+    47168081,
+    19546500
+   ],
+   [
+    61122324,
+    25421600,
+    47960546,
+    19943400
+   ],
+   [
+    63521968,
+    26523500,
+    45445752,
+    18978400
+   ]
+  ],
+  "X+": [
+   [
+    471098076,
+    197688900,
+    59339035,
+    24817600
+   ],
+   [
+    472116960,
+    197622700,
+    61798193,
+    26085900
+   ],
+   [
+    475825043,
+    198499400,
+    61214732,
+    25583800
+   ],
+   [
+    510068413,
+    212750300,
+    64381686,
+    26708900
+   ],
+   [
+    491981065,
+    209482600,
+    64625520,
+    27439400
+   ]
+  ],
+  "Y": [
+   [
+    59745672,
+    24999400,
+    44223675,
+    18598800
+   ],
+   [
+    58501097,
+    24330600,
+    43539100,
+    18152400
+   ],
+   [
+    58952241,
+    24477200,
+    43722696,
+    18204000
+   ],
+   [
+    58775654,
+    25074900,
+    45698055,
+    19607400
+   ],
+   [
+    58848224,
+    24680600,
+    43963871,
+    18314100
+   ]
+  ],
+  "Y+": [
+   [
+    460711614,
+    194320000,
+    140167501,
+    58466500
+   ],
+   [
+    477647038,
+    199827700,
+    64297987,
+    27276000
+   ],
+   [
+    506917895,
+    213738100,
+    63448678,
+    26381600
+   ],
+   [
+    472455619,
+    200832500,
+    60130051,
+    25198300
+   ],
+   [
+    481849320,
+    201308200,
+    62971652,
+    26143000
+   ]
+  ]
+ },
+ "actual": {
+  "scores": {
+   "walk": [
+    479255181,
+    201567200,
+    485746086,
+    203814100
+   ],
+   "+": [
+    756275923,
+    315907900,
+    61572744,
+    25643300
+   ],
+   "tree": [
+    735318183,
+    308105900,
+    720426827,
+    300232100
+   ],
+   "X": [
+    63521968,
+    26523500,
+    47287097,
+    19911800
+   ],
+   "X+": [
+    475825043,
+    198499400,
+    61798193,
+    26085900
+   ],
+   "Y": [
+    58848224,
+    24680600,
+    43963871,
+    18314100
+   ],
+   "Y+": [
+    477647038,
+    200832500,
+    63448678,
+    26381600
+   ]
+  },
+  "front": [
+   "Y"
+  ],
+  "winners": [
+   [
+    "Y",
+    "Y"
+   ],
+   [
+    "Y",
+    "Y"
+   ]
+  ]
+ },
+ "precommitted": [
+  [
+   "Y",
+   "Y"
+  ],
+  [
+   "X",
+   "Y"
+  ]
+ ]
+}
