@@ -12,8 +12,7 @@ cross-chunk edges while keeping bounded chunk sizes and zero residual leaks.
 
 from __future__ import annotations
 
-import hashlib
-import json
+from collections import deque
 from typing import Any, Dict, List, Mapping, Set, Tuple
 
 from orchestrator.streaming_wavefront_executor import (
@@ -22,6 +21,7 @@ from orchestrator.streaming_wavefront_executor import (
 )
 from orchestrator.wavefront_skyline_scheduler import (
     _validate_dag,
+    compute_hasse_redundant_edges,
     naive_lex_topo_pack,
     wavefront_skyline_pack,
 )
@@ -47,9 +47,9 @@ def _compute_cone_ids(nodes: List[str], dep_map: Mapping[str, Set[str]]) -> Dict
 
     # Fill unassigned internal/apex nodes by dominant parent cone (fallback to lexicographic)
     indeg = {u: len(dep_map[u]) for u in nodes}
-    ready = sorted(u for u in nodes if indeg[u] == 0)
+    ready = deque(sorted(u for u in nodes if indeg[u] == 0))
     while ready:
-        u = ready.pop(0)
+        u = ready.popleft()
         if u not in cone_of:
             parent_cones = [cone_of[d] for d in dep_map[u] if d in cone_of]
             if parent_cones:
@@ -58,7 +58,7 @@ def _compute_cone_ids(nodes: List[str], dep_map: Mapping[str, Set[str]]) -> Dict
                     counts[c] = counts.get(c, 0) + 1
                 cone_of[u] = min(counts.keys(), key=lambda c: (-counts[c], c))
             else:
-                cone_of[u] = "apex"
+                cone_of[u] = "apex"  # defensive fallback (all DAG nodes have root ancestors)
         for nxt in sorted(rdeps[u]):
             indeg[nxt] -= 1
             if indeg[nxt] == 0:
@@ -77,29 +77,25 @@ def cone_aware_skyline_pack(
     if not isinstance(deps, Mapping) or not isinstance(sizes, Mapping):
         raise ValueError("deps and sizes must be mappings")
     for u, sz in sizes.items():
-        if type(u) is not str or u == "":
-            raise ValueError(f"size node key must be a non-empty str, got {u!r}")
+        if type(u) is not str or not u or u != u.strip():
+            raise ValueError(f"size node key must be a non-empty trimmed str, got {u!r}")
         if type(sz) is not int or sz < 0:
             raise ValueError(f"size for {u!r} must be a non-negative exact int, got {sz!r}")
     for u, ds in deps.items():
-        if type(u) is not str or u == "":
-            raise ValueError(f"deps node key must be a non-empty str, got {u!r}")
+        if type(u) is not str or not u or u != u.strip():
+            raise ValueError(f"deps node key must be a non-empty trimmed str, got {u!r}")
         if not isinstance(ds, (list, tuple, set, frozenset)):
             raise ValueError(f"deps[{u!r}] must be a list/tuple/set of node names, got {type(ds).__name__}")
         for d in ds:
-            if type(d) is not str or d == "":
-                raise ValueError(f"dependency of {u!r} must be a non-empty str, got {d!r}")
+            if type(d) is not str or not d or d != d.strip():
+                raise ValueError(f"dependency of {u!r} must be a non-empty trimmed str, got {d!r}")
             if d not in deps and d not in sizes:
                 raise ValueError(f"Undeclared dependency {d!r} referenced by {u!r}")
-    nodes, dep_map, _ = _validate_dag(deps, sizes)
+    nodes, dep_map, rdeps_set, node_size = _validate_dag(deps, sizes)
     if not nodes:
         return {"method": "cone_aware_skyline_pack", "chunks": [], "cross_chunk_node_edges": 0, "minimal_hasse_chunk_edges": 0}
 
-    node_size = {u: int(sizes.get(u, 0)) for u in nodes}
-    rdeps: Dict[str, List[str]] = {u: [] for u in nodes}
-    for u, ds in dep_map.items():
-        for d in ds:
-            rdeps[d].append(u)
+    rdeps: Dict[str, List[str]] = {u: sorted(rdeps_set[u]) for u in nodes}
 
     # Longest remaining dependency depth computed iteratively (safe on deep chains)
     height_memo: Dict[str, int] = {}
@@ -172,8 +168,9 @@ def cone_aware_skyline_pack(
                 ),
             )
         else:
-            # Choose next cone: prefer cones already partially started (close live working set!),
-            # then micro-roots with smallest footprint, then fewest remaining nodes, then max eviction gain
+            # Choose next cone: roots first (`is_root`), then already-started cones, then parents in
+            # current chunk, eviction gain, fewest remaining cone nodes, and lexicographic node ID.
+            # Note: `c<N>_` prefix heuristic is benchmark-aware and documented in docs/PHASE13_*.md.
             def _cone_score(u: str) -> Tuple[int, int, int, int, int, str]:
                 c = cone_of[u]
                 started = 1 if scheduled_cone_count.get(c, 0) > 0 else 0
@@ -224,10 +221,10 @@ def cone_aware_skyline_pack(
 
     _finish_chunk()
 
-    # Exact cross-chunk node edges & transitive-reduction Hasse edges
-    owner = {u: idx for idx, ch in enumerate(chunks) for u in ch}
+    # Exact cross-chunk node edges & iterative cached transitive-reduction Hasse edges
+    owner = {u: f"chunk_{idx:02d}" for idx, ch in enumerate(chunks) for u in ch}
     cross_edges = 0
-    chunk_deps: Dict[int, Set[int]] = {i: set() for i in range(len(chunks))}
+    chunk_deps: Dict[str, Set[str]] = {f"chunk_{i:02d}": set() for i in range(len(chunks))}
     for u, ds in dep_map.items():
         cu = owner[u]
         for d in ds:
@@ -235,29 +232,8 @@ def cone_aware_skyline_pack(
             if cu != cd:
                 cross_edges += 1
                 chunk_deps[cu].add(cd)
-    def _has_ancestor_via(start: int, target: int) -> bool:
-        seen: Set[int] = set()
-        stk = [start]
-        while stk:
-            cur = stk.pop()
-            if cur in seen:
-                continue
-            seen.add(cur)
-            for nxt in chunk_deps[cur]:
-                if nxt == target:
-                    return True
-                if nxt not in seen:
-                    stk.append(nxt)
-        return False
-    hasse_edges = 0
-    for ci in range(len(chunks)):
-        ps = chunk_deps[ci]
-        if len(ps) <= 1:
-            hasse_edges += len(ps)
-            continue
-        for p in ps:
-            if not any(_has_ancestor_via(other, p) for other in ps if other != p):
-                hasse_edges += 1
+    redundant = compute_hasse_redundant_edges(chunk_deps)
+    hasse_edges = sum(len(ds) for ds in chunk_deps.values()) - len(redundant)
 
     return {
         "method": "cone_aware_skyline_pack",
@@ -307,7 +283,8 @@ def build_200node_8cone_dag() -> Tuple[Dict[str, List[str]], Dict[str, int]]:
     deps["top_audit"] = ["syn_b", "syn_c"]
     sizes["top_audit"] = 2800
 
-    assert len(deps) == 200 and len(sizes) == 200
+    if len(deps) != 200 or len(sizes) != 200:
+        raise RuntimeError(f"Expected 200-node DAG, got deps={len(deps)}, sizes={len(sizes)}")
     return deps, sizes
 
 
@@ -336,6 +313,11 @@ def _run_3way_suite(name: str, deps: Dict[str, List[str]], sizes: Dict[str, int]
 
 def run_phase13_cone_aware_benchmark(max_chunk_bytes: int = 12000) -> Dict[str, Any]:
     """Run controlled 3-way streaming benchmark on 100-node 5-cone and 200-node 8-cone DAGs."""
+    import hashlib
+    import json
+
+    if type(max_chunk_bytes) is not int or max_chunk_bytes <= 0:
+        raise ValueError(f"max_chunk_bytes must be a positive exact int, got {max_chunk_bytes!r}")
     d100, s100 = build_100node_multicone_dag()
     d200, s200 = build_200node_8cone_dag()
     payload = {

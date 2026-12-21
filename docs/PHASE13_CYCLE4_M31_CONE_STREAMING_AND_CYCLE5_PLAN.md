@@ -48,7 +48,7 @@ Directly addresses Cycle 3's honest negative result where `wavefront_skyline_pac
 
 **Archived Receipt**: [`results/phase13_mathpy_complete_triage.json`](../results/phase13_mathpy_complete_triage.json) (`points_weight == 0.0`, `receipt_sha256: ad237fc2be15667073dad346aa95c420859c6c202e258af853e58c244e852d1e`).
 
-Using balanced-parenthesis regex `preprints/(?:[^\s)\"'`<>]|\([^\s()\"'`<>]*\))+?\.pdf` (capturing `main.pdf`, `article.pdf`, `manuscript.pdf`, named PDFs, **and** `preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/paper.pdf` whose parentheses stopped the earlier naive regex, fixing Cycle 3's `747` → exact `748`!) live against `makai891124-prog/mathpy@eeea77e048669beec288e19728f15686a17872ba`:
+Using balanced-parenthesis regex ``preprints/(?:[^\s)\"'`<>]|\([^\s()\"'`<>]*\))+?\.pdf`` (capturing `main.pdf`, `article.pdf`, `manuscript.pdf`, named PDFs, **and** `preprints/Sharp-integral-fillings-in-CAT(0)-spaces-September-23-2026/paper.pdf` whose parentheses stopped the earlier naive regex, fixing Cycle 3's `747` → exact `748`!) live against `makai891124-prog/mathpy@eeea77e048669beec288e19728f15686a17872ba`:
 
 - `formalization.yaml` unique PDFs: **`199`**
 - `CONTENTS.md` unique PDFs: **`748`** (matches `mathpy/README.md`!)

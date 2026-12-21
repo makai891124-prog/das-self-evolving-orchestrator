@@ -78,7 +78,8 @@ class TestPhase13ConeAwareScheduler(unittest.TestCase):
     def test_100node_and_200node_determinism_and_archived_receipt(self) -> None:
         r1 = run_phase13_cone_aware_benchmark()
         r2 = run_phase13_cone_aware_benchmark()
-        self.assertEqual(r1["receipt_sha256"], r2["receipt_sha256"])
+        self.assertEqual(r1, r2)
+        self.assertEqual(json.dumps(r1, sort_keys=True), json.dumps(r2, sort_keys=True))
 
         d100 = r1["dag_100node_5cone"]
         self.assertTrue(d100["cone_aware_skyline"]["packing_order_valid"])
@@ -94,9 +95,12 @@ class TestPhase13ConeAwareScheduler(unittest.TestCase):
         self.assertLess(d200["deltas"]["cone_aware_minus_wavefront_cross_edges"], 0)
         self.assertLess(d200["deltas"]["cone_aware_minus_naive_cross_edges"], 0)
 
-        # Verify archived JSON receipt matches live run
-        archived = json.loads((ROOT / "results" / "phase13_cone_aware_streaming_benchmark.json").read_text(encoding="utf-8"))
-        self.assertEqual(archived["receipt_sha256"], r1["receipt_sha256"])
+        # Verify complete archived benchmark payload AND SHA-256 receipt match live run
+        archived = TestPhase13TriageAndHarvestReceipts._verify_sha256_receipt(
+            ROOT / "results" / "phase13_cone_aware_streaming_benchmark.json"
+        )
+        self.assertEqual(archived, r1)
+        self.assertEqual(json.dumps(archived, sort_keys=True), json.dumps(r1, sort_keys=True))
 
         # Sanity: confirm DAG builders deterministic and exact sizes
         deps100, sizes100 = build_100node_multicone_dag()
@@ -106,15 +110,82 @@ class TestPhase13ConeAwareScheduler(unittest.TestCase):
         self.assertEqual(sum(sizes100.values()), 160935)
         self.assertEqual(sum(sizes200.values()), 337324)
 
+    def test_w4_audit_regressions_crown_hasse_parity_and_adversarial_inputs(self) -> None:
+        import numpy as np
+
+        from orchestrator.wavefront_skyline_scheduler import compute_hasse_redundant_edges
+
+        # Crown-chain DAG (p=80 leaves sharing L=300 chain into 1 apex): exercises cached Hasse reduction
+        p, L = 80, 300
+        deps = {f"ch_{i:03d}": ([] if i == 0 else [f"ch_{i-1:03d}"]) for i in range(L)}
+        for j in range(p):
+            deps[f"lf_{j:03d}"] = ["ch_299"]
+        deps["apex"] = [f"ch_{L-1:03d}"] + [f"lf_{j:03d}" for j in range(p)]
+        sizes = {k: 10 for k in deps}
+        packed = cone_aware_skyline_pack(deps, sizes, max_chunk_bytes=10)
+        sim = simulate_streaming_wavefront_liveness(deps, sizes, packed)
+        self.assertTrue(sim["packing_order_valid"])
+        self.assertTrue(sim["zero_residual_leak"])
+        self.assertEqual(packed["cross_chunk_node_edges"], sim["cross_chunk_node_edges"])
+        self.assertEqual(packed["minimal_hasse_chunk_edges"], sim["minimal_hasse_chunk_edges"])
+        # Direct edge apex -> ch_299 is transitively redundant through all 80 leaves
+        self.assertEqual(packed["minimal_hasse_chunk_edges"], (L - 1) + p + p)
+
+        # Empty & oversized DAG parity with origin/main streaming executor (saving_pct == 0.0 on empty/zero)
+        empty = cone_aware_skyline_pack({}, {}, max_chunk_bytes=100)
+        sim_empty = simulate_streaming_wavefront_liveness({}, {}, empty)
+        self.assertEqual(sim_empty["peak_ram_saving_pct"], 0.0)
+        zero_res = cone_aware_skyline_pack({"a": [], "b": ["a"]}, {"a": 0, "b": 0}, max_chunk_bytes=100)
+        self.assertEqual(simulate_streaming_wavefront_liveness({"a": [], "b": ["a"]}, {"a": 0, "b": 0}, zero_res)["peak_ram_saving_pct"], 0.0)
+        big = cone_aware_skyline_pack({"x": [], "y": ["x"]}, {"x": 500, "y": 50}, max_chunk_bytes=100)
+        sim_big = simulate_streaming_wavefront_liveness({"x": [], "y": ["x"]}, {"x": 500, "y": 50}, big)
+        self.assertEqual(big["cross_chunk_node_edges"], sim_big["cross_chunk_node_edges"])
+        self.assertEqual(big["minimal_hasse_chunk_edges"], sim_big["minimal_hasse_chunk_edges"])
+
+        # Key-order permutation determinism & duplicate deps
+        d_a = {"a": [], "b": ["a", "a"], "c": ["a"], "d": ["b", "c"]}
+        d_b = dict(reversed(list(d_a.items())))
+        s_ab = {k: 20 for k in d_a}
+        self.assertEqual(cone_aware_skyline_pack(d_a, s_ab, max_chunk_bytes=50), cone_aware_skyline_pack(d_b, s_ab, max_chunk_bytes=50))
+
+        # Extra strict validation checks
+        class SneakyInt(int):
+            pass
+
+        for bad_args in (
+            ({"a": []}, {"a": 10}, -1),
+            ({"a": []}, {"a": 10}, np.bool_(True)),
+            ({"a": []}, {"a": 10}, np.int64(100)),
+            ({"a": []}, {"a": 10}, SneakyInt(100)),
+            ({"a": []}, {"a": 10}, 100.0),
+            ({"a": []}, {"a": np.bool_(True)}, 100),
+            ({"a": []}, {"a": np.int64(1)}, 100),
+            ({"   ": []}, {"   ": 1}, 100),
+            ({" a": []}, {" a": 1}, 100),
+            ({"a": ["a"]}, {"a": 1}, 100),
+            ({"a": ["b"], "b": ["c"], "c": ["a"]}, {"a": 1, "b": 1, "c": 1}, 100),
+        ):
+            with self.assertRaises(ValueError):
+                cone_aware_skyline_pack(bad_args[0], bad_args[1], max_chunk_bytes=bad_args[2])  # type: ignore[arg-type]
+        with self.assertRaises(ValueError):
+            run_phase13_cone_aware_benchmark(max_chunk_bytes=True)  # type: ignore[arg-type]
+        # Sanity confirm compute_hasse_redundant_edges is unchanged & consistent
+        self.assertEqual(compute_hasse_redundant_edges({"top": {"mid", "r0"}, "mid": {"r0"}, "r0": set()}), [("top", "r0")])
+
 
 class TestPhase13TriageAndHarvestReceipts(unittest.TestCase):
     @staticmethod
     def _verify_sha256_receipt(path: Path) -> dict:
         data = json.loads(path.read_text(encoding="utf-8"))
-        receipt = data["receipt_sha256"]
+        if not isinstance(data, dict):
+            raise AssertionError(f"Expected JSON object in {path.name}, got {type(data).__name__}")
+        receipt = data.get("receipt_sha256")
+        if not isinstance(receipt, str):
+            raise AssertionError(f"Missing string receipt_sha256 in {path.name}")
         core = {k: v for k, v in data.items() if k != "receipt_sha256"}
         rehash = hashlib.sha256(json.dumps(core, sort_keys=True).encode("utf-8")).hexdigest()
-        assert rehash == receipt, f"Receipt mismatch in {path.name}: {rehash} != {receipt}"
+        if rehash != receipt:
+            raise AssertionError(f"Receipt mismatch in {path.name}: {rehash} != {receipt}")
         return data
 
     def test_mathpy_complete_triage_receipt_and_zero_points_weight(self) -> None:

@@ -9,21 +9,34 @@ skyline proof scheduling without touching any external repository.
 from __future__ import annotations
 
 import hashlib
+import heapq
 import json
+from collections import deque
 from typing import Any, Dict, List, Mapping, Set, Tuple
+
+
+def _require_nonneg_int(val: Any, label: str) -> int:
+    if isinstance(val, bool) or not isinstance(val, int) or val < 0:
+        raise ValueError(f"{label} must be a non-bool integer >= 0, got {val!r}")
+    return val
+
+
+def _require_pos_int(val: Any, label: str) -> int:
+    if isinstance(val, bool) or not isinstance(val, int) or val <= 0:
+        raise ValueError(f"{label} must be a non-bool integer > 0, got {val!r}")
+    return val
 
 
 def _validate_dag(
     deps: Mapping[str, List[str]],
     sizes: Mapping[str, int],
-) -> Tuple[List[str], Dict[str, Set[str]], Dict[str, Set[str]]]:
+) -> Tuple[List[str], Dict[str, Set[str]], Dict[str, Set[str]], Dict[str, int]]:
     nodes = sorted(set(deps.keys()) | set(sizes.keys()))
     dep_map: Dict[str, Set[str]] = {u: set() for u in nodes}
     rdeps: Dict[str, Set[str]] = {u: set() for u in nodes}
-    for u in nodes:
-        if int(sizes.get(u, 0)) < 0:
-            raise ValueError(f"Negative size for node {u!r}")
     for u, ds in deps.items():
+        if not isinstance(ds, (list, tuple, set, frozenset)):
+            raise ValueError(f"Dependencies for {u!r} must be a collection of node names, got {ds!r}")
         for d in ds:
             if d == u:
                 raise ValueError(f"Self-loop detected at node {u!r}")
@@ -33,15 +46,13 @@ def _validate_dag(
             dep_map[u].add(d)
             rdeps[d].add(u)
     nodes = sorted(dep_map.keys())
-    for u in nodes:
-        if int(sizes.get(u, 0)) < 0:
-            raise ValueError(f"Negative size for node {u!r}")
-    # Kahn cycle check
+    node_size = {u: _require_nonneg_int(sizes.get(u, 0), f"size for node {u!r}") for u in nodes}
+    # Kahn cycle check using O(1) deque popleft
     indeg = {u: len(dep_map[u]) for u in nodes}
-    ready = sorted(u for u in nodes if indeg[u] == 0)
+    ready = deque(sorted(u for u in nodes if indeg[u] == 0))
     visited = 0
     while ready:
-        u = ready.pop(0)
+        u = ready.popleft()
         visited += 1
         for nxt in sorted(rdeps[u]):
             indeg[nxt] -= 1
@@ -49,12 +60,12 @@ def _validate_dag(
                 ready.append(nxt)
     if visited != len(nodes):
         raise ValueError("Cycle detected in proof dependency graph")
-    return nodes, dep_map, rdeps
+    return nodes, dep_map, rdeps, node_size
 
 
 def compute_bottom_levels(deps: Mapping[str, List[str]], sizes: Mapping[str, int]) -> Dict[str, int]:
     """Compute critical-path bottom-level iteratively (safe for deep 10k-node DAG chains)."""
-    nodes, dep_map, rdeps = _validate_dag(deps, sizes)
+    nodes, dep_map, rdeps, _ = _validate_dag(deps, sizes)
     # Reverse Kahn ordering from leaves (out-degree 0 in rdeps) back to roots
     outdeg = {u: len(rdeps[u]) for u in nodes}
     stack = [u for u in nodes if outdeg[u] == 0]
@@ -108,10 +119,12 @@ def wavefront_skyline_pack(
     micro_root_bytes: int = 600,
 ) -> Dict[str, Any]:
     """Pack a proof DAG into dependency-closed chunks maximizing wavefront cone cohesion."""
-    if max_chunk_bytes <= 0:
-        raise ValueError("max_chunk_bytes must be > 0")
-    nodes, dep_map, rdeps = _validate_dag(deps, sizes)
-    node_size = {u: int(sizes.get(u, 0)) for u in nodes}
+    limit = _require_pos_int(max_chunk_bytes, "max_chunk_bytes")
+    micro_limit = _require_nonneg_int(micro_root_bytes, "micro_root_bytes")
+    nodes, dep_map, rdeps, node_size = _validate_dag(deps, sizes)
+    oversized = [u for u in nodes if node_size[u] > limit]
+    if oversized:
+        raise ValueError(f"Nodes exceed max_chunk_bytes={limit}: {oversized[:5]}")
     blvl = compute_bottom_levels(deps, sizes)
 
     assigned: Set[str] = set()
@@ -119,13 +132,13 @@ def wavefront_skyline_pack(
 
     # Separate tiny dependency-free micro-roots into chunk 0 for fast parallel fan-out.
     micro_roots = sorted(
-        u for u in nodes if not dep_map[u] and node_size[u] <= micro_root_bytes
+        u for u in nodes if not dep_map[u] and node_size[u] <= micro_limit
     )
     if micro_roots:
         cur: List[str] = []
         cur_bytes = 0
         for u in micro_roots:
-            if cur and cur_bytes + node_size[u] > max_chunk_bytes:
+            if cur and cur_bytes + node_size[u] > limit:
                 chunks.append(cur)
                 assigned.update(cur)
                 cur = []
@@ -136,41 +149,59 @@ def wavefront_skyline_pack(
             chunks.append(cur)
             assigned.update(cur)
 
+    # Track remaining unsatisfied dependency counts globally for O(1) readiness updates.
+    rem_deps = {u: len(dep_map[u] - assigned) for u in nodes if u not in assigned}
     while len(assigned) < len(nodes):
-        ready = [u for u in nodes if u not in assigned and dep_map[u].issubset(assigned)]
+        ready = [u for u in rem_deps if rem_deps[u] == 0]
         # Critical-path-first skyline seed ordering
         ready.sort(key=lambda u: (-blvl[u], node_size[u], u))
         seed = ready[0]
         c_list = [seed]
         c_set = {seed}
         c_bytes = node_size[seed]
+        chunk_dep_hits: Dict[str, int] = {}
+        rem_in_chunk: Dict[str, int] = dict(rem_deps)
+        del rem_in_chunk[seed]
+        cand_ready: Set[str] = {u for u in ready if u != seed}
+        for nxt_dep in rdeps[seed]:
+            if nxt_dep in rem_in_chunk:
+                rem_in_chunk[nxt_dep] -= 1
+                chunk_dep_hits[nxt_dep] = chunk_dep_hits.get(nxt_dep, 0) + 1
+                if rem_in_chunk[nxt_dep] == 0:
+                    cand_ready.add(nxt_dep)
 
-        while True:
-            frontier = [
-                u
-                for u in nodes
-                if u not in assigned
-                and u not in c_set
-                and dep_map[u].issubset(assigned | c_set)
-                and c_bytes + node_size[u] <= max_chunk_bytes
-            ]
-            if not frontier:
+        while cand_ready:
+            fit = [u for u in cand_ready if c_bytes + node_size[u] <= limit]
+            if not fit:
                 break
-            frontier.sort(
+            fit.sort(
                 key=lambda u: (
-                    -len(dep_map[u] & c_set),
+                    -chunk_dep_hits.get(u, 0),
                     -blvl[u],
                     node_size[u],
                     u,
                 )
             )
-            nxt = frontier[0]
+            nxt = fit[0]
+            cand_ready.remove(nxt)
+            del rem_in_chunk[nxt]
             c_list.append(nxt)
             c_set.add(nxt)
             c_bytes += node_size[nxt]
+            for child in rdeps[nxt]:
+                if child in rem_in_chunk:
+                    rem_in_chunk[child] -= 1
+                    chunk_dep_hits[child] = chunk_dep_hits.get(child, 0) + 1
+                    if rem_in_chunk[child] == 0:
+                        cand_ready.add(child)
 
         chunks.append(c_list)
         assigned.update(c_set)
+        for u in c_set:
+            rem_deps.pop(u, None)
+            for child in rdeps[u]:
+                if child in rem_deps:
+                    rem_deps[child] -= 1
 
     return _summarize_packing("wavefront_skyline_pack", chunks, dep_map, node_size)
 
@@ -182,27 +213,28 @@ def naive_lex_topo_pack(
     max_chunk_bytes: int = 12000,
 ) -> Dict[str, Any]:
     """Baseline lexicographic topological bin packer for controlled comparison."""
-    if max_chunk_bytes <= 0:
-        raise ValueError("max_chunk_bytes must be > 0")
-    nodes, dep_map, rdeps = _validate_dag(deps, sizes)
-    node_size = {u: int(sizes.get(u, 0)) for u in nodes}
+    limit = _require_pos_int(max_chunk_bytes, "max_chunk_bytes")
+    nodes, dep_map, rdeps, node_size = _validate_dag(deps, sizes)
+    oversized = [u for u in nodes if node_size[u] > limit]
+    if oversized:
+        raise ValueError(f"Nodes exceed max_chunk_bytes={limit}: {oversized[:5]}")
     indeg = {u: len(dep_map[u]) for u in nodes}
-    ready = sorted(u for u in nodes if indeg[u] == 0)
+    heap = [u for u in nodes if indeg[u] == 0]
+    heapq.heapify(heap)
     topo: List[str] = []
-    while ready:
-        u = ready.pop(0)
+    while heap:
+        u = heapq.heappop(heap)
         topo.append(u)
-        for c in sorted(rdeps[u]):
+        for c in rdeps[u]:
             indeg[c] -= 1
             if indeg[c] == 0:
-                ready.append(c)
-        ready.sort()
+                heapq.heappush(heap, c)
 
     chunks: List[List[str]] = []
     cur: List[str] = []
     cur_b = 0
     for u in topo:
-        if cur and cur_b + node_size[u] > max_chunk_bytes:
+        if cur and cur_b + node_size[u] > limit:
             chunks.append(cur)
             cur = []
             cur_b = 0

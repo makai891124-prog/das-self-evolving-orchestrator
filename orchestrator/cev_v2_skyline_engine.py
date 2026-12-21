@@ -102,47 +102,65 @@ class CEVv2Config:
     points_weight: float = 0.0
 
     def __post_init__(self) -> None:
+        allowed_types: List[type] = [int, float]
+        np_mod = sys.modules.get("numpy")
+        if np_mod is not None:
+            for tname in ("float16", "float32", "float64", "int32", "int64"):
+                t_obj = getattr(np_mod, tname, None)
+                if isinstance(t_obj, type):
+                    allowed_types.append(t_obj)
+        allowed_tuple = tuple(allowed_types)
+
         def _checked_finite_real(val: Any, name: str) -> float:
-            cls = type(val)
-            if cls is int or cls is float or cls.__module__ == "numpy" and cls.__name__ in ("float16", "float32", "float64"):
-                try:
-                    fv = float(val)
-                except OverflowError as exc:
-                    raise ValueError(f"CEVv2Config.{name} overflowed float64.") from exc
-                if not math.isfinite(fv):
-                    raise ValueError(f"CEVv2Config.{name} must be finite, got {val!r}.")
-                return fv
-            raise ValueError(f"CEVv2Config.{name} must be an exact int/float/np.floating (bool/subclasses rejected), got {val!r}.")
+            # Strict exact type identity prevents duck-typed __module__/__name__ spoofing, bool/np.bool_, and subclasses.
+            if type(val) not in allowed_tuple:
+                raise ValueError(
+                    f"CEVv2Config.{name} must be an exact int/float/numpy real scalar (bool/subclasses rejected), got {val!r}."
+                )
+            try:
+                fv = float(val)
+            except OverflowError as exc:
+                raise ValueError(f"CEVv2Config.{name} overflowed float64.") from exc
+            if not math.isfinite(fv):
+                raise ValueError(f"CEVv2Config.{name} must be finite, got {val!r}.")
+            return fv
 
         pw = _checked_finite_real(self.points_weight, "points_weight")
         if pw != 0.0:
             raise ValueError("CEVv2Config.points_weight MUST remain strictly 0.0.")
-        pos_weights = (
-            _checked_finite_real(self.skyline_weight, "skyline_weight"),
-            _checked_finite_real(self.connection_weight, "connection_weight"),
-            _checked_finite_real(self.info_gain_weight, "info_gain_weight"),
-            _checked_finite_real(self.model_gap_weight, "model_gap_weight"),
-            _checked_finite_real(self.oracle_bw_weight, "oracle_bw_weight"),
+        object.__setattr__(self, "points_weight", 0.0)
+
+        pos_names = (
+            "skyline_weight",
+            "connection_weight",
+            "info_gain_weight",
+            "model_gap_weight",
+            "oracle_bw_weight",
         )
-        for w in pos_weights:
+        pos_weights: List[float] = []
+        for name in pos_names:
+            w = _checked_finite_real(getattr(self, name), name)
             if w < 0.0:
                 raise ValueError("CEV v2 positive axis weights must be finite and non-negative.")
+            object.__setattr__(self, name, w)
+            pos_weights.append(w)
         if abs(sum(pos_weights) - 1.0) > 1e-6:
             raise ValueError(f"CEV v2 positive axis weights must sum to 1.0, got {sum(pos_weights)}")
-        for name, raw_kw in (
-            ("wall_kernel_weight", self.wall_kernel_weight),
-            ("exact_wall_penalty", self.exact_wall_penalty),
-            ("saturation_kernel_weight", self.saturation_kernel_weight),
-            ("exact_proved_penalty", self.exact_proved_penalty),
+        for name in (
+            "wall_kernel_weight",
+            "exact_wall_penalty",
+            "saturation_kernel_weight",
+            "exact_proved_penalty",
         ):
-            if _checked_finite_real(raw_kw, name) < 0.0:
+            kw = _checked_finite_real(getattr(self, name), name)
+            if kw < 0.0:
                 raise ValueError("Penalty weights must be finite and non-negative.")
-        for name, raw_sig in (
-            ("wall_kernel_sigma", self.wall_kernel_sigma),
-            ("saturation_kernel_sigma", self.saturation_kernel_sigma),
-        ):
-            if _checked_finite_real(raw_sig, name) <= 0.0:
+            object.__setattr__(self, name, kw)
+        for name in ("wall_kernel_sigma", "saturation_kernel_sigma"):
+            sig = _checked_finite_real(getattr(self, name), name)
+            if sig <= 0.0:
                 raise ValueError("Kernel bandwidths sigma must be finite and strictly positive.")
+            object.__setattr__(self, name, sig)
 
 
 DEFAULT_CEV_V2_CONFIG = CEVv2Config()
@@ -160,8 +178,8 @@ def _parse_valid_sig_vec(raw: Any, expected_dim: int = len(STRUCTURAL_AXES)) -> 
         if not math.isfinite(fv):
             return None
         vals.append(fv)
-    norm = math.sqrt(sum(v * v for v in vals))
-    if (not math.isfinite(norm)) or norm <= 1e-12:
+    norm = math.hypot(*vals)
+    if (not math.isfinite(norm)) or norm <= 0.0:
         return None
     return [v / norm for v in vals]
 
@@ -174,11 +192,17 @@ def _unit_vec(vec: Sequence[float]) -> List[float]:
 
 
 def _cosine(a: Sequence[float], b: Sequence[float]) -> float:
-    na = math.sqrt(sum(float(x) * float(x) for x in a))
-    nb = math.sqrt(sum(float(y) * float(y) for y in b))
-    if (not math.isfinite(na)) or (not math.isfinite(nb)) or na <= 1e-12 or nb <= 1e-12:
+    if len(a) != len(b) or len(a) == 0:
+        raise ValueError("Vectors must have equal non-zero length for cosine similarity")
+    fa = [float(x) for x in a]
+    fb = [float(y) for y in b]
+    if any(not math.isfinite(v) for v in fa) or any(not math.isfinite(v) for v in fb):
         return 0.0
-    raw = sum(float(x) * float(y) for x, y in zip(a, b)) / (na * nb)
+    na = math.hypot(*fa)
+    nb = math.hypot(*fb)
+    if (not math.isfinite(na)) or (not math.isfinite(nb)) or na <= 0.0 or nb <= 0.0:
+        return 0.0
+    raw = sum((x / na) * (y / nb) for x, y in zip(fa, fb))
     if not math.isfinite(raw):
         return 0.0
     return max(-1.0, min(1.0, raw))
@@ -186,9 +210,11 @@ def _cosine(a: Sequence[float], b: Sequence[float]) -> float:
 
 def _angular_dist(a: Sequence[float], b: Sequence[float]) -> float:
     """Chordal distance on the unit 7D structural sphere in [0, 2]."""
+    if len(a) != len(b):
+        raise ValueError("Vectors must have equal length for angular distance")
     ua = _unit_vec(a)
     ub = _unit_vec(b)
-    return math.sqrt(sum((x - y) ** 2 for x, y in zip(ua, ub)))
+    return math.hypot(*(x - y for x, y in zip(ua, ub)))
 
 
 def _safe_float(val: Any, default: float = 0.0) -> float:
@@ -196,6 +222,18 @@ def _safe_float(val: Any, default: float = 0.0) -> float:
         return default
     fv = float(val)
     return fv if math.isfinite(fv) else default
+
+
+def _alias_family(pid: str) -> set[str]:
+    fam = {pid}
+    alias_pid = _CANONICAL_ALIASES.get(pid)
+    if alias_pid:
+        fam.add(alias_pid)
+    for src_a, dst_a in _CANONICAL_ALIASES.items():
+        if dst_a == pid or (alias_pid and dst_a == alias_pid):
+            fam.add(src_a)
+            fam.add(dst_a)
+    return fam
 
 
 def compute_peak_field_state(ledger_cards: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
@@ -215,7 +253,13 @@ def compute_peak_field_state(ledger_cards: Sequence[Mapping[str, Any]]) -> Dict[
         pid = str(card.get("problem_id", "unknown"))
 
         if out == "PROVED":
-            active_axes = card.get("active_axes") or []
+            raw_axes = card.get("active_axes")
+            if raw_axes is None:
+                active_axes: set[str] = set()
+            elif isinstance(raw_axes, (list, tuple, set, frozenset)):
+                active_axes = {str(ax) for ax in raw_axes if isinstance(ax, str) and ax}
+            else:
+                raise ValueError(f"active_axes must be a collection of axis names for {pid}, got {raw_axes!r}")
             mass = max(1.0, 1.0 + 0.5 * len(active_axes))
             proved_peaks.append(
                 {
@@ -310,11 +354,11 @@ def score_problem_cev_v2(
     closure_raw = candidate.get("closure_modules")
     closure_modules: Optional[int] = None
     if closure_raw is not None:
-        if isinstance(closure_raw, bool) or not isinstance(closure_raw, (int, float)):
-            raise ValueError(f"Invalid closure_modules for {pid}: {closure_raw!r}")
-        if not math.isfinite(float(closure_raw)) or int(closure_raw) < 0:
+        if isinstance(closure_raw, bool) or not isinstance(closure_raw, int):
+            raise ValueError(f"closure_modules must be a strict non-negative int for {pid}: {closure_raw!r}")
+        if closure_raw < 0:
             raise ValueError(f"closure_modules must be finite and non-negative for {pid}: {closure_raw!r}")
-        closure_modules = int(closure_raw)
+        closure_modules = closure_raw
     oracle_kind = str(
         candidate.get("oracle_kind") or ("physlib_lean4" if domain == "physics" else "goldbach_lean4")
     ).lower()
@@ -351,14 +395,7 @@ def score_problem_cev_v2(
 
     # 2. Parallel-Transport Connection & Barycenter Pull
     # Exclude self + full bidirectional (forward & reverse) canonical alias family AND unbreakable walls!
-    alias_family = {pid}
-    alias_pid = _CANONICAL_ALIASES.get(pid)
-    if alias_pid:
-        alias_family.add(alias_pid)
-    for src_a, dst_a in _CANONICAL_ALIASES.items():
-        if dst_a == pid or (alias_pid and dst_a == alias_pid):
-            alias_family.add(src_a)
-            alias_family.add(dst_a)
+    alias_family = _alias_family(pid)
     excluded_ids = alias_family
     transfer_pool = [
         c
@@ -426,9 +463,9 @@ def score_problem_cev_v2(
         and (v := _parse_valid_sig_vec(c.get("signature_vector"))) is not None
     ]
     if model_gap_vecs:
-        model_gap_leverage = min(1.0, max(_cosine(sig_vec, v) for v in model_gap_vecs))
+        model_gap_leverage = max(0.0, min(1.0, max(_cosine(sig_vec, v) for v in model_gap_vecs)))
     else:
-        model_gap_leverage = min(1.0, mapped["signature"]["axis_map"].get("D7_ConstructiveProofShape", 0.3))
+        model_gap_leverage = max(0.0, min(1.0, mapped["signature"]["axis_map"].get("D7_ConstructiveProofShape", 0.3)))
 
     # 5. Oracle Bandwidth
     if closure_modules is not None and closure_modules > 1024:
@@ -440,7 +477,7 @@ def score_problem_cev_v2(
     else:
         oracle_bw = 0.78
     if active_claims > 0:
-        oracle_bw = max(0.20, oracle_bw - 0.15 * min(3, active_claims))
+        oracle_bw = min(oracle_bw, max(0.20, oracle_bw - 0.15 * min(3, active_claims)))
 
     # 6. Smooth 7D Metadynamics Wall-Repulsion Field (Michaelis-Menten capped)
     min_wall_dist = 2.0
@@ -461,10 +498,21 @@ def score_problem_cev_v2(
 
     # 7. Smooth Local Summit Saturation Deflation (Michaelis-Menten capped)
     sat_sum = 0.0
+    nearest_peak_id = "none"
+    sat_min_dist = 2.0
     if config.use_saturation and config.use_smooth_sat_kernel:
         for pk in proved_peaks:
             d = _angular_dist(sig_vec, pk["vector"])
+            if d < sat_min_dist:
+                sat_min_dist = d
+                nearest_peak_id = pk["problem_id"]
             sat_sum += math.exp(-0.5 * (d / config.saturation_kernel_sigma) ** 2)
+    elif proved_peaks:
+        for pk in proved_peaks:
+            d = _angular_dist(sig_vec, pk["vector"])
+            if d < sat_min_dist:
+                sat_min_dist = d
+                nearest_peak_id = pk["problem_id"]
     smooth_sat_penalty = (
         config.saturation_kernel_weight * (sat_sum / (1.0 + sat_sum))
         if (config.use_saturation and config.use_smooth_sat_kernel)
@@ -498,14 +546,17 @@ def score_problem_cev_v2(
     elif prior_verdict == "NEEDS_DEEPER_THEORY_CUT" and config.use_wall_repulsion:
         exact_penalty = 0.35
         wall_reason = "genesis_needs_deeper_theory_cut"
-    elif closure_modules is not None and closure_modules > 1024:
-        exact_penalty = 0.70
-        wall_reason = f"ci_closure_exceeds_1024:{closure_modules}"
+
+    # Always apply CI closure limit penalty independently so ledger-present candidates cannot bypass it.
+    if closure_modules is not None and closure_modules > 1024 and config.use_wall_repulsion:
+        if exact_penalty < 0.70:
+            exact_penalty = 0.70
+            wall_reason = f"ci_closure_exceeds_1024:{closure_modules}"
 
     if wall_reason == "none" and smooth_wall_penalty >= 0.18:
         wall_reason = f"neighbor_wall_field:{nearest_wall_id}"
     elif wall_reason == "none" and smooth_sat_penalty >= 0.18:
-        wall_reason = f"neighbor_peak_saturated:{best_launch_pid}"
+        wall_reason = f"neighbor_peak_saturated:{nearest_peak_id}"
 
     pos_score = (
         config.skyline_weight * skyline_gain
@@ -556,6 +607,8 @@ def capture_and_rank_cev_v2(
     top_k: Optional[int] = None,
 ) -> Dict[str, Any]:
     """Rank all candidates by CEV v2 Dual-Envelope Skyline + Potential-Connection."""
+    if top_k is not None and (isinstance(top_k, bool) or not isinstance(top_k, int) or top_k < 0):
+        raise ValueError(f"top_k must be a non-negative int or None, got {top_k!r}")
     state = compute_peak_field_state(ledger_cards)
     scored = [score_problem_cev_v2(c, ledger_cards=ledger_cards, field_state=state, config=config) for c in candidates]
     scored.sort(key=lambda item: (-item["cev_v2_score"], item["problem_id"]))
@@ -607,8 +660,7 @@ def _summarize_top_k(
         dom = str(item.get("domain", "math"))
         domains[dom] = domains.get(dom, 0) + 1
         pid = str(item["problem_id"])
-        alias = _CANONICAL_ALIASES.get(pid)
-        if known_map.get(pid) == "PROVED" or (alias and known_map.get(alias) == "PROVED"):
+        if any(known_map.get(alt_id) == "PROVED" for alt_id in _alias_family(pid)):
             exact_proved_hits += 1
         raw_cand = cand_by_id.get(pid)
         if raw_cand is not None:

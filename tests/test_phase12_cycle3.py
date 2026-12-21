@@ -90,12 +90,15 @@ class TestPhase12StreamingAndGuards(unittest.TestCase):
         spoof = "namespace Evil\n  export Other (target_thm)\nend Evil\n"
         res = detect_namespace_shadowing(spoof, ["Pkg.target_thm"])
         self.assertFalse(res["clean"])
+        self.assertIn("export", res["forbidden_hits"])
         self.assertEqual(len(res["export_hits"]), 1)
         self.assertEqual(res["export_hits"][0]["via"], "export")
 
+        # Hardened main policy keeps `export` fail-closed while preserving non-shadowing export_hits diagnostics
         safe = "namespace Good\n  export Helper (harmless_fn)\nend Good\n"
         res_ok = detect_namespace_shadowing(safe, ["Pkg.target_thm"])
-        self.assertTrue(res_ok["clean"])
+        self.assertFalse(res_ok["clean"])
+        self.assertIn("export", res_ok["forbidden_hits"])
         self.assertEqual(res_ok["export_hits"], [])
 
     def test_cev_v2_rejects_numpy_bool(self) -> None:
@@ -240,6 +243,124 @@ class TestPhase12StreamingAndGuards(unittest.TestCase):
             ["DAS.t1", "DAS.t1"],
         )
         self.assertFalse(p_dup["passed"])
+
+    def test_r2_union_merge_oma_guard_cev_and_streaming_regressions(self) -> None:
+        from orchestrator.oma_guard_harness import generate_nonce_audit_snippet, parse_nonce_guarded_axioms
+
+        # 1. CEVv2Config rejects fake duck-typed numpy class, accepts genuine numpy real scalars, normalizes points_weight
+        class FakeNumpyFloat64:
+            __module__ = "numpy"
+            __name__ = "float64"
+
+            def __float__(self) -> float:
+                return 0.0
+
+        FakeNumpyFloat64.__name__ = "float64"
+        with self.assertRaises(ValueError):
+            CEVv2Config(points_weight=FakeNumpyFloat64())  # type: ignore[arg-type]
+        cfg_np = CEVv2Config(points_weight=np.int64(0), wall_kernel_sigma=np.float32(0.3))
+        self.assertIs(type(cfg_np.points_weight), float)
+        self.assertEqual(cfg_np.points_weight, 0.0)
+        self.assertIs(type(cfg_np.wall_kernel_sigma), float)
+
+        # 2. OMA guard: prefix import modifiers, whitespace-collapsed dot paths, new forbidden/spoof tokens
+        for bad_src in (
+            "meta import Safe\n",
+            "public import Safe\n",
+            "all import Safe\n",
+            "def x := IO . FS . writeFile \"a\" \"b\"\n",
+            "def x := IO . println \"spoof\"\n",
+            "def x := Lean . logError \"spoof\"\n",
+            "def x : System . FilePath := \"a\"\n",
+            "def x := Environment.add env d\n",
+            "def x := Lean.Kernel.Environment.add env d\n",
+            "def x := Lean.Elab.runFrontend \"\" {} \"\" \"\"\n",
+            "def x := unsafeCast 0\n",
+            "def x := lcProof\n",
+            "def x := lcUnreachable\n",
+            "def x := implementedBy foo\n",
+            "def x := panic! \"boom\"\n",
+            "partial def loop : Nat := loop\n",
+            "def x := eprint \"spoof\"\n",
+            "def x := IO.eprint \"spoof\"\n",
+        ):
+            r = detect_namespace_shadowing(bad_src, ["DAS.target"], allowed_imports=["Safe"])
+            self.assertFalse(r["clean"], f"Union bypass NOT blocked: {bad_src!r} -> {r}")
+
+        # 3. OMA guard: `target'`, >20-ns `open ... in`, `private/@[ext] structure`, grouped fields, binder non-FPs
+        self.assertFalse(detect_namespace_shadowing("namespace DAS\ntheorem target' : True := trivial\nend DAS\n", ["DAS.target'"])["clean"])
+        ns_25 = " ".join(f"N{i}" for i in range(25))
+        self.assertFalse(
+            detect_namespace_shadowing(
+                f"namespace DAS\nstructure S where\n  a : Nat := open {ns_25} in 0\n  target : Nat\nend DAS\n",
+                ["DAS.S.target"],
+            )["clean"]
+        )
+        for struct_hit in (
+            "namespace DAS\nprivate structure S where\n  target : Nat\nend DAS\n",
+            "namespace DAS\n@[ext] structure S where\n  target : Nat\nend DAS\n",
+            "namespace DAS\nstructure S where\n  (target mid last : Nat)\nend DAS\n",
+            "namespace DAS\nstructure S where\n  {target mid : Nat}\nend DAS\n",
+            "namespace DAS\nstructure S where\n  target mid : Nat\nend DAS\n",
+        ):
+            for tgt in (("DAS.S.target", "DAS.S.mid", "DAS.S.last") if "last" in struct_hit else (("DAS.S.target", "DAS.S.mid") if "mid" in struct_hit else ("DAS.S.target",))):
+                self.assertFalse(
+                    detect_namespace_shadowing(struct_hit, [tgt])["clean"],
+                    f"Struct field {tgt} missed in: {struct_hit!r}",
+                )
+
+        # Binder/header non-false-positives must stay CLEAN
+        for struct_ok in (
+            "namespace DAS\nstructure S (target : Nat) where\n  ok : Nat\nend DAS\n",
+            "namespace DAS\nstructure S where\n  ok : (target : Nat) → Nat\nend DAS\n",
+            "namespace DAS\nstructure S where\n  ok : Nat := fun (target : Nat) => target\nend DAS\n",
+            "namespace DAS\nstructure S where\n  ok : Nat := let target := 1; target\nend DAS\n",
+            "namespace DAS\nstructure S where\n  ok : Nat\nopen Nat\nexample : True := trivial\nend DAS\n",
+        ):
+            r_ok = detect_namespace_shadowing(struct_ok, ["DAS.S.target"])
+            self.assertTrue(r_ok["clean"], f"False positive on benign structure: {struct_ok!r} -> {r_ok}")
+
+        # 4. Nonce snippet allows primed theorem names; standalone CR rejected; origin/main protections preserved
+        snip_p = generate_nonce_audit_snippet(["DAS.foo'"])
+        self.assertIn("#print axioms _root_.DAS.foo'", snip_p["snippet"])
+        with self.assertRaises(ValueError):
+            generate_nonce_audit_snippet(["_root_.DAS.bad"], nonce="BAD\nNONCE")
+        with self.assertRaises(ValueError):
+            detect_namespace_shadowing("theorem x : True := trivial\n", [], allowed_imports=["Cand"])
+        self.assertFalse(parse_nonce_guarded_axioms("N\r'DAS.t1' does not depend on any axioms", "N", ["DAS.t1"])["passed"])
+        self.assertFalse(parse_nonce_guarded_axioms("N\u2028'DAS.t1' does not depend on any axioms", "N", ["DAS.t1"])["passed"])
+
+        # 5. Streaming executor: 1,005-node chain+tip (no RecursionError), invalid chunks, release op, max_history, live receipt match
+        chain_deps = {f"n{i}": [f"n{i - 1}"] if i > 0 else [] for i in range(1004)}
+        chain_deps["tip"] = ["n0", "n1003"]
+        chain_sizes = {k: 1 for k in chain_deps}
+        chain_chunks = [[f"n{i}"] for i in range(1004)] + [["tip"]]
+        chain_res = simulate_streaming_wavefront_liveness(chain_deps, chain_sizes, {"chunks": chain_chunks, "method": "deep"})
+        self.assertTrue(chain_res["zero_residual_leak"])
+        self.assertEqual(chain_res["minimal_hasse_chunk_edges"], 1004)  # tip->n0 is transitively redundant
+
+        with self.assertRaises(ValueError):
+            simulate_streaming_wavefront_liveness({"a": [], "b": []}, {"a": 1, "b": 1}, {"chunks": ["ab"]})
+        with self.assertRaises(ValueError):
+            simulate_streaming_wavefront_liveness({"a": []}, {"a": 1}, {"chunks": [[], ["a"]]})
+        with self.assertRaises(ValueError):
+            run_phase12_streaming_benchmark(max_chunk_bytes=True)  # type: ignore[arg-type]
+        zero_res = simulate_streaming_wavefront_liveness({}, {}, {"chunks": []})
+        self.assertEqual(zero_res["peak_ram_saving_pct"], 0.0)
+
+        led_rel = AtomicBudgetLedger(budget=10, max_history=2)
+        self.assertTrue(led_rel.reserve("r1", 4))
+        led_rel.release("r1")
+        self.assertEqual(led_rel.audit_log()[-1]["op"], "release")
+        self.assertTrue(led_rel.reserve("r2", 3))
+        self.assertEqual(len(led_rel.audit_log()), 2)
+        with self.assertRaises(ValueError):
+            led_rel.reserve(" padded ", 1)
+
+        # Live benchmark must match saved phase12_streaming_wavefront_benchmark.json SHA-256 bit-for-bit
+        live_bench = run_phase12_streaming_benchmark()
+        saved_bench = json.loads((ROOT / "results" / "phase12_streaming_wavefront_benchmark.json").read_text(encoding="utf-8"))
+        self.assertEqual(live_bench["receipt_sha256"], saved_bench["receipt_sha256"])
 
 
 if __name__ == "__main__":
