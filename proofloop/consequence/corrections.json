@@ -1,0 +1,52 @@
+{
+ "trial0": {
+  "sha": "e3e1afa0552297a51052eb34d828708a8f3a4cc5eae0de29bf91e3a8295838c5",
+  "text": "```python\ndef trial(g, u, v):\n    pos = sum(1 for x in g if x > 0)\n    neg = len(g) - pos\n    if pos > neg:\n        return [i for i in range(4)]\n    else:\n        return [i for i in range(3)]\n```",
+  "utc": "2026-12-21T03:22:21.025628+00:00"
+ },
+ "adjust0": {
+  "sha": "932abc54b1253e92e8f755a2b8d4f167fe7d8e4cf169d802857c47646b9cf9d6",
+  "text": "```python\ndef adjust(x,y,k,u,v):\n    a = sum(x) / len(x)\n    b = sum(y) / len(y)\n    if a > b:\n        return 0\n    else:\n        return 6\n```",
+  "utc": "2026-12-21T03:22:26.445472+00:00"
+ },
+ "trial1": {
+  "sha": "639cd0877decc8c8f2ef42aaecbd376e873df329e3db5fcd1a13479efb679d93",
+  "text": "```python\ndef trial(g, u, v):\n    pos_count = sum(1 for x in g if x > 0)\n    total = sum(g)\n    if pos_count > len(g) // 2:\n        return [i for i in range(7) if i * u <= total]\n    else:\n        return [i for i in range(7) if (6 - i) * v <= total]\n```",
+  "utc": "2026-12-21T03:22:32.205159+00:00"
+ },
+ "adjust1": {
+  "sha": "9d1e6f7e9a8edb0132343cc664c2b39bafd14884f693795f845955bad78b1aab",
+  "text": "```python\ndef adjust(x,y,k,u,v):\n    a = sum(x[:k]) / u\n    b = sum(y[:k]) / v\n    if a > b:\n        return 0\n    else:\n        return 6\n```",
+  "utc": "2026-12-21T03:22:37.659650+00:00"
+ },
+ "trial2": {
+  "sha": "a3ce9e95e6312023cff9d29366e1323ded3f531959b348566d87eb2fb3543423",
+  "text": "```python\ndef trial(g, u, v):\n    pos = sum(1 for x in g if x > 0)\n    if pos > len(g) // 2:\n        return [i for i in range(7) if sum(g[:i]) <= sum(g[i:])]\n    else:\n        return [i for i in range(7) if sum(g[:i]) > sum(g[i:])]\n```",
+  "utc": "2026-12-21T03:22:43.371241+00:00"
+ },
+ "adjust2": {
+  "sha": "131f8bf6fae50d32e75edf866bbccd2725701b65d64152a1a748c54cc303a0f5",
+  "text": "```python\ndef adjust(x,y,k,u,v):\n    a = sum(x[:k]) / u\n    b = sum(y[:k]) / v\n    if a > b:\n        return 0 if x[k] < y[k] else 1\n    else:\n        return 0 if x[k] > y[k] else 1\n```",
+  "utc": "2026-12-21T03:22:49.042129+00:00"
+ },
+ "trial3": {
+  "sha": "407c89ba4ee82a4473ed831006fa39a068597d096354fcaeaa6d0d816c856e2e",
+  "text": "```python\ndef trial(g, u, v):\n    pos_count = sum(1 for x in g if x > 0)\n    neg_count = len(g) - pos_count\n    if pos_count > neg_count:\n        return [i for i in range(4)]\n    else:\n        return [i for i in range(3)]\n```",
+  "utc": "2026-12-21T03:22:54.776026+00:00"
+ },
+ "adjust3": {
+  "sha": "562e6aec39de35ef4c50bb1b3da3f02c3c96884c8be86f7f070514d2607fe4f9",
+  "text": "```python\ndef adjust(x,y,k,u,v):\n    a, b = sum(x[:k]), sum(y[:k])\n    a2, b2 = sum(x[k:]), sum(y[k:])\n    ca, cb = sum(u[:k]), sum(v[:k])\n    ca2, cb2 = sum(u[k:]), sum(v[k:])\n    ga, gb = a - ca, b - cb\n    ga2, gb2 = a2 - ca2, b2 - cb2\n    if ga2 * gb > ga * gb2:\n        return 0\n    return 6\n```",
+  "utc": "2026-12-21T03:23:00.853842+00:00"
+ },
+ "trial4": {
+  "sha": "4e8fefa1dc6e08541fb96890e8136e1e5b077b8d37a7f221f498f762ed13d7e1",
+  "text": "```python\ndef trial(g,u,v):\n    pos = sum(1 for x in g if x > 0)\n    neg = len(g) - pos\n    if pos > neg:\n        return [0, 1, 2]\n    else:\n        return [3, 4, 5]\n```",
+  "utc": "2026-12-21T03:23:06.488733+00:00"
+ },
+ "adjust4": {
+  "sha": "ab09eade7984aa5aa5b4d4576c6cc0e7fa9a3d9038f17b27b6625ee52086490e",
+  "text": "```python\ndef adjust(x,y,k,u,v):\n    a = sum(x)/k\n    b = sum(y)/(6-k)\n    return 0 if a > b else 6\n```",
+  "utc": "2026-12-21T03:23:11.899293+00:00"
+ }
+}

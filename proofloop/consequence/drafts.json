@@ -1,0 +1,72 @@
+{
+ "trial0": {
+  "sha": "e780839f4bbe18ac89eca23ca5062177a8db2a81c5d3b24fc6753de30d758297",
+  "text": "```python\ndef trial(g, u, v):\n    # Calculate the total gains and costs for A and B\n    total_gain_A = sum(g[i][2] for i in range(len(g)))\n    total_gain_B = sum(g[i][2] for i in range(len(g)))\n    total_cost_A = sum(g[i][3] * u for i in range(len(g)))\n    total_cost_B = sum(g[i][3] * v for i in range(len(g)))\n    \n    # Calculate the net gain for A and B\n    net_gain_A = total_gain_A - total_cost_A\n    net_gain_B = total_gain_B - total_cost_B\n    \n    # Calculate the total number of queries\n    total_queries = sum(g[i][3] for i in range(len(g)))\n    \n    # Calculate the average gain and cost per query\n    avg_gain_A = net_gain_A / total_queries\n    avg_cost_A = total_cost_A / total_queries\n    avg_gain_B = net_gain_B / total_queries\n    avg_cost_B = total_cost_B / total_queries\n    \n    # Calculate the difference in average gain and cost per query\n    diff_gain = avg_gain_A - avg_gain_B\n    diff_cost = avg_cost_A - avg_cost_B\n    \n    # Calculate the total number of observations\n    total_observations = sum(g[i][1] for i in range(len(g)))\n    \n    # Calculate the average number of observations per query",
+  "utc": "2026-12-21T03:20:37.798318+00:00"
+ },
+ "adjust0": {
+  "sha": "dda958e7dc5f3d696e33a9441015ed8ac0644ee4449853877ba2b447b2af07de",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    if k == 3:\n        return 3\n    elif k == 2:\n        return 2\n    elif k == 1:\n        return 1\n    else:\n        return 0\n```",
+  "utc": "2026-12-21T03:20:43.668409+00:00"
+ },
+ "trial1": {
+  "sha": "f3c9156e15ee1d1b0fb09a6d943359838b00337fd32dab77cdd64df199967001",
+  "text": "```python\ndef trial(g, u, v):\n    # Calculate the total gains and costs for A and B\n    total_gain_A = sum(g[i][2] for i in range(len(g)))\n    total_gain_B = sum(g[i][2] for i in range(len(g)))\n    total_cost_A = sum(g[i][3] * u for i in range(len(g)))\n    total_cost_B = sum(g[i][3] * v for i in range(len(g)))\n    \n    # Calculate the net gain for A and B\n    net_gain_A = total_gain_A - total_cost_A\n    net_gain_B = total_gain_B - total_cost_B\n    \n    # Calculate the price per gain for A and B\n    price_A = net_gain_A / sum(g[i][2] for i in range(len(g)))\n    price_B = net_gain_B / sum(g[i][2] for i in range(len(g)))\n    \n    # Calculate the price per cost for A and B\n    price_per_cost_A = price_A / u\n    price_per_cost_B = price_B / v\n    \n    # Calculate the price per observation for A and B\n    price_per_observation_A = price_A / (sum(g[i][3] for i in range(len(g))) - 12)\n    price_per_observation_B = price_B / (sum(g[i][3] for i in range(len(g))) - 12)\n    \n    #",
+  "utc": "2026-12-21T03:20:51.289630+00:00"
+ },
+ "adjust1": {
+  "sha": "d4f5c491b5a3f617aad5829b1dd081a3b38995c66aaca65493f3884438b6e6fc",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    if k == 3:\n        return 3\n    elif k == 2:\n        return 2\n    elif k == 1:\n        return 1\n    else:\n        return 0\n```",
+  "utc": "2026-12-21T03:20:56.941072+00:00"
+ },
+ "trial2": {
+  "sha": "d3d5f81d95ceb99312d3cb414173dd7724eeb714467e643cf81d0601abe1f8e3",
+  "text": "```python\ndef trial(g, u, v):\n    # Calculate the total gains and costs for A and B\n    total_gain_A = sum(g[i][2] for i in range(len(g)))\n    total_gain_B = sum(g[i][2] for i in range(len(g)))\n    total_cost_A = sum(g[i][3] * u for i in range(len(g)))\n    total_cost_B = sum(g[i][3] * v for i in range(len(g)))\n    \n    # Calculate the net gain for A and B\n    net_gain_A = total_gain_A - total_cost_A\n    net_gain_B = total_gain_B - total_cost_B\n    \n    # Calculate the price per gain for A and B\n    price_A = net_gain_A / len(g)\n    price_B = net_gain_B / len(g)\n    \n    # Calculate the total cost for A and B\n    total_cost_A = sum(g[i][3] * u for i in range(len(g)))\n    total_cost_B = sum(g[i][3] * v for i in range(len(g)))\n    \n    # Calculate the total gain for A and B\n    total_gain_A = sum(g[i][2] for i in range(len(g)))\n    total_gain_B = sum(g[i][2] for i in range(len(g)))\n    \n    # Calculate the net gain for A and B\n    net_gain_A = total_gain_A - total_cost_A\n    net_gain",
+  "utc": "2026-12-21T03:21:04.497757+00:00"
+ },
+ "adjust2": {
+  "sha": "c17393963ab63e419c475eb3755df5241283fd0f420a6c85caa707da1d97543f",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    if k == 3:\n        return 3\n    elif k == 2:\n        return 2\n    elif k == 1:\n        return 1\n    else:\n        return 0\n```",
+  "utc": "2026-12-21T03:21:09.967559+00:00"
+ },
+ "trial3": {
+  "sha": "27de2d4f0501aa8fdb7c46d1035c03fc1057a2a1e98fbe4a279618c8b2870191",
+  "text": "```python\ndef trial(g, u, v):\n    # Calculate the net gain per call for each group\n    net_gain_A = [g[i][2] // g[i][1] for i in range(len(g))]\n    net_gain_B = [g[i][2] // g[i][1] for i in range(len(g))]\n    \n    # Adjust net gain for CPU cost\n    net_gain_A = [net_gain_A[i] - u for i in range(len(g))]\n    net_gain_B = [net_gain_B[i] - v for i in range(len(g))]\n    \n    # Calculate the total number of calls\n    total_calls = 6\n    \n    # Initialize the list of allocations\n    allocations = []\n    \n    # Iterate over the groups\n    for i in range(len(g)):\n        # Calculate the number of calls to allocate to group i\n        k = int(g[i][1] * (net_gain_A[i] / (net_gain_A[i] + net_gain_B[i])))\n        # Add the allocation to the list\n        allocations.append(k)\n        # Subtract the allocated calls from the total number of calls\n        total_calls -= k\n    \n    # If there are remaining calls, allocate them to the group with the highest net gain\n    if total_calls > 0:\n        max_gain_index = net_gain_A.index(max(net_gain_A))\n        allocations[max_gain_index] += total_calls\n    \n    # Return the list of allocations",
+  "utc": "2026-12-21T03:21:17.479687+00:00"
+ },
+ "adjust3": {
+  "sha": "fc450435e371c5cbb529c226011f3c01b15fd7f91b01fa7bb61c2d734a33adf9",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    a_gain = sum(x[:k]) * (u - v)\n    b_gain = sum(y[:k]) * (u - v)\n    if a_gain > b_gain:\n        return 6\n    elif a_gain < b_gain:\n        return 0\n    else:\n        return 3\n```",
+  "utc": "2026-12-21T03:21:23.156536+00:00"
+ },
+ "trial4": {
+  "sha": "338c051f697aa078a456033cb006be82b334b72773e6e51f431ba3232e2b2614",
+  "text": "```python\ndef trial(g, u, v):\n    # Calculate the net gain per call for each group\n    net_gain_A = [g[i][2] // g[i][1] for i in range(len(g))]\n    net_gain_B = [g[i][2] // g[i][1] for i in range(len(g))]\n    \n    # Adjust net gain for CPU cost\n    net_gain_A = [net_gain_A[i] - u for i in range(len(g))]\n    net_gain_B = [net_gain_B[i] - v for i in range(len(g))]\n    \n    # Find the maximum net gain per call for each group\n    max_gain_A = max(net_gain_A)\n    max_gain_B = max(net_gain_B)\n    \n    # Allocate calls based on the maximum net gain per call\n    if max_gain_A > max_gain_B:\n        return [6]  # Allocate all calls to A\n    elif max_gain_A < max_gain_B:\n        return [0]  # Allocate all calls to B\n    else:\n        return [3, 3]  # Allocate equally between A and B\n```",
+  "utc": "2026-12-21T03:21:30.174173+00:00"
+ },
+ "adjust4": {
+  "sha": "6a383e5abf1b217388ee6772113d66a993210a48595c5902f128485b0b77025d",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    a_gain = sum(x[:k]) * (u - v)\n    b_gain = sum(y[:k]) * (u - v)\n    if a_gain > b_gain:\n        return 6\n    elif a_gain < b_gain:\n        return 0\n    else:\n        return 3\n```",
+  "utc": "2026-12-21T03:21:35.754858+00:00"
+ },
+ "trial5": {
+  "sha": "c452d864b81ef7ca62c96d0383c0acabe48f6412eed6678915dcbdc417c08e05",
+  "text": "```python\ndef trial(g, u, v):\n    a, b, c, d = g\n    au, av, bu, bv = u, v, u, v  # Assuming both use the same CPU cost for simplicity\n    total_calls = 6\n    best_allocation = []\n    max_gain = float('-inf')\n    \n    for k in range(total_calls + 1):\n        a_gain = k * au + (total_calls - k) * bu\n        b_gain = k * bv + (total_calls - k) * au\n        gain_diff = abs(a_gain - b_gain)\n        \n        if gain_diff > max_gain:\n            max_gain = gain_diff\n            best_allocation = [k]\n        elif gain_diff == max_gain:\n            best_allocation.append(k)\n    \n    return best_allocation\n```",
+  "utc": "2026-12-21T03:21:42.207013+00:00"
+ },
+ "adjust5": {
+  "sha": "2e20daf05c64b0cdb6d71e30c7a1fed7c2efc7ef1671f932343573346ee53c9c",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    a_total, b_total = sum(x), sum(y)\n    if a_total > b_total:\n        return 6  # Trust A\n    elif a_total < b_total:\n        return 0  # Reverse to B\n    else:\n        return 3  # Split equally\n```",
+  "utc": "2026-12-21T03:21:47.847769+00:00"
+ },
+ "trial6": {
+  "sha": "d9c5a2d5e485667e0d25ea5d171ac17a8f81a742bca1453a5c8b2c282df668d6",
+  "text": "```python\ndef trial(g, u, v):\n    a, b, c, d = g\n    au, av, bu, bv = u, v, u, v  # Assuming both use the same CPU cost for simplicity\n    total_calls = 6\n    best_allocation = []\n    max_gain = float('-inf')\n    \n    for k in range(total_calls + 1):\n        a_gain = k * au + (total_calls - k) * bu\n        b_gain = k * bv + (total_calls - k) * au\n        if a_gain + b_gain > max_gain:\n            max_gain = a_gain + b_gain\n            best_allocation = [k, total_calls - k]\n    \n    return best_allocation\n```",
+  "utc": "2026-12-21T03:21:54.117456+00:00"
+ },
+ "adjust6": {
+  "sha": "71a687ba653c13ca3c884833b9958e5b03449d1f07c4eb679062fe6dd19f4123",
+  "text": "```python\ndef adjust(x, y, k, u, v):\n    a_total, b_total = sum(x), sum(y)\n    if a_total > b_total:\n        return 6  # Trust A\n    elif a_total < b_total:\n        return 0  # Reverse to B\n    else:\n        return 3  # Split equally\n```",
+  "utc": "2026-12-21T03:21:59.816233+00:00"
+ }
+}

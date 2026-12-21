@@ -1,0 +1,498 @@
+[
+ {
+  "index": 0,
+  "job": [
+   "all",
+   "field0",
+   "field4",
+   false
+  ],
+  "gain": -125305,
+  "category": "saved",
+  "losing_paths": 13,
+  "avoidable": 68141,
+  "recovery_queries": 43,
+  "estimated_cycles": 17100369,
+  "next_forfeited": 0
+ },
+ {
+  "index": 1,
+  "job": [
+   "all",
+   "field0",
+   "off",
+   false
+  ],
+  "gain": -118009,
+  "category": "saved",
+  "losing_paths": 9,
+  "avoidable": 58431,
+  "recovery_queries": 28,
+  "estimated_cycles": 11135124,
+  "next_forfeited": 0
+ },
+ {
+  "index": 2,
+  "job": [
+   "all",
+   "field0",
+   "on",
+   false
+  ],
+  "gain": 2363,
+  "category": "missed",
+  "losing_paths": 18,
+  "avoidable": 142940,
+  "recovery_queries": 60,
+  "estimated_cycles": 23860980,
+  "next_forfeited": 11900
+ },
+ {
+  "index": 3,
+  "job": [
+   "all",
+   "field4",
+   "field10",
+   true
+  ],
+  "gain": 117839,
+  "category": "right",
+  "losing_paths": 11,
+  "avoidable": 62060,
+  "recovery_queries": 54,
+  "estimated_cycles": 20723796,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 4,
+  "job": [
+   "all",
+   "field4",
+   "off",
+   true
+  ],
+  "gain": 7296,
+  "category": "right",
+  "losing_paths": 4,
+  "avoidable": 9710,
+  "recovery_queries": 15,
+  "estimated_cycles": 5965245,
+  "next_forfeited": 0
+ },
+ {
+  "index": 5,
+  "job": [
+   "all",
+   "field4",
+   "on",
+   true
+  ],
+  "gain": 127668,
+  "category": "right",
+  "losing_paths": 10,
+  "avoidable": 57401,
+  "recovery_queries": 42,
+  "estimated_cycles": 23883861,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 6,
+  "job": [
+   "field0",
+   "field10",
+   "knn",
+   true
+  ],
+  "gain": 149024,
+  "category": "right",
+  "losing_paths": 16,
+  "avoidable": 119521,
+  "recovery_queries": 55,
+  "estimated_cycles": 56125025,
+  "next_forfeited": 0
+ },
+ {
+  "index": 7,
+  "job": [
+   "field0",
+   "field10",
+   "own",
+   false
+  ],
+  "gain": -55464,
+  "category": "saved",
+  "losing_paths": 22,
+  "avoidable": 149665,
+  "recovery_queries": 73,
+  "estimated_cycles": 40749122,
+  "next_forfeited": 8334
+ },
+ {
+  "index": 8,
+  "job": [
+   "field0",
+   "field10",
+   "on",
+   false
+  ],
+  "gain": -23251,
+  "category": "saved",
+  "losing_paths": 7,
+  "avoidable": 20971,
+  "recovery_queries": 23,
+  "estimated_cycles": 8826802,
+  "next_forfeited": 0
+ },
+ {
+  "index": 9,
+  "job": [
+   "field0",
+   "knn",
+   "field4",
+   false
+  ],
+  "gain": -169008,
+  "category": "saved",
+  "losing_paths": 12,
+  "avoidable": 58681,
+  "recovery_queries": 47,
+  "estimated_cycles": 34591084,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 10,
+  "job": [
+   "field0",
+   "knn",
+   "on",
+   false
+  ],
+  "gain": -41340,
+  "category": "saved",
+  "losing_paths": 5,
+  "avoidable": 9613,
+  "recovery_queries": 14,
+  "estimated_cycles": 14286370,
+  "next_forfeited": 0
+ },
+ {
+  "index": 11,
+  "job": [
+   "field10",
+   "field0",
+   "knn",
+   true
+  ],
+  "gain": 132592,
+  "category": "right",
+  "losing_paths": 11,
+  "avoidable": 55067,
+  "recovery_queries": 29,
+  "estimated_cycles": 29593195,
+  "next_forfeited": 0
+ },
+ {
+  "index": 12,
+  "job": [
+   "field10",
+   "field0",
+   "off",
+   false
+  ],
+  "gain": -160055,
+  "category": "saved",
+  "losing_paths": 10,
+  "avoidable": 54106,
+  "recovery_queries": 33,
+  "estimated_cycles": 20596803,
+  "next_forfeited": 0
+ },
+ {
+  "index": 13,
+  "job": [
+   "field10",
+   "field0",
+   "on",
+   true
+  ],
+  "gain": -39683,
+  "category": "mistake",
+  "losing_paths": 8,
+  "avoidable": 138639,
+  "recovery_queries": 30,
+  "estimated_cycles": 11513220,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 14,
+  "job": [
+   "field10",
+   "knn",
+   "both",
+   true
+  ],
+  "gain": -70919,
+  "category": "mistake",
+  "losing_paths": 34,
+  "avoidable": 342806,
+  "recovery_queries": 115,
+  "estimated_cycles": 11885365,
+  "next_forfeited": 35435
+ },
+ {
+  "index": 15,
+  "job": [
+   "field10",
+   "knn",
+   "field4",
+   false
+  ],
+  "gain": -258603,
+  "category": "saved",
+  "losing_paths": 10,
+  "avoidable": 53616,
+  "recovery_queries": 28,
+  "estimated_cycles": 22967792,
+  "next_forfeited": 0
+ },
+ {
+  "index": 16,
+  "job": [
+   "field10",
+   "knn",
+   "on",
+   true
+  ],
+  "gain": -130935,
+  "category": "mistake",
+  "losing_paths": 12,
+  "avoidable": 205321,
+  "recovery_queries": 47,
+  "estimated_cycles": 18037378,
+  "next_forfeited": 56246
+ },
+ {
+  "index": 17,
+  "job": [
+   "field10",
+   "knn",
+   "field0",
+   true
+  ],
+  "gain": -133298,
+  "category": "mistake",
+  "losing_paths": 18,
+  "avoidable": 180690,
+  "recovery_queries": 65,
+  "estimated_cycles": 25849395,
+  "next_forfeited": 62546
+ },
+ {
+  "index": 18,
+  "job": [
+   "knn",
+   "both",
+   "field10",
+   false
+  ],
+  "gain": 40395,
+  "category": "missed",
+  "losing_paths": 15,
+  "avoidable": 113312,
+  "recovery_queries": 55,
+  "estimated_cycles": 15691593,
+  "next_forfeited": 0
+ },
+ {
+  "index": 19,
+  "job": [
+   "knn",
+   "both",
+   "field4",
+   false
+  ],
+  "gain": -77444,
+  "category": "saved",
+  "losing_paths": 13,
+  "avoidable": 114040,
+  "recovery_queries": 47,
+  "estimated_cycles": 13395368,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 20,
+  "job": [
+   "knn",
+   "both",
+   "on",
+   false
+  ],
+  "gain": 50224,
+  "category": "missed",
+  "losing_paths": 15,
+  "avoidable": 157248,
+  "recovery_queries": 44,
+  "estimated_cycles": 4547444,
+  "next_forfeited": 10213
+ },
+ {
+  "index": 21,
+  "job": [
+   "knn",
+   "field0",
+   "both",
+   true
+  ],
+  "gain": 102062,
+  "category": "right",
+  "losing_paths": 25,
+  "avoidable": 197812,
+  "recovery_queries": 90,
+  "estimated_cycles": 9301590,
+  "next_forfeited": 4398
+ },
+ {
+  "index": 22,
+  "job": [
+   "knn",
+   "field0",
+   "off",
+   false
+  ],
+  "gain": -78326,
+  "category": "saved",
+  "losing_paths": 6,
+  "avoidable": 52016,
+  "recovery_queries": 28,
+  "estimated_cycles": 10843035,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 23,
+  "job": [
+   "knn",
+   "field0",
+   "on",
+   false
+  ],
+  "gain": 42046,
+  "category": "missed",
+  "losing_paths": 8,
+  "avoidable": 43984,
+  "recovery_queries": 27,
+  "estimated_cycles": 10737441,
+  "next_forfeited": 10213
+ },
+ {
+  "index": 24,
+  "job": [
+   "knn",
+   "field0",
+   "field4",
+   false
+  ],
+  "gain": -85622,
+  "category": "saved",
+  "losing_paths": 10,
+  "avoidable": 61726,
+  "recovery_queries": 43,
+  "estimated_cycles": 16808280,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 25,
+  "job": [
+   "knn",
+   "field10",
+   "field4",
+   false
+  ],
+  "gain": -94588,
+  "category": "saved",
+  "losing_paths": 11,
+  "avoidable": 67729,
+  "recovery_queries": 51,
+  "estimated_cycles": 19697655,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 26,
+  "job": [
+   "knn",
+   "field10",
+   "on",
+   false
+  ],
+  "gain": 33080,
+  "category": "missed",
+  "losing_paths": 12,
+  "avoidable": 108159,
+  "recovery_queries": 43,
+  "estimated_cycles": 16502282,
+  "next_forfeited": 10213
+ },
+ {
+  "index": 27,
+  "job": [
+   "knn",
+   "field4",
+   "both",
+   true
+  ],
+  "gain": 170627,
+  "category": "right",
+  "losing_paths": 19,
+  "avoidable": 125005,
+  "recovery_queries": 73,
+  "estimated_cycles": 7544623,
+  "next_forfeited": 1687
+ },
+ {
+  "index": 28,
+  "job": [
+   "knn",
+   "field4",
+   "field4",
+   false
+  ],
+  "gain": -17057,
+  "category": "saved",
+  "losing_paths": 7,
+  "avoidable": 52966,
+  "recovery_queries": 30,
+  "estimated_cycles": 11638401,
+  "next_forfeited": 3913
+ },
+ {
+  "index": 29,
+  "job": [
+   "knn",
+   "field4",
+   "on",
+   true
+  ],
+  "gain": 110611,
+  "category": "right",
+  "losing_paths": 3,
+  "avoidable": 4435,
+  "recovery_queries": 12,
+  "estimated_cycles": 12245460,
+  "next_forfeited": 0
+ },
+ {
+  "index": 30,
+  "job": [
+   "knn",
+   "field4",
+   "field10",
+   true
+  ],
+  "gain": 100782,
+  "category": "right",
+  "losing_paths": 11,
+  "avoidable": 35734,
+  "recovery_queries": 44,
+  "estimated_cycles": 16886056,
+  "next_forfeited": 0
+ }
+]
