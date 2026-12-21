@@ -1,0 +1,980 @@
+{
+ "bits_False": {
+  "decisions": {
+   "stable_paid": 10,
+   "shifted_paid": 6,
+   "pairs": 48,
+   "choice_change": 4,
+   "positive_to_negative": 3,
+   "negative_to_positive": 0
+  },
+  "stable": {
+   "n": 48,
+   "mean": {
+    "learned": -4.96404849,
+    "original_rule": -5.70137247,
+    "pay": -5.70137247,
+    "cold": -4.97573789,
+    "warm": -5.54603939,
+    "original": -4.65767844,
+    "near": -4.216028,
+    "far": -4.5648381,
+    "equal": -4.70458606,
+    "chosen": -4.46859786
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     5,
+     14
+    ],
+    "pay": [
+     5,
+     14
+    ],
+    "cold": [
+     6,
+     1
+    ],
+    "warm": [
+     6,
+     10
+    ],
+    "original": [
+     19,
+     9
+    ],
+    "near": [
+     18,
+     8
+    ],
+    "far": [
+     22,
+     7
+    ],
+    "equal": [
+     16,
+     10
+    ],
+    "chosen": [
+     22,
+     4
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     20,
+     6
+    ],
+    "pay": [
+     20,
+     6
+    ],
+    "warm": [
+     15,
+     5
+    ]
+   }
+  },
+  "shifted": {
+   "n": 48,
+   "mean": {
+    "learned": -4.52942891,
+    "original_rule": -4.50957173,
+    "pay": -4.50420885,
+    "cold": -4.52944141,
+    "warm": -4.34787496,
+    "original": -4.0943171,
+    "near": -4.08252175,
+    "far": -3.79900003,
+    "equal": -4.00769002,
+    "chosen": -4.26094431
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     3,
+     2
+    ],
+    "pay": [
+     4,
+     3
+    ],
+    "cold": [
+     0,
+     1
+    ],
+    "warm": [
+     7,
+     1
+    ],
+    "original": [
+     14,
+     12
+    ],
+    "near": [
+     11,
+     11
+    ],
+    "far": [
+     19,
+     9
+    ],
+    "equal": [
+     14,
+     12
+    ],
+    "chosen": [
+     15,
+     3
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     2,
+     4
+    ],
+    "pay": [
+     3,
+     5
+    ],
+    "warm": [
+     1,
+     8
+    ]
+   }
+  }
+ },
+ "bits_True": {
+  "decisions": {
+   "stable_paid": 14,
+   "shifted_paid": 11,
+   "pairs": 48,
+   "choice_change": 11,
+   "positive_to_negative": 4,
+   "negative_to_positive": 0
+  },
+  "stable": {
+   "n": 48,
+   "mean": {
+    "learned": -5.12975131,
+    "original_rule": -5.73512204,
+    "pay": -5.73378126,
+    "cold": -5.01364316,
+    "warm": -5.58112973,
+    "original": -4.92557933,
+    "near": -4.216028,
+    "far": -4.79567355,
+    "equal": -4.93458637,
+    "chosen": -4.71957681
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     4,
+     16
+    ],
+    "pay": [
+     4,
+     15
+    ],
+    "cold": [
+     7,
+     2
+    ],
+    "warm": [
+     5,
+     12
+    ],
+    "original": [
+     21,
+     6
+    ],
+    "near": [
+     18,
+     8
+    ],
+    "far": [
+     26,
+     1
+    ],
+    "equal": [
+     19,
+     7
+    ],
+    "chosen": [
+     23,
+     3
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     22,
+     5
+    ],
+    "pay": [
+     22,
+     6
+    ],
+    "warm": [
+     18,
+     3
+    ]
+   }
+  },
+  "shifted": {
+   "n": 48,
+   "mean": {
+    "learned": -4.62006844,
+    "original_rule": -4.50957173,
+    "pay": -4.50420885,
+    "cold": -4.62008095,
+    "warm": -4.34787496,
+    "original": -4.1223588,
+    "near": -4.08252175,
+    "far": -4.67563698,
+    "equal": -4.80957281,
+    "chosen": -4.39279857
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     4,
+     1
+    ],
+    "pay": [
+     5,
+     2
+    ],
+    "cold": [
+     0,
+     1
+    ],
+    "warm": [
+     8,
+     0
+    ],
+    "original": [
+     16,
+     9
+    ],
+    "near": [
+     12,
+     11
+    ],
+    "far": [
+     20,
+     9
+    ],
+    "equal": [
+     14,
+     10
+    ],
+    "chosen": [
+     16,
+     4
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     1,
+     5
+    ],
+    "pay": [
+     2,
+     6
+    ],
+    "warm": [
+     0,
+     9
+    ]
+   }
+  }
+ },
+ "bbob_False": {
+  "decisions": {
+   "stable_paid": 4,
+   "shifted_paid": 4,
+   "pairs": 48,
+   "choice_change": 4,
+   "positive_to_negative": 4,
+   "negative_to_positive": 1
+  },
+  "stable": {
+   "n": 48,
+   "mean": {
+    "learned": 6.08681231,
+    "original_rule": 5.82752102,
+    "pay": 5.82769131,
+    "cold": 6.12120266,
+    "warm": 5.9513593,
+    "original": 6.3115305,
+    "near": 6.19776288,
+    "far": 6.51358794,
+    "equal": 6.18986202,
+    "chosen": 5.91143224
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     8,
+     22
+    ],
+    "pay": [
+     9,
+     22
+    ],
+    "cold": [
+     3,
+     1
+    ],
+    "warm": [
+     16,
+     13
+    ],
+    "original": [
+     33,
+     7
+    ],
+    "near": [
+     26,
+     16
+    ],
+    "far": [
+     37,
+     4
+    ],
+    "equal": [
+     30,
+     10
+    ],
+    "chosen": [
+     25,
+     16
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     25,
+     9
+    ],
+    "pay": [
+     25,
+     10
+    ],
+    "warm": [
+     15,
+     13
+    ]
+   }
+  },
+  "shifted": {
+   "n": 48,
+   "mean": {
+    "learned": 6.20056703,
+    "original_rule": 6.22669376,
+    "pay": 6.23005451,
+    "cold": 6.19923651,
+    "warm": 6.27531237,
+    "original": 6.33543694,
+    "near": 6.25901444,
+    "far": 6.46591277,
+    "equal": 6.38710561,
+    "chosen": 5.99648051
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     4,
+     4
+    ],
+    "pay": [
+     7,
+     6
+    ],
+    "cold": [
+     0,
+     1
+    ],
+    "warm": [
+     16,
+     5
+    ],
+    "original": [
+     26,
+     13
+    ],
+    "near": [
+     22,
+     19
+    ],
+    "far": [
+     33,
+     5
+    ],
+    "equal": [
+     25,
+     14
+    ],
+    "chosen": [
+     22,
+     19
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     4,
+     5
+    ],
+    "pay": [
+     6,
+     8
+    ],
+    "warm": [
+     5,
+     16
+    ]
+   }
+  }
+ },
+ "bbob_True": {
+  "decisions": {
+   "stable_paid": 4,
+   "shifted_paid": 4,
+   "pairs": 48,
+   "choice_change": 4,
+   "positive_to_negative": 4,
+   "negative_to_positive": 3
+  },
+  "stable": {
+   "n": 48,
+   "mean": {
+    "learned": 6.11113,
+    "original_rule": 5.89058713,
+    "pay": 5.89075742,
+    "cold": 6.12207366,
+    "warm": 6.01055949,
+    "original": 6.37203172,
+    "near": 6.19776288,
+    "far": 6.63565831,
+    "equal": 6.23812697,
+    "chosen": 6.16626781
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     11,
+     20
+    ],
+    "pay": [
+     12,
+     20
+    ],
+    "cold": [
+     2,
+     2
+    ],
+    "warm": [
+     18,
+     11
+    ],
+    "original": [
+     35,
+     7
+    ],
+    "near": [
+     26,
+     17
+    ],
+    "far": [
+     39,
+     4
+    ],
+    "equal": [
+     31,
+     11
+    ],
+    "chosen": [
+     31,
+     13
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     22,
+     13
+    ],
+    "pay": [
+     22,
+     14
+    ],
+    "warm": [
+     12,
+     17
+    ]
+   }
+  },
+  "shifted": {
+   "n": 48,
+   "mean": {
+    "learned": 6.23866467,
+    "original_rule": 6.24901919,
+    "pay": 6.26053411,
+    "cold": 6.22097698,
+    "warm": 6.30742692,
+    "original": 6.43084061,
+    "near": 6.25901444,
+    "far": 6.51712935,
+    "equal": 6.37564748,
+    "chosen": 6.00597324
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     4,
+     4
+    ],
+    "pay": [
+     7,
+     5
+    ],
+    "cold": [
+     1,
+     2
+    ],
+    "warm": [
+     16,
+     5
+    ],
+    "original": [
+     24,
+     13
+    ],
+    "near": [
+     20,
+     21
+    ],
+    "far": [
+     31,
+     6
+    ],
+    "equal": [
+     21,
+     17
+    ],
+    "chosen": [
+     20,
+     19
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     5,
+     6
+    ],
+    "pay": [
+     6,
+     9
+    ],
+    "warm": [
+     5,
+     15
+    ]
+   }
+  }
+ },
+ "sources": {
+  "cpus": {
+   "sha": "29c54870477f60d54fa9b8764bc5b5d72f5df6d677d695b18ba1a0e75e3b713e",
+   "shape": [
+    209,
+    7
+   ],
+   "target": "estperf"
+  },
+  "fgl": {
+   "sha": "628e5f64c5ed26a0a9e54a522a562b322771cd18b32b9794c2986cdaf466e135",
+   "shape": [
+    214,
+    8
+   ],
+   "target": "Fe"
+  },
+  "biopsy": {
+   "sha": "e18081a83c04162001acba628c4be58e7cd9c55052c535d44ac5c7cd5d73ec22",
+   "shape": [
+    699,
+    7
+   ],
+   "target": "V9"
+  },
+  "Boston": {
+   "sha": "654ae93c04416defb2b3752951a7f4357d5951c84c02371b80b48a4492337f86",
+   "shape": [
+    506,
+    13
+   ],
+   "target": "medv"
+  },
+  "DavisThin": {
+   "sha": "9fb19b23eea6238cbb63bba944575a241e35992dd72661bc5660a6b50c7a0a72",
+   "shape": [
+    191,
+    6
+   ],
+   "target": "DT7"
+  },
+  "Florida": {
+   "sha": "e689e0432d77b56e1aed11067acea37f66a1453e763104e776f849a5833688df",
+   "shape": [
+    67,
+    10
+   ],
+   "target": "Total"
+  },
+  "Migration": {
+   "sha": "a690cd065df9e72feab7b0e2602e8c5a20793b9381e05cba3bbb809911b858f2",
+   "shape": [
+    90,
+    5
+   ],
+   "target": "popd71"
+  },
+  "MplsDemo": {
+   "sha": "1fee88e2f63ee400c178f0c7095b94d4e679e655f463b61005d0870ded1a52bc",
+   "shape": [
+    84,
+    6
+   ],
+   "target": "collegeGrad"
+  }
+ },
+ "tables_False": {
+  "decisions": {
+   "stable_paid": 2,
+   "shifted_paid": 2,
+   "pairs": 16,
+   "choice_change": 0,
+   "positive_to_negative": 0,
+   "negative_to_positive": 0
+  },
+  "stable": {
+   "n": 16,
+   "mean": {
+    "learned": 0.08912149,
+    "original_rule": 0.05019375,
+    "pay": 0.05019375,
+    "cold": 0.08968363,
+    "warm": 0.05019375,
+    "original": 0.09529112,
+    "near": 0.09141311,
+    "far": 0.10049318,
+    "equal": 0.09529112,
+    "chosen": 0.09011532
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     0,
+     2
+    ],
+    "pay": [
+     0,
+     2
+    ],
+    "cold": [
+     1,
+     0
+    ],
+    "warm": [
+     0,
+     2
+    ],
+    "original": [
+     3,
+     1
+    ],
+    "near": [
+     4,
+     2
+    ],
+    "far": [
+     5,
+     2
+    ],
+    "equal": [
+     3,
+     1
+    ],
+    "chosen": [
+     3,
+     2
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     3,
+     0
+    ],
+    "pay": [
+     3,
+     0
+    ],
+    "warm": [
+     3,
+     0
+    ]
+   }
+  },
+  "shifted": {
+   "n": 16,
+   "mean": {
+    "learned": 0.04158923,
+    "original_rule": 0.06214478,
+    "pay": 0.06214478,
+    "cold": 0.04158923,
+    "warm": 0.08709667,
+    "original": 0.06819336,
+    "near": 0.06828635,
+    "far": 0.07182851,
+    "equal": 0.06736523,
+    "chosen": 0.04736003
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     1,
+     0
+    ],
+    "pay": [
+     1,
+     0
+    ],
+    "cold": [
+     0,
+     0
+    ],
+    "warm": [
+     4,
+     0
+    ],
+    "original": [
+     4,
+     0
+    ],
+    "near": [
+     3,
+     1
+    ],
+    "far": [
+     5,
+     0
+    ],
+    "equal": [
+     4,
+     1
+    ],
+    "chosen": [
+     4,
+     1
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     0,
+     1
+    ],
+    "pay": [
+     0,
+     1
+    ],
+    "warm": [
+     0,
+     4
+    ]
+   }
+  }
+ },
+ "tables_True": {
+  "decisions": {
+   "stable_paid": 4,
+   "shifted_paid": 2,
+   "pairs": 16,
+   "choice_change": 2,
+   "positive_to_negative": 0,
+   "negative_to_positive": 0
+  },
+  "stable": {
+   "n": 16,
+   "mean": {
+    "learned": 0.08684876,
+    "original_rule": 0.07102709,
+    "pay": 0.07102709,
+    "cold": 0.08741091,
+    "warm": 0.07102709,
+    "original": 0.06452495,
+    "near": 0.09141311,
+    "far": 0.08236801,
+    "equal": 0.0889838,
+    "chosen": 0.0602767
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     0,
+     1
+    ],
+    "pay": [
+     0,
+     1
+    ],
+    "cold": [
+     1,
+     0
+    ],
+    "warm": [
+     0,
+     1
+    ],
+    "original": [
+     4,
+     2
+    ],
+    "near": [
+     4,
+     2
+    ],
+    "far": [
+     4,
+     1
+    ],
+    "equal": [
+     4,
+     2
+    ],
+    "chosen": [
+     3,
+     2
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     2,
+     0
+    ],
+    "pay": [
+     2,
+     0
+    ],
+    "warm": [
+     2,
+     0
+    ]
+   }
+  },
+  "shifted": {
+   "n": 16,
+   "mean": {
+    "learned": 0.04158923,
+    "original_rule": 0.04158923,
+    "pay": 0.04158923,
+    "cold": 0.04158923,
+    "warm": 0.06626334,
+    "original": 0.04833225,
+    "near": 0.06828635,
+    "far": 0.0519674,
+    "equal": 0.04750412,
+    "chosen": 0.02749892
+   },
+   "new_vs": {
+    "learned": [
+     0,
+     0
+    ],
+    "original_rule": [
+     0,
+     0
+    ],
+    "pay": [
+     0,
+     0
+    ],
+    "cold": [
+     0,
+     0
+    ],
+    "warm": [
+     3,
+     0
+    ],
+    "original": [
+     3,
+     0
+    ],
+    "near": [
+     3,
+     1
+    ],
+    "far": [
+     4,
+     0
+    ],
+    "equal": [
+     3,
+     1
+    ],
+    "chosen": [
+     3,
+     1
+    ]
+   },
+   "comparisons": {
+    "original_rule": [
+     0,
+     0
+    ],
+    "pay": [
+     0,
+     0
+    ],
+    "warm": [
+     0,
+     3
+    ]
+   }
+  }
+ }
+}
