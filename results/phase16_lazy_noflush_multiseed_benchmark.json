@@ -1,0 +1,1334 @@
+{
+  "schema": "phase16_lazy_noflush_multiseed_benchmark.v1",
+  "phase": 16,
+  "points_weight": 0.0,
+  "max_chunk_bytes": 12000,
+  "seeds": [
+    "phase16_s1",
+    "phase16_s2",
+    "phase16_s3",
+    "phase16_s4",
+    "phase16_s5"
+  ],
+  "config_count": 24,
+  "shuffled_config_count": 20,
+  "summary_counts": {
+    "lowest_peak_all6_of_24": 2,
+    "lowest_peak_shuffled_of_20": 2,
+    "wins_vs_peak_of_24": {
+      "wavefront": 22,
+      "naive": 18,
+      "cone_aware": 13,
+      "lazy": 7,
+      "packed": 14
+    },
+    "ties_vs_peak_of_24": {
+      "wavefront": 0,
+      "naive": 0,
+      "cone_aware": 0,
+      "lazy": 0,
+      "packed": 0
+    },
+    "losses_vs_peak_of_24": {
+      "wavefront": 2,
+      "naive": 6,
+      "cone_aware": 11,
+      "lazy": 17,
+      "packed": 10
+    },
+    "shuffled_wins_vs_peak_of_20": {
+      "wavefront": 18,
+      "naive": 18,
+      "cone_aware": 10,
+      "lazy": 4,
+      "packed": 10
+    },
+    "chunks_le_lazy_of_24": 24,
+    "chunks_le_packed_of_24": 18
+  },
+  "shuffled_family_stats": {
+    "100node_5cone": {
+      "wavefront": {
+        "mean_peak": 100918.0,
+        "min_peak": 100918,
+        "max_peak": 100918,
+        "mean_chunks": 16.0,
+        "mean_cross": 105.0
+      },
+      "naive": {
+        "mean_peak": 96581.0,
+        "min_peak": 89030,
+        "max_peak": 101746,
+        "mean_chunks": 15.0,
+        "mean_cross": 102.2
+      },
+      "cone_aware": {
+        "mean_peak": 83876.4,
+        "min_peak": 77135,
+        "max_peak": 90099,
+        "mean_chunks": 16.4,
+        "mean_cross": 91.8
+      },
+      "lazy": {
+        "mean_peak": 72968.0,
+        "min_peak": 57338,
+        "max_peak": 79972,
+        "mean_chunks": 15.4,
+        "mean_cross": 92.6
+      },
+      "packed": {
+        "mean_peak": 83638.8,
+        "min_peak": 67025,
+        "max_peak": 88644,
+        "mean_chunks": 15.0,
+        "mean_cross": 98.4
+      },
+      "lazy_noflush": {
+        "mean_peak": 82667.2,
+        "min_peak": 67130,
+        "max_peak": 89061,
+        "mean_chunks": 15.0,
+        "mean_cross": 102.8
+      }
+    },
+    "200node_8cone": {
+      "wavefront": {
+        "mean_peak": 154420.0,
+        "min_peak": 154420,
+        "max_peak": 154420,
+        "mean_chunks": 31.0,
+        "mean_cross": 201.0
+      },
+      "naive": {
+        "mean_peak": 158680.6,
+        "min_peak": 134192,
+        "max_peak": 199376,
+        "mean_chunks": 31.0,
+        "mean_cross": 212.6
+      },
+      "cone_aware": {
+        "mean_peak": 129787.0,
+        "min_peak": 105702,
+        "max_peak": 151898,
+        "mean_chunks": 35.0,
+        "mean_cross": 181.0
+      },
+      "lazy": {
+        "mean_peak": 114734.8,
+        "min_peak": 98909,
+        "max_peak": 130612,
+        "mean_chunks": 37.8,
+        "mean_cross": 192.4
+      },
+      "packed": {
+        "mean_peak": 136039.0,
+        "min_peak": 113114,
+        "max_peak": 148372,
+        "mean_chunks": 30.6,
+        "mean_cross": 201.0
+      },
+      "lazy_noflush": {
+        "mean_peak": 128199.6,
+        "min_peak": 112559,
+        "max_peak": 144219,
+        "mean_chunks": 30.8,
+        "mean_cross": 225.2
+      }
+    },
+    "500node_12cone": {
+      "wavefront": {
+        "mean_peak": 255963.6,
+        "min_peak": 231598,
+        "max_peak": 276789,
+        "mean_chunks": 67.8,
+        "mean_cross": 508.6
+      },
+      "naive": {
+        "mean_peak": 277288.0,
+        "min_peak": 237676,
+        "max_peak": 305933,
+        "mean_chunks": 69.0,
+        "mean_cross": 536.8
+      },
+      "cone_aware": {
+        "mean_peak": 234890.2,
+        "min_peak": 218274,
+        "max_peak": 252472,
+        "mean_chunks": 74.6,
+        "mean_cross": 467.4
+      },
+      "lazy": {
+        "mean_peak": 220465.0,
+        "min_peak": 211447,
+        "max_peak": 240459,
+        "mean_chunks": 79.8,
+        "mean_cross": 469.6
+      },
+      "packed": {
+        "mean_peak": 246675.6,
+        "min_peak": 230810,
+        "max_peak": 262662,
+        "mean_chunks": 67.8,
+        "mean_cross": 501.4
+      },
+      "lazy_noflush": {
+        "mean_peak": 244137.6,
+        "min_peak": 228180,
+        "max_peak": 263077,
+        "mean_chunks": 68.0,
+        "mean_cross": 565.8
+      }
+    },
+    "1000node_16cone": {
+      "wavefront": {
+        "mean_peak": 415859.6,
+        "min_peak": 370040,
+        "max_peak": 439711,
+        "mean_chunks": 134.2,
+        "mean_cross": 1026.0
+      },
+      "naive": {
+        "mean_peak": 388000.2,
+        "min_peak": 353042,
+        "max_peak": 413534,
+        "mean_chunks": 138.6,
+        "mean_cross": 1008.2
+      },
+      "cone_aware": {
+        "mean_peak": 325407.6,
+        "min_peak": 293172,
+        "max_peak": 350913,
+        "mean_chunks": 148.4,
+        "mean_cross": 872.2
+      },
+      "lazy": {
+        "mean_peak": 281895.4,
+        "min_peak": 248222,
+        "max_peak": 337441,
+        "mean_chunks": 155.2,
+        "mean_cross": 892.0
+      },
+      "packed": {
+        "mean_peak": 323858.6,
+        "min_peak": 283994,
+        "max_peak": 378132,
+        "mean_chunks": 137.2,
+        "mean_cross": 940.8
+      },
+      "lazy_noflush": {
+        "mean_peak": 311886.6,
+        "min_peak": 261565,
+        "max_peak": 351563,
+        "mean_chunks": 137.0,
+        "mean_cross": 1041.2
+      }
+    }
+  },
+  "configs": [
+    {
+      "config": "100node_5cone_canonical_cap12000",
+      "dag_family": "100node_5cone",
+      "seed": null,
+      "node_count": 100,
+      "max_chunk_bytes": 12000,
+      "shuffled": false,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 100918,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "naive": {
+          "peak_live_bytes": 68918,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 87,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "cone_aware": {
+          "peak_live_bytes": 68280,
+          "chunk_count": 19,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "lazy": {
+          "peak_live_bytes": 65827,
+          "chunk_count": 21,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 26
+        },
+        "packed": {
+          "peak_live_bytes": 79694,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 78230,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 106,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase16_s1_cap12000",
+      "dag_family": "100node_5cone",
+      "seed": "phase16_s1",
+      "node_count": 100,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 100918,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "naive": {
+          "peak_live_bytes": 89533,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 101,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "cone_aware": {
+          "peak_live_bytes": 79780,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 91,
+          "minimal_hasse_chunk_edges": 20
+        },
+        "lazy": {
+          "peak_live_bytes": 78659,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 89,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "packed": {
+          "peak_live_bytes": 85268,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 79023,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 106,
+          "minimal_hasse_chunk_edges": 14
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase16_s2_cap12000",
+      "dag_family": "100node_5cone",
+      "seed": "phase16_s2",
+      "node_count": 100,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 100918,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "naive": {
+          "peak_live_bytes": 101746,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 100,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "cone_aware": {
+          "peak_live_bytes": 77135,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 22
+        },
+        "lazy": {
+          "peak_live_bytes": 57338,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 96,
+          "minimal_hasse_chunk_edges": 16
+        },
+        "packed": {
+          "peak_live_bytes": 67025,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 97,
+          "minimal_hasse_chunk_edges": 15
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 67130,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 15
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase16_s3_cap12000",
+      "dag_family": "100node_5cone",
+      "seed": "phase16_s3",
+      "node_count": 100,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 100918,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "naive": {
+          "peak_live_bytes": 101571,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 110,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "cone_aware": {
+          "peak_live_bytes": 86027,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 19
+        },
+        "lazy": {
+          "peak_live_bytes": 79972,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 92,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "packed": {
+          "peak_live_bytes": 88644,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 89061,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 100,
+          "minimal_hasse_chunk_edges": 16
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase16_s4_cap12000",
+      "dag_family": "100node_5cone",
+      "seed": "phase16_s4",
+      "node_count": 100,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 100918,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "naive": {
+          "peak_live_bytes": 89030,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 107,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "cone_aware": {
+          "peak_live_bytes": 90099,
+          "chunk_count": 17,
+          "cross_chunk_node_edges": 92,
+          "minimal_hasse_chunk_edges": 19
+        },
+        "lazy": {
+          "peak_live_bytes": 79972,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 92,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "packed": {
+          "peak_live_bytes": 88644,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 99,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 89061,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 100,
+          "minimal_hasse_chunk_edges": 16
+        }
+      }
+    },
+    {
+      "config": "100node_5cone_phase16_s5_cap12000",
+      "dag_family": "100node_5cone",
+      "seed": "phase16_s5",
+      "node_count": 100,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 100918,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 105,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "naive": {
+          "peak_live_bytes": 101025,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 93,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "cone_aware": {
+          "peak_live_bytes": 86341,
+          "chunk_count": 16,
+          "cross_chunk_node_edges": 90,
+          "minimal_hasse_chunk_edges": 21
+        },
+        "lazy": {
+          "peak_live_bytes": 68899,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 94,
+          "minimal_hasse_chunk_edges": 17
+        },
+        "packed": {
+          "peak_live_bytes": 88613,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 101,
+          "minimal_hasse_chunk_edges": 14
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 89061,
+          "chunk_count": 15,
+          "cross_chunk_node_edges": 103,
+          "minimal_hasse_chunk_edges": 16
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_canonical_cap12000",
+      "dag_family": "200node_8cone",
+      "seed": null,
+      "node_count": 200,
+      "max_chunk_bytes": 12000,
+      "shuffled": false,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 154420,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 48
+        },
+        "naive": {
+          "peak_live_bytes": 112624,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 207,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "cone_aware": {
+          "peak_live_bytes": 136755,
+          "chunk_count": 36,
+          "cross_chunk_node_edges": 176,
+          "minimal_hasse_chunk_edges": 49
+        },
+        "lazy": {
+          "peak_live_bytes": 141364,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 178,
+          "minimal_hasse_chunk_edges": 53
+        },
+        "packed": {
+          "peak_live_bytes": 138673,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 213,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 124000,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 223,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase16_s1_cap12000",
+      "dag_family": "200node_8cone",
+      "seed": "phase16_s1",
+      "node_count": 200,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 154420,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 48
+        },
+        "naive": {
+          "peak_live_bytes": 199376,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 210,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "cone_aware": {
+          "peak_live_bytes": 120315,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 185,
+          "minimal_hasse_chunk_edges": 46
+        },
+        "lazy": {
+          "peak_live_bytes": 103806,
+          "chunk_count": 36,
+          "cross_chunk_node_edges": 199,
+          "minimal_hasse_chunk_edges": 43
+        },
+        "packed": {
+          "peak_live_bytes": 135175,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 112559,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 217,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase16_s2_cap12000",
+      "dag_family": "200node_8cone",
+      "seed": "phase16_s2",
+      "node_count": 200,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 154420,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 48
+        },
+        "naive": {
+          "peak_live_bytes": 134192,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 209,
+          "minimal_hasse_chunk_edges": 34
+        },
+        "cone_aware": {
+          "peak_live_bytes": 145388,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 172,
+          "minimal_hasse_chunk_edges": 44
+        },
+        "lazy": {
+          "peak_live_bytes": 98909,
+          "chunk_count": 39,
+          "cross_chunk_node_edges": 190,
+          "minimal_hasse_chunk_edges": 47
+        },
+        "packed": {
+          "peak_live_bytes": 136262,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 204,
+          "minimal_hasse_chunk_edges": 31
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 144219,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 223,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase16_s3_cap12000",
+      "dag_family": "200node_8cone",
+      "seed": "phase16_s3",
+      "node_count": 200,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 154420,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 48
+        },
+        "naive": {
+          "peak_live_bytes": 143728,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 220,
+          "minimal_hasse_chunk_edges": 33
+        },
+        "cone_aware": {
+          "peak_live_bytes": 151898,
+          "chunk_count": 34,
+          "cross_chunk_node_edges": 183,
+          "minimal_hasse_chunk_edges": 43
+        },
+        "lazy": {
+          "peak_live_bytes": 130612,
+          "chunk_count": 40,
+          "cross_chunk_node_edges": 193,
+          "minimal_hasse_chunk_edges": 50
+        },
+        "packed": {
+          "peak_live_bytes": 148372,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 203,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 135269,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 237,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase16_s4_cap12000",
+      "dag_family": "200node_8cone",
+      "seed": "phase16_s4",
+      "node_count": 200,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 154420,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 48
+        },
+        "naive": {
+          "peak_live_bytes": 157493,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 220,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "cone_aware": {
+          "peak_live_bytes": 105702,
+          "chunk_count": 36,
+          "cross_chunk_node_edges": 175,
+          "minimal_hasse_chunk_edges": 43
+        },
+        "lazy": {
+          "peak_live_bytes": 120443,
+          "chunk_count": 41,
+          "cross_chunk_node_edges": 185,
+          "minimal_hasse_chunk_edges": 51
+        },
+        "packed": {
+          "peak_live_bytes": 147272,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 203,
+          "minimal_hasse_chunk_edges": 32
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 135695,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 226,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "200node_8cone_phase16_s5_cap12000",
+      "dag_family": "200node_8cone",
+      "seed": "phase16_s5",
+      "node_count": 200,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 154420,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 201,
+          "minimal_hasse_chunk_edges": 48
+        },
+        "naive": {
+          "peak_live_bytes": 158614,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 204,
+          "minimal_hasse_chunk_edges": 35
+        },
+        "cone_aware": {
+          "peak_live_bytes": 125632,
+          "chunk_count": 35,
+          "cross_chunk_node_edges": 190,
+          "minimal_hasse_chunk_edges": 43
+        },
+        "lazy": {
+          "peak_live_bytes": 119904,
+          "chunk_count": 33,
+          "cross_chunk_node_edges": 195,
+          "minimal_hasse_chunk_edges": 37
+        },
+        "packed": {
+          "peak_live_bytes": 113114,
+          "chunk_count": 30,
+          "cross_chunk_node_edges": 200,
+          "minimal_hasse_chunk_edges": 31
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 113256,
+          "chunk_count": 31,
+          "cross_chunk_node_edges": 223,
+          "minimal_hasse_chunk_edges": 31
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_canonical_cap12000",
+      "dag_family": "500node_12cone",
+      "seed": null,
+      "node_count": 500,
+      "max_chunk_bytes": 12000,
+      "shuffled": false,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 264889,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 501,
+          "minimal_hasse_chunk_edges": 114
+        },
+        "naive": {
+          "peak_live_bytes": 222550,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 464,
+          "minimal_hasse_chunk_edges": 68
+        },
+        "cone_aware": {
+          "peak_live_bytes": 259617,
+          "chunk_count": 77,
+          "cross_chunk_node_edges": 438,
+          "minimal_hasse_chunk_edges": 110
+        },
+        "lazy": {
+          "peak_live_bytes": 266436,
+          "chunk_count": 94,
+          "cross_chunk_node_edges": 459,
+          "minimal_hasse_chunk_edges": 122
+        },
+        "packed": {
+          "peak_live_bytes": 264464,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 503,
+          "minimal_hasse_chunk_edges": 90
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 259403,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 506,
+          "minimal_hasse_chunk_edges": 70
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase16_s1_cap12000",
+      "dag_family": "500node_12cone",
+      "seed": "phase16_s1",
+      "node_count": 500,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 253271,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 515,
+          "minimal_hasse_chunk_edges": 109
+        },
+        "naive": {
+          "peak_live_bytes": 278913,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 552,
+          "minimal_hasse_chunk_edges": 72
+        },
+        "cone_aware": {
+          "peak_live_bytes": 218274,
+          "chunk_count": 75,
+          "cross_chunk_node_edges": 471,
+          "minimal_hasse_chunk_edges": 103
+        },
+        "lazy": {
+          "peak_live_bytes": 240459,
+          "chunk_count": 75,
+          "cross_chunk_node_edges": 463,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "packed": {
+          "peak_live_bytes": 230810,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 510,
+          "minimal_hasse_chunk_edges": 76
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 232185,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 560,
+          "minimal_hasse_chunk_edges": 70
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase16_s2_cap12000",
+      "dag_family": "500node_12cone",
+      "seed": "phase16_s2",
+      "node_count": 500,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 264889,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 501,
+          "minimal_hasse_chunk_edges": 114
+        },
+        "naive": {
+          "peak_live_bytes": 237676,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 529,
+          "minimal_hasse_chunk_edges": 70
+        },
+        "cone_aware": {
+          "peak_live_bytes": 229181,
+          "chunk_count": 75,
+          "cross_chunk_node_edges": 471,
+          "minimal_hasse_chunk_edges": 103
+        },
+        "lazy": {
+          "peak_live_bytes": 216666,
+          "chunk_count": 82,
+          "cross_chunk_node_edges": 475,
+          "minimal_hasse_chunk_edges": 111
+        },
+        "packed": {
+          "peak_live_bytes": 248364,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 493,
+          "minimal_hasse_chunk_edges": 75
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 236895,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 552,
+          "minimal_hasse_chunk_edges": 74
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase16_s3_cap12000",
+      "dag_family": "500node_12cone",
+      "seed": "phase16_s3",
+      "node_count": 500,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 231598,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 502,
+          "minimal_hasse_chunk_edges": 115
+        },
+        "naive": {
+          "peak_live_bytes": 305933,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 548,
+          "minimal_hasse_chunk_edges": 71
+        },
+        "cone_aware": {
+          "peak_live_bytes": 252472,
+          "chunk_count": 75,
+          "cross_chunk_node_edges": 464,
+          "minimal_hasse_chunk_edges": 107
+        },
+        "lazy": {
+          "peak_live_bytes": 213752,
+          "chunk_count": 81,
+          "cross_chunk_node_edges": 472,
+          "minimal_hasse_chunk_edges": 111
+        },
+        "packed": {
+          "peak_live_bytes": 250888,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 515,
+          "minimal_hasse_chunk_edges": 75
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 260351,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 578,
+          "minimal_hasse_chunk_edges": 68
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase16_s4_cap12000",
+      "dag_family": "500node_12cone",
+      "seed": "phase16_s4",
+      "node_count": 500,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 253271,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 515,
+          "minimal_hasse_chunk_edges": 109
+        },
+        "naive": {
+          "peak_live_bytes": 291823,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 535,
+          "minimal_hasse_chunk_edges": 70
+        },
+        "cone_aware": {
+          "peak_live_bytes": 240687,
+          "chunk_count": 75,
+          "cross_chunk_node_edges": 458,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "lazy": {
+          "peak_live_bytes": 220001,
+          "chunk_count": 80,
+          "cross_chunk_node_edges": 462,
+          "minimal_hasse_chunk_edges": 105
+        },
+        "packed": {
+          "peak_live_bytes": 262662,
+          "chunk_count": 67,
+          "cross_chunk_node_edges": 499,
+          "minimal_hasse_chunk_edges": 75
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 263077,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 548,
+          "minimal_hasse_chunk_edges": 68
+        }
+      }
+    },
+    {
+      "config": "500node_12cone_phase16_s5_cap12000",
+      "dag_family": "500node_12cone",
+      "seed": "phase16_s5",
+      "node_count": 500,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 276789,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 510,
+          "minimal_hasse_chunk_edges": 116
+        },
+        "naive": {
+          "peak_live_bytes": 272095,
+          "chunk_count": 69,
+          "cross_chunk_node_edges": 520,
+          "minimal_hasse_chunk_edges": 72
+        },
+        "cone_aware": {
+          "peak_live_bytes": 233837,
+          "chunk_count": 73,
+          "cross_chunk_node_edges": 473,
+          "minimal_hasse_chunk_edges": 108
+        },
+        "lazy": {
+          "peak_live_bytes": 211447,
+          "chunk_count": 81,
+          "cross_chunk_node_edges": 476,
+          "minimal_hasse_chunk_edges": 112
+        },
+        "packed": {
+          "peak_live_bytes": 240654,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 490,
+          "minimal_hasse_chunk_edges": 78
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 228180,
+          "chunk_count": 68,
+          "cross_chunk_node_edges": 591,
+          "minimal_hasse_chunk_edges": 70
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_canonical_cap12000",
+      "dag_family": "1000node_16cone",
+      "seed": null,
+      "node_count": 1000,
+      "max_chunk_bytes": 12000,
+      "shuffled": false,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 426685,
+          "chunk_count": 134,
+          "cross_chunk_node_edges": 1011,
+          "minimal_hasse_chunk_edges": 225
+        },
+        "naive": {
+          "peak_live_bytes": 270280,
+          "chunk_count": 140,
+          "cross_chunk_node_edges": 906,
+          "minimal_hasse_chunk_edges": 142
+        },
+        "cone_aware": {
+          "peak_live_bytes": 359451,
+          "chunk_count": 153,
+          "cross_chunk_node_edges": 836,
+          "minimal_hasse_chunk_edges": 198
+        },
+        "lazy": {
+          "peak_live_bytes": 334619,
+          "chunk_count": 165,
+          "cross_chunk_node_edges": 851,
+          "minimal_hasse_chunk_edges": 212
+        },
+        "packed": {
+          "peak_live_bytes": 323472,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 943,
+          "minimal_hasse_chunk_edges": 171
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 296733,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 959,
+          "minimal_hasse_chunk_edges": 143
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase16_s1_cap12000",
+      "dag_family": "1000node_16cone",
+      "seed": "phase16_s1",
+      "node_count": 1000,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 427046,
+          "chunk_count": 134,
+          "cross_chunk_node_edges": 995,
+          "minimal_hasse_chunk_edges": 224
+        },
+        "naive": {
+          "peak_live_bytes": 413534,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 1030,
+          "minimal_hasse_chunk_edges": 146
+        },
+        "cone_aware": {
+          "peak_live_bytes": 293172,
+          "chunk_count": 147,
+          "cross_chunk_node_edges": 872,
+          "minimal_hasse_chunk_edges": 200
+        },
+        "lazy": {
+          "peak_live_bytes": 281128,
+          "chunk_count": 155,
+          "cross_chunk_node_edges": 900,
+          "minimal_hasse_chunk_edges": 206
+        },
+        "packed": {
+          "peak_live_bytes": 320641,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 951,
+          "minimal_hasse_chunk_edges": 143
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 322116,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1035,
+          "minimal_hasse_chunk_edges": 143
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase16_s2_cap12000",
+      "dag_family": "1000node_16cone",
+      "seed": "phase16_s2",
+      "node_count": 1000,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 370040,
+          "chunk_count": 134,
+          "cross_chunk_node_edges": 1046,
+          "minimal_hasse_chunk_edges": 220
+        },
+        "naive": {
+          "peak_live_bytes": 405329,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 986,
+          "minimal_hasse_chunk_edges": 154
+        },
+        "cone_aware": {
+          "peak_live_bytes": 350913,
+          "chunk_count": 150,
+          "cross_chunk_node_edges": 877,
+          "minimal_hasse_chunk_edges": 198
+        },
+        "lazy": {
+          "peak_live_bytes": 279889,
+          "chunk_count": 157,
+          "cross_chunk_node_edges": 898,
+          "minimal_hasse_chunk_edges": 201
+        },
+        "packed": {
+          "peak_live_bytes": 378132,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 926,
+          "minimal_hasse_chunk_edges": 148
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 351563,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1079,
+          "minimal_hasse_chunk_edges": 141
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase16_s3_cap12000",
+      "dag_family": "1000node_16cone",
+      "seed": "phase16_s3",
+      "node_count": 1000,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 415455,
+          "chunk_count": 134,
+          "cross_chunk_node_edges": 1046,
+          "minimal_hasse_chunk_edges": 221
+        },
+        "naive": {
+          "peak_live_bytes": 389822,
+          "chunk_count": 139,
+          "cross_chunk_node_edges": 1025,
+          "minimal_hasse_chunk_edges": 152
+        },
+        "cone_aware": {
+          "peak_live_bytes": 349715,
+          "chunk_count": 152,
+          "cross_chunk_node_edges": 856,
+          "minimal_hasse_chunk_edges": 202
+        },
+        "lazy": {
+          "peak_live_bytes": 262797,
+          "chunk_count": 151,
+          "cross_chunk_node_edges": 878,
+          "minimal_hasse_chunk_edges": 186
+        },
+        "packed": {
+          "peak_live_bytes": 283994,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 923,
+          "minimal_hasse_chunk_edges": 139
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 261565,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1037,
+          "minimal_hasse_chunk_edges": 144
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase16_s4_cap12000",
+      "dag_family": "1000node_16cone",
+      "seed": "phase16_s4",
+      "node_count": 1000,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 439711,
+          "chunk_count": 135,
+          "cross_chunk_node_edges": 1048,
+          "minimal_hasse_chunk_edges": 220
+        },
+        "naive": {
+          "peak_live_bytes": 353042,
+          "chunk_count": 139,
+          "cross_chunk_node_edges": 988,
+          "minimal_hasse_chunk_edges": 153
+        },
+        "cone_aware": {
+          "peak_live_bytes": 314088,
+          "chunk_count": 148,
+          "cross_chunk_node_edges": 868,
+          "minimal_hasse_chunk_edges": 192
+        },
+        "lazy": {
+          "peak_live_bytes": 248222,
+          "chunk_count": 158,
+          "cross_chunk_node_edges": 889,
+          "minimal_hasse_chunk_edges": 207
+        },
+        "packed": {
+          "peak_live_bytes": 316992,
+          "chunk_count": 138,
+          "cross_chunk_node_edges": 939,
+          "minimal_hasse_chunk_edges": 145
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 316469,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1030,
+          "minimal_hasse_chunk_edges": 139
+        }
+      }
+    },
+    {
+      "config": "1000node_16cone_phase16_s5_cap12000",
+      "dag_family": "1000node_16cone",
+      "seed": "phase16_s5",
+      "node_count": 1000,
+      "max_chunk_bytes": 12000,
+      "shuffled": true,
+      "methods": {
+        "wavefront": {
+          "peak_live_bytes": 427046,
+          "chunk_count": 134,
+          "cross_chunk_node_edges": 995,
+          "minimal_hasse_chunk_edges": 224
+        },
+        "naive": {
+          "peak_live_bytes": 378274,
+          "chunk_count": 139,
+          "cross_chunk_node_edges": 1012,
+          "minimal_hasse_chunk_edges": 148
+        },
+        "cone_aware": {
+          "peak_live_bytes": 319150,
+          "chunk_count": 145,
+          "cross_chunk_node_edges": 888,
+          "minimal_hasse_chunk_edges": 188
+        },
+        "lazy": {
+          "peak_live_bytes": 337441,
+          "chunk_count": 155,
+          "cross_chunk_node_edges": 895,
+          "minimal_hasse_chunk_edges": 206
+        },
+        "packed": {
+          "peak_live_bytes": 319534,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 965,
+          "minimal_hasse_chunk_edges": 148
+        },
+        "lazy_noflush": {
+          "peak_live_bytes": 307720,
+          "chunk_count": 137,
+          "cross_chunk_node_edges": 1025,
+          "minimal_hasse_chunk_edges": 144
+        }
+      }
+    }
+  ],
+  "receipt_sha256": "c79cd2b3ff966cce6b78aac5bd2858743fc529cbe3702690ed078b7886e37e66"
+}
