@@ -1,0 +1,37 @@
+{
+ "0": {
+  "text": "```python\ndef keep(r, c, d):\n    return all(r[i] > 0 and c[i] <= 0 and d[i] >= 0 for i in range(len(r)))\n```",
+  "sha": "d73c41bd67e5f7f2c681804db83627dc3bc59f42fc90bc0e13a6e198bd949c4d",
+  "utc": "2026-12-21T03:33:58.757300+00:00"
+ },
+ "1": {
+  "text": "```python\ndef keep(r, c, d):\n    return all(x[0] >= 0 for x in r) and all(x[1] >= 0 for x in c) and all(x[2] >= 0 for x in d)\n```",
+  "sha": "230175dc19c94298b708ba701f67f027952be0b890bfa8705fede0d0afd74a12",
+  "utc": "2026-12-21T03:34:04.456234+00:00"
+ },
+ "2": {
+  "text": "```python\ndef keep(r,c,d):\n    return (sum(r) > 0 and sum(c) < 0 and sum(d) > 0)\n```",
+  "sha": "7bdd5ff3e9a3288784700ff159a0e94acd250cfe8bfe33a3df16ed4daf2251ac",
+  "utc": "2026-12-21T03:34:09.937658+00:00"
+ },
+ "3": {
+  "text": "```python\ndef keep(r, c, d):\n    if len(r) < 2:\n        return True\n    prev_r = r[-2]\n    prev_c = c[-2]\n    prev_d = d[-2]\n    if prev_r > r[-1] or prev_c < c[-1] or prev_d > d[-1]:\n        return True\n    return False\n```",
+  "sha": "111f9495fe3c562321631882220f4f7f37cf7ad853e30e5318c1c75f34612070",
+  "utc": "2026-12-21T03:34:15.884886+00:00"
+ },
+ "4": {
+  "text": "```python\ndef keep(r, c, d):\n    # Check if the quality recovered is positive\n    if sum(r) > 0:\n        # Check if the total cost is within a reasonable range\n        if sum(c) < sum(r):\n            # Check if the further skill effect is positive\n            if sum(d) > 0:\n                return True\n    return False\n```",
+  "sha": "43cb08d8c21724f3d34352bea9ab9f8665de0d2dd142f9e3fdbfaa338c85cfb1",
+  "utc": "2026-12-21T03:34:21.763003+00:00"
+ },
+ "5": {
+  "text": "```python\ndef keep(r,c,d):\n    return c >= 0 and d >= 0 and all(x >= 0 for x in r)\n```",
+  "sha": "d5c14b14f938f2c39244b5994b041a36ae10d2ba11bb9aac59bc4945c1b08235",
+  "utc": "2026-12-21T03:34:27.601880+00:00"
+ },
+ "6": {
+  "text": "```python\ndef keep(r, c, d):\n    if c[0] > 0 or c[1] > 0 or c[2] > 0:\n        return False\n    if d[0] < 0 or d[1] < 0 or d[2] < 0:\n        return False\n    return True\n```",
+  "sha": "a5ce4846106506536cb9e60e9dd9ee9a8a6bfdd225e354bec69c43ed68bbc201",
+  "utc": "2026-12-21T03:34:33.640956+00:00"
+ }
+}
