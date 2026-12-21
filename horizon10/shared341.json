@@ -1,0 +1,1186 @@
+{
+ "worlds": [
+  0,
+  319,
+  341,
+  345,
+  18,
+  38,
+  73,
+  106,
+  127,
+  146,
+  325,
+  329,
+  334,
+  336,
+  339,
+  343,
+  347,
+  348
+ ],
+ "levels": [
+  {
+   "depth": 0,
+   "original": 0,
+   "one_shared": 52,
+   "optimal_count": 1,
+   "terminal": 7396,
+   "two_shared": 57,
+   "failures": [
+    38,
+    39,
+    4665,
+    4907,
+    5719
+   ],
+   "witnesses": {
+    "71": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7390
+    },
+    "223": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 543
+    },
+    "446": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 524
+    },
+    "1340": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1343
+    },
+    "1774": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1216
+    },
+    "1955": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7402
+    },
+    "2250": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1438
+    },
+    "2337": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5884
+    },
+    "2452": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 2439
+    },
+    "2464": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5442
+    },
+    "2491": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 301
+    },
+    "2493": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4005
+    },
+    "2604": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 3563
+    },
+    "2613": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "2954": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 2936
+    },
+    "3037": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "3084": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 3064
+    },
+    "3661": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "3675": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7632
+    },
+    "4014": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4040
+    },
+    "4038": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4040
+    },
+    "4059": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7372
+    },
+    "4126": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4132": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4133": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4182": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7360
+    },
+    "4272": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4303
+    },
+    "4401": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4380
+    },
+    "5697": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7404
+    },
+    "5954": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5917
+    },
+    "6045": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "6470": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6476
+    },
+    "6607": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1216
+    },
+    "6616": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "6646": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7393
+    },
+    "7189": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7195": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7282": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7310": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6799
+    },
+    "7496": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7361
+    },
+    "7498": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7365
+    },
+    "7501": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7513": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7378
+    },
+    "7520": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6800
+    },
+    "7526": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "7531": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7533": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7808": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7996
+    },
+    "7988": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1266
+    },
+    "8119": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8148
+    },
+    "8166": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8034
+    },
+    "8300": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    }
+   },
+   "used": {
+    "0": 52
+   }
+  },
+  {
+   "depth": 1,
+   "original": 0,
+   "one_shared": 52,
+   "optimal_count": 1,
+   "terminal": 7396,
+   "two_shared": 57,
+   "failures": [
+    38,
+    39,
+    4665,
+    4907,
+    5719
+   ],
+   "witnesses": {
+    "71": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7390
+    },
+    "223": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 543
+    },
+    "446": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 524
+    },
+    "1340": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1343
+    },
+    "1774": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1216
+    },
+    "1955": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7402
+    },
+    "2250": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1438
+    },
+    "2337": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5884
+    },
+    "2452": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 2439
+    },
+    "2464": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5442
+    },
+    "2491": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 301
+    },
+    "2493": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4005
+    },
+    "2604": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 3563
+    },
+    "2613": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "2954": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 2936
+    },
+    "3037": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "3084": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 3064
+    },
+    "3661": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "3675": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7632
+    },
+    "4014": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4040
+    },
+    "4038": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4040
+    },
+    "4059": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7372
+    },
+    "4126": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4132": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4133": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4182": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7360
+    },
+    "4272": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4303
+    },
+    "4401": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4380
+    },
+    "5697": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7404
+    },
+    "5954": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5917
+    },
+    "6045": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "6470": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6476
+    },
+    "6607": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1216
+    },
+    "6616": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "6646": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7393
+    },
+    "7189": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7195": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7282": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7310": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6799
+    },
+    "7496": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7361
+    },
+    "7498": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7365
+    },
+    "7501": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7513": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7378
+    },
+    "7520": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6800
+    },
+    "7526": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "7531": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7533": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7808": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7996
+    },
+    "7988": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1266
+    },
+    "8119": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8148
+    },
+    "8166": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8034
+    },
+    "8300": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    }
+   },
+   "used": {
+    "0": 52
+   }
+  },
+  {
+   "depth": 2,
+   "original": 0,
+   "one_shared": 52,
+   "optimal_count": 1,
+   "terminal": 7396,
+   "two_shared": 57,
+   "failures": [
+    38,
+    39,
+    4665,
+    4907,
+    5719
+   ],
+   "witnesses": {
+    "71": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7390
+    },
+    "223": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 543
+    },
+    "446": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 524
+    },
+    "1340": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1343
+    },
+    "1774": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1216
+    },
+    "1955": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7402
+    },
+    "2250": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1438
+    },
+    "2337": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5884
+    },
+    "2452": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 2439
+    },
+    "2464": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5442
+    },
+    "2491": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 301
+    },
+    "2493": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4005
+    },
+    "2604": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 3563
+    },
+    "2613": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "2954": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 2936
+    },
+    "3037": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "3084": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 3064
+    },
+    "3661": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "3675": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7632
+    },
+    "4014": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4040
+    },
+    "4038": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4040
+    },
+    "4059": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7372
+    },
+    "4126": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4132": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4133": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4158
+    },
+    "4182": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7360
+    },
+    "4272": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4303
+    },
+    "4401": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 4380
+    },
+    "5697": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7404
+    },
+    "5954": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 5917
+    },
+    "6045": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "6470": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6476
+    },
+    "6607": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1216
+    },
+    "6616": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "6646": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7393
+    },
+    "7189": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7195": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7282": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6479
+    },
+    "7310": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6799
+    },
+    "7496": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7361
+    },
+    "7498": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7365
+    },
+    "7501": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7513": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7378
+    },
+    "7520": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6800
+    },
+    "7526": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "7531": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7533": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7528
+    },
+    "7808": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7996
+    },
+    "7988": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1266
+    },
+    "8119": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8148
+    },
+    "8166": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8034
+    },
+    "8300": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    }
+   },
+   "used": {
+    "0": 52
+   }
+  },
+  {
+   "depth": 3,
+   "original": 48,
+   "one_shared": 57,
+   "optimal_count": 1,
+   "terminal": 7396,
+   "two_shared": 57,
+   "failures": [],
+   "witnesses": {
+    "446": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 524
+    },
+    "1340": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1343
+    },
+    "2250": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 1438
+    },
+    "3675": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7632
+    },
+    "6646": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7393
+    },
+    "7496": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 7361
+    },
+    "7520": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 6800
+    },
+    "7526": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 81
+    },
+    "8166": {
+     "depth": 0,
+     "tree": 7396,
+     "constant": 1,
+     "via": 8034
+    }
+   },
+   "used": {
+    "3": 5,
+    "0": 52
+   }
+  },
+  {
+   "depth": 4,
+   "original": 53,
+   "one_shared": 57,
+   "optimal_count": 9,
+   "terminal": 5921,
+   "two_shared": 57,
+   "failures": [],
+   "witnesses": {
+    "446": {
+     "depth": 4,
+     "tree": [
+      446,
+      273,
+      [
+       433,
+       269,
+       5921,
+       [
+        783,
+        274,
+        [
+         2973,
+         269,
+         5921,
+         5470
+        ],
+        [
+         433,
+         270,
+         783,
+         4342
+        ]
+       ]
+      ],
+      [
+       433,
+       270,
+       [
+        433,
+        269,
+        206,
+        [
+         783,
+         274,
+         7678,
+         5921
+        ]
+       ],
+       [
+        2973,
+        271,
+        [
+         2973,
+         270,
+         5945,
+         5921
+        ],
+        [
+         2973,
+         272,
+         5470,
+         5921
+        ]
+       ]
+      ]
+     ],
+     "constant": 0,
+     "via": 2397
+    },
+    "3675": {
+     "depth": 0,
+     "tree": 5921,
+     "constant": 1,
+     "via": 5911
+    },
+    "6646": {
+     "depth": 0,
+     "tree": 5921,
+     "constant": 1,
+     "via": 3182
+    },
+    "7496": {
+     "depth": 0,
+     "tree": 5921,
+     "constant": 1,
+     "via": 7504
+    }
+   },
+   "used": {
+    "0": 24,
+    "2": 17,
+    "4": 2,
+    "3": 4,
+    "1": 10
+   }
+  }
+ ]
+}
