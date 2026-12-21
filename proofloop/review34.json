@@ -1,0 +1,8489 @@
+{
+ "solver_pass": false,
+ "tests": {
+  "0_halton_stable": true,
+  "0_halton_changed": true,
+  "0_halton_cost_1_0": false,
+  "0_halton_cost_2_0": true,
+  "0_halton_cost_2_1": true,
+  "0_halton_cost_4_0": true,
+  "0_halton_cost_4_1": true,
+  "0_halton_cost_4_2": true,
+  "0_halton_cost_4_3": true,
+  "0_random_stable": false,
+  "0_random_changed": true,
+  "0_random_cost_1_0": false,
+  "0_random_cost_2_0": true,
+  "0_random_cost_2_1": true,
+  "0_random_cost_4_0": true,
+  "0_random_cost_4_1": true,
+  "0_random_cost_4_2": true,
+  "0_random_cost_4_3": true,
+  "1_halton_stable": true,
+  "1_halton_changed": true,
+  "1_halton_cost_1_0": false,
+  "1_halton_cost_2_0": true,
+  "1_halton_cost_2_1": true,
+  "1_halton_cost_4_0": true,
+  "1_halton_cost_4_1": true,
+  "1_halton_cost_4_2": true,
+  "1_halton_cost_4_3": true,
+  "1_random_stable": true,
+  "1_random_changed": true,
+  "1_random_cost_1_0": false,
+  "1_random_cost_2_0": true,
+  "1_random_cost_2_1": true,
+  "1_random_cost_4_0": true,
+  "1_random_cost_4_1": true,
+  "1_random_cost_4_2": true,
+  "1_random_cost_4_3": true
+ },
+ "shortcut_empirical_pass": true,
+ "additional_savings_over_cache": false,
+ "combined": {
+  "all": {
+   "n": 3840,
+   "point": {
+    "v31": [
+     468,
+     360,
+     3012
+    ],
+    "v33": [
+     679,
+     506,
+     2655
+    ],
+    "v32": [
+     560,
+     398,
+     2882
+    ],
+    "original": [
+     2108,
+     610,
+     1122
+    ],
+    "near": [
+     1980,
+     825,
+     1035
+    ],
+    "equal": [
+     2132,
+     582,
+     1126
+    ],
+    "unconditional": [
+     2058,
+     719,
+     1063
+    ]
+   },
+   "paid": {
+    "1_0": {
+     "original": [
+      1452,
+      1568,
+      820
+     ],
+     "near": [
+      1319,
+      1751,
+      770
+     ],
+     "equal": [
+      1439,
+      1560,
+      841
+     ],
+     "unconditional": [
+      1434,
+      1617,
+      789
+     ]
+    },
+    "2_0": {
+     "original": [
+      1771,
+      1080,
+      989
+     ],
+     "near": [
+      1643,
+      1291,
+      906
+     ],
+     "equal": [
+      1777,
+      1069,
+      994
+     ],
+     "unconditional": [
+      1725,
+      1175,
+      940
+     ]
+    },
+    "2_1": {
+     "original": [
+      1789,
+      1098,
+      953
+     ],
+     "near": [
+      1656,
+      1285,
+      899
+     ],
+     "equal": [
+      1794,
+      1073,
+      973
+     ],
+     "unconditional": [
+      1767,
+      1161,
+      912
+     ]
+    },
+    "4_0": {
+     "original": [
+      1938,
+      863,
+      1039
+     ],
+     "near": [
+      1828,
+      1062,
+      950
+     ],
+     "equal": [
+      1950,
+      847,
+      1043
+     ],
+     "unconditional": [
+      1892,
+      958,
+      990
+     ]
+    },
+    "4_1": {
+     "original": [
+      1926,
+      862,
+      1052
+     ],
+     "near": [
+      1811,
+      1050,
+      979
+     ],
+     "equal": [
+      1952,
+      826,
+      1062
+     ],
+     "unconditional": [
+      1904,
+      938,
+      998
+     ]
+    },
+    "4_2": {
+     "original": [
+      1941,
+      827,
+      1072
+     ],
+     "near": [
+      1795,
+      1054,
+      991
+     ],
+     "equal": [
+      1959,
+      804,
+      1077
+     ],
+     "unconditional": [
+      1891,
+      936,
+      1013
+     ]
+    },
+    "4_3": {
+     "original": [
+      1971,
+      846,
+      1023
+     ],
+     "near": [
+      1825,
+      1060,
+      955
+     ],
+     "equal": [
+      1974,
+      829,
+      1037
+     ],
+     "unconditional": [
+      1921,
+      942,
+      977
+     ]
+    }
+   }
+  },
+  "stable": {
+   "n": 1920,
+   "point": {
+    "v31": [
+     351,
+     282,
+     1287
+    ],
+    "v33": [
+     354,
+     309,
+     1257
+    ],
+    "v32": [
+     430,
+     303,
+     1187
+    ],
+    "original": [
+     1219,
+     236,
+     465
+    ],
+    "near": [
+     1158,
+     340,
+     422
+    ],
+    "equal": [
+     1225,
+     222,
+     473
+    ],
+    "unconditional": [
+     1173,
+     330,
+     417
+    ]
+   },
+   "paid": {
+    "1_0": {
+     "original": [
+      868,
+      664,
+      388
+     ],
+     "near": [
+      799,
+      752,
+      369
+     ],
+     "equal": [
+      852,
+      665,
+      403
+     ],
+     "unconditional": [
+      856,
+      713,
+      351
+     ]
+    },
+    "2_0": {
+     "original": [
+      1042,
+      443,
+      435
+     ],
+     "near": [
+      977,
+      545,
+      398
+     ],
+     "equal": [
+      1040,
+      437,
+      443
+     ],
+     "unconditional": [
+      1019,
+      507,
+      394
+     ]
+    },
+    "2_1": {
+     "original": [
+      1045,
+      457,
+      418
+     ],
+     "near": [
+      980,
+      547,
+      393
+     ],
+     "equal": [
+      1037,
+      450,
+      433
+     ],
+     "unconditional": [
+      1010,
+      536,
+      374
+     ]
+    },
+    "4_0": {
+     "original": [
+      1130,
+      349,
+      441
+     ],
+     "near": [
+      1075,
+      447,
+      398
+     ],
+     "equal": [
+      1130,
+      340,
+      450
+     ],
+     "unconditional": [
+      1093,
+      426,
+      401
+     ]
+    },
+    "4_1": {
+     "original": [
+      1113,
+      359,
+      448
+     ],
+     "near": [
+      1064,
+      443,
+      413
+     ],
+     "equal": [
+      1121,
+      342,
+      457
+     ],
+     "unconditional": [
+      1079,
+      436,
+      405
+     ]
+    },
+    "4_2": {
+     "original": [
+      1131,
+      330,
+      459
+     ],
+     "near": [
+      1060,
+      438,
+      422
+     ],
+     "equal": [
+      1135,
+      319,
+      466
+     ],
+     "unconditional": [
+      1099,
+      411,
+      410
+     ]
+    },
+    "4_3": {
+     "original": [
+      1151,
+      334,
+      435
+     ],
+     "near": [
+      1074,
+      444,
+      402
+     ],
+     "equal": [
+      1141,
+      330,
+      449
+     ],
+     "unconditional": [
+      1104,
+      430,
+      386
+     ]
+    }
+   }
+  },
+  "changed": {
+   "n": 1920,
+   "point": {
+    "v31": [
+     117,
+     78,
+     1725
+    ],
+    "v33": [
+     325,
+     197,
+     1398
+    ],
+    "v32": [
+     130,
+     95,
+     1695
+    ],
+    "original": [
+     889,
+     374,
+     657
+    ],
+    "near": [
+     822,
+     485,
+     613
+    ],
+    "equal": [
+     907,
+     360,
+     653
+    ],
+    "unconditional": [
+     885,
+     389,
+     646
+    ]
+   },
+   "paid": {
+    "1_0": {
+     "original": [
+      584,
+      904,
+      432
+     ],
+     "near": [
+      520,
+      999,
+      401
+     ],
+     "equal": [
+      587,
+      895,
+      438
+     ],
+     "unconditional": [
+      578,
+      904,
+      438
+     ]
+    },
+    "2_0": {
+     "original": [
+      729,
+      637,
+      554
+     ],
+     "near": [
+      666,
+      746,
+      508
+     ],
+     "equal": [
+      737,
+      632,
+      551
+     ],
+     "unconditional": [
+      706,
+      668,
+      546
+     ]
+    },
+    "2_1": {
+     "original": [
+      744,
+      641,
+      535
+     ],
+     "near": [
+      676,
+      738,
+      506
+     ],
+     "equal": [
+      757,
+      623,
+      540
+     ],
+     "unconditional": [
+      757,
+      625,
+      538
+     ]
+    },
+    "4_0": {
+     "original": [
+      808,
+      514,
+      598
+     ],
+     "near": [
+      753,
+      615,
+      552
+     ],
+     "equal": [
+      820,
+      507,
+      593
+     ],
+     "unconditional": [
+      799,
+      532,
+      589
+     ]
+    },
+    "4_1": {
+     "original": [
+      813,
+      503,
+      604
+     ],
+     "near": [
+      747,
+      607,
+      566
+     ],
+     "equal": [
+      831,
+      484,
+      605
+     ],
+     "unconditional": [
+      825,
+      502,
+      593
+     ]
+    },
+    "4_2": {
+     "original": [
+      810,
+      497,
+      613
+     ],
+     "near": [
+      735,
+      616,
+      569
+     ],
+     "equal": [
+      824,
+      485,
+      611
+     ],
+     "unconditional": [
+      792,
+      525,
+      603
+     ]
+    },
+    "4_3": {
+     "original": [
+      820,
+      512,
+      588
+     ],
+     "near": [
+      751,
+      616,
+      553
+     ],
+     "equal": [
+      833,
+      499,
+      588
+     ],
+     "unconditional": [
+      817,
+      512,
+      591
+     ]
+    }
+   }
+  },
+  "queries": {
+   "n": 6720,
+   "diverged": 6240,
+   "effect": 740,
+   "eligible": 6240,
+   "paths_only": 5500,
+   "pilot_stop": 5459,
+   "pilot_error": 0,
+   "pilot_avoid": 16003,
+   "frozen_stop": 5459,
+   "frozen_error": 0,
+   "frozen_avoid": 16003,
+   "model_stop": 5473,
+   "model_error": 0,
+   "model_avoid": 16029,
+   "one_stop": 5749,
+   "one_error": 249,
+   "one_avoid": 17231,
+   "paid_only_error": 0,
+   "strict": 5459,
+   "late": 268,
+   "replay_calls": 26880,
+   "replay_wrong": 0,
+   "memo_calls": 7755,
+   "memo_wrong": 0,
+   "learned_calls": 10877,
+   "learned_wrong": 0,
+   "both_calls": 7755,
+   "both_wrong": 0
+  },
+  "individual": {
+   "mutate0": {
+    "n": 960,
+    "diverged": 960,
+    "effect": 94,
+    "eligible": 960,
+    "paths_only": 866,
+    "pilot_stop": 861,
+    "pilot_error": 0,
+    "pilot_avoid": 2529,
+    "frozen_stop": 861,
+    "frozen_error": 0,
+    "frozen_avoid": 2529,
+    "model_stop": 863,
+    "model_error": 0,
+    "model_avoid": 2535,
+    "one_stop": 893,
+    "one_error": 27,
+    "one_avoid": 2679,
+    "paid_only_error": 0,
+    "strict": 861,
+    "late": 39,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1167,
+    "memo_wrong": 0,
+    "learned_calls": 1311,
+    "learned_wrong": 0,
+    "both_calls": 1167,
+    "both_wrong": 0
+   },
+   "mutate1": {
+    "n": 960,
+    "diverged": 480,
+    "effect": 110,
+    "eligible": 480,
+    "paths_only": 370,
+    "pilot_stop": 364,
+    "pilot_error": 0,
+    "pilot_avoid": 1035,
+    "frozen_stop": 364,
+    "frozen_error": 0,
+    "frozen_avoid": 1035,
+    "model_stop": 366,
+    "model_error": 0,
+    "model_avoid": 1037,
+    "one_stop": 402,
+    "one_error": 32,
+    "one_avoid": 1202,
+    "paid_only_error": 0,
+    "strict": 364,
+    "late": 41,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 720,
+    "memo_wrong": 0,
+    "learned_calls": 2805,
+    "learned_wrong": 0,
+    "both_calls": 720,
+    "both_wrong": 0
+   },
+   "mutate3": {
+    "n": 960,
+    "diverged": 960,
+    "effect": 107,
+    "eligible": 960,
+    "paths_only": 853,
+    "pilot_stop": 849,
+    "pilot_error": 0,
+    "pilot_avoid": 2492,
+    "frozen_stop": 849,
+    "frozen_error": 0,
+    "frozen_avoid": 2492,
+    "model_stop": 851,
+    "model_error": 0,
+    "model_avoid": 2498,
+    "one_stop": 887,
+    "one_error": 34,
+    "one_avoid": 2661,
+    "paid_only_error": 0,
+    "strict": 849,
+    "late": 39,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1185,
+    "memo_wrong": 0,
+    "learned_calls": 1348,
+    "learned_wrong": 0,
+    "both_calls": 1185,
+    "both_wrong": 0
+   },
+   "mutate4": {
+    "n": 960,
+    "diverged": 960,
+    "effect": 124,
+    "eligible": 960,
+    "paths_only": 836,
+    "pilot_stop": 830,
+    "pilot_error": 0,
+    "pilot_avoid": 2434,
+    "frozen_stop": 830,
+    "frozen_error": 0,
+    "frozen_avoid": 2434,
+    "model_stop": 832,
+    "model_error": 0,
+    "model_avoid": 2436,
+    "one_stop": 880,
+    "one_error": 44,
+    "one_avoid": 2636,
+    "paid_only_error": 0,
+    "strict": 830,
+    "late": 39,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1206,
+    "memo_wrong": 0,
+    "learned_calls": 1406,
+    "learned_wrong": 0,
+    "both_calls": 1206,
+    "both_wrong": 0
+   },
+   "expand0": {
+    "n": 960,
+    "diverged": 960,
+    "effect": 107,
+    "eligible": 960,
+    "paths_only": 853,
+    "pilot_stop": 847,
+    "pilot_error": 0,
+    "pilot_avoid": 2485,
+    "frozen_stop": 847,
+    "frozen_error": 0,
+    "frozen_avoid": 2485,
+    "model_stop": 849,
+    "model_error": 0,
+    "model_avoid": 2491,
+    "one_stop": 897,
+    "one_error": 44,
+    "one_avoid": 2691,
+    "paid_only_error": 0,
+    "strict": 847,
+    "late": 40,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1155,
+    "memo_wrong": 0,
+    "learned_calls": 1355,
+    "learned_wrong": 0,
+    "both_calls": 1155,
+    "both_wrong": 0
+   },
+   "expand1": {
+    "n": 960,
+    "diverged": 960,
+    "effect": 99,
+    "eligible": 960,
+    "paths_only": 861,
+    "pilot_stop": 854,
+    "pilot_error": 0,
+    "pilot_avoid": 2514,
+    "frozen_stop": 854,
+    "frozen_error": 0,
+    "frozen_avoid": 2514,
+    "model_stop": 856,
+    "model_error": 0,
+    "model_avoid": 2516,
+    "one_stop": 895,
+    "one_error": 34,
+    "one_avoid": 2681,
+    "paid_only_error": 0,
+    "strict": 854,
+    "late": 35,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1161,
+    "memo_wrong": 0,
+    "learned_calls": 1326,
+    "learned_wrong": 0,
+    "both_calls": 1161,
+    "both_wrong": 0
+   },
+   "expand3": {
+    "n": 960,
+    "diverged": 960,
+    "effect": 99,
+    "eligible": 960,
+    "paths_only": 861,
+    "pilot_stop": 854,
+    "pilot_error": 0,
+    "pilot_avoid": 2514,
+    "frozen_stop": 854,
+    "frozen_error": 0,
+    "frozen_avoid": 2514,
+    "model_stop": 856,
+    "model_error": 0,
+    "model_avoid": 2516,
+    "one_stop": 895,
+    "one_error": 34,
+    "one_avoid": 2681,
+    "paid_only_error": 0,
+    "strict": 854,
+    "late": 35,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1161,
+    "memo_wrong": 0,
+    "learned_calls": 1326,
+    "learned_wrong": 0,
+    "both_calls": 1161,
+    "both_wrong": 0
+   },
+   "initial": {
+    "n": 960,
+    "diverged": 326,
+    "effect": 309,
+    "eligible": 326,
+    "paths_only": 17,
+    "pilot_stop": 0,
+    "pilot_error": 0,
+    "pilot_avoid": 0,
+    "frozen_stop": 0,
+    "frozen_error": 0,
+    "frozen_avoid": 0,
+    "model_stop": 10,
+    "model_error": 3,
+    "model_avoid": 14,
+    "one_stop": 22,
+    "one_error": 15,
+    "one_avoid": 34,
+    "paid_only_error": 82,
+    "strict": 0,
+    "late": 0,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1304,
+    "memo_wrong": 0,
+    "learned_calls": 3840,
+    "learned_wrong": 0,
+    "both_calls": 1304,
+    "both_wrong": 0
+   },
+   "chosen": {
+    "n": 960,
+    "diverged": 303,
+    "effect": 290,
+    "eligible": 303,
+    "paths_only": 13,
+    "pilot_stop": 0,
+    "pilot_error": 0,
+    "pilot_avoid": 0,
+    "frozen_stop": 0,
+    "frozen_error": 0,
+    "frozen_avoid": 0,
+    "model_stop": 15,
+    "model_error": 6,
+    "model_avoid": 21,
+    "one_stop": 89,
+    "one_error": 80,
+    "one_avoid": 243,
+    "paid_only_error": 6,
+    "strict": 0,
+    "late": 0,
+    "replay_calls": 3840,
+    "replay_wrong": 0,
+    "memo_calls": 1212,
+    "memo_wrong": 0,
+    "learned_calls": 3840,
+    "learned_wrong": 0,
+    "both_calls": 1212,
+    "both_wrong": 0
+   }
+  },
+  "stress": {
+   "initial": [
+    2154,
+    0,
+    0,
+    0
+   ],
+   "frozen": [
+    2154,
+    0,
+    0,
+    0
+   ]
+  },
+  "cost": {
+   "actions": {
+    "votes": {
+     "review0": false,
+     "review1": false,
+     "review2": true,
+     "review4": false
+    },
+    "additional_calls_saved": 0,
+    "exact_errors": 0
+   },
+   "history": {
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "additional_calls_saved": 0,
+    "exact_errors": 0
+   },
+   "model_default": {
+    "votes": {
+     "review0": false,
+     "review1": true,
+     "review2": false,
+     "review4": false
+    },
+    "additional_calls_saved": 0,
+    "exact_errors": 0
+   }
+  }
+ },
+ "settings": {
+  "0_halton": {
+   "all": {
+    "n": 960,
+    "point": {
+     "v31": [
+      118,
+      87,
+      755
+     ],
+     "v33": [
+      186,
+      127,
+      647
+     ],
+     "v32": [
+      140,
+      95,
+      725
+     ],
+     "original": [
+      522,
+      158,
+      280
+     ],
+     "near": [
+      479,
+      211,
+      270
+     ],
+     "equal": [
+      525,
+      152,
+      283
+     ],
+     "unconditional": [
+      498,
+      183,
+      279
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       353,
+       405,
+       202
+      ],
+      "near": [
+       318,
+       450,
+       192
+      ],
+      "equal": [
+       352,
+       399,
+       209
+      ],
+      "unconditional": [
+       327,
+       435,
+       198
+      ]
+     },
+     "2_0": {
+      "original": [
+       444,
+       274,
+       242
+      ],
+      "near": [
+       397,
+       328,
+       235
+      ],
+      "equal": [
+       440,
+       273,
+       247
+      ],
+      "unconditional": [
+       410,
+       308,
+       242
+      ]
+     },
+     "2_1": {
+      "original": [
+       431,
+       289,
+       240
+      ],
+      "near": [
+       400,
+       333,
+       227
+      ],
+      "equal": [
+       437,
+       278,
+       245
+      ],
+      "unconditional": [
+       415,
+       310,
+       235
+      ]
+     },
+     "4_0": {
+      "original": [
+       482,
+       221,
+       257
+      ],
+      "near": [
+       441,
+       270,
+       249
+      ],
+      "equal": [
+       479,
+       216,
+       265
+      ],
+      "unconditional": [
+       456,
+       245,
+       259
+      ]
+     },
+     "4_1": {
+      "original": [
+       473,
+       223,
+       264
+      ],
+      "near": [
+       440,
+       271,
+       249
+      ],
+      "equal": [
+       481,
+       215,
+       264
+      ],
+      "unconditional": [
+       454,
+       247,
+       259
+      ]
+     },
+     "4_2": {
+      "original": [
+       484,
+       211,
+       265
+      ],
+      "near": [
+       435,
+       269,
+       256
+      ],
+      "equal": [
+       486,
+       209,
+       265
+      ],
+      "unconditional": [
+       452,
+       246,
+       262
+      ]
+     },
+     "4_3": {
+      "original": [
+       480,
+       224,
+       256
+      ],
+      "near": [
+       439,
+       273,
+       248
+      ],
+      "equal": [
+       481,
+       215,
+       264
+      ],
+      "unconditional": [
+       459,
+       246,
+       255
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 480,
+    "point": {
+     "v31": [
+      87,
+      69,
+      324
+     ],
+     "v33": [
+      88,
+      76,
+      316
+     ],
+     "v32": [
+      105,
+      73,
+      302
+     ],
+     "original": [
+      305,
+      60,
+      115
+     ],
+     "near": [
+      283,
+      87,
+      110
+     ],
+     "equal": [
+      308,
+      53,
+      119
+     ],
+     "unconditional": [
+      286,
+      88,
+      106
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       218,
+       167,
+       95
+      ],
+      "near": [
+       199,
+       187,
+       94
+      ],
+      "equal": [
+       216,
+       162,
+       102
+      ],
+      "unconditional": [
+       199,
+       191,
+       90
+      ]
+     },
+     "2_0": {
+      "original": [
+       265,
+       111,
+       104
+      ],
+      "near": [
+       242,
+       137,
+       101
+      ],
+      "equal": [
+       265,
+       105,
+       110
+      ],
+      "unconditional": [
+       246,
+       135,
+       99
+      ]
+     },
+     "2_1": {
+      "original": [
+       258,
+       116,
+       106
+      ],
+      "near": [
+       240,
+       137,
+       103
+      ],
+      "equal": [
+       259,
+       110,
+       111
+      ],
+      "unconditional": [
+       239,
+       144,
+       97
+      ]
+     },
+     "4_0": {
+      "original": [
+       284,
+       89,
+       107
+      ],
+      "near": [
+       264,
+       113,
+       103
+      ],
+      "equal": [
+       284,
+       81,
+       115
+      ],
+      "unconditional": [
+       266,
+       112,
+       102
+      ]
+     },
+     "4_1": {
+      "original": [
+       277,
+       92,
+       111
+      ],
+      "near": [
+       261,
+       113,
+       106
+      ],
+      "equal": [
+       281,
+       85,
+       114
+      ],
+      "unconditional": [
+       258,
+       120,
+       102
+      ]
+     },
+     "4_2": {
+      "original": [
+       286,
+       82,
+       112
+      ],
+      "near": [
+       261,
+       111,
+       108
+      ],
+      "equal": [
+       289,
+       77,
+       114
+      ],
+      "unconditional": [
+       266,
+       111,
+       103
+      ]
+     },
+     "4_3": {
+      "original": [
+       286,
+       84,
+       110
+      ],
+      "near": [
+       262,
+       111,
+       107
+      ],
+      "equal": [
+       286,
+       78,
+       116
+      ],
+      "unconditional": [
+       267,
+       112,
+       101
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 480,
+    "point": {
+     "v31": [
+      31,
+      18,
+      431
+     ],
+     "v33": [
+      98,
+      51,
+      331
+     ],
+     "v32": [
+      35,
+      22,
+      423
+     ],
+     "original": [
+      217,
+      98,
+      165
+     ],
+     "near": [
+      196,
+      124,
+      160
+     ],
+     "equal": [
+      217,
+      99,
+      164
+     ],
+     "unconditional": [
+      212,
+      95,
+      173
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       135,
+       238,
+       107
+      ],
+      "near": [
+       119,
+       263,
+       98
+      ],
+      "equal": [
+       136,
+       237,
+       107
+      ],
+      "unconditional": [
+       128,
+       244,
+       108
+      ]
+     },
+     "2_0": {
+      "original": [
+       179,
+       163,
+       138
+      ],
+      "near": [
+       155,
+       191,
+       134
+      ],
+      "equal": [
+       175,
+       168,
+       137
+      ],
+      "unconditional": [
+       164,
+       173,
+       143
+      ]
+     },
+     "2_1": {
+      "original": [
+       173,
+       173,
+       134
+      ],
+      "near": [
+       160,
+       196,
+       124
+      ],
+      "equal": [
+       178,
+       168,
+       134
+      ],
+      "unconditional": [
+       176,
+       166,
+       138
+      ]
+     },
+     "4_0": {
+      "original": [
+       198,
+       132,
+       150
+      ],
+      "near": [
+       177,
+       157,
+       146
+      ],
+      "equal": [
+       195,
+       135,
+       150
+      ],
+      "unconditional": [
+       190,
+       133,
+       157
+      ]
+     },
+     "4_1": {
+      "original": [
+       196,
+       131,
+       153
+      ],
+      "near": [
+       179,
+       158,
+       143
+      ],
+      "equal": [
+       200,
+       130,
+       150
+      ],
+      "unconditional": [
+       196,
+       127,
+       157
+      ]
+     },
+     "4_2": {
+      "original": [
+       198,
+       129,
+       153
+      ],
+      "near": [
+       174,
+       158,
+       148
+      ],
+      "equal": [
+       197,
+       132,
+       151
+      ],
+      "unconditional": [
+       186,
+       135,
+       159
+      ]
+     },
+     "4_3": {
+      "original": [
+       194,
+       140,
+       146
+      ],
+      "near": [
+       177,
+       162,
+       141
+      ],
+      "equal": [
+       195,
+       137,
+       148
+      ],
+      "unconditional": [
+       192,
+       134,
+       154
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 1680,
+    "diverged": 1560,
+    "effect": 206,
+    "eligible": 1560,
+    "paths_only": 1354,
+    "pilot_stop": 1335,
+    "pilot_error": 0,
+    "pilot_avoid": 3871,
+    "frozen_stop": 1335,
+    "frozen_error": 0,
+    "frozen_avoid": 3871,
+    "model_stop": 1342,
+    "model_error": 0,
+    "model_avoid": 3884,
+    "one_stop": 1439,
+    "one_error": 85,
+    "one_avoid": 4309,
+    "paid_only_error": 0,
+    "strict": 1335,
+    "late": 106,
+    "replay_calls": 6720,
+    "replay_wrong": 0,
+    "memo_calls": 1944,
+    "memo_wrong": 0,
+    "learned_calls": 2849,
+    "learned_wrong": 0,
+    "both_calls": 1944,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 26,
+     "eligible": 240,
+     "paths_only": 214,
+     "pilot_stop": 212,
+     "pilot_error": 0,
+     "pilot_avoid": 617,
+     "frozen_stop": 212,
+     "frozen_error": 0,
+     "frozen_avoid": 617,
+     "model_stop": 213,
+     "model_error": 0,
+     "model_avoid": 620,
+     "one_stop": 223,
+     "one_error": 9,
+     "one_avoid": 669,
+     "paid_only_error": 0,
+     "strict": 212,
+     "late": 15,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 294,
+     "memo_wrong": 0,
+     "learned_calls": 343,
+     "learned_wrong": 0,
+     "both_calls": 294,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 240,
+     "diverged": 120,
+     "effect": 28,
+     "eligible": 120,
+     "paths_only": 92,
+     "pilot_stop": 89,
+     "pilot_error": 0,
+     "pilot_avoid": 247,
+     "frozen_stop": 89,
+     "frozen_error": 0,
+     "frozen_avoid": 247,
+     "model_stop": 90,
+     "model_error": 0,
+     "model_avoid": 248,
+     "one_stop": 102,
+     "one_error": 10,
+     "one_avoid": 304,
+     "paid_only_error": 0,
+     "strict": 89,
+     "late": 16,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 177,
+     "memo_wrong": 0,
+     "learned_calls": 713,
+     "learned_wrong": 0,
+     "both_calls": 177,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 30,
+     "eligible": 240,
+     "paths_only": 210,
+     "pilot_stop": 208,
+     "pilot_error": 0,
+     "pilot_avoid": 605,
+     "frozen_stop": 208,
+     "frozen_error": 0,
+     "frozen_avoid": 605,
+     "model_stop": 209,
+     "model_error": 0,
+     "model_avoid": 608,
+     "one_stop": 222,
+     "one_error": 12,
+     "one_avoid": 666,
+     "paid_only_error": 0,
+     "strict": 208,
+     "late": 15,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 297,
+     "memo_wrong": 0,
+     "learned_calls": 355,
+     "learned_wrong": 0,
+     "both_calls": 297,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 35,
+     "eligible": 240,
+     "paths_only": 205,
+     "pilot_stop": 202,
+     "pilot_error": 0,
+     "pilot_avoid": 587,
+     "frozen_stop": 202,
+     "frozen_error": 0,
+     "frozen_avoid": 587,
+     "model_stop": 203,
+     "model_error": 0,
+     "model_avoid": 588,
+     "one_stop": 218,
+     "one_error": 13,
+     "one_avoid": 652,
+     "paid_only_error": 0,
+     "strict": 202,
+     "late": 15,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 309,
+     "memo_wrong": 0,
+     "learned_calls": 373,
+     "learned_wrong": 0,
+     "both_calls": 309,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 31,
+     "eligible": 240,
+     "paths_only": 209,
+     "pilot_stop": 206,
+     "pilot_error": 0,
+     "pilot_avoid": 599,
+     "frozen_stop": 206,
+     "frozen_error": 0,
+     "frozen_avoid": 599,
+     "model_stop": 207,
+     "model_error": 0,
+     "model_avoid": 602,
+     "one_stop": 224,
+     "one_error": 15,
+     "one_avoid": 672,
+     "paid_only_error": 0,
+     "strict": 206,
+     "late": 15,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 291,
+     "memo_wrong": 0,
+     "learned_calls": 361,
+     "learned_wrong": 0,
+     "both_calls": 291,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 28,
+     "eligible": 240,
+     "paths_only": 212,
+     "pilot_stop": 209,
+     "pilot_error": 0,
+     "pilot_avoid": 608,
+     "frozen_stop": 209,
+     "frozen_error": 0,
+     "frozen_avoid": 608,
+     "model_stop": 210,
+     "model_error": 0,
+     "model_avoid": 609,
+     "one_stop": 225,
+     "one_error": 13,
+     "one_avoid": 673,
+     "paid_only_error": 0,
+     "strict": 209,
+     "late": 15,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 352,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 28,
+     "eligible": 240,
+     "paths_only": 212,
+     "pilot_stop": 209,
+     "pilot_error": 0,
+     "pilot_avoid": 608,
+     "frozen_stop": 209,
+     "frozen_error": 0,
+     "frozen_avoid": 608,
+     "model_stop": 210,
+     "model_error": 0,
+     "model_avoid": 609,
+     "one_stop": 225,
+     "one_error": 13,
+     "one_avoid": 673,
+     "paid_only_error": 0,
+     "strict": 209,
+     "late": 15,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 352,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 240,
+     "diverged": 82,
+     "effect": 77,
+     "eligible": 82,
+     "paths_only": 5,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 3,
+     "model_error": 1,
+     "model_avoid": 4,
+     "one_stop": 7,
+     "one_error": 5,
+     "one_avoid": 10,
+     "paid_only_error": 20,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 328,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 328,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 240,
+     "diverged": 77,
+     "effect": 74,
+     "eligible": 77,
+     "paths_only": 3,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 5,
+     "model_error": 2,
+     "model_avoid": 6,
+     "one_stop": 25,
+     "one_error": 22,
+     "one_avoid": 66,
+     "paid_only_error": 2,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 308,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 308,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     535,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     535,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  },
+  "0_random": {
+   "all": {
+    "n": 960,
+    "point": {
+     "v31": [
+      104,
+      105,
+      751
+     ],
+     "v33": [
+      173,
+      143,
+      644
+     ],
+     "v32": [
+      129,
+      112,
+      719
+     ],
+     "original": [
+      517,
+      154,
+      289
+     ],
+     "near": [
+      482,
+      211,
+      267
+     ],
+     "equal": [
+      528,
+      145,
+      287
+     ],
+     "unconditional": [
+      489,
+      197,
+      274
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       344,
+       410,
+       206
+      ],
+      "near": [
+       319,
+       461,
+       180
+      ],
+      "equal": [
+       340,
+       412,
+       208
+      ],
+      "unconditional": [
+       326,
+       442,
+       192
+      ]
+     },
+     "2_0": {
+      "original": [
+       434,
+       280,
+       246
+      ],
+      "near": [
+       403,
+       333,
+       224
+      ],
+      "equal": [
+       438,
+       275,
+       247
+      ],
+      "unconditional": [
+       405,
+       320,
+       235
+      ]
+     },
+     "2_1": {
+      "original": [
+       427,
+       284,
+       249
+      ],
+      "near": [
+       398,
+       339,
+       223
+      ],
+      "equal": [
+       430,
+       282,
+       248
+      ],
+      "unconditional": [
+       410,
+       319,
+       231
+      ]
+     },
+     "4_0": {
+      "original": [
+       483,
+       215,
+       262
+      ],
+      "near": [
+       451,
+       268,
+       241
+      ],
+      "equal": [
+       488,
+       207,
+       265
+      ],
+      "unconditional": [
+       453,
+       255,
+       252
+      ]
+     },
+     "4_1": {
+      "original": [
+       464,
+       225,
+       271
+      ],
+      "near": [
+       441,
+       275,
+       244
+      ],
+      "equal": [
+       476,
+       218,
+       266
+      ],
+      "unconditional": [
+       449,
+       258,
+       253
+      ]
+     },
+     "4_2": {
+      "original": [
+       468,
+       219,
+       273
+      ],
+      "near": [
+       434,
+       276,
+       250
+      ],
+      "equal": [
+       478,
+       213,
+       269
+      ],
+      "unconditional": [
+       441,
+       262,
+       257
+      ]
+     },
+     "4_3": {
+      "original": [
+       480,
+       213,
+       267
+      ],
+      "near": [
+       439,
+       275,
+       246
+      ],
+      "equal": [
+       482,
+       209,
+       269
+      ],
+      "unconditional": [
+       450,
+       258,
+       252
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 480,
+    "point": {
+     "v31": [
+      74,
+      82,
+      324
+     ],
+     "v33": [
+      75,
+      89,
+      316
+     ],
+     "v32": [
+      94,
+      86,
+      300
+     ],
+     "original": [
+      300,
+      62,
+      118
+     ],
+     "near": [
+      282,
+      88,
+      110
+     ],
+     "equal": [
+      306,
+      54,
+      120
+     ],
+     "unconditional": [
+      280,
+      93,
+      107
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       205,
+       177,
+       98
+      ],
+      "near": [
+       191,
+       199,
+       90
+      ],
+      "equal": [
+       205,
+       173,
+       102
+      ],
+      "unconditional": [
+       196,
+       197,
+       87
+      ]
+     },
+     "2_0": {
+      "original": [
+       256,
+       119,
+       105
+      ],
+      "near": [
+       239,
+       143,
+       98
+      ],
+      "equal": [
+       259,
+       110,
+       111
+      ],
+      "unconditional": [
+       242,
+       142,
+       96
+      ]
+     },
+     "2_1": {
+      "original": [
+       249,
+       120,
+       111
+      ],
+      "near": [
+       234,
+       144,
+       102
+      ],
+      "equal": [
+       252,
+       117,
+       111
+      ],
+      "unconditional": [
+       234,
+       148,
+       98
+      ]
+     },
+     "4_0": {
+      "original": [
+       283,
+       90,
+       107
+      ],
+      "near": [
+       265,
+       114,
+       101
+      ],
+      "equal": [
+       286,
+       82,
+       112
+      ],
+      "unconditional": [
+       262,
+       117,
+       101
+      ]
+     },
+     "4_1": {
+      "original": [
+       267,
+       97,
+       116
+      ],
+      "near": [
+       257,
+       117,
+       106
+      ],
+      "equal": [
+       275,
+       89,
+       116
+      ],
+      "unconditional": [
+       254,
+       122,
+       104
+      ]
+     },
+     "4_2": {
+      "original": [
+       273,
+       91,
+       116
+      ],
+      "near": [
+       256,
+       117,
+       107
+      ],
+      "equal": [
+       279,
+       82,
+       119
+      ],
+      "unconditional": [
+       260,
+       118,
+       102
+      ]
+     },
+     "4_3": {
+      "original": [
+       282,
+       85,
+       113
+      ],
+      "near": [
+       259,
+       115,
+       106
+      ],
+      "equal": [
+       283,
+       82,
+       115
+      ],
+      "unconditional": [
+       260,
+       119,
+       101
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 480,
+    "point": {
+     "v31": [
+      30,
+      23,
+      427
+     ],
+     "v33": [
+      98,
+      54,
+      328
+     ],
+     "v32": [
+      35,
+      26,
+      419
+     ],
+     "original": [
+      217,
+      92,
+      171
+     ],
+     "near": [
+      200,
+      123,
+      157
+     ],
+     "equal": [
+      222,
+      91,
+      167
+     ],
+     "unconditional": [
+      209,
+      104,
+      167
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       139,
+       233,
+       108
+      ],
+      "near": [
+       128,
+       262,
+       90
+      ],
+      "equal": [
+       135,
+       239,
+       106
+      ],
+      "unconditional": [
+       130,
+       245,
+       105
+      ]
+     },
+     "2_0": {
+      "original": [
+       178,
+       161,
+       141
+      ],
+      "near": [
+       164,
+       190,
+       126
+      ],
+      "equal": [
+       179,
+       165,
+       136
+      ],
+      "unconditional": [
+       163,
+       178,
+       139
+      ]
+     },
+     "2_1": {
+      "original": [
+       178,
+       164,
+       138
+      ],
+      "near": [
+       164,
+       195,
+       121
+      ],
+      "equal": [
+       178,
+       165,
+       137
+      ],
+      "unconditional": [
+       176,
+       171,
+       133
+      ]
+     },
+     "4_0": {
+      "original": [
+       200,
+       125,
+       155
+      ],
+      "near": [
+       186,
+       154,
+       140
+      ],
+      "equal": [
+       202,
+       125,
+       153
+      ],
+      "unconditional": [
+       191,
+       138,
+       151
+      ]
+     },
+     "4_1": {
+      "original": [
+       197,
+       128,
+       155
+      ],
+      "near": [
+       184,
+       158,
+       138
+      ],
+      "equal": [
+       201,
+       129,
+       150
+      ],
+      "unconditional": [
+       195,
+       136,
+       149
+      ]
+     },
+     "4_2": {
+      "original": [
+       195,
+       128,
+       157
+      ],
+      "near": [
+       178,
+       159,
+       143
+      ],
+      "equal": [
+       199,
+       131,
+       150
+      ],
+      "unconditional": [
+       181,
+       144,
+       155
+      ]
+     },
+     "4_3": {
+      "original": [
+       198,
+       128,
+       154
+      ],
+      "near": [
+       180,
+       160,
+       140
+      ],
+      "equal": [
+       199,
+       127,
+       154
+      ],
+      "unconditional": [
+       190,
+       139,
+       151
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 1680,
+    "diverged": 1560,
+    "effect": 203,
+    "eligible": 1560,
+    "paths_only": 1357,
+    "pilot_stop": 1345,
+    "pilot_error": 0,
+    "pilot_avoid": 3920,
+    "frozen_stop": 1345,
+    "frozen_error": 0,
+    "frozen_avoid": 3920,
+    "model_stop": 1352,
+    "model_error": 0,
+    "model_avoid": 3933,
+    "one_stop": 1433,
+    "one_error": 76,
+    "one_avoid": 4291,
+    "paid_only_error": 0,
+    "strict": 1345,
+    "late": 93,
+    "replay_calls": 6720,
+    "replay_wrong": 0,
+    "memo_calls": 1962,
+    "memo_wrong": 0,
+    "learned_calls": 2800,
+    "learned_wrong": 0,
+    "both_calls": 1962,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 26,
+     "eligible": 240,
+     "paths_only": 214,
+     "pilot_stop": 213,
+     "pilot_error": 0,
+     "pilot_avoid": 623,
+     "frozen_stop": 213,
+     "frozen_error": 0,
+     "frozen_avoid": 623,
+     "model_stop": 214,
+     "model_error": 0,
+     "model_avoid": 626,
+     "one_stop": 222,
+     "one_error": 8,
+     "one_avoid": 666,
+     "paid_only_error": 0,
+     "strict": 213,
+     "late": 13,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 297,
+     "memo_wrong": 0,
+     "learned_calls": 337,
+     "learned_wrong": 0,
+     "both_calls": 297,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 240,
+     "diverged": 120,
+     "effect": 27,
+     "eligible": 120,
+     "paths_only": 93,
+     "pilot_stop": 91,
+     "pilot_error": 0,
+     "pilot_avoid": 256,
+     "frozen_stop": 91,
+     "frozen_error": 0,
+     "frozen_avoid": 256,
+     "model_stop": 92,
+     "model_error": 0,
+     "model_avoid": 257,
+     "one_stop": 102,
+     "one_error": 9,
+     "one_avoid": 304,
+     "paid_only_error": 0,
+     "strict": 91,
+     "late": 14,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 177,
+     "memo_wrong": 0,
+     "learned_calls": 704,
+     "learned_wrong": 0,
+     "both_calls": 177,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 30,
+     "eligible": 240,
+     "paths_only": 210,
+     "pilot_stop": 209,
+     "pilot_error": 0,
+     "pilot_avoid": 611,
+     "frozen_stop": 209,
+     "frozen_error": 0,
+     "frozen_avoid": 611,
+     "model_stop": 210,
+     "model_error": 0,
+     "model_avoid": 614,
+     "one_stop": 220,
+     "one_error": 10,
+     "one_avoid": 660,
+     "paid_only_error": 0,
+     "strict": 209,
+     "late": 13,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 303,
+     "memo_wrong": 0,
+     "learned_calls": 349,
+     "learned_wrong": 0,
+     "both_calls": 303,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 36,
+     "eligible": 240,
+     "paths_only": 204,
+     "pilot_stop": 202,
+     "pilot_error": 0,
+     "pilot_avoid": 590,
+     "frozen_stop": 202,
+     "frozen_error": 0,
+     "frozen_avoid": 590,
+     "model_stop": 203,
+     "model_error": 0,
+     "model_avoid": 591,
+     "one_stop": 216,
+     "one_error": 12,
+     "one_avoid": 646,
+     "paid_only_error": 0,
+     "strict": 202,
+     "late": 13,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 315,
+     "memo_wrong": 0,
+     "learned_calls": 370,
+     "learned_wrong": 0,
+     "both_calls": 315,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 30,
+     "eligible": 240,
+     "paths_only": 210,
+     "pilot_stop": 208,
+     "pilot_error": 0,
+     "pilot_avoid": 606,
+     "frozen_stop": 208,
+     "frozen_error": 0,
+     "frozen_avoid": 606,
+     "model_stop": 209,
+     "model_error": 0,
+     "model_avoid": 609,
+     "one_stop": 223,
+     "one_error": 13,
+     "one_avoid": 669,
+     "paid_only_error": 0,
+     "strict": 208,
+     "late": 14,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 294,
+     "memo_wrong": 0,
+     "learned_calls": 354,
+     "learned_wrong": 0,
+     "both_calls": 294,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 27,
+     "eligible": 240,
+     "paths_only": 213,
+     "pilot_stop": 211,
+     "pilot_error": 0,
+     "pilot_avoid": 617,
+     "frozen_stop": 211,
+     "frozen_error": 0,
+     "frozen_avoid": 617,
+     "model_stop": 212,
+     "model_error": 0,
+     "model_avoid": 618,
+     "one_stop": 225,
+     "one_error": 12,
+     "one_avoid": 673,
+     "paid_only_error": 0,
+     "strict": 211,
+     "late": 13,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 343,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 27,
+     "eligible": 240,
+     "paths_only": 213,
+     "pilot_stop": 211,
+     "pilot_error": 0,
+     "pilot_avoid": 617,
+     "frozen_stop": 211,
+     "frozen_error": 0,
+     "frozen_avoid": 617,
+     "model_stop": 212,
+     "model_error": 0,
+     "model_avoid": 618,
+     "one_stop": 225,
+     "one_error": 12,
+     "one_avoid": 673,
+     "paid_only_error": 0,
+     "strict": 211,
+     "late": 13,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 343,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 240,
+     "diverged": 76,
+     "effect": 71,
+     "eligible": 76,
+     "paths_only": 5,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 3,
+     "model_error": 1,
+     "model_avoid": 4,
+     "one_stop": 7,
+     "one_error": 5,
+     "one_avoid": 10,
+     "paid_only_error": 17,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 304,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 304,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 240,
+     "diverged": 73,
+     "effect": 70,
+     "eligible": 73,
+     "paths_only": 3,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 5,
+     "model_error": 2,
+     "model_avoid": 6,
+     "one_stop": 25,
+     "one_error": 22,
+     "one_avoid": 66,
+     "paid_only_error": 2,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 292,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 292,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     543,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     543,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  },
+  "1_halton": {
+   "all": {
+    "n": 960,
+    "point": {
+     "v31": [
+      120,
+      80,
+      760
+     ],
+     "v33": [
+      157,
+      115,
+      688
+     ],
+     "v32": [
+      144,
+      91,
+      725
+     ],
+     "original": [
+      539,
+      150,
+      271
+     ],
+     "near": [
+      510,
+      206,
+      244
+     ],
+     "equal": [
+      544,
+      141,
+      275
+     ],
+     "unconditional": [
+      537,
+      171,
+      252
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       375,
+       382,
+       203
+      ],
+      "near": [
+       340,
+       422,
+       198
+      ],
+      "equal": [
+       374,
+       376,
+       210
+      ],
+      "unconditional": [
+       386,
+       372,
+       202
+      ]
+     },
+     "2_0": {
+      "original": [
+       446,
+       267,
+       247
+      ],
+      "near": [
+       421,
+       319,
+       220
+      ],
+      "equal": [
+       452,
+       259,
+       249
+      ],
+      "unconditional": [
+       451,
+       277,
+       232
+      ]
+     },
+     "2_1": {
+      "original": [
+       468,
+       265,
+       227
+      ],
+      "near": [
+       429,
+       309,
+       222
+      ],
+      "equal": [
+       466,
+       258,
+       236
+      ],
+      "unconditional": [
+       472,
+       266,
+       222
+      ]
+     },
+     "4_0": {
+      "original": [
+       487,
+       217,
+       256
+      ],
+      "near": [
+       467,
+       267,
+       226
+      ],
+      "equal": [
+       493,
+       210,
+       257
+      ],
+      "unconditional": [
+       489,
+       234,
+       237
+      ]
+     },
+     "4_1": {
+      "original": [
+       498,
+       209,
+       253
+      ],
+      "near": [
+       466,
+       256,
+       238
+      ],
+      "equal": [
+       502,
+       196,
+       262
+      ],
+      "unconditional": [
+       502,
+       219,
+       239
+      ]
+     },
+     "4_2": {
+      "original": [
+       498,
+       200,
+       262
+      ],
+      "near": [
+       464,
+       258,
+       238
+      ],
+      "equal": [
+       503,
+       190,
+       267
+      ],
+      "unconditional": [
+       499,
+       214,
+       247
+      ]
+     },
+     "4_3": {
+      "original": [
+       509,
+       206,
+       245
+      ],
+      "near": [
+       473,
+       259,
+       228
+      ],
+      "equal": [
+       508,
+       203,
+       249
+      ],
+      "unconditional": [
+       507,
+       218,
+       235
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 480,
+    "point": {
+     "v31": [
+      94,
+      64,
+      322
+     ],
+     "v33": [
+      94,
+      70,
+      316
+     ],
+     "v32": [
+      117,
+      69,
+      294
+     ],
+     "original": [
+      311,
+      56,
+      113
+     ],
+     "near": [
+      298,
+      82,
+      100
+     ],
+     "equal": [
+      308,
+      57,
+      115
+     ],
+     "unconditional": [
+      302,
+      78,
+      100
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       224,
+       158,
+       98
+      ],
+      "near": [
+       206,
+       182,
+       92
+      ],
+      "equal": [
+       218,
+       163,
+       99
+      ],
+      "unconditional": [
+       228,
+       164,
+       88
+      ]
+     },
+     "2_0": {
+      "original": [
+       262,
+       104,
+       114
+      ],
+      "near": [
+       248,
+       132,
+       100
+      ],
+      "equal": [
+       261,
+       107,
+       112
+      ],
+      "unconditional": [
+       260,
+       120,
+       100
+      ]
+     },
+     "2_1": {
+      "original": [
+       273,
+       110,
+       97
+      ],
+      "near": [
+       256,
+       132,
+       92
+      ],
+      "equal": [
+       265,
+       113,
+       102
+      ],
+      "unconditional": [
+       270,
+       122,
+       88
+      ]
+     },
+     "4_0": {
+      "original": [
+       284,
+       84,
+       112
+      ],
+      "near": [
+       273,
+       110,
+       97
+      ],
+      "equal": [
+       282,
+       87,
+       111
+      ],
+      "unconditional": [
+       278,
+       105,
+       97
+      ]
+     },
+     "4_1": {
+      "original": [
+       288,
+       85,
+       107
+      ],
+      "near": [
+       276,
+       106,
+       98
+      ],
+      "equal": [
+       285,
+       85,
+       110
+      ],
+      "unconditional": [
+       284,
+       99,
+       97
+      ]
+     },
+     "4_2": {
+      "original": [
+       289,
+       76,
+       115
+      ],
+      "near": [
+       273,
+       104,
+       103
+      ],
+      "equal": [
+       287,
+       77,
+       116
+      ],
+      "unconditional": [
+       284,
+       93,
+       103
+      ]
+     },
+     "4_3": {
+      "original": [
+       296,
+       81,
+       103
+      ],
+      "near": [
+       278,
+       108,
+       94
+      ],
+      "equal": [
+       288,
+       85,
+       107
+      ],
+      "unconditional": [
+       288,
+       101,
+       91
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 480,
+    "point": {
+     "v31": [
+      26,
+      16,
+      438
+     ],
+     "v33": [
+      63,
+      45,
+      372
+     ],
+     "v32": [
+      27,
+      22,
+      431
+     ],
+     "original": [
+      228,
+      94,
+      158
+     ],
+     "near": [
+      212,
+      124,
+      144
+     ],
+     "equal": [
+      236,
+      84,
+      160
+     ],
+     "unconditional": [
+      235,
+      93,
+      152
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       151,
+       224,
+       105
+      ],
+      "near": [
+       134,
+       240,
+       106
+      ],
+      "equal": [
+       156,
+       213,
+       111
+      ],
+      "unconditional": [
+       158,
+       208,
+       114
+      ]
+     },
+     "2_0": {
+      "original": [
+       184,
+       163,
+       133
+      ],
+      "near": [
+       173,
+       187,
+       120
+      ],
+      "equal": [
+       191,
+       152,
+       137
+      ],
+      "unconditional": [
+       191,
+       157,
+       132
+      ]
+     },
+     "2_1": {
+      "original": [
+       195,
+       155,
+       130
+      ],
+      "near": [
+       173,
+       177,
+       130
+      ],
+      "equal": [
+       201,
+       145,
+       134
+      ],
+      "unconditional": [
+       202,
+       144,
+       134
+      ]
+     },
+     "4_0": {
+      "original": [
+       203,
+       133,
+       144
+      ],
+      "near": [
+       194,
+       157,
+       129
+      ],
+      "equal": [
+       211,
+       123,
+       146
+      ],
+      "unconditional": [
+       211,
+       129,
+       140
+      ]
+     },
+     "4_1": {
+      "original": [
+       210,
+       124,
+       146
+      ],
+      "near": [
+       190,
+       150,
+       140
+      ],
+      "equal": [
+       217,
+       111,
+       152
+      ],
+      "unconditional": [
+       218,
+       120,
+       142
+      ]
+     },
+     "4_2": {
+      "original": [
+       209,
+       124,
+       147
+      ],
+      "near": [
+       191,
+       154,
+       135
+      ],
+      "equal": [
+       216,
+       113,
+       151
+      ],
+      "unconditional": [
+       215,
+       121,
+       144
+      ]
+     },
+     "4_3": {
+      "original": [
+       213,
+       125,
+       142
+      ],
+      "near": [
+       195,
+       151,
+       134
+      ],
+      "equal": [
+       220,
+       118,
+       142
+      ],
+      "unconditional": [
+       219,
+       117,
+       144
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 1680,
+    "diverged": 1560,
+    "effect": 158,
+    "eligible": 1560,
+    "paths_only": 1402,
+    "pilot_stop": 1395,
+    "pilot_error": 0,
+    "pilot_avoid": 4143,
+    "frozen_stop": 1395,
+    "frozen_error": 0,
+    "frozen_avoid": 4143,
+    "model_stop": 1395,
+    "model_error": 0,
+    "model_avoid": 4143,
+    "one_stop": 1447,
+    "one_error": 45,
+    "one_avoid": 4341,
+    "paid_only_error": 0,
+    "strict": 1395,
+    "late": 23,
+    "replay_calls": 6720,
+    "replay_wrong": 0,
+    "memo_calls": 1899,
+    "memo_wrong": 0,
+    "learned_calls": 2577,
+    "learned_wrong": 0,
+    "both_calls": 1899,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 20,
+     "eligible": 240,
+     "paths_only": 220,
+     "pilot_stop": 219,
+     "pilot_error": 0,
+     "pilot_avoid": 650,
+     "frozen_stop": 219,
+     "frozen_error": 0,
+     "frozen_avoid": 650,
+     "model_stop": 219,
+     "model_error": 0,
+     "model_avoid": 650,
+     "one_stop": 225,
+     "one_error": 5,
+     "one_avoid": 675,
+     "paid_only_error": 0,
+     "strict": 219,
+     "late": 4,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 285,
+     "memo_wrong": 0,
+     "learned_calls": 310,
+     "learned_wrong": 0,
+     "both_calls": 285,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 240,
+     "diverged": 120,
+     "effect": 26,
+     "eligible": 120,
+     "paths_only": 94,
+     "pilot_stop": 93,
+     "pilot_error": 0,
+     "pilot_avoid": 272,
+     "frozen_stop": 93,
+     "frozen_error": 0,
+     "frozen_avoid": 272,
+     "model_stop": 93,
+     "model_error": 0,
+     "model_avoid": 272,
+     "one_stop": 100,
+     "one_error": 6,
+     "one_avoid": 300,
+     "paid_only_error": 0,
+     "strict": 93,
+     "late": 4,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 180,
+     "memo_wrong": 0,
+     "learned_calls": 688,
+     "learned_wrong": 0,
+     "both_calls": 180,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 23,
+     "eligible": 240,
+     "paths_only": 217,
+     "pilot_stop": 216,
+     "pilot_error": 0,
+     "pilot_avoid": 641,
+     "frozen_stop": 216,
+     "frozen_error": 0,
+     "frozen_avoid": 641,
+     "model_stop": 216,
+     "model_error": 0,
+     "model_avoid": 641,
+     "one_stop": 224,
+     "one_error": 7,
+     "one_avoid": 672,
+     "paid_only_error": 0,
+     "strict": 216,
+     "late": 4,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 319,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 25,
+     "eligible": 240,
+     "paths_only": 215,
+     "pilot_stop": 214,
+     "pilot_error": 0,
+     "pilot_avoid": 636,
+     "frozen_stop": 214,
+     "frozen_error": 0,
+     "frozen_avoid": 636,
+     "model_stop": 214,
+     "model_error": 0,
+     "model_avoid": 636,
+     "one_stop": 224,
+     "one_error": 9,
+     "one_avoid": 672,
+     "paid_only_error": 0,
+     "strict": 214,
+     "late": 3,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 324,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 22,
+     "eligible": 240,
+     "paths_only": 218,
+     "pilot_stop": 217,
+     "pilot_error": 0,
+     "pilot_avoid": 644,
+     "frozen_stop": 217,
+     "frozen_error": 0,
+     "frozen_avoid": 644,
+     "model_stop": 217,
+     "model_error": 0,
+     "model_avoid": 644,
+     "one_stop": 226,
+     "one_error": 8,
+     "one_avoid": 678,
+     "paid_only_error": 0,
+     "strict": 217,
+     "late": 4,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 282,
+     "memo_wrong": 0,
+     "learned_calls": 316,
+     "learned_wrong": 0,
+     "both_calls": 282,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 21,
+     "eligible": 240,
+     "paths_only": 219,
+     "pilot_stop": 218,
+     "pilot_error": 0,
+     "pilot_avoid": 650,
+     "frozen_stop": 218,
+     "frozen_error": 0,
+     "frozen_avoid": 650,
+     "model_stop": 218,
+     "model_error": 0,
+     "model_avoid": 650,
+     "one_stop": 224,
+     "one_error": 5,
+     "one_avoid": 672,
+     "paid_only_error": 0,
+     "strict": 218,
+     "late": 2,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 310,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 21,
+     "eligible": 240,
+     "paths_only": 219,
+     "pilot_stop": 218,
+     "pilot_error": 0,
+     "pilot_avoid": 650,
+     "frozen_stop": 218,
+     "frozen_error": 0,
+     "frozen_avoid": 650,
+     "model_stop": 218,
+     "model_error": 0,
+     "model_avoid": 650,
+     "one_stop": 224,
+     "one_error": 5,
+     "one_avoid": 672,
+     "paid_only_error": 0,
+     "strict": 218,
+     "late": 2,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 310,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 240,
+     "diverged": 82,
+     "effect": 78,
+     "eligible": 82,
+     "paths_only": 4,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 2,
+     "model_error": 0,
+     "model_avoid": 4,
+     "one_stop": 4,
+     "one_error": 2,
+     "one_avoid": 8,
+     "paid_only_error": 21,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 328,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 328,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 240,
+     "diverged": 73,
+     "effect": 69,
+     "eligible": 73,
+     "paths_only": 4,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 2,
+     "model_error": 0,
+     "model_avoid": 5,
+     "one_stop": 18,
+     "one_error": 16,
+     "one_avoid": 53,
+     "paid_only_error": 0,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 292,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 292,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     534,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     534,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  },
+  "1_random": {
+   "all": {
+    "n": 960,
+    "point": {
+     "v31": [
+      126,
+      88,
+      746
+     ],
+     "v33": [
+      163,
+      121,
+      676
+     ],
+     "v32": [
+      147,
+      100,
+      713
+     ],
+     "original": [
+      530,
+      148,
+      282
+     ],
+     "near": [
+      509,
+      197,
+      254
+     ],
+     "equal": [
+      535,
+      144,
+      281
+     ],
+     "unconditional": [
+      534,
+      168,
+      258
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       380,
+       371,
+       209
+      ],
+      "near": [
+       342,
+       418,
+       200
+      ],
+      "equal": [
+       373,
+       373,
+       214
+      ],
+      "unconditional": [
+       395,
+       368,
+       197
+      ]
+     },
+     "2_0": {
+      "original": [
+       447,
+       259,
+       254
+      ],
+      "near": [
+       422,
+       311,
+       227
+      ],
+      "equal": [
+       447,
+       262,
+       251
+      ],
+      "unconditional": [
+       459,
+       270,
+       231
+      ]
+     },
+     "2_1": {
+      "original": [
+       463,
+       260,
+       237
+      ],
+      "near": [
+       429,
+       304,
+       227
+      ],
+      "equal": [
+       461,
+       255,
+       244
+      ],
+      "unconditional": [
+       470,
+       266,
+       224
+      ]
+     },
+     "4_0": {
+      "original": [
+       486,
+       210,
+       264
+      ],
+      "near": [
+       469,
+       257,
+       234
+      ],
+      "equal": [
+       490,
+       214,
+       256
+      ],
+      "unconditional": [
+       494,
+       224,
+       242
+      ]
+     },
+     "4_1": {
+      "original": [
+       491,
+       205,
+       264
+      ],
+      "near": [
+       464,
+       248,
+       248
+      ],
+      "equal": [
+       493,
+       197,
+       270
+      ],
+      "unconditional": [
+       499,
+       214,
+       247
+      ]
+     },
+     "4_2": {
+      "original": [
+       491,
+       197,
+       272
+      ],
+      "near": [
+       462,
+       251,
+       247
+      ],
+      "equal": [
+       492,
+       192,
+       276
+      ],
+      "unconditional": [
+       499,
+       214,
+       247
+      ]
+     },
+     "4_3": {
+      "original": [
+       502,
+       203,
+       255
+      ],
+      "near": [
+       474,
+       253,
+       233
+      ],
+      "equal": [
+       503,
+       202,
+       255
+      ],
+      "unconditional": [
+       505,
+       220,
+       235
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 480,
+    "point": {
+     "v31": [
+      96,
+      67,
+      317
+     ],
+     "v33": [
+      97,
+      74,
+      309
+     ],
+     "v32": [
+      114,
+      75,
+      291
+     ],
+     "original": [
+      303,
+      58,
+      119
+     ],
+     "near": [
+      295,
+      83,
+      102
+     ],
+     "equal": [
+      303,
+      58,
+      119
+     ],
+     "unconditional": [
+      305,
+      71,
+      104
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       221,
+       162,
+       97
+      ],
+      "near": [
+       203,
+       184,
+       93
+      ],
+      "equal": [
+       213,
+       167,
+       100
+      ],
+      "unconditional": [
+       233,
+       161,
+       86
+      ]
+     },
+     "2_0": {
+      "original": [
+       259,
+       109,
+       112
+      ],
+      "near": [
+       248,
+       133,
+       99
+      ],
+      "equal": [
+       255,
+       115,
+       110
+      ],
+      "unconditional": [
+       271,
+       110,
+       99
+      ]
+     },
+     "2_1": {
+      "original": [
+       265,
+       111,
+       104
+      ],
+      "near": [
+       250,
+       134,
+       96
+      ],
+      "equal": [
+       261,
+       110,
+       109
+      ],
+      "unconditional": [
+       267,
+       122,
+       91
+      ]
+     },
+     "4_0": {
+      "original": [
+       279,
+       86,
+       115
+      ],
+      "near": [
+       273,
+       110,
+       97
+      ],
+      "equal": [
+       278,
+       90,
+       112
+      ],
+      "unconditional": [
+       287,
+       92,
+       101
+      ]
+     },
+     "4_1": {
+      "original": [
+       281,
+       85,
+       114
+      ],
+      "near": [
+       270,
+       107,
+       103
+      ],
+      "equal": [
+       280,
+       83,
+       117
+      ],
+      "unconditional": [
+       283,
+       95,
+       102
+      ]
+     },
+     "4_2": {
+      "original": [
+       283,
+       81,
+       116
+      ],
+      "near": [
+       270,
+       106,
+       104
+      ],
+      "equal": [
+       280,
+       83,
+       117
+      ],
+      "unconditional": [
+       289,
+       89,
+       102
+      ]
+     },
+     "4_3": {
+      "original": [
+       287,
+       84,
+       109
+      ],
+      "near": [
+       275,
+       110,
+       95
+      ],
+      "equal": [
+       284,
+       85,
+       111
+      ],
+      "unconditional": [
+       289,
+       98,
+       93
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 480,
+    "point": {
+     "v31": [
+      30,
+      21,
+      429
+     ],
+     "v33": [
+      66,
+      47,
+      367
+     ],
+     "v32": [
+      33,
+      25,
+      422
+     ],
+     "original": [
+      227,
+      90,
+      163
+     ],
+     "near": [
+      214,
+      114,
+      152
+     ],
+     "equal": [
+      232,
+      86,
+      162
+     ],
+     "unconditional": [
+      229,
+      97,
+      154
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       159,
+       209,
+       112
+      ],
+      "near": [
+       139,
+       234,
+       107
+      ],
+      "equal": [
+       160,
+       206,
+       114
+      ],
+      "unconditional": [
+       162,
+       207,
+       111
+      ]
+     },
+     "2_0": {
+      "original": [
+       188,
+       150,
+       142
+      ],
+      "near": [
+       174,
+       178,
+       128
+      ],
+      "equal": [
+       192,
+       147,
+       141
+      ],
+      "unconditional": [
+       188,
+       160,
+       132
+      ]
+     },
+     "2_1": {
+      "original": [
+       198,
+       149,
+       133
+      ],
+      "near": [
+       179,
+       170,
+       131
+      ],
+      "equal": [
+       200,
+       145,
+       135
+      ],
+      "unconditional": [
+       203,
+       144,
+       133
+      ]
+     },
+     "4_0": {
+      "original": [
+       207,
+       124,
+       149
+      ],
+      "near": [
+       196,
+       147,
+       137
+      ],
+      "equal": [
+       212,
+       124,
+       144
+      ],
+      "unconditional": [
+       207,
+       132,
+       141
+      ]
+     },
+     "4_1": {
+      "original": [
+       210,
+       120,
+       150
+      ],
+      "near": [
+       194,
+       141,
+       145
+      ],
+      "equal": [
+       213,
+       114,
+       153
+      ],
+      "unconditional": [
+       216,
+       119,
+       145
+      ]
+     },
+     "4_2": {
+      "original": [
+       208,
+       116,
+       156
+      ],
+      "near": [
+       192,
+       145,
+       143
+      ],
+      "equal": [
+       212,
+       109,
+       159
+      ],
+      "unconditional": [
+       210,
+       125,
+       145
+      ]
+     },
+     "4_3": {
+      "original": [
+       215,
+       119,
+       146
+      ],
+      "near": [
+       199,
+       143,
+       138
+      ],
+      "equal": [
+       219,
+       117,
+       144
+      ],
+      "unconditional": [
+       216,
+       122,
+       142
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 1680,
+    "diverged": 1560,
+    "effect": 173,
+    "eligible": 1560,
+    "paths_only": 1387,
+    "pilot_stop": 1384,
+    "pilot_error": 0,
+    "pilot_avoid": 4069,
+    "frozen_stop": 1384,
+    "frozen_error": 0,
+    "frozen_avoid": 4069,
+    "model_stop": 1384,
+    "model_error": 0,
+    "model_avoid": 4069,
+    "one_stop": 1430,
+    "one_error": 43,
+    "one_avoid": 4290,
+    "paid_only_error": 0,
+    "strict": 1384,
+    "late": 46,
+    "replay_calls": 6720,
+    "replay_wrong": 0,
+    "memo_calls": 1950,
+    "memo_wrong": 0,
+    "learned_calls": 2651,
+    "learned_wrong": 0,
+    "both_calls": 1950,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 22,
+     "eligible": 240,
+     "paths_only": 218,
+     "pilot_stop": 217,
+     "pilot_error": 0,
+     "pilot_avoid": 639,
+     "frozen_stop": 217,
+     "frozen_error": 0,
+     "frozen_avoid": 639,
+     "model_stop": 217,
+     "model_error": 0,
+     "model_avoid": 639,
+     "one_stop": 223,
+     "one_error": 5,
+     "one_avoid": 669,
+     "paid_only_error": 0,
+     "strict": 217,
+     "late": 7,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 291,
+     "memo_wrong": 0,
+     "learned_calls": 321,
+     "learned_wrong": 0,
+     "both_calls": 291,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 240,
+     "diverged": 120,
+     "effect": 29,
+     "eligible": 120,
+     "paths_only": 91,
+     "pilot_stop": 91,
+     "pilot_error": 0,
+     "pilot_avoid": 260,
+     "frozen_stop": 91,
+     "frozen_error": 0,
+     "frozen_avoid": 260,
+     "model_stop": 91,
+     "model_error": 0,
+     "model_avoid": 260,
+     "one_stop": 98,
+     "one_error": 7,
+     "one_avoid": 294,
+     "paid_only_error": 0,
+     "strict": 91,
+     "late": 7,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 186,
+     "memo_wrong": 0,
+     "learned_calls": 700,
+     "learned_wrong": 0,
+     "both_calls": 186,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 24,
+     "eligible": 240,
+     "paths_only": 216,
+     "pilot_stop": 216,
+     "pilot_error": 0,
+     "pilot_avoid": 635,
+     "frozen_stop": 216,
+     "frozen_error": 0,
+     "frozen_avoid": 635,
+     "model_stop": 216,
+     "model_error": 0,
+     "model_avoid": 635,
+     "one_stop": 221,
+     "one_error": 5,
+     "one_avoid": 663,
+     "paid_only_error": 0,
+     "strict": 216,
+     "late": 7,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 297,
+     "memo_wrong": 0,
+     "learned_calls": 325,
+     "learned_wrong": 0,
+     "both_calls": 297,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 28,
+     "eligible": 240,
+     "paths_only": 212,
+     "pilot_stop": 212,
+     "pilot_error": 0,
+     "pilot_avoid": 621,
+     "frozen_stop": 212,
+     "frozen_error": 0,
+     "frozen_avoid": 621,
+     "model_stop": 212,
+     "model_error": 0,
+     "model_avoid": 621,
+     "one_stop": 222,
+     "one_error": 10,
+     "one_avoid": 666,
+     "paid_only_error": 0,
+     "strict": 212,
+     "late": 8,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 294,
+     "memo_wrong": 0,
+     "learned_calls": 339,
+     "learned_wrong": 0,
+     "both_calls": 294,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 24,
+     "eligible": 240,
+     "paths_only": 216,
+     "pilot_stop": 216,
+     "pilot_error": 0,
+     "pilot_avoid": 636,
+     "frozen_stop": 216,
+     "frozen_error": 0,
+     "frozen_avoid": 636,
+     "model_stop": 216,
+     "model_error": 0,
+     "model_avoid": 636,
+     "one_stop": 224,
+     "one_error": 8,
+     "one_avoid": 672,
+     "paid_only_error": 0,
+     "strict": 216,
+     "late": 7,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 288,
+     "memo_wrong": 0,
+     "learned_calls": 324,
+     "learned_wrong": 0,
+     "both_calls": 288,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 23,
+     "eligible": 240,
+     "paths_only": 217,
+     "pilot_stop": 216,
+     "pilot_error": 0,
+     "pilot_avoid": 639,
+     "frozen_stop": 216,
+     "frozen_error": 0,
+     "frozen_avoid": 639,
+     "model_stop": 216,
+     "model_error": 0,
+     "model_avoid": 639,
+     "one_stop": 221,
+     "one_error": 4,
+     "one_avoid": 663,
+     "paid_only_error": 0,
+     "strict": 216,
+     "late": 5,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 297,
+     "memo_wrong": 0,
+     "learned_calls": 321,
+     "learned_wrong": 0,
+     "both_calls": 297,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 240,
+     "diverged": 240,
+     "effect": 23,
+     "eligible": 240,
+     "paths_only": 217,
+     "pilot_stop": 216,
+     "pilot_error": 0,
+     "pilot_avoid": 639,
+     "frozen_stop": 216,
+     "frozen_error": 0,
+     "frozen_avoid": 639,
+     "model_stop": 216,
+     "model_error": 0,
+     "model_avoid": 639,
+     "one_stop": 221,
+     "one_error": 4,
+     "one_avoid": 663,
+     "paid_only_error": 0,
+     "strict": 216,
+     "late": 5,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 297,
+     "memo_wrong": 0,
+     "learned_calls": 321,
+     "learned_wrong": 0,
+     "both_calls": 297,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 240,
+     "diverged": 86,
+     "effect": 83,
+     "eligible": 86,
+     "paths_only": 3,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 2,
+     "model_error": 1,
+     "model_avoid": 2,
+     "one_stop": 4,
+     "one_error": 3,
+     "one_avoid": 6,
+     "paid_only_error": 24,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 344,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 344,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 240,
+     "diverged": 80,
+     "effect": 77,
+     "eligible": 80,
+     "paths_only": 3,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 3,
+     "model_error": 2,
+     "model_avoid": 4,
+     "one_stop": 21,
+     "one_error": 20,
+     "one_avoid": 58,
+     "paid_only_error": 2,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 960,
+     "replay_wrong": 0,
+     "memo_calls": 320,
+     "memo_wrong": 0,
+     "learned_calls": 960,
+     "learned_wrong": 0,
+     "both_calls": 320,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     542,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     542,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  }
+ },
+ "domains": {
+  "bits": {
+   "all": {
+    "n": 1536,
+    "point": {
+     "v31": [
+      0,
+      0,
+      1536
+     ],
+     "v33": [
+      153,
+      88,
+      1295
+     ],
+     "v32": [
+      54,
+      46,
+      1436
+     ],
+     "original": [
+      754,
+      171,
+      611
+     ],
+     "near": [
+      756,
+      160,
+      620
+     ],
+     "equal": [
+      769,
+      158,
+      609
+     ],
+     "unconditional": [
+      887,
+      22,
+      627
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       519,
+       549,
+       468
+      ],
+      "near": [
+       515,
+       524,
+       497
+      ],
+      "equal": [
+       519,
+       536,
+       481
+      ],
+      "unconditional": [
+       634,
+       414,
+       488
+      ]
+     },
+     "2_0": {
+      "original": [
+       639,
+       364,
+       533
+      ],
+      "near": [
+       643,
+       345,
+       548
+      ],
+      "equal": [
+       645,
+       357,
+       534
+      ],
+      "unconditional": [
+       756,
+       219,
+       561
+      ]
+     },
+     "2_1": {
+      "original": [
+       634,
+       356,
+       546
+      ],
+      "near": [
+       628,
+       339,
+       569
+      ],
+      "equal": [
+       643,
+       337,
+       556
+      ],
+      "unconditional": [
+       765,
+       217,
+       554
+      ]
+     },
+     "4_0": {
+      "original": [
+       699,
+       278,
+       559
+      ],
+      "near": [
+       708,
+       259,
+       569
+      ],
+      "equal": [
+       713,
+       262,
+       561
+      ],
+      "unconditional": [
+       826,
+       124,
+       586
+      ]
+     },
+     "4_1": {
+      "original": [
+       688,
+       261,
+       587
+      ],
+      "near": [
+       689,
+       241,
+       606
+      ],
+      "equal": [
+       708,
+       241,
+       587
+      ],
+      "unconditional": [
+       824,
+       114,
+       598
+      ]
+     },
+     "4_2": {
+      "original": [
+       694,
+       257,
+       585
+      ],
+      "near": [
+       691,
+       246,
+       599
+      ],
+      "equal": [
+       701,
+       253,
+       582
+      ],
+      "unconditional": [
+       817,
+       117,
+       602
+      ]
+     },
+     "4_3": {
+      "original": [
+       700,
+       266,
+       570
+      ],
+      "near": [
+       695,
+       258,
+       583
+      ],
+      "equal": [
+       704,
+       254,
+       578
+      ],
+      "unconditional": [
+       828,
+       125,
+       583
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 768,
+    "point": {
+     "v31": [
+      0,
+      0,
+      768
+     ],
+     "v33": [
+      3,
+      27,
+      738
+     ],
+     "v32": [
+      50,
+      30,
+      688
+     ],
+     "original": [
+      449,
+      64,
+      255
+     ],
+     "near": [
+      450,
+      60,
+      258
+     ],
+     "equal": [
+      455,
+      57,
+      256
+     ],
+     "unconditional": [
+      513,
+      6,
+      249
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       306,
+       235,
+       227
+      ],
+      "near": [
+       304,
+       222,
+       242
+      ],
+      "equal": [
+       306,
+       230,
+       232
+      ],
+      "unconditional": [
+       375,
+       170,
+       223
+      ]
+     },
+     "2_0": {
+      "original": [
+       378,
+       150,
+       240
+      ],
+      "near": [
+       382,
+       142,
+       244
+      ],
+      "equal": [
+       379,
+       149,
+       240
+      ],
+      "unconditional": [
+       442,
+       87,
+       239
+      ]
+     },
+     "2_1": {
+      "original": [
+       377,
+       149,
+       242
+      ],
+      "near": [
+       372,
+       140,
+       256
+      ],
+      "equal": [
+       382,
+       138,
+       248
+      ],
+      "unconditional": [
+       446,
+       89,
+       233
+      ]
+     },
+     "4_0": {
+      "original": [
+       416,
+       114,
+       238
+      ],
+      "near": [
+       422,
+       106,
+       240
+      ],
+      "equal": [
+       420,
+       107,
+       241
+      ],
+      "unconditional": [
+       480,
+       47,
+       241
+      ]
+     },
+     "4_1": {
+      "original": [
+       409,
+       109,
+       250
+      ],
+      "near": [
+       409,
+       99,
+       260
+      ],
+      "equal": [
+       417,
+       99,
+       252
+      ],
+      "unconditional": [
+       478,
+       47,
+       243
+      ]
+     },
+     "4_2": {
+      "original": [
+       411,
+       100,
+       257
+      ],
+      "near": [
+       410,
+       96,
+       262
+      ],
+      "equal": [
+       414,
+       99,
+       255
+      ],
+      "unconditional": [
+       475,
+       46,
+       247
+      ]
+     },
+     "4_3": {
+      "original": [
+       417,
+       104,
+       247
+      ],
+      "near": [
+       413,
+       101,
+       254
+      ],
+      "equal": [
+       420,
+       96,
+       252
+      ],
+      "unconditional": [
+       481,
+       48,
+       239
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 768,
+    "point": {
+     "v31": [
+      0,
+      0,
+      768
+     ],
+     "v33": [
+      150,
+      61,
+      557
+     ],
+     "v32": [
+      4,
+      16,
+      748
+     ],
+     "original": [
+      305,
+      107,
+      356
+     ],
+     "near": [
+      306,
+      100,
+      362
+     ],
+     "equal": [
+      314,
+      101,
+      353
+     ],
+     "unconditional": [
+      374,
+      16,
+      378
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       213,
+       314,
+       241
+      ],
+      "near": [
+       211,
+       302,
+       255
+      ],
+      "equal": [
+       213,
+       306,
+       249
+      ],
+      "unconditional": [
+       259,
+       244,
+       265
+      ]
+     },
+     "2_0": {
+      "original": [
+       261,
+       214,
+       293
+      ],
+      "near": [
+       261,
+       203,
+       304
+      ],
+      "equal": [
+       266,
+       208,
+       294
+      ],
+      "unconditional": [
+       314,
+       132,
+       322
+      ]
+     },
+     "2_1": {
+      "original": [
+       257,
+       207,
+       304
+      ],
+      "near": [
+       256,
+       199,
+       313
+      ],
+      "equal": [
+       261,
+       199,
+       308
+      ],
+      "unconditional": [
+       319,
+       128,
+       321
+      ]
+     },
+     "4_0": {
+      "original": [
+       283,
+       164,
+       321
+      ],
+      "near": [
+       286,
+       153,
+       329
+      ],
+      "equal": [
+       293,
+       155,
+       320
+      ],
+      "unconditional": [
+       346,
+       77,
+       345
+      ]
+     },
+     "4_1": {
+      "original": [
+       279,
+       152,
+       337
+      ],
+      "near": [
+       280,
+       142,
+       346
+      ],
+      "equal": [
+       291,
+       142,
+       335
+      ],
+      "unconditional": [
+       346,
+       67,
+       355
+      ]
+     },
+     "4_2": {
+      "original": [
+       283,
+       157,
+       328
+      ],
+      "near": [
+       281,
+       150,
+       337
+      ],
+      "equal": [
+       287,
+       154,
+       327
+      ],
+      "unconditional": [
+       342,
+       71,
+       355
+      ]
+     },
+     "4_3": {
+      "original": [
+       283,
+       162,
+       323
+      ],
+      "near": [
+       282,
+       157,
+       329
+      ],
+      "equal": [
+       284,
+       158,
+       326
+      ],
+      "unconditional": [
+       347,
+       77,
+       344
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 2688,
+    "diverged": 2304,
+    "effect": 0,
+    "eligible": 2304,
+    "paths_only": 2304,
+    "pilot_stop": 2304,
+    "pilot_error": 0,
+    "pilot_avoid": 6912,
+    "frozen_stop": 2304,
+    "frozen_error": 0,
+    "frozen_avoid": 6912,
+    "model_stop": 2304,
+    "model_error": 0,
+    "model_avoid": 6912,
+    "one_stop": 2304,
+    "one_error": 0,
+    "one_avoid": 6912,
+    "paid_only_error": 0,
+    "strict": 2304,
+    "late": 0,
+    "replay_calls": 10752,
+    "replay_wrong": 0,
+    "memo_calls": 2304,
+    "memo_wrong": 0,
+    "learned_calls": 3840,
+    "learned_wrong": 0,
+    "both_calls": 2304,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 0,
+     "eligible": 384,
+     "paths_only": 384,
+     "pilot_stop": 384,
+     "pilot_error": 0,
+     "pilot_avoid": 1152,
+     "frozen_stop": 384,
+     "frozen_error": 0,
+     "frozen_avoid": 1152,
+     "model_stop": 384,
+     "model_error": 0,
+     "model_avoid": 1152,
+     "one_stop": 384,
+     "one_error": 0,
+     "one_avoid": 1152,
+     "paid_only_error": 0,
+     "strict": 384,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 384,
+     "diverged": 0,
+     "effect": 0,
+     "eligible": 0,
+     "paths_only": 0,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 0,
+     "model_error": 0,
+     "model_avoid": 0,
+     "one_stop": 0,
+     "one_error": 0,
+     "one_avoid": 0,
+     "paid_only_error": 0,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 0,
+     "memo_wrong": 0,
+     "learned_calls": 1536,
+     "learned_wrong": 0,
+     "both_calls": 0,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 0,
+     "eligible": 384,
+     "paths_only": 384,
+     "pilot_stop": 384,
+     "pilot_error": 0,
+     "pilot_avoid": 1152,
+     "frozen_stop": 384,
+     "frozen_error": 0,
+     "frozen_avoid": 1152,
+     "model_stop": 384,
+     "model_error": 0,
+     "model_avoid": 1152,
+     "one_stop": 384,
+     "one_error": 0,
+     "one_avoid": 1152,
+     "paid_only_error": 0,
+     "strict": 384,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 0,
+     "eligible": 384,
+     "paths_only": 384,
+     "pilot_stop": 384,
+     "pilot_error": 0,
+     "pilot_avoid": 1152,
+     "frozen_stop": 384,
+     "frozen_error": 0,
+     "frozen_avoid": 1152,
+     "model_stop": 384,
+     "model_error": 0,
+     "model_avoid": 1152,
+     "one_stop": 384,
+     "one_error": 0,
+     "one_avoid": 1152,
+     "paid_only_error": 0,
+     "strict": 384,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 0,
+     "eligible": 384,
+     "paths_only": 384,
+     "pilot_stop": 384,
+     "pilot_error": 0,
+     "pilot_avoid": 1152,
+     "frozen_stop": 384,
+     "frozen_error": 0,
+     "frozen_avoid": 1152,
+     "model_stop": 384,
+     "model_error": 0,
+     "model_avoid": 1152,
+     "one_stop": 384,
+     "one_error": 0,
+     "one_avoid": 1152,
+     "paid_only_error": 0,
+     "strict": 384,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 0,
+     "eligible": 384,
+     "paths_only": 384,
+     "pilot_stop": 384,
+     "pilot_error": 0,
+     "pilot_avoid": 1152,
+     "frozen_stop": 384,
+     "frozen_error": 0,
+     "frozen_avoid": 1152,
+     "model_stop": 384,
+     "model_error": 0,
+     "model_avoid": 1152,
+     "one_stop": 384,
+     "one_error": 0,
+     "one_avoid": 1152,
+     "paid_only_error": 0,
+     "strict": 384,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 0,
+     "eligible": 384,
+     "paths_only": 384,
+     "pilot_stop": 384,
+     "pilot_error": 0,
+     "pilot_avoid": 1152,
+     "frozen_stop": 384,
+     "frozen_error": 0,
+     "frozen_avoid": 1152,
+     "model_stop": 384,
+     "model_error": 0,
+     "model_avoid": 1152,
+     "one_stop": 384,
+     "one_error": 0,
+     "one_avoid": 1152,
+     "paid_only_error": 0,
+     "strict": 384,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 384,
+     "diverged": 170,
+     "effect": 158,
+     "eligible": 170,
+     "paths_only": 12,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 7,
+     "model_error": 3,
+     "model_avoid": 9,
+     "one_stop": 19,
+     "one_error": 15,
+     "one_avoid": 29,
+     "paid_only_error": 27,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 680,
+     "memo_wrong": 0,
+     "learned_calls": 1536,
+     "learned_wrong": 0,
+     "both_calls": 680,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 384,
+     "diverged": 144,
+     "effect": 136,
+     "eligible": 144,
+     "paths_only": 8,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 8,
+     "model_error": 4,
+     "model_avoid": 10,
+     "one_stop": 29,
+     "one_error": 25,
+     "one_avoid": 73,
+     "paid_only_error": 4,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 576,
+     "memo_wrong": 0,
+     "learned_calls": 1536,
+     "learned_wrong": 0,
+     "both_calls": 576,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     876,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     876,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  },
+  "bbob": {
+   "all": {
+    "n": 1536,
+    "point": {
+     "v31": [
+      374,
+      273,
+      889
+     ],
+     "v33": [
+      431,
+      332,
+      773
+     ],
+     "v32": [
+      385,
+      270,
+      881
+     ],
+     "original": [
+      865,
+      353,
+      318
+     ],
+     "near": [
+      784,
+      524,
+      228
+     ],
+     "equal": [
+      873,
+      334,
+      329
+     ],
+     "unconditional": [
+      601,
+      683,
+      252
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       583,
+       753,
+       200
+      ],
+      "near": [
+       496,
+       911,
+       129
+      ],
+      "equal": [
+       565,
+       759,
+       212
+      ],
+      "unconditional": [
+       376,
+       1009,
+       151
+      ]
+     },
+     "2_0": {
+      "original": [
+       728,
+       534,
+       274
+      ],
+      "near": [
+       638,
+       710,
+       188
+      ],
+      "equal": [
+       721,
+       529,
+       286
+      ],
+      "unconditional": [
+       484,
+       844,
+       208
+      ]
+     },
+     "2_1": {
+      "original": [
+       720,
+       572,
+       244
+      ],
+      "near": [
+       642,
+       725,
+       169
+      ],
+      "equal": [
+       717,
+       564,
+       255
+      ],
+      "unconditional": [
+       493,
+       848,
+       195
+      ]
+     },
+     "4_0": {
+      "original": [
+       800,
+       441,
+       295
+      ],
+      "near": [
+       716,
+       613,
+       207
+      ],
+      "equal": [
+       798,
+       438,
+       300
+      ],
+      "unconditional": [
+       542,
+       761,
+       233
+      ]
+     },
+     "4_1": {
+      "original": [
+       779,
+       470,
+       287
+      ],
+      "near": [
+       709,
+       626,
+       201
+      ],
+      "equal": [
+       784,
+       453,
+       299
+      ],
+      "unconditional": [
+       539,
+       769,
+       228
+      ]
+     },
+     "4_2": {
+      "original": [
+       793,
+       446,
+       297
+      ],
+      "near": [
+       706,
+       621,
+       209
+      ],
+      "equal": [
+       796,
+       425,
+       315
+      ],
+      "unconditional": [
+       543,
+       766,
+       227
+      ]
+     },
+     "4_3": {
+      "original": [
+       806,
+       455,
+       275
+      ],
+      "near": [
+       717,
+       623,
+       196
+      ],
+      "equal": [
+       806,
+       445,
+       285
+      ],
+      "unconditional": [
+       555,
+       762,
+       219
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 768,
+    "point": {
+     "v31": [
+      279,
+      209,
+      280
+     ],
+     "v33": [
+      279,
+      209,
+      280
+     ],
+     "v32": [
+      286,
+      202,
+      280
+     ],
+     "original": [
+      483,
+      146,
+      139
+     ],
+     "near": [
+      443,
+      230,
+      95
+     ],
+     "equal": [
+      485,
+      140,
+      143
+     ],
+     "unconditional": [
+      343,
+      317,
+      108
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       334,
+       333,
+       101
+      ],
+      "near": [
+       289,
+       419,
+       60
+      ],
+      "equal": [
+       314,
+       345,
+       109
+      ],
+      "unconditional": [
+       216,
+       475,
+       77
+      ]
+     },
+     "2_0": {
+      "original": [
+       410,
+       233,
+       125
+      ],
+      "near": [
+       365,
+       319,
+       84
+      ],
+      "equal": [
+       402,
+       233,
+       133
+      ],
+      "unconditional": [
+       286,
+       383,
+       99
+      ]
+     },
+     "2_1": {
+      "original": [
+       407,
+       246,
+       115
+      ],
+      "near": [
+       367,
+       330,
+       71
+      ],
+      "equal": [
+       397,
+       252,
+       119
+      ],
+      "unconditional": [
+       273,
+       409,
+       86
+      ]
+     },
+     "4_0": {
+      "original": [
+       445,
+       190,
+       133
+      ],
+      "near": [
+       405,
+       273,
+       90
+      ],
+      "equal": [
+       442,
+       189,
+       137
+      ],
+      "unconditional": [
+       312,
+       352,
+       104
+      ]
+     },
+     "4_1": {
+      "original": [
+       434,
+       202,
+       132
+      ],
+      "near": [
+       404,
+       276,
+       88
+      ],
+      "equal": [
+       435,
+       197,
+       136
+      ],
+      "unconditional": [
+       300,
+       366,
+       102
+      ]
+     },
+     "4_2": {
+      "original": [
+       448,
+       189,
+       131
+      ],
+      "near": [
+       403,
+       276,
+       89
+      ],
+      "equal": [
+       445,
+       184,
+       139
+      ],
+      "unconditional": [
+       317,
+       348,
+       103
+      ]
+     },
+     "4_3": {
+      "original": [
+       456,
+       190,
+       122
+      ],
+      "near": [
+       406,
+       284,
+       78
+      ],
+      "equal": [
+       447,
+       195,
+       126
+      ],
+      "unconditional": [
+       316,
+       360,
+       92
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 768,
+    "point": {
+     "v31": [
+      95,
+      64,
+      609
+     ],
+     "v33": [
+      152,
+      123,
+      493
+     ],
+     "v32": [
+      99,
+      68,
+      601
+     ],
+     "original": [
+      382,
+      207,
+      179
+     ],
+     "near": [
+      341,
+      294,
+      133
+     ],
+     "equal": [
+      388,
+      194,
+      186
+     ],
+     "unconditional": [
+      258,
+      366,
+      144
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       249,
+       420,
+       99
+      ],
+      "near": [
+       207,
+       492,
+       69
+      ],
+      "equal": [
+       251,
+       414,
+       103
+      ],
+      "unconditional": [
+       160,
+       534,
+       74
+      ]
+     },
+     "2_0": {
+      "original": [
+       318,
+       301,
+       149
+      ],
+      "near": [
+       273,
+       391,
+       104
+      ],
+      "equal": [
+       319,
+       296,
+       153
+      ],
+      "unconditional": [
+       198,
+       461,
+       109
+      ]
+     },
+     "2_1": {
+      "original": [
+       313,
+       326,
+       129
+      ],
+      "near": [
+       275,
+       395,
+       98
+      ],
+      "equal": [
+       320,
+       312,
+       136
+      ],
+      "unconditional": [
+       220,
+       439,
+       109
+      ]
+     },
+     "4_0": {
+      "original": [
+       355,
+       251,
+       162
+      ],
+      "near": [
+       311,
+       340,
+       117
+      ],
+      "equal": [
+       356,
+       249,
+       163
+      ],
+      "unconditional": [
+       230,
+       409,
+       129
+      ]
+     },
+     "4_1": {
+      "original": [
+       345,
+       268,
+       155
+      ],
+      "near": [
+       305,
+       350,
+       113
+      ],
+      "equal": [
+       349,
+       256,
+       163
+      ],
+      "unconditional": [
+       239,
+       403,
+       126
+      ]
+     },
+     "4_2": {
+      "original": [
+       345,
+       257,
+       166
+      ],
+      "near": [
+       303,
+       345,
+       120
+      ],
+      "equal": [
+       351,
+       241,
+       176
+      ],
+      "unconditional": [
+       226,
+       418,
+       124
+      ]
+     },
+     "4_3": {
+      "original": [
+       350,
+       265,
+       153
+      ],
+      "near": [
+       311,
+       339,
+       118
+      ],
+      "equal": [
+       359,
+       250,
+       159
+      ],
+      "unconditional": [
+       239,
+       402,
+       127
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 2688,
+    "diverged": 2688,
+    "effect": 545,
+    "eligible": 2688,
+    "paths_only": 2143,
+    "pilot_stop": 2112,
+    "pilot_error": 0,
+    "pilot_avoid": 6085,
+    "frozen_stop": 2112,
+    "frozen_error": 0,
+    "frozen_avoid": 6085,
+    "model_stop": 2126,
+    "model_error": 0,
+    "model_avoid": 6111,
+    "one_stop": 2330,
+    "one_error": 187,
+    "one_avoid": 6974,
+    "paid_only_error": 0,
+    "strict": 2112,
+    "late": 169,
+    "replay_calls": 10752,
+    "replay_wrong": 0,
+    "memo_calls": 3804,
+    "memo_wrong": 0,
+    "learned_calls": 4667,
+    "learned_wrong": 0,
+    "both_calls": 3804,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 69,
+     "eligible": 384,
+     "paths_only": 315,
+     "pilot_stop": 310,
+     "pilot_error": 0,
+     "pilot_avoid": 895,
+     "frozen_stop": 310,
+     "frozen_error": 0,
+     "frozen_avoid": 895,
+     "model_stop": 312,
+     "model_error": 0,
+     "model_avoid": 901,
+     "one_stop": 338,
+     "one_error": 23,
+     "one_avoid": 1014,
+     "paid_only_error": 0,
+     "strict": 310,
+     "late": 24,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 528,
+     "memo_wrong": 0,
+     "learned_calls": 641,
+     "learned_wrong": 0,
+     "both_calls": 528,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 83,
+     "eligible": 384,
+     "paths_only": 301,
+     "pilot_stop": 297,
+     "pilot_error": 0,
+     "pilot_avoid": 852,
+     "frozen_stop": 297,
+     "frozen_error": 0,
+     "frozen_avoid": 852,
+     "model_stop": 299,
+     "model_error": 0,
+     "model_avoid": 854,
+     "one_stop": 326,
+     "one_error": 25,
+     "one_avoid": 974,
+     "paid_only_error": 0,
+     "strict": 297,
+     "late": 27,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 564,
+     "memo_wrong": 0,
+     "learned_calls": 684,
+     "learned_wrong": 0,
+     "both_calls": 564,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 70,
+     "eligible": 384,
+     "paths_only": 314,
+     "pilot_stop": 310,
+     "pilot_error": 0,
+     "pilot_avoid": 893,
+     "frozen_stop": 310,
+     "frozen_error": 0,
+     "frozen_avoid": 893,
+     "model_stop": 312,
+     "model_error": 0,
+     "model_avoid": 899,
+     "one_stop": 338,
+     "one_error": 24,
+     "one_avoid": 1014,
+     "paid_only_error": 0,
+     "strict": 310,
+     "late": 25,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 528,
+     "memo_wrong": 0,
+     "learned_calls": 643,
+     "learned_wrong": 0,
+     "both_calls": 528,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 99,
+     "eligible": 384,
+     "paths_only": 285,
+     "pilot_stop": 281,
+     "pilot_error": 0,
+     "pilot_avoid": 806,
+     "frozen_stop": 281,
+     "frozen_error": 0,
+     "frozen_avoid": 806,
+     "model_stop": 283,
+     "model_error": 0,
+     "model_avoid": 808,
+     "one_stop": 319,
+     "one_error": 34,
+     "one_avoid": 953,
+     "paid_only_error": 0,
+     "strict": 281,
+     "late": 24,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 585,
+     "memo_wrong": 0,
+     "learned_calls": 730,
+     "learned_wrong": 0,
+     "both_calls": 585,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 78,
+     "eligible": 384,
+     "paths_only": 306,
+     "pilot_stop": 302,
+     "pilot_error": 0,
+     "pilot_avoid": 869,
+     "frozen_stop": 302,
+     "frozen_error": 0,
+     "frozen_avoid": 869,
+     "model_stop": 304,
+     "model_error": 0,
+     "model_avoid": 875,
+     "one_stop": 337,
+     "one_error": 31,
+     "one_avoid": 1011,
+     "paid_only_error": 0,
+     "strict": 302,
+     "late": 25,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 531,
+     "memo_wrong": 0,
+     "learned_calls": 667,
+     "learned_wrong": 0,
+     "both_calls": 531,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 73,
+     "eligible": 384,
+     "paths_only": 311,
+     "pilot_stop": 306,
+     "pilot_error": 0,
+     "pilot_avoid": 885,
+     "frozen_stop": 306,
+     "frozen_error": 0,
+     "frozen_avoid": 885,
+     "model_stop": 308,
+     "model_error": 0,
+     "model_avoid": 887,
+     "one_stop": 336,
+     "one_error": 25,
+     "one_avoid": 1004,
+     "paid_only_error": 0,
+     "strict": 306,
+     "late": 22,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 534,
+     "memo_wrong": 0,
+     "learned_calls": 651,
+     "learned_wrong": 0,
+     "both_calls": 534,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 384,
+     "diverged": 384,
+     "effect": 73,
+     "eligible": 384,
+     "paths_only": 311,
+     "pilot_stop": 306,
+     "pilot_error": 0,
+     "pilot_avoid": 885,
+     "frozen_stop": 306,
+     "frozen_error": 0,
+     "frozen_avoid": 885,
+     "model_stop": 308,
+     "model_error": 0,
+     "model_avoid": 887,
+     "one_stop": 336,
+     "one_error": 25,
+     "one_avoid": 1004,
+     "paid_only_error": 0,
+     "strict": 306,
+     "late": 22,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 534,
+     "memo_wrong": 0,
+     "learned_calls": 651,
+     "learned_wrong": 0,
+     "both_calls": 534,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 384,
+     "diverged": 96,
+     "effect": 96,
+     "eligible": 96,
+     "paths_only": 0,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 0,
+     "model_error": 0,
+     "model_avoid": 0,
+     "one_stop": 0,
+     "one_error": 0,
+     "one_avoid": 0,
+     "paid_only_error": 42,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 1536,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 384,
+     "diverged": 96,
+     "effect": 96,
+     "eligible": 96,
+     "paths_only": 0,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 0,
+     "model_error": 0,
+     "model_avoid": 0,
+     "one_stop": 37,
+     "one_error": 37,
+     "one_avoid": 111,
+     "paid_only_error": 0,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 1536,
+     "replay_wrong": 0,
+     "memo_calls": 384,
+     "memo_wrong": 0,
+     "learned_calls": 1536,
+     "learned_wrong": 0,
+     "both_calls": 384,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     838,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     838,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  },
+  "cuts": {
+   "all": {
+    "n": 384,
+    "point": {
+     "v31": [
+      0,
+      0,
+      384
+     ],
+     "v33": [
+      0,
+      0,
+      384
+     ],
+     "v32": [
+      29,
+      2,
+      353
+     ],
+     "original": [
+      234,
+      32,
+      118
+     ],
+     "near": [
+      205,
+      57,
+      122
+     ],
+     "equal": [
+      236,
+      37,
+      111
+     ],
+     "unconditional": [
+      286,
+      0,
+      98
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       168,
+       100,
+       116
+      ],
+      "near": [
+       140,
+       128,
+       116
+      ],
+      "equal": [
+       172,
+       97,
+       115
+      ],
+      "unconditional": [
+       219,
+       58,
+       107
+      ]
+     },
+     "2_0": {
+      "original": [
+       194,
+       70,
+       120
+      ],
+      "near": [
+       168,
+       96,
+       120
+      ],
+      "equal": [
+       200,
+       70,
+       114
+      ],
+      "unconditional": [
+       250,
+       30,
+       104
+      ]
+     },
+     "2_1": {
+      "original": [
+       208,
+       62,
+       114
+      ],
+      "near": [
+       177,
+       89,
+       118
+      ],
+      "equal": [
+       208,
+       64,
+       112
+      ],
+      "unconditional": [
+       255,
+       28,
+       101
+      ]
+     },
+     "4_0": {
+      "original": [
+       205,
+       58,
+       121
+      ],
+      "near": [
+       185,
+       77,
+       122
+      ],
+      "equal": [
+       207,
+       59,
+       118
+      ],
+      "unconditional": [
+       263,
+       22,
+       99
+      ]
+     },
+     "4_1": {
+      "original": [
+       221,
+       46,
+       117
+      ],
+      "near": [
+       192,
+       73,
+       119
+      ],
+      "equal": [
+       223,
+       49,
+       112
+      ],
+      "unconditional": [
+       272,
+       12,
+       100
+      ]
+     },
+     "4_2": {
+      "original": [
+       223,
+       44,
+       117
+      ],
+      "near": [
+       188,
+       76,
+       120
+      ],
+      "equal": [
+       229,
+       48,
+       107
+      ],
+      "unconditional": [
+       273,
+       8,
+       103
+      ]
+     },
+     "4_3": {
+      "original": [
+       221,
+       48,
+       115
+      ],
+      "near": [
+       190,
+       73,
+       121
+      ],
+      "equal": [
+       221,
+       52,
+       111
+      ],
+      "unconditional": [
+       269,
+       16,
+       99
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 192,
+    "point": {
+     "v31": [
+      0,
+      0,
+      192
+     ],
+     "v33": [
+      0,
+      0,
+      192
+     ],
+     "v32": [
+      23,
+      1,
+      168
+     ],
+     "original": [
+      139,
+      9,
+      44
+     ],
+     "near": [
+      131,
+      16,
+      45
+     ],
+     "equal": [
+      137,
+      8,
+      47
+     ],
+     "unconditional": [
+      160,
+      0,
+      32
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       113,
+       31,
+       48
+      ],
+      "near": [
+       101,
+       32,
+       59
+      ],
+      "equal": [
+       116,
+       26,
+       50
+      ],
+      "unconditional": [
+       141,
+       13,
+       38
+      ]
+     },
+     "2_0": {
+      "original": [
+       122,
+       22,
+       48
+      ],
+      "near": [
+       114,
+       26,
+       52
+      ],
+      "equal": [
+       126,
+       18,
+       48
+      ],
+      "unconditional": [
+       150,
+       9,
+       33
+      ]
+     },
+     "2_1": {
+      "original": [
+       130,
+       18,
+       44
+      ],
+      "near": [
+       118,
+       22,
+       52
+      ],
+      "equal": [
+       127,
+       16,
+       49
+      ],
+      "unconditional": [
+       151,
+       4,
+       37
+      ]
+     },
+     "4_0": {
+      "original": [
+       128,
+       17,
+       47
+      ],
+      "near": [
+       122,
+       20,
+       50
+      ],
+      "equal": [
+       128,
+       15,
+       49
+      ],
+      "unconditional": [
+       153,
+       7,
+       32
+      ]
+     },
+     "4_1": {
+      "original": [
+       133,
+       14,
+       45
+      ],
+      "near": [
+       125,
+       20,
+       47
+      ],
+      "equal": [
+       132,
+       12,
+       48
+      ],
+      "unconditional": [
+       154,
+       0,
+       38
+      ]
+     },
+     "4_2": {
+      "original": [
+       133,
+       14,
+       45
+      ],
+      "near": [
+       123,
+       22,
+       47
+      ],
+      "equal": [
+       135,
+       11,
+       46
+      ],
+      "unconditional": [
+       157,
+       2,
+       33
+      ]
+     },
+     "4_3": {
+      "original": [
+       136,
+       13,
+       43
+      ],
+      "near": [
+       124,
+       18,
+       50
+      ],
+      "equal": [
+       132,
+       12,
+       48
+      ],
+      "unconditional": [
+       157,
+       4,
+       31
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 192,
+    "point": {
+     "v31": [
+      0,
+      0,
+      192
+     ],
+     "v33": [
+      0,
+      0,
+      192
+     ],
+     "v32": [
+      6,
+      1,
+      185
+     ],
+     "original": [
+      95,
+      23,
+      74
+     ],
+     "near": [
+      74,
+      41,
+      77
+     ],
+     "equal": [
+      99,
+      29,
+      64
+     ],
+     "unconditional": [
+      126,
+      0,
+      66
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       55,
+       69,
+       68
+      ],
+      "near": [
+       39,
+       96,
+       57
+      ],
+      "equal": [
+       56,
+       71,
+       65
+      ],
+      "unconditional": [
+       78,
+       45,
+       69
+      ]
+     },
+     "2_0": {
+      "original": [
+       72,
+       48,
+       72
+      ],
+      "near": [
+       54,
+       70,
+       68
+      ],
+      "equal": [
+       74,
+       52,
+       66
+      ],
+      "unconditional": [
+       100,
+       21,
+       71
+      ]
+     },
+     "2_1": {
+      "original": [
+       78,
+       44,
+       70
+      ],
+      "near": [
+       59,
+       67,
+       66
+      ],
+      "equal": [
+       81,
+       48,
+       63
+      ],
+      "unconditional": [
+       104,
+       24,
+       64
+      ]
+     },
+     "4_0": {
+      "original": [
+       77,
+       41,
+       74
+      ],
+      "near": [
+       63,
+       57,
+       72
+      ],
+      "equal": [
+       79,
+       44,
+       69
+      ],
+      "unconditional": [
+       110,
+       15,
+       67
+      ]
+     },
+     "4_1": {
+      "original": [
+       88,
+       32,
+       72
+      ],
+      "near": [
+       67,
+       53,
+       72
+      ],
+      "equal": [
+       91,
+       37,
+       64
+      ],
+      "unconditional": [
+       118,
+       12,
+       62
+      ]
+     },
+     "4_2": {
+      "original": [
+       90,
+       30,
+       72
+      ],
+      "near": [
+       65,
+       54,
+       73
+      ],
+      "equal": [
+       94,
+       37,
+       61
+      ],
+      "unconditional": [
+       116,
+       6,
+       70
+      ]
+     },
+     "4_3": {
+      "original": [
+       85,
+       35,
+       72
+      ],
+      "near": [
+       66,
+       55,
+       71
+      ],
+      "equal": [
+       89,
+       40,
+       63
+      ],
+      "unconditional": [
+       112,
+       12,
+       68
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 672,
+    "diverged": 576,
+    "effect": 0,
+    "eligible": 576,
+    "paths_only": 576,
+    "pilot_stop": 576,
+    "pilot_error": 0,
+    "pilot_avoid": 1728,
+    "frozen_stop": 576,
+    "frozen_error": 0,
+    "frozen_avoid": 1728,
+    "model_stop": 576,
+    "model_error": 0,
+    "model_avoid": 1728,
+    "one_stop": 576,
+    "one_error": 0,
+    "one_avoid": 1728,
+    "paid_only_error": 0,
+    "strict": 576,
+    "late": 0,
+    "replay_calls": 2688,
+    "replay_wrong": 0,
+    "memo_calls": 576,
+    "memo_wrong": 0,
+    "learned_calls": 960,
+    "learned_wrong": 0,
+    "both_calls": 576,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 0,
+     "eligible": 96,
+     "paths_only": 96,
+     "pilot_stop": 96,
+     "pilot_error": 0,
+     "pilot_avoid": 288,
+     "frozen_stop": 96,
+     "frozen_error": 0,
+     "frozen_avoid": 288,
+     "model_stop": 96,
+     "model_error": 0,
+     "model_avoid": 288,
+     "one_stop": 96,
+     "one_error": 0,
+     "one_avoid": 288,
+     "paid_only_error": 0,
+     "strict": 96,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 96,
+     "memo_wrong": 0,
+     "learned_calls": 96,
+     "learned_wrong": 0,
+     "both_calls": 96,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 96,
+     "diverged": 0,
+     "effect": 0,
+     "eligible": 0,
+     "paths_only": 0,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 0,
+     "model_error": 0,
+     "model_avoid": 0,
+     "one_stop": 0,
+     "one_error": 0,
+     "one_avoid": 0,
+     "paid_only_error": 0,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 0,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 0,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 0,
+     "eligible": 96,
+     "paths_only": 96,
+     "pilot_stop": 96,
+     "pilot_error": 0,
+     "pilot_avoid": 288,
+     "frozen_stop": 96,
+     "frozen_error": 0,
+     "frozen_avoid": 288,
+     "model_stop": 96,
+     "model_error": 0,
+     "model_avoid": 288,
+     "one_stop": 96,
+     "one_error": 0,
+     "one_avoid": 288,
+     "paid_only_error": 0,
+     "strict": 96,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 96,
+     "memo_wrong": 0,
+     "learned_calls": 96,
+     "learned_wrong": 0,
+     "both_calls": 96,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 0,
+     "eligible": 96,
+     "paths_only": 96,
+     "pilot_stop": 96,
+     "pilot_error": 0,
+     "pilot_avoid": 288,
+     "frozen_stop": 96,
+     "frozen_error": 0,
+     "frozen_avoid": 288,
+     "model_stop": 96,
+     "model_error": 0,
+     "model_avoid": 288,
+     "one_stop": 96,
+     "one_error": 0,
+     "one_avoid": 288,
+     "paid_only_error": 0,
+     "strict": 96,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 96,
+     "memo_wrong": 0,
+     "learned_calls": 96,
+     "learned_wrong": 0,
+     "both_calls": 96,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 0,
+     "eligible": 96,
+     "paths_only": 96,
+     "pilot_stop": 96,
+     "pilot_error": 0,
+     "pilot_avoid": 288,
+     "frozen_stop": 96,
+     "frozen_error": 0,
+     "frozen_avoid": 288,
+     "model_stop": 96,
+     "model_error": 0,
+     "model_avoid": 288,
+     "one_stop": 96,
+     "one_error": 0,
+     "one_avoid": 288,
+     "paid_only_error": 0,
+     "strict": 96,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 96,
+     "memo_wrong": 0,
+     "learned_calls": 96,
+     "learned_wrong": 0,
+     "both_calls": 96,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 0,
+     "eligible": 96,
+     "paths_only": 96,
+     "pilot_stop": 96,
+     "pilot_error": 0,
+     "pilot_avoid": 288,
+     "frozen_stop": 96,
+     "frozen_error": 0,
+     "frozen_avoid": 288,
+     "model_stop": 96,
+     "model_error": 0,
+     "model_avoid": 288,
+     "one_stop": 96,
+     "one_error": 0,
+     "one_avoid": 288,
+     "paid_only_error": 0,
+     "strict": 96,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 96,
+     "memo_wrong": 0,
+     "learned_calls": 96,
+     "learned_wrong": 0,
+     "both_calls": 96,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 0,
+     "eligible": 96,
+     "paths_only": 96,
+     "pilot_stop": 96,
+     "pilot_error": 0,
+     "pilot_avoid": 288,
+     "frozen_stop": 96,
+     "frozen_error": 0,
+     "frozen_avoid": 288,
+     "model_stop": 96,
+     "model_error": 0,
+     "model_avoid": 288,
+     "one_stop": 96,
+     "one_error": 0,
+     "one_avoid": 288,
+     "paid_only_error": 0,
+     "strict": 96,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 96,
+     "memo_wrong": 0,
+     "learned_calls": 96,
+     "learned_wrong": 0,
+     "both_calls": 96,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 96,
+     "diverged": 26,
+     "effect": 21,
+     "eligible": 26,
+     "paths_only": 5,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 3,
+     "model_error": 0,
+     "model_avoid": 5,
+     "one_stop": 3,
+     "one_error": 0,
+     "one_avoid": 5,
+     "paid_only_error": 9,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 104,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 104,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 96,
+     "diverged": 25,
+     "effect": 20,
+     "eligible": 25,
+     "paths_only": 5,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 7,
+     "model_error": 2,
+     "model_avoid": 11,
+     "one_stop": 14,
+     "one_error": 9,
+     "one_avoid": 32,
+     "paid_only_error": 2,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 100,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 100,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     210,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     210,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  },
+  "routes": {
+   "all": {
+    "n": 384,
+    "point": {
+     "v31": [
+      94,
+      87,
+      203
+     ],
+     "v33": [
+      95,
+      86,
+      203
+     ],
+     "v32": [
+      92,
+      80,
+      212
+     ],
+     "original": [
+      255,
+      54,
+      75
+     ],
+     "near": [
+      235,
+      84,
+      65
+     ],
+     "equal": [
+      254,
+      53,
+      77
+     ],
+     "unconditional": [
+      284,
+      14,
+      86
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       182,
+       166,
+       36
+      ],
+      "near": [
+       168,
+       188,
+       28
+      ],
+      "equal": [
+       183,
+       168,
+       33
+      ],
+      "unconditional": [
+       205,
+       136,
+       43
+      ]
+     },
+     "2_0": {
+      "original": [
+       210,
+       112,
+       62
+      ],
+      "near": [
+       194,
+       140,
+       50
+      ],
+      "equal": [
+       211,
+       113,
+       60
+      ],
+      "unconditional": [
+       235,
+       82,
+       67
+      ]
+     },
+     "2_1": {
+      "original": [
+       227,
+       108,
+       49
+      ],
+      "near": [
+       209,
+       132,
+       43
+      ],
+      "equal": [
+       226,
+       108,
+       50
+      ],
+      "unconditional": [
+       254,
+       68,
+       62
+      ]
+     },
+     "4_0": {
+      "original": [
+       234,
+       86,
+       64
+      ],
+      "near": [
+       219,
+       113,
+       52
+      ],
+      "equal": [
+       232,
+       88,
+       64
+      ],
+      "unconditional": [
+       261,
+       51,
+       72
+      ]
+     },
+     "4_1": {
+      "original": [
+       238,
+       85,
+       61
+      ],
+      "near": [
+       221,
+       110,
+       53
+      ],
+      "equal": [
+       237,
+       83,
+       64
+      ],
+      "unconditional": [
+       269,
+       43,
+       72
+      ]
+     },
+     "4_2": {
+      "original": [
+       231,
+       80,
+       73
+      ],
+      "near": [
+       210,
+       111,
+       63
+      ],
+      "equal": [
+       233,
+       78,
+       73
+      ],
+      "unconditional": [
+       258,
+       45,
+       81
+      ]
+     },
+     "4_3": {
+      "original": [
+       244,
+       77,
+       63
+      ],
+      "near": [
+       223,
+       106,
+       55
+      ],
+      "equal": [
+       243,
+       78,
+       63
+      ],
+      "unconditional": [
+       269,
+       39,
+       76
+      ]
+     }
+    }
+   },
+   "stable": {
+    "n": 192,
+    "point": {
+     "v31": [
+      72,
+      73,
+      47
+     ],
+     "v33": [
+      72,
+      73,
+      47
+     ],
+     "v32": [
+      71,
+      70,
+      51
+     ],
+     "original": [
+      148,
+      17,
+      27
+     ],
+     "near": [
+      134,
+      34,
+      24
+     ],
+     "equal": [
+      148,
+      17,
+      27
+     ],
+     "unconditional": [
+      157,
+      7,
+      28
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       115,
+       65,
+       12
+      ],
+      "near": [
+       105,
+       79,
+       8
+      ],
+      "equal": [
+       116,
+       64,
+       12
+      ],
+      "unconditional": [
+       124,
+       55,
+       13
+      ]
+     },
+     "2_0": {
+      "original": [
+       132,
+       38,
+       22
+      ],
+      "near": [
+       116,
+       58,
+       18
+      ],
+      "equal": [
+       133,
+       37,
+       22
+      ],
+      "unconditional": [
+       141,
+       28,
+       23
+      ]
+     },
+     "2_1": {
+      "original": [
+       131,
+       44,
+       17
+      ],
+      "near": [
+       123,
+       55,
+       14
+      ],
+      "equal": [
+       131,
+       44,
+       17
+      ],
+      "unconditional": [
+       140,
+       34,
+       18
+      ]
+     },
+     "4_0": {
+      "original": [
+       141,
+       28,
+       23
+      ],
+      "near": [
+       126,
+       48,
+       18
+      ],
+      "equal": [
+       140,
+       29,
+       23
+      ],
+      "unconditional": [
+       148,
+       20,
+       24
+      ]
+     },
+     "4_1": {
+      "original": [
+       137,
+       34,
+       21
+      ],
+      "near": [
+       126,
+       48,
+       18
+      ],
+      "equal": [
+       137,
+       34,
+       21
+      ],
+      "unconditional": [
+       147,
+       23,
+       22
+      ]
+     },
+     "4_2": {
+      "original": [
+       139,
+       27,
+       26
+      ],
+      "near": [
+       124,
+       44,
+       24
+      ],
+      "equal": [
+       141,
+       25,
+       26
+      ],
+      "unconditional": [
+       150,
+       15,
+       27
+      ]
+     },
+     "4_3": {
+      "original": [
+       142,
+       27,
+       23
+      ],
+      "near": [
+       131,
+       41,
+       20
+      ],
+      "equal": [
+       142,
+       27,
+       23
+      ],
+      "unconditional": [
+       150,
+       18,
+       24
+      ]
+     }
+    }
+   },
+   "changed": {
+    "n": 192,
+    "point": {
+     "v31": [
+      22,
+      14,
+      156
+     ],
+     "v33": [
+      23,
+      13,
+      156
+     ],
+     "v32": [
+      21,
+      10,
+      161
+     ],
+     "original": [
+      107,
+      37,
+      48
+     ],
+     "near": [
+      101,
+      50,
+      41
+     ],
+     "equal": [
+      106,
+      36,
+      50
+     ],
+     "unconditional": [
+      127,
+      7,
+      58
+     ]
+    },
+    "paid": {
+     "1_0": {
+      "original": [
+       67,
+       101,
+       24
+      ],
+      "near": [
+       63,
+       109,
+       20
+      ],
+      "equal": [
+       67,
+       104,
+       21
+      ],
+      "unconditional": [
+       81,
+       81,
+       30
+      ]
+     },
+     "2_0": {
+      "original": [
+       78,
+       74,
+       40
+      ],
+      "near": [
+       78,
+       82,
+       32
+      ],
+      "equal": [
+       78,
+       76,
+       38
+      ],
+      "unconditional": [
+       94,
+       54,
+       44
+      ]
+     },
+     "2_1": {
+      "original": [
+       96,
+       64,
+       32
+      ],
+      "near": [
+       86,
+       77,
+       29
+      ],
+      "equal": [
+       95,
+       64,
+       33
+      ],
+      "unconditional": [
+       114,
+       34,
+       44
+      ]
+     },
+     "4_0": {
+      "original": [
+       93,
+       58,
+       41
+      ],
+      "near": [
+       93,
+       65,
+       34
+      ],
+      "equal": [
+       92,
+       59,
+       41
+      ],
+      "unconditional": [
+       113,
+       31,
+       48
+      ]
+     },
+     "4_1": {
+      "original": [
+       101,
+       51,
+       40
+      ],
+      "near": [
+       95,
+       62,
+       35
+      ],
+      "equal": [
+       100,
+       49,
+       43
+      ],
+      "unconditional": [
+       122,
+       20,
+       50
+      ]
+     },
+     "4_2": {
+      "original": [
+       92,
+       53,
+       47
+      ],
+      "near": [
+       86,
+       67,
+       39
+      ],
+      "equal": [
+       92,
+       53,
+       47
+      ],
+      "unconditional": [
+       108,
+       30,
+       54
+      ]
+     },
+     "4_3": {
+      "original": [
+       102,
+       50,
+       40
+      ],
+      "near": [
+       92,
+       65,
+       35
+      ],
+      "equal": [
+       101,
+       51,
+       40
+      ],
+      "unconditional": [
+       119,
+       21,
+       52
+      ]
+     }
+    }
+   },
+   "queries": {
+    "n": 672,
+    "diverged": 672,
+    "effect": 195,
+    "eligible": 672,
+    "paths_only": 477,
+    "pilot_stop": 467,
+    "pilot_error": 0,
+    "pilot_avoid": 1278,
+    "frozen_stop": 467,
+    "frozen_error": 0,
+    "frozen_avoid": 1278,
+    "model_stop": 467,
+    "model_error": 0,
+    "model_avoid": 1278,
+    "one_stop": 539,
+    "one_error": 62,
+    "one_avoid": 1617,
+    "paid_only_error": 0,
+    "strict": 467,
+    "late": 99,
+    "replay_calls": 2688,
+    "replay_wrong": 0,
+    "memo_calls": 1071,
+    "memo_wrong": 0,
+    "learned_calls": 1410,
+    "learned_wrong": 0,
+    "both_calls": 1071,
+    "both_wrong": 0
+   },
+   "individual": {
+    "mutate0": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 25,
+     "eligible": 96,
+     "paths_only": 71,
+     "pilot_stop": 71,
+     "pilot_error": 0,
+     "pilot_avoid": 194,
+     "frozen_stop": 71,
+     "frozen_error": 0,
+     "frozen_avoid": 194,
+     "model_stop": 71,
+     "model_error": 0,
+     "model_avoid": 194,
+     "one_stop": 75,
+     "one_error": 4,
+     "one_avoid": 225,
+     "paid_only_error": 0,
+     "strict": 71,
+     "late": 15,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 159,
+     "memo_wrong": 0,
+     "learned_calls": 190,
+     "learned_wrong": 0,
+     "both_calls": 159,
+     "both_wrong": 0
+    },
+    "mutate1": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 27,
+     "eligible": 96,
+     "paths_only": 69,
+     "pilot_stop": 67,
+     "pilot_error": 0,
+     "pilot_avoid": 183,
+     "frozen_stop": 67,
+     "frozen_error": 0,
+     "frozen_avoid": 183,
+     "model_stop": 67,
+     "model_error": 0,
+     "model_avoid": 183,
+     "one_stop": 76,
+     "one_error": 7,
+     "one_avoid": 228,
+     "paid_only_error": 0,
+     "strict": 67,
+     "late": 14,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 156,
+     "memo_wrong": 0,
+     "learned_calls": 201,
+     "learned_wrong": 0,
+     "both_calls": 156,
+     "both_wrong": 0
+    },
+    "mutate3": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 37,
+     "eligible": 96,
+     "paths_only": 59,
+     "pilot_stop": 59,
+     "pilot_error": 0,
+     "pilot_avoid": 159,
+     "frozen_stop": 59,
+     "frozen_error": 0,
+     "frozen_avoid": 159,
+     "model_stop": 59,
+     "model_error": 0,
+     "model_avoid": 159,
+     "one_stop": 69,
+     "one_error": 10,
+     "one_avoid": 207,
+     "paid_only_error": 0,
+     "strict": 59,
+     "late": 14,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 177,
+     "memo_wrong": 0,
+     "learned_calls": 225,
+     "learned_wrong": 0,
+     "both_calls": 177,
+     "both_wrong": 0
+    },
+    "mutate4": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 25,
+     "eligible": 96,
+     "paths_only": 71,
+     "pilot_stop": 69,
+     "pilot_error": 0,
+     "pilot_avoid": 188,
+     "frozen_stop": 69,
+     "frozen_error": 0,
+     "frozen_avoid": 188,
+     "model_stop": 69,
+     "model_error": 0,
+     "model_avoid": 188,
+     "one_stop": 81,
+     "one_error": 10,
+     "one_avoid": 243,
+     "paid_only_error": 0,
+     "strict": 69,
+     "late": 15,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 141,
+     "memo_wrong": 0,
+     "learned_calls": 196,
+     "learned_wrong": 0,
+     "both_calls": 141,
+     "both_wrong": 0
+    },
+    "expand0": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 29,
+     "eligible": 96,
+     "paths_only": 67,
+     "pilot_stop": 65,
+     "pilot_error": 0,
+     "pilot_avoid": 176,
+     "frozen_stop": 65,
+     "frozen_error": 0,
+     "frozen_avoid": 176,
+     "model_stop": 65,
+     "model_error": 0,
+     "model_avoid": 176,
+     "one_stop": 80,
+     "one_error": 13,
+     "one_avoid": 240,
+     "paid_only_error": 0,
+     "strict": 65,
+     "late": 15,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 144,
+     "memo_wrong": 0,
+     "learned_calls": 208,
+     "learned_wrong": 0,
+     "both_calls": 144,
+     "both_wrong": 0
+    },
+    "expand1": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 26,
+     "eligible": 96,
+     "paths_only": 70,
+     "pilot_stop": 68,
+     "pilot_error": 0,
+     "pilot_avoid": 189,
+     "frozen_stop": 68,
+     "frozen_error": 0,
+     "frozen_avoid": 189,
+     "model_stop": 68,
+     "model_error": 0,
+     "model_avoid": 189,
+     "one_stop": 79,
+     "one_error": 9,
+     "one_avoid": 237,
+     "paid_only_error": 0,
+     "strict": 68,
+     "late": 13,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 147,
+     "memo_wrong": 0,
+     "learned_calls": 195,
+     "learned_wrong": 0,
+     "both_calls": 147,
+     "both_wrong": 0
+    },
+    "expand3": {
+     "n": 96,
+     "diverged": 96,
+     "effect": 26,
+     "eligible": 96,
+     "paths_only": 70,
+     "pilot_stop": 68,
+     "pilot_error": 0,
+     "pilot_avoid": 189,
+     "frozen_stop": 68,
+     "frozen_error": 0,
+     "frozen_avoid": 189,
+     "model_stop": 68,
+     "model_error": 0,
+     "model_avoid": 189,
+     "one_stop": 79,
+     "one_error": 9,
+     "one_avoid": 237,
+     "paid_only_error": 0,
+     "strict": 68,
+     "late": 13,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 147,
+     "memo_wrong": 0,
+     "learned_calls": 195,
+     "learned_wrong": 0,
+     "both_calls": 147,
+     "both_wrong": 0
+    },
+    "initial": {
+     "n": 96,
+     "diverged": 34,
+     "effect": 34,
+     "eligible": 34,
+     "paths_only": 0,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 0,
+     "model_error": 0,
+     "model_avoid": 0,
+     "one_stop": 0,
+     "one_error": 0,
+     "one_avoid": 0,
+     "paid_only_error": 4,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 136,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 136,
+     "both_wrong": 0
+    },
+    "chosen": {
+     "n": 96,
+     "diverged": 38,
+     "effect": 38,
+     "eligible": 38,
+     "paths_only": 0,
+     "pilot_stop": 0,
+     "pilot_error": 0,
+     "pilot_avoid": 0,
+     "frozen_stop": 0,
+     "frozen_error": 0,
+     "frozen_avoid": 0,
+     "model_stop": 0,
+     "model_error": 0,
+     "model_avoid": 0,
+     "one_stop": 9,
+     "one_error": 9,
+     "one_avoid": 27,
+     "paid_only_error": 0,
+     "strict": 0,
+     "late": 0,
+     "replay_calls": 384,
+     "replay_wrong": 0,
+     "memo_calls": 152,
+     "memo_wrong": 0,
+     "learned_calls": 384,
+     "learned_wrong": 0,
+     "both_calls": 152,
+     "both_wrong": 0
+    }
+   },
+   "stress": {
+    "initial": [
+     230,
+     0,
+     0,
+     0
+    ],
+    "frozen": [
+     230,
+     0,
+     0,
+     0
+    ]
+   },
+   "cost": {
+    "actions": {
+     "votes": {
+      "review0": false,
+      "review1": false,
+      "review2": true,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "history": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    },
+    "model_default": {
+     "votes": {
+      "review0": false,
+      "review1": true,
+      "review2": false,
+      "review4": false
+     },
+     "additional_calls_saved": 0,
+     "exact_errors": 0
+    }
+   }
+  }
+ }
+}
