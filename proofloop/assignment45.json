@@ -1,0 +1,1370 @@
+{
+ "v45": {
+  "bare0": {
+   "full": [
+    {
+     "can_change": 62,
+     "difference": {
+      "loss": -6.515,
+      "needed": 0.0,
+      "net": 8.5008,
+      "win": 1.9858
+     },
+     "expected": {
+      "loss": "30206191/875160",
+      "needed": "0",
+      "net": "-22834639/1113840",
+      "win": "3815681/272272"
+     },
+     "observed": {
+      "loss": 28,
+      "needed": 0,
+      "net": -12,
+      "win": 16
+     },
+     "strata": 84,
+     "varying": 492
+    },
+    {
+     "can_change": 30,
+     "difference": {
+      "loss": -7.926,
+      "needed": 0.0,
+      "net": 6.8045,
+      "win": -1.1215
+     },
+     "expected": {
+      "loss": "49039/1365",
+      "needed": "0",
+      "net": "-5867/312",
+      "win": "186967/10920"
+     },
+     "observed": {
+      "loss": 28,
+      "needed": 0,
+      "net": -12,
+      "win": 16
+     },
+     "strata": 148,
+     "varying": 354
+    }
+   ]
+  },
+  "bare1": {
+   "full": [
+    {
+     "can_change": 64,
+     "difference": {
+      "loss": -6.2114,
+      "needed": 0.0,
+      "net": 8.3214,
+      "win": 2.11
+     },
+     "expected": {
+      "loss": "3865684541/116396280",
+      "needed": "0",
+      "net": "-86012029/4232592",
+      "win": "17547997/1361360"
+     },
+     "observed": {
+      "loss": 27,
+      "needed": 0,
+      "net": -12,
+      "win": 15
+     },
+     "strata": 72,
+     "varying": 434
+    },
+    {
+     "can_change": 29,
+     "difference": {
+      "loss": -7.9274,
+      "needed": 0.0,
+      "net": 6.9529,
+      "win": -0.9745
+     },
+     "expected": {
+      "loss": "29339/840",
+      "needed": "0",
+      "net": "-113831/6006",
+      "win": "639619/40040"
+     },
+     "observed": {
+      "loss": 27,
+      "needed": 0,
+      "net": -12,
+      "win": 15
+     },
+     "strata": 130,
+     "varying": 305
+    }
+   ]
+  },
+  "main0": {
+   "full": [
+    {
+     "can_change": 90,
+     "difference": {
+      "loss": -6.6113,
+      "needed": -0.1538,
+      "net": 0.0592,
+      "win": -6.5522
+     },
+     "expected": {
+      "loss": "7703613/194480",
+      "needed": "2/13",
+      "net": "-18468971/1531530",
+      "win": "19857403/720720"
+     },
+     "observed": {
+      "loss": 33,
+      "needed": 0,
+      "net": -12,
+      "win": 21
+     },
+     "strata": 83,
+     "varying": 511
+    },
+    {
+     "can_change": 26,
+     "difference": {
+      "loss": -2.4016,
+      "needed": 0.0,
+      "net": -1.7722,
+      "win": -4.1738
+     },
+     "expected": {
+      "loss": "22303/630",
+      "needed": "0",
+      "net": "-1841/180",
+      "win": "10573/420"
+     },
+     "observed": {
+      "loss": 33,
+      "needed": 0,
+      "net": -12,
+      "win": 21
+     },
+     "strata": 161,
+     "varying": 367
+    }
+   ]
+  },
+  "main1": {
+   "full": [
+    {
+     "can_change": 92,
+     "difference": {
+      "loss": 3.8191,
+      "needed": -0.0625,
+      "net": -12.7245,
+      "win": -8.9054
+     },
+     "expected": {
+      "loss": "9387809/291720",
+      "needed": "1/16",
+      "net": "-16159021/3063060",
+      "win": "1152629/42840"
+     },
+     "observed": {
+      "loss": 36,
+      "needed": 0,
+      "net": -18,
+      "win": 18
+     },
+     "strata": 65,
+     "varying": 419
+    },
+    {
+     "can_change": 30,
+     "difference": {
+      "loss": 0.0361,
+      "needed": 0.0,
+      "net": -7.9714,
+      "win": -7.9354
+     },
+     "expected": {
+      "loss": "1178179/32760",
+      "needed": "0",
+      "net": "-903473/90090",
+      "win": "79881/3080"
+     },
+     "observed": {
+      "loss": 36,
+      "needed": 0,
+      "net": -18,
+      "win": 18
+     },
+     "strata": 131,
+     "varying": 332
+    }
+   ]
+  }
+ },
+ "v45b": {
+  "bare0": {
+   "joint": [
+    {
+     "can_change": 22,
+     "difference": {
+      "loss": 1.4333,
+      "needed": 0.8889,
+      "net": 0.9556,
+      "win": 2.3889
+     },
+     "expected": {
+      "loss": "77/30",
+      "needed": "1/9",
+      "net": "2/45",
+      "win": "47/18"
+     },
+     "observed": {
+      "loss": 4,
+      "needed": 1,
+      "net": 1,
+      "win": 5
+     },
+     "strata": 71,
+     "varying": 98
+    },
+    {
+     "can_change": 0,
+     "difference": {
+      "loss": 0.0,
+      "needed": 0.0,
+      "net": 0.0,
+      "win": 0.0
+     },
+     "expected": {
+      "loss": "4",
+      "needed": "1",
+      "net": "1",
+      "win": "5"
+     },
+     "observed": {
+      "loss": 4,
+      "needed": 1,
+      "net": 1,
+      "win": 5
+     },
+     "strata": 93,
+     "varying": 2
+    }
+   ],
+   "prior": [
+    {
+     "can_change": 47,
+     "difference": {
+      "loss": -1.4352,
+      "needed": 0.0,
+      "net": -2.2181,
+      "win": -3.6532
+     },
+     "expected": {
+      "loss": "244261/9240",
+      "needed": "0",
+      "net": "-25469/1848",
+      "win": "9743/770"
+     },
+     "observed": {
+      "loss": 25,
+      "needed": 0,
+      "net": -16,
+      "win": 9
+     },
+     "strata": 71,
+     "varying": 259
+    },
+    {
+     "can_change": 18,
+     "difference": {
+      "loss": -3.6298,
+      "needed": 0.0,
+      "net": 1.3202,
+      "win": -2.3095
+     },
+     "expected": {
+      "loss": "24049/840",
+      "needed": "0",
+      "net": "-14549/840",
+      "win": "475/42"
+     },
+     "observed": {
+      "loss": 25,
+      "needed": 0,
+      "net": -16,
+      "win": 9
+     },
+     "strata": 125,
+     "varying": 173
+    }
+   ],
+   "rare": [
+    {
+     "can_change": 97,
+     "difference": {
+      "loss": -0.6519,
+      "needed": 0.9061,
+      "net": 6.8445,
+      "win": 6.1925
+     },
+     "expected": {
+      "loss": "40676/385",
+      "needed": "1351/330",
+      "net": "-258241/3080",
+      "win": "67167/3080"
+     },
+     "observed": {
+      "loss": 105,
+      "needed": 5,
+      "net": -77,
+      "win": 28
+     },
+     "strata": 71,
+     "varying": 249
+    },
+    {
+     "can_change": 97,
+     "difference": {
+      "loss": -0.6519,
+      "needed": 0.9061,
+      "net": 6.8445,
+      "win": 6.1925
+     },
+     "expected": {
+      "loss": "40676/385",
+      "needed": "1351/330",
+      "net": "-258241/3080",
+      "win": "67167/3080"
+     },
+     "observed": {
+      "loss": 105,
+      "needed": 5,
+      "net": -77,
+      "win": 28
+     },
+     "strata": 73,
+     "varying": 246
+    }
+   ],
+   "seek": [
+    {
+     "can_change": 77,
+     "difference": {
+      "loss": 12.1413,
+      "needed": 2.5778,
+      "net": -0.169,
+      "win": 11.9724
+     },
+     "expected": {
+      "loss": "64027/4620",
+      "needed": "19/45",
+      "net": "-33479/6930",
+      "win": "125123/13860"
+     },
+     "observed": {
+      "loss": 26,
+      "needed": 3,
+      "net": -5,
+      "win": 21
+     },
+     "strata": 71,
+     "varying": 240
+    },
+    {
+     "can_change": 6,
+     "difference": {
+      "loss": -0.1667,
+      "needed": 0.0,
+      "net": 1.1667,
+      "win": 1.0
+     },
+     "expected": {
+      "loss": "157/6",
+      "needed": "3",
+      "net": "-37/6",
+      "win": "20"
+     },
+     "observed": {
+      "loss": 26,
+      "needed": 3,
+      "net": -5,
+      "win": 21
+     },
+     "strata": 142,
+     "varying": 38
+    }
+   ]
+  },
+  "bare1": {
+   "joint": [
+    {
+     "can_change": 23,
+     "difference": {
+      "loss": 1.7143,
+      "needed": 0.8889,
+      "net": 0.1817,
+      "win": 1.896
+     },
+     "expected": {
+      "loss": "16/7",
+      "needed": "1/9",
+      "net": "-229/1260",
+      "win": "2651/1260"
+     },
+     "observed": {
+      "loss": 4,
+      "needed": 1,
+      "net": 0,
+      "win": 4
+     },
+     "strata": 57,
+     "varying": 84
+    },
+    {
+     "can_change": 1,
+     "difference": {
+      "loss": 0.5,
+      "needed": 0.0,
+      "net": -0.5,
+      "win": 0.0
+     },
+     "expected": {
+      "loss": "7/2",
+      "needed": "1",
+      "net": "1/2",
+      "win": "4"
+     },
+     "observed": {
+      "loss": 4,
+      "needed": 1,
+      "net": 0,
+      "win": 4
+     },
+     "strata": 73,
+     "varying": 4
+    }
+   ],
+   "prior": [
+    {
+     "can_change": 48,
+     "difference": {
+      "loss": -1.4233,
+      "needed": 0.0,
+      "net": -2.4562,
+      "win": -3.8794
+     },
+     "expected": {
+      "loss": "262631/9240",
+      "needed": "0",
+      "net": "-10191/616",
+      "win": "54883/4620"
+     },
+     "observed": {
+      "loss": 27,
+      "needed": 0,
+      "net": -19,
+      "win": 8
+     },
+     "strata": 57,
+     "varying": 245
+    },
+    {
+     "can_change": 19,
+     "difference": {
+      "loss": -3.3679,
+      "needed": 0.0,
+      "net": 0.9155,
+      "win": -2.4524
+     },
+     "expected": {
+      "loss": "8503/280",
+      "needed": "0",
+      "net": "-16729/840",
+      "win": "439/42"
+     },
+     "observed": {
+      "loss": 27,
+      "needed": 0,
+      "net": -19,
+      "win": 8
+     },
+     "strata": 105,
+     "varying": 172
+    }
+   ],
+   "rare": [
+    {
+     "can_change": 98,
+     "difference": {
+      "loss": -0.6,
+      "needed": 0.9061,
+      "net": 6.0734,
+      "win": 5.4735
+     },
+     "expected": {
+      "loss": "3010391/27720",
+      "needed": "1351/330",
+      "net": "-603419/6930",
+      "win": "5683/264"
+     },
+     "observed": {
+      "loss": 108,
+      "needed": 5,
+      "net": -81,
+      "win": 27
+     },
+     "strata": 57,
+     "varying": 238
+    },
+    {
+     "can_change": 98,
+     "difference": {
+      "loss": -0.6,
+      "needed": 0.9061,
+      "net": 6.0734,
+      "win": 5.4735
+     },
+     "expected": {
+      "loss": "3010391/27720",
+      "needed": "1351/330",
+      "net": "-603419/6930",
+      "win": "5683/264"
+     },
+     "observed": {
+      "loss": 108,
+      "needed": 5,
+      "net": -81,
+      "win": 27
+     },
+     "strata": 57,
+     "varying": 238
+    }
+   ],
+   "seek": [
+    {
+     "can_change": 76,
+     "difference": {
+      "loss": 11.8655,
+      "needed": 2.5778,
+      "net": -1.286,
+      "win": 10.5795
+     },
+     "expected": {
+      "loss": "364087/27720",
+      "needed": "19/45",
+      "net": "-14519/3080",
+      "win": "29177/3465"
+     },
+     "observed": {
+      "loss": 25,
+      "needed": 3,
+      "net": -6,
+      "win": 19
+     },
+     "strata": 57,
+     "varying": 229
+    },
+    {
+     "can_change": 7,
+     "difference": {
+      "loss": 0.3333,
+      "needed": 0.0,
+      "net": 0.6667,
+      "win": 1.0
+     },
+     "expected": {
+      "loss": "74/3",
+      "needed": "3",
+      "net": "-20/3",
+      "win": "18"
+     },
+     "observed": {
+      "loss": 25,
+      "needed": 3,
+      "net": -6,
+      "win": 19
+     },
+     "strata": 122,
+     "varying": 34
+    }
+   ]
+  },
+  "cut0": {
+   "joint": [
+    {
+     "can_change": 25,
+     "difference": {
+      "loss": 1.2935,
+      "needed": 0.0,
+      "net": 0.1307,
+      "win": 1.4242
+     },
+     "expected": {
+      "loss": "657/385",
+      "needed": "0",
+      "net": "1004/1155",
+      "win": "85/33"
+     },
+     "observed": {
+      "loss": 3,
+      "needed": 0,
+      "net": 1,
+      "win": 4
+     },
+     "strata": 58,
+     "varying": 91
+    },
+    {
+     "can_change": 1,
+     "difference": {
+      "loss": 0.0,
+      "needed": 0.0,
+      "net": 0.5,
+      "win": 0.5
+     },
+     "expected": {
+      "loss": "3",
+      "needed": "0",
+      "net": "1/2",
+      "win": "7/2"
+     },
+     "observed": {
+      "loss": 3,
+      "needed": 0,
+      "net": 1,
+      "win": 4
+     },
+     "strata": 76,
+     "varying": 4
+    }
+   ],
+   "prior": [
+    {
+     "can_change": 60,
+     "difference": {
+      "loss": 2.0928,
+      "needed": -0.1,
+      "net": -5.0071,
+      "win": -2.9143
+     },
+     "expected": {
+      "loss": "186467/6930",
+      "needed": "1/10",
+      "net": "-221563/27720",
+      "win": "104861/5544"
+     },
+     "observed": {
+      "loss": 29,
+      "needed": 0,
+      "net": -13,
+      "win": 16
+     },
+     "strata": 58,
+     "varying": 272
+    },
+    {
+     "can_change": 27,
+     "difference": {
+      "loss": -0.0742,
+      "needed": 0.0,
+      "net": -1.1321,
+      "win": -1.2063
+     },
+     "expected": {
+      "loss": "73267/2520",
+      "needed": "0",
+      "net": "-3323/280",
+      "win": "1084/63"
+     },
+     "observed": {
+      "loss": 29,
+      "needed": 0,
+      "net": -13,
+      "win": 16
+     },
+     "strata": 105,
+     "varying": 193
+    }
+   ],
+   "rare": [
+    {
+     "can_change": 126,
+     "difference": {
+      "loss": 0.2898,
+      "needed": -0.05,
+      "net": 5.6669,
+      "win": 5.9567
+     },
+     "expected": {
+      "loss": "2930287/27720",
+      "needed": "41/20",
+      "net": "-133467/1540",
+      "win": "527881/27720"
+     },
+     "observed": {
+      "loss": 106,
+      "needed": 2,
+      "net": -81,
+      "win": 25
+     },
+     "strata": 58,
+     "varying": 267
+    },
+    {
+     "can_change": 126,
+     "difference": {
+      "loss": 0.2898,
+      "needed": -0.05,
+      "net": 5.5669,
+      "win": 5.8567
+     },
+     "expected": {
+      "loss": "2930287/27720",
+      "needed": "41/20",
+      "net": "-133313/1540",
+      "win": "530653/27720"
+     },
+     "observed": {
+      "loss": 106,
+      "needed": 2,
+      "net": -81,
+      "win": 25
+     },
+     "strata": 59,
+     "varying": 266
+    }
+   ],
+   "seek": [
+    {
+     "can_change": 98,
+     "difference": {
+      "loss": 7.8638,
+      "needed": 0.0,
+      "net": 2.4948,
+      "win": 10.3586
+     },
+     "expected": {
+      "loss": "52447/3465",
+      "needed": "0",
+      "net": "-2691/770",
+      "win": "2305/198"
+     },
+     "observed": {
+      "loss": 23,
+      "needed": 0,
+      "net": -1,
+      "win": 22
+     },
+     "strata": 58,
+     "varying": 274
+    },
+    {
+     "can_change": 3,
+     "difference": {
+      "loss": -1.0,
+      "needed": 0.0,
+      "net": 0.6667,
+      "win": -0.3333
+     },
+     "expected": {
+      "loss": "24",
+      "needed": "0",
+      "net": "-5/3",
+      "win": "67/3"
+     },
+     "observed": {
+      "loss": 23,
+      "needed": 0,
+      "net": -1,
+      "win": 22
+     },
+     "strata": 127,
+     "varying": 41
+    }
+   ]
+  },
+  "cut1": {
+   "joint": [
+    {
+     "can_change": 24,
+     "difference": {
+      "loss": 1.2935,
+      "needed": 0.0,
+      "net": 0.3307,
+      "win": 1.6242
+     },
+     "expected": {
+      "loss": "657/385",
+      "needed": "0",
+      "net": "773/1155",
+      "win": "392/165"
+     },
+     "observed": {
+      "loss": 3,
+      "needed": 0,
+      "net": 1,
+      "win": 4
+     },
+     "strata": 48,
+     "varying": 84
+    },
+    {
+     "can_change": 1,
+     "difference": {
+      "loss": 0.0,
+      "needed": 0.0,
+      "net": 0.5,
+      "win": 0.5
+     },
+     "expected": {
+      "loss": "3",
+      "needed": "0",
+      "net": "1/2",
+      "win": "7/2"
+     },
+     "observed": {
+      "loss": 3,
+      "needed": 0,
+      "net": 1,
+      "win": 4
+     },
+     "strata": 64,
+     "varying": 4
+    }
+   ],
+   "prior": [
+    {
+     "can_change": 62,
+     "difference": {
+      "loss": 2.5784,
+      "needed": -0.1,
+      "net": -5.4927,
+      "win": -2.9143
+     },
+     "expected": {
+      "loss": "760127/27720",
+      "needed": "1/10",
+      "net": "-145631/13860",
+      "win": "93773/5544"
+     },
+     "observed": {
+      "loss": 30,
+      "needed": 0,
+      "net": -16,
+      "win": 14
+     },
+     "strata": 48,
+     "varying": 259
+    },
+    {
+     "can_change": 28,
+     "difference": {
+      "loss": 0.0151,
+      "needed": 0.0,
+      "net": -1.2214,
+      "win": -1.2063
+     },
+     "expected": {
+      "loss": "37781/1260",
+      "needed": "0",
+      "net": "-2069/140",
+      "win": "958/63"
+     },
+     "observed": {
+      "loss": 30,
+      "needed": 0,
+      "net": -16,
+      "win": 14
+     },
+     "strata": 93,
+     "varying": 187
+    }
+   ],
+   "rare": [
+    {
+     "can_change": 121,
+     "difference": {
+      "loss": -0.1286,
+      "needed": -0.05,
+      "net": 5.5671,
+      "win": 5.4385
+     },
+     "expected": {
+      "loss": "1429363/13860",
+      "needed": "41/20",
+      "net": "-2344201/27720",
+      "win": "9355/504"
+     },
+     "observed": {
+      "loss": 103,
+      "needed": 2,
+      "net": -79,
+      "win": 24
+     },
+     "strata": 48,
+     "varying": 254
+    },
+    {
+     "can_change": 121,
+     "difference": {
+      "loss": -0.1286,
+      "needed": -0.05,
+      "net": 5.5671,
+      "win": 5.4385
+     },
+     "expected": {
+      "loss": "1429363/13860",
+      "needed": "41/20",
+      "net": "-2344201/27720",
+      "win": "9355/504"
+     },
+     "observed": {
+      "loss": 103,
+      "needed": 2,
+      "net": -79,
+      "win": 24
+     },
+     "strata": 48,
+     "varying": 254
+    }
+   ],
+   "seek": [
+    {
+     "can_change": 93,
+     "difference": {
+      "loss": 10.2138,
+      "needed": 0.0,
+      "net": -0.5082,
+      "win": 9.7056
+     },
+     "expected": {
+      "loss": "191077/13860",
+      "needed": "0",
+      "net": "-4033/1155",
+      "win": "1853/180"
+     },
+     "observed": {
+      "loss": 24,
+      "needed": 0,
+      "net": -4,
+      "win": 20
+     },
+     "strata": 48,
+     "varying": 259
+    },
+    {
+     "can_change": 3,
+     "difference": {
+      "loss": -1.0,
+      "needed": 0.0,
+      "net": 0.6667,
+      "win": -0.3333
+     },
+     "expected": {
+      "loss": "25",
+      "needed": "0",
+      "net": "-14/3",
+      "win": "61/3"
+     },
+     "observed": {
+      "loss": 24,
+      "needed": 0,
+      "net": -4,
+      "win": 20
+     },
+     "strata": 113,
+     "varying": 41
+    }
+   ]
+  },
+  "main0": {
+   "joint": [
+    {
+     "can_change": 33,
+     "difference": {
+      "loss": 0.8,
+      "needed": -0.1,
+      "net": 0.25,
+      "win": 1.05
+     },
+     "expected": {
+      "loss": "26/5",
+      "needed": "1/10",
+      "net": "-9/4",
+      "win": "59/20"
+     },
+     "observed": {
+      "loss": 6,
+      "needed": 0,
+      "net": -2,
+      "win": 4
+     },
+     "strata": 73,
+     "varying": 125
+    },
+    {
+     "can_change": 0,
+     "difference": {
+      "loss": 0.0,
+      "needed": 0.0,
+      "net": 0.0,
+      "win": 0.0
+     },
+     "expected": {
+      "loss": "6",
+      "needed": "0",
+      "net": "-2",
+      "win": "4"
+     },
+     "observed": {
+      "loss": 6,
+      "needed": 0,
+      "net": -2,
+      "win": 4
+     },
+     "strata": 99,
+     "varying": 4
+    }
+   ],
+   "prior": [
+    {
+     "can_change": 69,
+     "difference": {
+      "loss": -4.3144,
+      "needed": 1.35,
+      "net": 4.1735,
+      "win": -0.1409
+     },
+     "expected": {
+      "loss": "9587/264",
+      "needed": "13/20",
+      "net": "-13429/1320",
+      "win": "5751/220"
+     },
+     "observed": {
+      "loss": 32,
+      "needed": 2,
+      "net": -6,
+      "win": 26
+     },
+     "strata": 73,
+     "varying": 276
+    },
+    {
+     "can_change": 26,
+     "difference": {
+      "loss": -3.15,
+      "needed": 0.6,
+      "net": -0.4048,
+      "win": -3.5548
+     },
+     "expected": {
+      "loss": "703/20",
+      "needed": "7/5",
+      "net": "-235/42",
+      "win": "12413/420"
+     },
+     "observed": {
+      "loss": 32,
+      "needed": 2,
+      "net": -6,
+      "win": 26
+     },
+     "strata": 129,
+     "varying": 179
+    }
+   ],
+   "rare": [
+    {
+     "can_change": 108,
+     "difference": {
+      "loss": 0.5038,
+      "needed": 2.7879,
+      "net": 5.4682,
+      "win": 5.972
+     },
+     "expected": {
+      "loss": "31811/264",
+      "needed": "271/33",
+      "net": "-22323/220",
+      "win": "25117/1320"
+     },
+     "observed": {
+      "loss": 121,
+      "needed": 11,
+      "net": -96,
+      "win": 25
+     },
+     "strata": 73,
+     "varying": 264
+    },
+    {
+     "can_change": 107,
+     "difference": {
+      "loss": 0.5038,
+      "needed": 2.7879,
+      "net": 5.1348,
+      "win": 5.6386
+     },
+     "expected": {
+      "loss": "31811/264",
+      "needed": "271/33",
+      "net": "-66749/660",
+      "win": "8519/440"
+     },
+     "observed": {
+      "loss": 121,
+      "needed": 11,
+      "net": -96,
+      "win": 25
+     },
+     "strata": 76,
+     "varying": 258
+    }
+   ],
+   "seek": [
+    {
+     "can_change": 102,
+     "difference": {
+      "loss": 22.9008,
+      "needed": 0.0,
+      "net": -13.2644,
+      "win": 9.6364
+     },
+     "expected": {
+      "loss": "30491/1320",
+      "needed": "1",
+      "net": "-11531/1320",
+      "win": "158/11"
+     },
+     "observed": {
+      "loss": 46,
+      "needed": 1,
+      "net": -22,
+      "win": 24
+     },
+     "strata": 73,
+     "varying": 264
+    },
+    {
+     "can_change": 14,
+     "difference": {
+      "loss": 0.1667,
+      "needed": 0.0667,
+      "net": -0.5667,
+      "win": -0.4
+     },
+     "expected": {
+      "loss": "275/6",
+      "needed": "14/15",
+      "net": "-643/30",
+      "win": "122/5"
+     },
+     "observed": {
+      "loss": 46,
+      "needed": 1,
+      "net": -22,
+      "win": 24
+     },
+     "strata": 153,
+     "varying": 57
+    }
+   ]
+  },
+  "main1": {
+   "joint": [
+    {
+     "can_change": 23,
+     "difference": {
+      "loss": 4.3556,
+      "needed": 0.5,
+      "net": -4.6,
+      "win": -0.2444
+     },
+     "expected": {
+      "loss": "254/45",
+      "needed": "1/2",
+      "net": "-12/5",
+      "win": "146/45"
+     },
+     "observed": {
+      "loss": 10,
+      "needed": 1,
+      "net": -7,
+      "win": 3
+     },
+     "strata": 61,
+     "varying": 52
+    },
+    {
+     "can_change": 0,
+     "difference": {
+      "loss": 0.0,
+      "needed": 0.0,
+      "net": 0.0,
+      "win": 0.0
+     },
+     "expected": {
+      "loss": "10",
+      "needed": "1",
+      "net": "-7",
+      "win": "3"
+     },
+     "observed": {
+      "loss": 10,
+      "needed": 1,
+      "net": -7,
+      "win": 3
+     },
+     "strata": 76,
+     "varying": 9
+    }
+   ],
+   "prior": [
+    {
+     "can_change": 57,
+     "difference": {
+      "loss": -4.6526,
+      "needed": -0.1111,
+      "net": 4.9733,
+      "win": 0.3206
+     },
+     "expected": {
+      "loss": "683371/27720",
+      "needed": "10/9",
+      "net": "-101393/9240",
+      "win": "4309/315"
+     },
+     "observed": {
+      "loss": 20,
+      "needed": 1,
+      "net": -6,
+      "win": 14
+     },
+     "strata": 61,
+     "varying": 219
+    },
+    {
+     "can_change": 20,
+     "difference": {
+      "loss": -2.4421,
+      "needed": 0.0,
+      "net": 0.6897,
+      "win": -1.7524
+     },
+     "expected": {
+      "loss": "28277/1260",
+      "needed": "1",
+      "net": "-8429/1260",
+      "win": "1654/105"
+     },
+     "observed": {
+      "loss": 20,
+      "needed": 1,
+      "net": -6,
+      "win": 14
+     },
+     "strata": 102,
+     "varying": 160
+    }
+   ],
+   "rare": [
+    {
+     "can_change": 78,
+     "difference": {
+      "loss": 0.4367,
+      "needed": 2.761,
+      "net": 3.7274,
+      "win": 4.1641
+     },
+     "expected": {
+      "loss": "55171/616",
+      "needed": "1247/385",
+      "net": "-59411/840",
+      "win": "43511/2310"
+     },
+     "observed": {
+      "loss": 90,
+      "needed": 6,
+      "net": -67,
+      "win": 23
+     },
+     "strata": 61,
+     "varying": 203
+    },
+    {
+     "can_change": 75,
+     "difference": {
+      "loss": 0.1821,
+      "needed": 2.7429,
+      "net": 3.9274,
+      "win": 4.1095
+     },
+     "expected": {
+      "loss": "25149/280",
+      "needed": "114/35",
+      "net": "-59579/840",
+      "win": "3967/210"
+     },
+     "observed": {
+      "loss": 90,
+      "needed": 6,
+      "net": -67,
+      "win": 23
+     },
+     "strata": 62,
+     "varying": 202
+    }
+   ],
+   "seek": [
+    {
+     "can_change": 65,
+     "difference": {
+      "loss": 7.6061,
+      "needed": 0.5,
+      "net": 0.4393,
+      "win": 8.0453
+     },
+     "expected": {
+      "loss": "772/33",
+      "needed": "3/2",
+      "net": "-2923/280",
+      "win": "119701/9240"
+     },
+     "observed": {
+      "loss": 31,
+      "needed": 2,
+      "net": -10,
+      "win": 21
+     },
+     "strata": 61,
+     "varying": 175
+    },
+    {
+     "can_change": 10,
+     "difference": {
+      "loss": -1.0,
+      "needed": 0.0,
+      "net": 0.6333,
+      "win": -0.3667
+     },
+     "expected": {
+      "loss": "32",
+      "needed": "2",
+      "net": "-319/30",
+      "win": "641/30"
+     },
+     "observed": {
+      "loss": 31,
+      "needed": 2,
+      "net": -10,
+      "win": 21
+     },
+     "strata": 107,
+     "varying": 44
+    }
+   ]
+  }
+ }
+}
