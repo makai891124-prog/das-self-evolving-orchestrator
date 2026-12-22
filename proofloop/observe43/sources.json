@@ -1,0 +1,32 @@
+{
+ "program0": {
+  "sha": "6f04f1fb7c54327c7a466b5293b8fdbc8f3efc5d65553e4b65c9aff177450de0",
+  "utc": "2026-12-22T01:54:53.987680+00:00",
+  "text": "```python\ndef predict_switching(X, y):\n    return abs(by(X, y).diff().median())\n```"
+ },
+ "program1": {
+  "sha": "04275408d8a88e99cf2f695bf6942e8ad6f1a6bc504237fc7783610c661c5845",
+  "utc": "2026-12-22T01:55:00.079996+00:00",
+  "text": "```python\ndef predict_switching(X, y):\n    return by(X, y).diff().median()\n```"
+ },
+ "program2": {
+  "sha": "db1e741c172db97850d61993c0e949892640f1f6691c89ec180de315bb41fe04",
+  "utc": "2026-12-22T01:55:06.496394+00:00",
+  "text": "```json\n[\n    \"def predict_switching(X, y): return (X[:, 1] - X[:, 2]).mean()\"\n]\n```"
+ },
+ "program3": {
+  "sha": "d9cb5d6a2fbd27b0f75257f0efcdef19c0fa4fc2d765a5c5270b28718c61dd71",
+  "utc": "2026-12-22T01:55:12.787081+00:00",
+  "text": "```json\n[\n    \"def predict_switching(X, y):\",\n    \"    return by(X, y)[0, 0] - by(X, y)[0, 1]\"\n]\n```"
+ },
+ "program4": {
+  "sha": "257999941ec77d0c4f616ce510df7602261558fd148569ebc09833680191eeee",
+  "utc": "2026-12-22T01:55:19.436314+00:00",
+  "text": "```python\ndef predict_switch(X, y):\n    return (X[:, 0] - X[:, 1]) * (y[:, 0] - y[:, 1]) > 0\n```"
+ },
+ "program5": {
+  "sha": "3ffaccd0b0ecb10d19c71f9b42e6c125d9c5856468909cd0aa249694e7d0089a",
+  "utc": "2026-12-22T01:55:25.552529+00:00",
+  "text": "```json\n[\n    \"def predict_switch(X, y): return by(X, y)[0] - by(X, y)[-1]\"\n]\n```"
+ }
+}

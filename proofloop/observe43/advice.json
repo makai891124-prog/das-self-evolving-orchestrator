@@ -1,0 +1,17 @@
+{
+ "critic0": {
+  "utc": "2026-12-22T01:50:48.013781+00:00",
+  "digest": "9dd8f1cd044e16fd32a118deca0254fc14220aaffa2fa5f3d43486e4545f108e",
+  "answer": ""
+ },
+ "critic1": {
+  "utc": "2026-12-22T01:50:59.280408+00:00",
+  "digest": "c31832b4a78926a46c7eae4c51fcc5b4e9304d7b1fc156102bfcc84a7f5f5ede",
+  "answer": "By testing four action rules with varying outcomes, we show that multiple continuations don't guarantee useful future choices. For example, action rule 1 yields +100, rule 2 +50, rule 3 -200, and rule 4 -50. Here, only rules 1 and 2 are beneficial, proving that many continuations don't always lead to optimal future outcomes.\r\n\r\nFinal answer: Counterexample shows that multiple continuations don't guarantee useful future choices."
+ },
+ "critic2": {
+  "utc": "2026-12-22T01:51:08.491512+00:00",
+  "digest": "3c9eb0c93223a17833b4557421b2e553d8bd36c2c222cc25cb527c571428b2e9",
+  "answer": "To test the new readout, fork each past episode into four intermediate action rules and four later continuations. Compare the predicted losses with the actual losses when using each action rule. If the readout accurately captures the pairing of points and losses, the predicted losses should align with the observed losses across different action rules."
+ }
+}
