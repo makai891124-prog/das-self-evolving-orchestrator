@@ -1,0 +1,42 @@
+{
+ "new0": {
+  "sha": "2da0011f94c1875b61d0149e367fcabec3dc3f9482e6f339eb64c59ef0283e8e",
+  "utc": "2026-12-21T23:57:16.489229+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    return [max(min(b[i] * (1 + r[i] * abs(t) % 100 // 100), 1000), -1000) for i in range(len(b))]\n```"
+ },
+ "new1": {
+  "sha": "5f461c3dbb1120b73505135bb2586d0b32ed90a53a918e6a13ac786253eb8c90",
+  "utc": "2026-12-21T23:57:22.618170+00:00",
+  "text": "```python\ndef op(b,u,v,r,t):\n    return [(b[i] + r[i] // 5) * (1 + r[i] // 10) for i in range(len(b))]\n```"
+ },
+ "new2": {
+  "sha": "cd92fdb4d4a82662a18ab6d0a81367d81fc7e01acc64f97ef318836b5fab4ed9",
+  "utc": "2026-12-21T23:57:28.728528+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    return [max(0, min(1000, b[i] * (1 + r[i] * (t % 2)) - (t // 5) % 2)) for i in range(len(b))]\n```"
+ },
+ "new3": {
+  "sha": "e13afbdbd53b18ff5d40f697fbb2d10d2c3dbdedaa296f050f617f208b76701f",
+  "utc": "2026-12-21T23:57:34.820067+00:00",
+  "text": "```python\ndef op(b,u,v,r,t):\n    return [max(0, min(1000, b[i] * (1 + r[i] * 0.2))) for i in range(len(b))]\n```"
+ },
+ "new4": {
+  "sha": "2b1359d954f0c222ff2783e7afa9189f6d089955321144b7a8f34d6408896304",
+  "utc": "2026-12-21T23:57:40.546764+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    return [(b[i] * (1 + r[i] * (t // 100)) + (v[i] * (t % 100))) // 1 for i in range(len(b))]\n```"
+ },
+ "new5": {
+  "sha": "de5647711891697a8f0b7522dce2a600d2b23f1cb8828e9187e847103b1e6172",
+  "utc": "2026-12-21T23:57:46.697497+00:00",
+  "text": "```python\ndef op(b,u,v,r,t):\n    return [max(0, min(1000, b[i] * (1 + r[i] * (t // 50) / 5))) for i in range(len(b))]\n```"
+ },
+ "new6": {
+  "sha": "7a319371919c76959f4a90bed09380055b7270cdd9e8f49397053b516f70e557",
+  "utc": "2026-12-21T23:57:52.498733+00:00",
+  "text": "def op(b,u,v,r,t):\n    d = len(b)\n    return [max(-1000, min(1000, int(b[i] * (1 + v[i] * r[i] // 1000)))) for i in range(d)]"
+ },
+ "new7": {
+  "sha": "01c472041f42b77ec2e998682b389a7eaa8ac1fbd87eb540908482c29a616ba0",
+  "utc": "2026-12-21T23:57:58.721437+00:00",
+  "text": "def op(b,u,v,r,t):\n    return [max(min(b[i] * u[i] + v[i] * r[i] + t * (b[i] + u[i] + v[i]) % 2, 1000), -1000) for i in range(len(b))]"
+ }
+}

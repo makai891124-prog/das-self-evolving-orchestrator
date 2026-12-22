@@ -1,0 +1,32 @@
+{
+ "path0": {
+  "sha": "824bab235663cfdf60582a28be75b9b2b00cfc4a0b82df7e77c331f95bf10813",
+  "utc": "2026-12-22T00:00:03.146959+00:00",
+  "text": "```python\ndef path(j,t,d): return [(j + t + d - 1) % d]\n```"
+ },
+ "path1": {
+  "sha": "1c57bbf393cf616193552dee1a8387f90d099d295aa6d90b86c1b4f416502816",
+  "utc": "2026-12-22T00:00:08.887523+00:00",
+  "text": "```python\ndef path(j,t,d): return [(j + t * (t // 10 + 1) + d - 1) % d]\n```"
+ },
+ "path2": {
+  "sha": "7def8b7e91cb2667c3d585fdb59ff64035ee900a9d1ba9e680c6240038b28a43",
+  "utc": "2026-12-22T00:00:14.674218+00:00",
+  "text": "```python\ndef path(j,t,d): return [(j + t * (t // 10 + 1) + d - 1) % d]\n```"
+ },
+ "path3": {
+  "sha": "ee41bb1bb773082175caa4d978e1c6264e57ce78e46d72422a4d0975499a8999",
+  "utc": "2026-12-22T00:00:20.470289+00:00",
+  "text": "```python\ndef path(j,t,d): return [(j + t * (t // 10 + 1) + d - 1) % d]\n```"
+ },
+ "path4": {
+  "sha": "92ae5c96bec1440c998b1dd9e9a926cdbe82a0796e8f8c4c284d740c4d6c7ff9",
+  "utc": "2026-12-22T00:00:26.121877+00:00",
+  "text": "```python\ndef path(j,t,d): return [(j + t * (t // 10 + 1) + d - 1) % d]\n```"
+ },
+ "path5": {
+  "sha": "1e0c3d19b7aadbd0ff62da4559e5d594c512e0249606196a8142f713aae388fc",
+  "utc": "2026-12-22T00:00:31.870531+00:00",
+  "text": "```python\ndef path(j,t,d): return [(j + t * (t // 10 + 1) + d - 1) % d]\n```"
+ }
+}

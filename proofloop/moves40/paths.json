@@ -1,0 +1,134 @@
+{
+ "path0": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    j = [r.index(max(r))][0]\n    cells = [(j + t + d - 1) % d]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "hold": true,
+  "summary": {
+   "calls": 419,
+   "novel": 185,
+   "changed": 185,
+   "win_new": 34,
+   "direct": 58,
+   "random": 3,
+   "local": -4,
+   "old": 12,
+   "fallback": 66
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -1,
+   "digits": 1
+  },
+  "trace": "3616188d8c7d9202feb1a76ba7ffa8307ba107edea9f0f74b868b06cf1ccafda"
+ },
+ "path1": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    j = [r.index(max(r))][0]\n    cells = [(j + t * (t // 10 + 1) + d - 1) % d]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "hold": true,
+  "summary": {
+   "calls": 419,
+   "novel": 190,
+   "changed": 190,
+   "win_new": 33,
+   "direct": 56,
+   "random": 3,
+   "fallback": 68,
+   "local": -7,
+   "old": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -2,
+   "digits": -1
+  },
+  "trace": "052599819d069fb1392c8ce97023ccec69837504ad117323c7a9eddd5f379027"
+ },
+ "path2": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    j = [r.index(max(r))][0]\n    cells = [(j + t * (t // 10 + 1) + d - 1) % d]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "hold": true,
+  "summary": {
+   "calls": 419,
+   "novel": 190,
+   "changed": 190,
+   "win_new": 33,
+   "direct": 56,
+   "random": 3,
+   "fallback": 68,
+   "local": -7,
+   "old": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -2,
+   "digits": -1
+  },
+  "trace": "052599819d069fb1392c8ce97023ccec69837504ad117323c7a9eddd5f379027"
+ },
+ "path3": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    j = [r.index(max(r))][0]\n    cells = [(j + t * (t // 10 + 1) + d - 1) % d]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "hold": true,
+  "summary": {
+   "calls": 419,
+   "novel": 190,
+   "changed": 190,
+   "win_new": 33,
+   "direct": 56,
+   "random": 3,
+   "fallback": 68,
+   "local": -7,
+   "old": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -2,
+   "digits": -1
+  },
+  "trace": "052599819d069fb1392c8ce97023ccec69837504ad117323c7a9eddd5f379027"
+ },
+ "path4": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    j = [r.index(max(r))][0]\n    cells = [(j + t * (t // 10 + 1) + d - 1) % d]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "hold": true,
+  "summary": {
+   "calls": 419,
+   "novel": 190,
+   "changed": 190,
+   "win_new": 33,
+   "direct": 56,
+   "random": 3,
+   "fallback": 68,
+   "local": -7,
+   "old": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -2,
+   "digits": -1
+  },
+  "trace": "052599819d069fb1392c8ce97023ccec69837504ad117323c7a9eddd5f379027"
+ },
+ "path5": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    j = [r.index(max(r))][0]\n    cells = [(j + t * (t // 10 + 1) + d - 1) % d]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "hold": true,
+  "summary": {
+   "calls": 419,
+   "novel": 190,
+   "changed": 190,
+   "win_new": 33,
+   "direct": 56,
+   "random": 3,
+   "fallback": 68,
+   "local": -7,
+   "old": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -2,
+   "digits": -1
+  },
+  "trace": "052599819d069fb1392c8ce97023ccec69837504ad117323c7a9eddd5f379027"
+ }
+}

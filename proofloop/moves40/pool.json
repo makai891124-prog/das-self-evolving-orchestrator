@@ -1,0 +1,302 @@
+{
+ "op0": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new",
+  "summary": {
+   "fallback": 308,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 13,
+   "random": 2,
+   "local": -15,
+   "old": 5
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "abcbafcabaef0884a396a189777c47c4f26100801e15e1dbb76a74e15c3cc1fa"
+ },
+ "op1": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new",
+  "summary": {
+   "fallback": 308,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 13,
+   "random": 2,
+   "local": -15,
+   "old": 5
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "abcbafcabaef0884a396a189777c47c4f26100801e15e1dbb76a74e15c3cc1fa"
+ },
+ "op2": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new",
+  "summary": {
+   "fallback": 308,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 13,
+   "random": 2,
+   "local": -15,
+   "old": 5
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "abcbafcabaef0884a396a189777c47c4f26100801e15e1dbb76a74e15c3cc1fa"
+ },
+ "op3": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] * -1 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) > 1000 else b[i] for i in range(d)]\n    return new",
+  "summary": {
+   "calls": 419,
+   "novel": 302,
+   "changed": 3644,
+   "win_new": 2,
+   "direct": 4,
+   "random": 3,
+   "local": -15,
+   "old": 1,
+   "fallback": 85
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "8e923c2ef646937c24feac86d4058ee38a44d9e90c7701d1c9088dc39a2c2f17"
+ },
+ "op4": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new",
+  "summary": {
+   "fallback": 308,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 13,
+   "random": 2,
+   "local": -15,
+   "old": 5
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "abcbafcabaef0884a396a189777c47c4f26100801e15e1dbb76a74e15c3cc1fa"
+ },
+ "op5": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new",
+  "summary": {
+   "fallback": 308,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 13,
+   "random": 2,
+   "local": -15,
+   "old": 5
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "abcbafcabaef0884a396a189777c47c4f26100801e15e1dbb76a74e15c3cc1fa"
+ },
+ "op6": {
+  "src": "def op(b, u, v, r, t):\n    return [b[i] * (-1 if r[i] % 2 else 1) for i in range(len(b))]",
+  "summary": {
+   "calls": 419,
+   "novel": 302,
+   "changed": 3830,
+   "win_new": 1,
+   "direct": 2,
+   "random": 1,
+   "local": -14,
+   "old": -2,
+   "fallback": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "c582ad54cc5a074359358e2fc950b03861486ac6786145ad75b9f80a52f76e00"
+ },
+ "op7": {
+  "src": "def op(b, u, v, r, t):\n    return [b[i] * (-1 if r[i] % 2 else 1) for i in range(len(b))]",
+  "summary": {
+   "calls": 419,
+   "novel": 302,
+   "changed": 3830,
+   "win_new": 1,
+   "direct": 2,
+   "random": 1,
+   "local": -14,
+   "old": -2,
+   "fallback": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "c582ad54cc5a074359358e2fc950b03861486ac6786145ad75b9f80a52f76e00"
+ },
+ "new0": {
+  "src": "def op(b, u, v, r, t):\n    return [max(min(b[i] * (1 + r[i] * abs(t) % 100 // 100), 1000), -1000) for i in range(len(b))]",
+  "summary": {
+   "fallback": 415,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 3,
+   "random": 6,
+   "local": -14,
+   "old": 3
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "59c8a808f1c7e3d945055430b79824ac6126342b12b7747db0ea7c07a20be421"
+ },
+ "new1": {
+  "src": "def op(b, u, v, r, t):\n    return [(b[i] + r[i] // 5) * (1 + r[i] // 10) for i in range(len(b))]",
+  "summary": {
+   "calls": 419,
+   "novel": 303,
+   "changed": 3851,
+   "win_new": 2,
+   "direct": 5,
+   "random": 0,
+   "local": -15,
+   "old": -1,
+   "fallback": 10
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -5,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "16734b94f577e0110fcd7a86c2edb2360556111dd1e3a27b522eabe3fc4b3f71"
+ },
+ "new2": {
+  "src": "def op(b, u, v, r, t):\n    return [max(0, min(1000, b[i] * (1 + r[i] * (t % 2)) - t // 5 % 2)) for i in range(len(b))]",
+  "summary": {
+   "fallback": 352,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 2,
+   "random": 5,
+   "local": -12,
+   "old": 2
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -2,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "f4070d7ab847ee2803f3495c2537d149b588031d5beedc1832307f85f023ce02"
+ },
+ "new3": {
+  "error": "ValueError Constant"
+ },
+ "new4": {
+  "src": "def op(b, u, v, r, t):\n    return [(b[i] * (1 + r[i] * (t // 100)) + v[i] * (t % 100)) // 1 for i in range(len(b))]",
+  "summary": {
+   "fallback": 334,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 7,
+   "random": 2,
+   "local": -12,
+   "old": 4
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -2,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "95956c18e6feea0242168ef9f51957e9339bf6dfcbd42bbc4784a22cdec069ae"
+ },
+ "new5": {
+  "error": "KeyError <class 'ast.Div'>"
+ },
+ "new6": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    return [max(-1000, min(1000, int(b[i] * (1 + v[i] * r[i] // 1000)))) for i in range(d)]",
+  "summary": {
+   "calls": 419,
+   "novel": 302,
+   "changed": 3862,
+   "win_new": 1,
+   "direct": 5,
+   "random": 1,
+   "local": -12,
+   "old": 2,
+   "fallback": 6
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -2,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "eefa91889068fcf17d9fcd53502bd53ce25cc858655e75cecb593949e7d82444"
+ },
+ "new7": {
+  "src": "def op(b, u, v, r, t):\n    return [max(min(b[i] * u[i] + v[i] * r[i] + t * (b[i] + u[i] + v[i]) % 2, 1000), -1000) for i in range(len(b))]",
+  "summary": {
+   "fallback": 250,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 3,
+   "random": 2,
+   "local": -14,
+   "old": 2
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "b0eb92268d8ce5967a67201e345733ffa3d5d26f4de19065d12e245491a091f5"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "index0": {
+  "sha": "eee4a5fd58bd2f4cf122ee54faf0a64e412a55c97a96ba8acaadaf917691d478",
+  "utc": "2026-12-21T23:58:46.927243+00:00",
+  "text": "```python\ndef slots(d, t, r):\n    return [r.index(max(r))]\n```"
+ },
+ "index1": {
+  "sha": "609ecd2e1be9567bd5b933498abf232b9b58c94671127e5dba3476db8efa3bf8",
+  "utc": "2026-12-21T23:58:52.618861+00:00",
+  "text": "```python\ndef slots(d, t, r):\n    return [r.index(max(r[:t+1]))]\n```"
+ },
+ "index2": {
+  "sha": "fea3f173c5e8241d1e80c0df9df8d9460b9d8ebffadecc9dc2cc72359041ab78",
+  "utc": "2026-12-21T23:58:58.254869+00:00",
+  "text": "```python\ndef slots(d, t, r):\n    return [r.index(max(r[t-d+1:t+1]))]\n```"
+ },
+ "index3": {
+  "sha": "2b192ebb94f6a8f2f329d1bc7ecdf8f95af331c0d4eae6ef4b125f1501f181ae",
+  "utc": "2026-12-21T23:59:03.783758+00:00",
+  "text": "```python\ndef slots(d, t, r):\n    return [r.index(max(r[t-d+1:t+2]))]\n```"
+ },
+ "index4": {
+  "sha": "50b461f2d5f71681c648868bb82018434052a9d084e3bab6cf8a402e7bf02738",
+  "utc": "2026-12-21T23:59:09.364138+00:00",
+  "text": "```python\ndef slots(d, t, r):\n    return [r.index(max(r[t-d+1:t+d]))]\n```"
+ },
+ "index5": {
+  "sha": "5747c6b0577f2b0233dc2ea17d962b280813dc60567706af2458ef8570baf8ae",
+  "utc": "2026-12-21T23:59:14.972939+00:00",
+  "text": "```python\ndef slots(d, t, r):\n    return [r.index(max(r[t-d+1:t+d]))]\n```"
+ }
+}

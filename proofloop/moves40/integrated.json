@@ -1,0 +1,77 @@
+{
+ "noise": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    return [b[i] + r[i] * 1 // 5 for i in range(d)]",
+  "summary": {
+   "fallback": 303,
+   "calls": 419,
+   "novel": 0,
+   "changed": 0,
+   "win_new": 0,
+   "direct": 22,
+   "random": 2,
+   "local": -9,
+   "old": 5
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": 1,
+   "cuts": -5,
+   "digits": -5
+  },
+  "trace": "7f19b6588d44321f8e761b9545e5f262610d0a9e84a0312972d71bf9cc2110a6"
+ },
+ "index0": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    cells = [r.index(max(r))]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "summary": {
+   "calls": 419,
+   "novel": 167,
+   "changed": 167,
+   "win_new": 28,
+   "direct": 55,
+   "random": 3,
+   "fallback": 88,
+   "local": -3,
+   "old": 12
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": 1,
+   "digits": 0
+  },
+  "trace": "61346102edb9a1f0775c5c072151f90f1b6ace3932b2260aedc999e51dd75b56"
+ },
+ "index1": {
+  "src": "def op(b, u, v, r, t):\n    d = len(b)\n    cells = [r.index(max(r[:t + 1]))]\n    return [b[i] * -1 // 1 if i in cells else b[i] for i in range(d)]",
+  "summary": {
+   "calls": 419,
+   "novel": 98,
+   "changed": 98,
+   "win_new": 11,
+   "direct": 31,
+   "random": 2,
+   "fallback": 179,
+   "local": -11,
+   "old": 10
+  },
+  "domains": {
+   "bits": 0,
+   "bbob": -4,
+   "cuts": -4,
+   "digits": -3
+  },
+  "trace": "69c0d8e2da65718e495e006b3f79b5cd648962ed97a7b376c03d76ee737afbda"
+ },
+ "index2": {
+  "error": "ValueError max() arg is an empty sequence"
+ },
+ "index3": {
+  "error": "ValueError max() arg is an empty sequence"
+ },
+ "index4": {
+  "error": "ValueError max() arg is an empty sequence"
+ },
+ "index5": {
+  "error": "ValueError max() arg is an empty sequence"
+ }
+}

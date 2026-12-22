@@ -1,0 +1,82 @@
+{
+ "op0": {
+  "sha": "1ee11ba993569b5ce3d31d8623aa56cbfe807a5edc2254cdc945fa595810ec05",
+  "utc": "2026-12-21T23:54:57.861129+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new\n```"
+ },
+ "clock0": {
+  "sha": "d0f4501423a182b7f622940a7f62c0683beeaac2b3872525e6b8be0d151a018d",
+  "utc": "2026-12-21T23:55:04.157421+00:00",
+  "text": "```python\ndef clock(Y, t):\n    if len(Y) < 18 or Y[-1] == 0:\n        return 1\n    if sum(Y) < 100:\n        return 0\n    if t % 2 == 0:\n        return 1\n    return 0\n```"
+ },
+ "op1": {
+  "sha": "d445c5503556aad946485bac094152681467548063944c91502926eea1fcf7d6",
+  "utc": "2026-12-21T23:55:10.308486+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new\n```"
+ },
+ "challenge1": {
+  "sha": "36f6e91d732b40dfdff8f33e4d73b20a3ce725f5400a973ae435746487cb3d9a",
+  "utc": "2026-12-21T23:55:16.797587+00:00",
+  "text": "```python\ndef challenge(d, t):\n    b = [1000 if i % 2 == 0 else -1000 for i in range(d)]\n    u = [-1000] * d\n    v = [1000] * d\n    r = [0] * d\n    return [b, u, v, r]\n```"
+ },
+ "op2": {
+  "sha": "4772a2fe6edd50d1f26b037f2e8c32acfb124ac387f3d23e3c55758cd854fc35",
+  "utc": "2026-12-21T23:55:22.976248+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new\n```"
+ },
+ "clock2": {
+  "sha": "9bfa00057eea1df40240ab22c843d0a3291f2583d6c96e3a08ee7496ddbb5645",
+  "utc": "2026-12-21T23:55:29.523515+00:00",
+  "text": "```python\ndef clock(Y, t):\n    if len(Y) < 18 or Y[-1] == 0:\n        return 1\n    if sum(Y) < 100:\n        return 0\n    if t % 3 == 0:\n        return 1\n    return 0\n```"
+ },
+ "op3": {
+  "sha": "8475c4fd80208504b3fe93352312cc5d815255bf3bf37bda7e86d10a608922bf",
+  "utc": "2026-12-21T23:55:35.534070+00:00",
+  "text": "```python\ndef flip_signs(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] * (-1) if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) > 1000 else b[i] for i in range(d)]\n    return new\n```"
+ },
+ "challenge3": {
+  "sha": "99b737ca796ce048a78e387705eea8002de61ddb5c6ab41fb4a5218454f1804d",
+  "utc": "2026-12-21T23:55:41.580400+00:00",
+  "text": "```python\ndef challenge(d, t):\n    b = [1000 if i % 2 == 0 else -1000 for i in range(d)]\n    u = [-1000] * d\n    v = [1000] * d\n    r = [1] * d\n    return [b, u, v, r]\n```"
+ },
+ "op4": {
+  "sha": "6b623dec0534db12639d62bdfe807059cc6b2f812cb554fbd84da6f3c68111d6",
+  "utc": "2026-12-21T23:55:47.682499+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new\n```"
+ },
+ "clock4": {
+  "sha": "adb433cb0b3930c35650eafaadf05b65f7381f786410f13c2c0925dc7b170f60",
+  "utc": "2026-12-21T23:55:54.211178+00:00",
+  "text": "```python\ndef clock(Y, t):\n    if len(Y) < 18 or Y[-1] == 0:\n        return 1\n    if sum(Y) < 100:\n        return 0\n    if t % 4 == 0:\n        return 1\n    return 0\n```"
+ },
+ "op5": {
+  "sha": "a54c7f3e8818da1b770a419382f650cf7e0ce0cdc93556e4b52f279b4f014c65",
+  "utc": "2026-12-21T23:56:00.482181+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    d = len(b)\n    new = [b[i] + (2 * (r[i] % 2) - 1) * 200 if abs(b[i] + (2 * (r[i] % 2) - 1) * 200) <= 1000 else b[i] for i in range(d)]\n    return new\n```"
+ },
+ "challenge5": {
+  "sha": "887e771a1e8cd7b8e1568e17346351d99eb49d915dda436fe8e91390eaad16a2",
+  "utc": "2026-12-21T23:56:07.298529+00:00",
+  "text": "```python\ndef challenge(d, t):\n    b = [1000 if i % 2 == 0 else -1000 for i in range(d)]\n    u = [1000 if i % 2 == 0 else -1000 for i in range(d)]\n    v = [-1000 if i % 2 == 0 else 1000 for i in range(d)]\n    r = [1] * d\n    return [b, u, v, r]\n```"
+ },
+ "op6": {
+  "sha": "c383fb6c6eac4c548713dbcbc973c06e3a4ad39c6a37efb41764c7a08a4a1db3",
+  "utc": "2026-12-21T23:56:13.049487+00:00",
+  "text": "```python\ndef flip_signs(b, r):\n    return [b[i] * (-1 if r[i] % 2 else 1) for i in range(len(b))]\n```"
+ },
+ "clock6": {
+  "sha": "470dbb1301516593b21b3112f0f1c8d624ae500d7648f0f7844ff73fc6721d5f",
+  "utc": "2026-12-21T23:56:18.953661+00:00",
+  "text": "```python\ndef clock(Y, t):\n    if len(Y) < 18 or Y[-1] == 0:\n        return 1\n    if sum(Y) < 100:\n        return 0\n    if t % 5 == 0:\n        return 1\n    return 0\n```"
+ },
+ "op7": {
+  "sha": "b064a5e311a14ccf2305c6d825060182798b422df984077116e747c34a1455a9",
+  "utc": "2026-12-21T23:56:24.818978+00:00",
+  "text": "```python\ndef op(b, u, v, r, t):\n    return [b[i] * (-1 if r[i] % 2 else 1) for i in range(len(b))]\n```"
+ },
+ "challenge7": {
+  "sha": "4cc444befc2194024f0fc892aabbb6c6809a53955a24ba7f164a9cc19a080067",
+  "utc": "2026-12-21T23:56:31.404987+00:00",
+  "text": "```python\ndef challenge(d, t):\n    b = [1000 if i % 2 == 0 else -1000 for i in range(d)]\n    u = [1000 if i % 2 == 1 else -1000 for i in range(d)]\n    v = [1000 if i % 2 == 0 else -1000 for i in range(d)]\n    r = [1] * d\n    return [b, u, v, r]\n```"
+ }
+}
