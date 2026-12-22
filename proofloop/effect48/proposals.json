@@ -1,0 +1,36 @@
+{
+ "programs": [
+  {
+   "src": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0",
+   "signature": "b23ab36586e23b2b4ba1990dbd9e07667ae01c4c5ee413cd3f855c411b6d8b94",
+   "cells": 3
+  }
+ ],
+ "log": [
+  {
+   "src": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0",
+   "signature": "b23ab36586e23b2b4ba1990dbd9e07667ae01c4c5ee413cd3f855c411b6d8b94",
+   "cells": 3
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n      ",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n      ",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n      ",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n      ",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n      ",
+   "reason": "ValueError"
+  }
+ ]
+}

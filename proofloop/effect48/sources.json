@@ -1,0 +1,32 @@
+{
+ "bucket0": {
+  "sha": "19203defd1be7c1272826aca0f9d72fd7ada14b45be6a92f07d3ec28350adaef",
+  "utc": "2026-12-22T06:16:17.801014+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0\n```"
+ },
+ "bucket1": {
+  "sha": "63a1afc25f6d4b04e5216383123b7e7cfc737f8b2c91215664ed0768fa379e5e",
+  "utc": "2026-12-22T06:16:23.858235+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0\n```"
+ },
+ "bucket2": {
+  "sha": "967bf36e0b2505871cfc7e2ad6d6c5a7ce0267f9b6a515a94109656e3f5e23a5",
+  "utc": "2026-12-22T06:16:29.896493+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0\n```"
+ },
+ "bucket3": {
+  "sha": "80990a2c74331030614c7e38b37bb994a10c6f655fa96996a422f7f535cc33c5",
+  "utc": "2026-12-22T06:16:35.925691+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0\n```"
+ },
+ "bucket4": {
+  "sha": "9d8feb0e39da941de86461cbc9b57160b83ec13cae93008a37419d5920549ad5",
+  "utc": "2026-12-22T06:16:41.820672+00:00",
+  "text": "def bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    return 0"
+ },
+ "bucket5": {
+  "sha": "22ca0eceff79e50f92f2823309f711e55020d43375f3d9831d0e58d6b2cf4759",
+  "utc": "2026-12-22T06:16:47.870356+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if p[0] < p[1] and r[0] < 0 and r[1] < 0:\n        return 1\n    elif p[0] > p[1] and r[0] > 0 and r[1] > 0:\n        return -1\n    else:\n        return 0\n```"
+ }
+}

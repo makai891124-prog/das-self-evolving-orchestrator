@@ -1,0 +1,5788 @@
+{
+  "conflicts": {
+    "cases": [
+      {
+        "ids": [
+          [
+            "iris",
+            "1_0_0",
+            2,
+            1
+          ],
+          [
+            "communities",
+            "0_1_0",
+            2,
+            2
+          ]
+        ],
+        "outcomes": [
+          1,
+          -1
+        ],
+        "pair": [
+          -2,
+          -5
+        ],
+        "past": [
+          0,
+          4,
+          8,
+          9,
+          16,
+          22,
+          30,
+          32,
+          33,
+          35,
+          39,
+          41,
+          42,
+          44,
+          45,
+          46,
+          48,
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          57,
+          58,
+          59,
+          60,
+          62,
+          72,
+          73,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84,
+          85,
+          86,
+          87,
+          89
+        ],
+        "responses": [
+          [
+            279,
+            280,
+            281,
+            282,
+            283,
+            285,
+            286,
+            287,
+            291,
+            292
+          ],
+          [
+            294,
+            298,
+            299,
+            300,
+            301,
+            303
+          ],
+          []
+        ]
+      },
+      {
+        "ids": [
+          [
+            "regression",
+            "0_1_0",
+            1,
+            0
+          ],
+          [
+            "bicluster",
+            "0_1_0",
+            0,
+            0
+          ]
+        ],
+        "outcomes": [
+          -1,
+          1
+        ],
+        "pair": [
+          -1,
+          -6
+        ],
+        "past": [
+          32,
+          41,
+          46,
+          47,
+          48,
+          49,
+          51,
+          55,
+          56,
+          57,
+          58,
+          60,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "responses": [
+          [
+            279,
+            280,
+            281,
+            282,
+            283,
+            285,
+            286,
+            287,
+            288,
+            290,
+            291,
+            292
+          ],
+          [],
+          []
+        ]
+      },
+      {
+        "ids": [
+          [
+            "maxflow",
+            "0_0_0",
+            0,
+            1
+          ],
+          [
+            "maxflow",
+            "1_1_0",
+            0,
+            0
+          ]
+        ],
+        "outcomes": [
+          1,
+          -1
+        ],
+        "pair": [
+          2,
+          3
+        ],
+        "past": [
+          2,
+          3,
+          4,
+          5,
+          16,
+          22,
+          30,
+          32,
+          35,
+          36,
+          39,
+          41,
+          42,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60,
+          62,
+          63,
+          66,
+          68,
+          69,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          89,
+          90,
+          91,
+          92
+        ],
+        "responses": [
+          [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292
+          ],
+          [
+            294,
+            296,
+            297,
+            301
+          ],
+          [
+            308,
+            310,
+            311,
+            315
+          ]
+        ]
+      }
+    ],
+    "keys": {
+      "all_responses": {
+        "labelled": 19,
+        "total": 48,
+        "unavoidable": 0
+      },
+      "first_response": {
+        "labelled": 19,
+        "total": 46,
+        "unavoidable": 0
+      },
+      "last_two": {
+        "labelled": 18,
+        "total": 47,
+        "unavoidable": 1
+      },
+      "none": {
+        "labelled": 1,
+        "total": 1,
+        "unavoidable": 9
+      },
+      "pair": {
+        "labelled": 16,
+        "total": 37,
+        "unavoidable": 3
+      },
+      "product": {
+        "labelled": 13,
+        "total": 22,
+        "unavoidable": 4
+      },
+      "state": {
+        "labelled": 19,
+        "total": 50,
+        "unavoidable": 0
+      },
+      "threshold": {
+        "labelled": 2,
+        "total": 2,
+        "unavoidable": 9
+      }
+    },
+    "labelled_units": 17,
+    "targets": 43,
+    "units": 34
+  },
+  "models": {
+    "all": {
+      "fit": {
+        "declined": [
+          1,
+          6,
+          16
+        ],
+        "selected": [
+          9,
+          3,
+          15
+        ],
+        "vs_deployed": [
+          8,
+          2,
+          40
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            5,
+            2,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            7,
+            12
+          ],
+          "vs_deployed": [
+            4,
+            6,
+            40
+          ]
+        },
+        "design": {
+          "declined": [
+            5,
+            5,
+            20
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            4,
+            11
+          ],
+          "vs_deployed": [
+            6,
+            5,
+            39
+          ]
+        },
+        "domain": {
+          "declined": [
+            9,
+            5,
+            18
+          ],
+          "distinct": 6,
+          "selected": [
+            1,
+            4,
+            13
+          ],
+          "vs_deployed": [
+            3,
+            6,
+            41
+          ]
+        },
+        "unit": {
+          "declined": [
+            9,
+            3,
+            17
+          ],
+          "distinct": 7,
+          "selected": [
+            1,
+            6,
+            14
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            39
+          ]
+        }
+      },
+      "rule": [
+        255,
+        2,
+        false
+      ]
+    },
+    "change50": {
+      "fit": {
+        "declined": [
+          7,
+          4,
+          28
+        ],
+        "selected": [
+          3,
+          5,
+          3
+        ],
+        "vs_deployed": [
+          2,
+          4,
+          44
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            3,
+            18
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            6,
+            13
+          ],
+          "vs_deployed": [
+            3,
+            5,
+            42
+          ]
+        },
+        "design": {
+          "declined": [
+            7,
+            6,
+            27
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            3,
+            4
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            7,
+            6,
+            26
+          ],
+          "distinct": 3,
+          "selected": [
+            3,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        },
+        "unit": {
+          "declined": [
+            7,
+            6,
+            26
+          ],
+          "distinct": 3,
+          "selected": [
+            3,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        }
+      },
+      "rule": [
+        288,
+        1,
+        true
+      ]
+    },
+    "change51": {
+      "fit": {
+        "declined": [
+          2,
+          3,
+          22
+        ],
+        "selected": [
+          8,
+          6,
+          9
+        ],
+        "vs_deployed": [
+          5,
+          3,
+          42
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            3,
+            3,
+            15
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            6,
+            16
+          ],
+          "vs_deployed": [
+            5,
+            4,
+            41
+          ]
+        },
+        "design": {
+          "declined": [
+            7,
+            7,
+            27
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            2,
+            4
+          ],
+          "vs_deployed": [
+            4,
+            3,
+            43
+          ]
+        },
+        "domain": {
+          "declined": [
+            3,
+            3,
+            21
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            6,
+            10
+          ],
+          "vs_deployed": [
+            5,
+            4,
+            41
+          ]
+        },
+        "unit": {
+          "declined": [
+            4,
+            3,
+            22
+          ],
+          "distinct": 2,
+          "selected": [
+            6,
+            6,
+            9
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        }
+      },
+      "rule": [
+        295,
+        -1,
+        false
+      ]
+    },
+    "change52": {
+      "fit": {
+        "declined": [
+          4,
+          3,
+          27
+        ],
+        "selected": [
+          6,
+          6,
+          4
+        ],
+        "vs_deployed": [
+          3,
+          3,
+          44
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            3,
+            3,
+            22
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            6,
+            9
+          ],
+          "vs_deployed": [
+            4,
+            3,
+            43
+          ]
+        },
+        "design": {
+          "declined": [
+            6,
+            6,
+            26
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            4,
+            3,
+            43
+          ]
+        },
+        "domain": {
+          "declined": [
+            4,
+            4,
+            22
+          ],
+          "distinct": 4,
+          "selected": [
+            6,
+            5,
+            9
+          ],
+          "vs_deployed": [
+            3,
+            2,
+            45
+          ]
+        },
+        "unit": {
+          "declined": [
+            5,
+            4,
+            22
+          ],
+          "distinct": 4,
+          "selected": [
+            5,
+            5,
+            9
+          ],
+          "vs_deployed": [
+            3,
+            3,
+            44
+          ]
+        }
+      },
+      "rule": [
+        316,
+        0,
+        true
+      ]
+    },
+    "delta52": {
+      "fit": {
+        "declined": [
+          1,
+          6,
+          16
+        ],
+        "selected": [
+          9,
+          3,
+          15
+        ],
+        "vs_deployed": [
+          8,
+          2,
+          40
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            2,
+            17
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            7,
+            14
+          ],
+          "vs_deployed": [
+            5,
+            8,
+            37
+          ]
+        },
+        "design": {
+          "declined": [
+            3,
+            5,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            4,
+            12
+          ],
+          "vs_deployed": [
+            5,
+            2,
+            43
+          ]
+        },
+        "domain": {
+          "declined": [
+            4,
+            4,
+            15
+          ],
+          "distinct": 4,
+          "selected": [
+            6,
+            5,
+            16
+          ],
+          "vs_deployed": [
+            6,
+            5,
+            39
+          ]
+        },
+        "unit": {
+          "declined": [
+            3,
+            5,
+            13
+          ],
+          "distinct": 4,
+          "selected": [
+            7,
+            4,
+            18
+          ],
+          "vs_deployed": [
+            7,
+            4,
+            39
+          ]
+        }
+      },
+      "rule": [
+        255,
+        2,
+        false
+      ]
+    },
+    "loss50": {
+      "fit": {
+        "declined": [
+          7,
+          4,
+          28
+        ],
+        "selected": [
+          3,
+          5,
+          3
+        ],
+        "vs_deployed": [
+          2,
+          4,
+          44
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            6,
+            22
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            3,
+            9
+          ],
+          "vs_deployed": [
+            5,
+            4,
+            41
+          ]
+        },
+        "design": {
+          "declined": [
+            7,
+            6,
+            27
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            3,
+            4
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            7,
+            6,
+            28
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        },
+        "unit": {
+          "declined": [
+            7,
+            6,
+            28
+          ],
+          "distinct": 3,
+          "selected": [
+            3,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        }
+      },
+      "rule": [
+        288,
+        1,
+        true
+      ]
+    },
+    "loss51": {
+      "fit": {
+        "declined": [
+          5,
+          3,
+          26
+        ],
+        "selected": [
+          5,
+          6,
+          5
+        ],
+        "vs_deployed": [
+          3,
+          4,
+          43
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            5,
+            7,
+            26
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            2,
+            5
+          ],
+          "vs_deployed": [
+            5,
+            2,
+            43
+          ]
+        },
+        "design": {
+          "declined": [
+            7,
+            7,
+            29
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            4,
+            3,
+            43
+          ]
+        },
+        "domain": {
+          "declined": [
+            5,
+            7,
+            28
+          ],
+          "distinct": 4,
+          "selected": [
+            5,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            5,
+            2,
+            43
+          ]
+        },
+        "unit": {
+          "declined": [
+            5,
+            7,
+            26
+          ],
+          "distinct": 4,
+          "selected": [
+            5,
+            2,
+            5
+          ],
+          "vs_deployed": [
+            4,
+            1,
+            45
+          ]
+        }
+      },
+      "rule": [
+        302,
+        1,
+        true
+      ]
+    },
+    "loss52": {
+      "fit": {
+        "declined": [
+          6,
+          3,
+          29
+        ],
+        "selected": [
+          4,
+          6,
+          2
+        ],
+        "vs_deployed": [
+          3,
+          5,
+          42
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            5,
+            7,
+            26
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            2,
+            5
+          ],
+          "vs_deployed": [
+            5,
+            2,
+            43
+          ]
+        },
+        "design": {
+          "declined": [
+            6,
+            6,
+            28
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            4,
+            3,
+            43
+          ]
+        },
+        "domain": {
+          "declined": [
+            6,
+            7,
+            29
+          ],
+          "distinct": 4,
+          "selected": [
+            4,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            5,
+            3,
+            42
+          ]
+        },
+        "unit": {
+          "declined": [
+            6,
+            7,
+            29
+          ],
+          "distinct": 5,
+          "selected": [
+            4,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            4,
+            2,
+            44
+          ]
+        }
+      },
+      "rule": [
+        314,
+        3,
+        true
+      ]
+    },
+    "only50": {
+      "fit": {
+        "declined": [
+          1,
+          4,
+          6
+        ],
+        "selected": [
+          9,
+          5,
+          25
+        ],
+        "vs_deployed": [
+          9,
+          5,
+          36
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            7,
+            2,
+            18
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            7,
+            13
+          ],
+          "vs_deployed": [
+            2,
+            6,
+            42
+          ]
+        },
+        "design": {
+          "declined": [
+            5,
+            3,
+            18
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            6,
+            13
+          ],
+          "vs_deployed": [
+            4,
+            5,
+            41
+          ]
+        },
+        "domain": {
+          "declined": [
+            4,
+            2,
+            10
+          ],
+          "distinct": 4,
+          "selected": [
+            6,
+            7,
+            21
+          ],
+          "vs_deployed": [
+            5,
+            6,
+            39
+          ]
+        },
+        "unit": {
+          "declined": [
+            5,
+            2,
+            7
+          ],
+          "distinct": 4,
+          "selected": [
+            5,
+            7,
+            24
+          ],
+          "vs_deployed": [
+            4,
+            6,
+            40
+          ]
+        }
+      },
+      "rule": [
+        281,
+        -2,
+        true
+      ]
+    },
+    "only51": {
+      "fit": {
+        "declined": [
+          0,
+          3,
+          6
+        ],
+        "selected": [
+          10,
+          6,
+          25
+        ],
+        "vs_deployed": [
+          7,
+          3,
+          40
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            7,
+            3,
+            18
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            6,
+            13
+          ],
+          "vs_deployed": [
+            3,
+            6,
+            41
+          ]
+        },
+        "design": {
+          "declined": [
+            3,
+            4,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            5,
+            12
+          ],
+          "vs_deployed": [
+            5,
+            3,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            6,
+            3,
+            9
+          ],
+          "distinct": 3,
+          "selected": [
+            4,
+            6,
+            22
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "unit": {
+          "declined": [
+            4,
+            3,
+            7
+          ],
+          "distinct": 3,
+          "selected": [
+            6,
+            6,
+            24
+          ],
+          "vs_deployed": [
+            3,
+            3,
+            44
+          ]
+        }
+      },
+      "rule": [
+        301,
+        -3,
+        true
+      ]
+    },
+    "only52": {
+      "fit": {
+        "declined": [
+          3,
+          5,
+          7
+        ],
+        "selected": [
+          7,
+          4,
+          24
+        ],
+        "vs_deployed": [
+          9,
+          6,
+          35
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            7,
+            4,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            5,
+            12
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "design": {
+          "declined": [
+            3,
+            1,
+            14
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            8,
+            17
+          ],
+          "vs_deployed": [
+            6,
+            7,
+            37
+          ]
+        },
+        "domain": {
+          "declined": [
+            5,
+            0,
+            5
+          ],
+          "distinct": 5,
+          "selected": [
+            5,
+            9,
+            26
+          ],
+          "vs_deployed": [
+            3,
+            7,
+            40
+          ]
+        },
+        "unit": {
+          "declined": [
+            6,
+            1,
+            7
+          ],
+          "distinct": 4,
+          "selected": [
+            4,
+            8,
+            24
+          ],
+          "vs_deployed": [
+            3,
+            7,
+            40
+          ]
+        }
+      },
+      "rule": [
+        309,
+        -2,
+        true
+      ]
+    },
+    "past49": {
+      "fit": {
+        "declined": [
+          4,
+          8,
+          20
+        ],
+        "selected": [
+          6,
+          1,
+          11
+        ],
+        "vs_deployed": [
+          6,
+          1,
+          43
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            4,
+            20
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            5,
+            11
+          ],
+          "vs_deployed": [
+            3,
+            4,
+            43
+          ]
+        },
+        "design": {
+          "declined": [
+            6,
+            5,
+            17
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            4,
+            14
+          ],
+          "vs_deployed": [
+            6,
+            6,
+            38
+          ]
+        },
+        "domain": {
+          "declined": [
+            9,
+            6,
+            19
+          ],
+          "distinct": 5,
+          "selected": [
+            1,
+            3,
+            12
+          ],
+          "vs_deployed": [
+            4,
+            6,
+            40
+          ]
+        },
+        "unit": {
+          "declined": [
+            8,
+            5,
+            20
+          ],
+          "distinct": 5,
+          "selected": [
+            2,
+            4,
+            11
+          ],
+          "vs_deployed": [
+            5,
+            7,
+            38
+          ]
+        }
+      },
+      "rule": [
+        51,
+        42,
+        false
+      ]
+    },
+    "responses": {
+      "fit": {
+        "declined": [
+          0,
+          3,
+          6
+        ],
+        "selected": [
+          10,
+          6,
+          25
+        ],
+        "vs_deployed": [
+          7,
+          3,
+          40
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            3,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            6,
+            12
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "design": {
+          "declined": [
+            3,
+            4,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            5,
+            12
+          ],
+          "vs_deployed": [
+            5,
+            3,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            9,
+            3,
+            13
+          ],
+          "distinct": 6,
+          "selected": [
+            1,
+            6,
+            18
+          ],
+          "vs_deployed": [
+            2,
+            7,
+            41
+          ]
+        },
+        "unit": {
+          "declined": [
+            8,
+            1,
+            7
+          ],
+          "distinct": 6,
+          "selected": [
+            2,
+            8,
+            24
+          ],
+          "vs_deployed": [
+            1,
+            7,
+            42
+          ]
+        }
+      },
+      "rule": [
+        301,
+        -3,
+        true
+      ]
+    },
+    "state52": {
+      "fit": {
+        "declined": [
+          4,
+          8,
+          22
+        ],
+        "selected": [
+          6,
+          1,
+          9
+        ],
+        "vs_deployed": [
+          7,
+          2,
+          41
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            7,
+            1,
+            9
+          ],
+          "distinct": 2,
+          "selected": [
+            3,
+            8,
+            22
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            39
+          ]
+        },
+        "design": {
+          "declined": [
+            6,
+            6,
+            21
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            3,
+            10
+          ],
+          "vs_deployed": [
+            6,
+            5,
+            39
+          ]
+        },
+        "domain": {
+          "declined": [
+            6,
+            4,
+            22
+          ],
+          "distinct": 4,
+          "selected": [
+            4,
+            5,
+            9
+          ],
+          "vs_deployed": [
+            4,
+            5,
+            41
+          ]
+        },
+        "unit": {
+          "declined": [
+            5,
+            8,
+            22
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            1,
+            9
+          ],
+          "vs_deployed": [
+            7,
+            3,
+            40
+          ]
+        }
+      },
+      "rule": [
+        150,
+        10,
+        false
+      ]
+    },
+    "through51": {
+      "fit": {
+        "declined": [
+          0,
+          3,
+          6
+        ],
+        "selected": [
+          10,
+          6,
+          25
+        ],
+        "vs_deployed": [
+          7,
+          3,
+          40
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            3,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            6,
+            12
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "design": {
+          "declined": [
+            3,
+            4,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            5,
+            12
+          ],
+          "vs_deployed": [
+            5,
+            3,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            8,
+            3,
+            13
+          ],
+          "distinct": 5,
+          "selected": [
+            2,
+            6,
+            18
+          ],
+          "vs_deployed": [
+            2,
+            6,
+            42
+          ]
+        },
+        "unit": {
+          "declined": [
+            7,
+            1,
+            7
+          ],
+          "distinct": 5,
+          "selected": [
+            3,
+            8,
+            24
+          ],
+          "vs_deployed": [
+            1,
+            6,
+            43
+          ]
+        }
+      },
+      "rule": [
+        301,
+        -3,
+        true
+      ]
+    },
+    "win50": {
+      "fit": {
+        "declined": [
+          0,
+          2,
+          8
+        ],
+        "selected": [
+          10,
+          7,
+          23
+        ],
+        "vs_deployed": [
+          8,
+          5,
+          37
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            2,
+            12
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            7,
+            19
+          ],
+          "vs_deployed": [
+            3,
+            6,
+            41
+          ]
+        },
+        "design": {
+          "declined": [
+            9,
+            8,
+            27
+          ],
+          "distinct": 2,
+          "selected": [
+            1,
+            1,
+            4
+          ],
+          "vs_deployed": [
+            4,
+            4,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            8,
+            1,
+            11
+          ],
+          "distinct": 6,
+          "selected": [
+            2,
+            8,
+            20
+          ],
+          "vs_deployed": [
+            2,
+            8,
+            40
+          ]
+        },
+        "unit": {
+          "declined": [
+            9,
+            1,
+            10
+          ],
+          "distinct": 4,
+          "selected": [
+            1,
+            8,
+            21
+          ],
+          "vs_deployed": [
+            1,
+            8,
+            41
+          ]
+        }
+      },
+      "rule": [
+        289,
+        5,
+        false
+      ]
+    },
+    "win51": {
+      "fit": {
+        "declined": [
+          4,
+          7,
+          29
+        ],
+        "selected": [
+          6,
+          2,
+          2
+        ],
+        "vs_deployed": [
+          5,
+          1,
+          44
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            3,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            6,
+            12
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "design": {
+          "declined": [
+            4,
+            7,
+            25
+          ],
+          "distinct": 2,
+          "selected": [
+            6,
+            2,
+            6
+          ],
+          "vs_deployed": [
+            5,
+            1,
+            44
+          ]
+        },
+        "domain": {
+          "declined": [
+            5,
+            5,
+            29
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            4,
+            2
+          ],
+          "vs_deployed": [
+            3,
+            2,
+            45
+          ]
+        },
+        "unit": {
+          "declined": [
+            5,
+            6,
+            29
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            3,
+            2
+          ],
+          "vs_deployed": [
+            4,
+            2,
+            44
+          ]
+        }
+      },
+      "rule": [
+        293,
+        -5,
+        false
+      ]
+    },
+    "win52": {
+      "fit": {
+        "declined": [
+          4,
+          7,
+          29
+        ],
+        "selected": [
+          6,
+          2,
+          2
+        ],
+        "vs_deployed": [
+          5,
+          1,
+          44
+        ]
+      },
+      "held": {
+        "batch": {
+          "declined": [
+            6,
+            3,
+            19
+          ],
+          "distinct": 2,
+          "selected": [
+            4,
+            6,
+            12
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "design": {
+          "declined": [
+            3,
+            4,
+            21
+          ],
+          "distinct": 2,
+          "selected": [
+            7,
+            5,
+            10
+          ],
+          "vs_deployed": [
+            5,
+            3,
+            42
+          ]
+        },
+        "domain": {
+          "declined": [
+            5,
+            5,
+            29
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            4,
+            2
+          ],
+          "vs_deployed": [
+            3,
+            2,
+            45
+          ]
+        },
+        "unit": {
+          "declined": [
+            5,
+            6,
+            29
+          ],
+          "distinct": 2,
+          "selected": [
+            5,
+            3,
+            2
+          ],
+          "vs_deployed": [
+            4,
+            2,
+            44
+          ]
+        }
+      },
+      "rule": [
+        293,
+        -5,
+        false
+      ]
+    }
+  },
+  "permute_design": {
+    "results": {
+      "all": {
+        "observed": 6,
+        "patterns": 1612,
+        "tail": "97/108"
+      },
+      "delta52": {
+        "observed": 6,
+        "patterns": 706,
+        "tail": "199/270"
+      },
+      "only50": {
+        "observed": 4,
+        "patterns": 74,
+        "tail": "149/180"
+      },
+      "only51": {
+        "observed": 4,
+        "patterns": 60,
+        "tail": "103/135"
+      },
+      "only52": {
+        "observed": 3,
+        "patterns": 58,
+        "tail": "269/270"
+      },
+      "original": {
+        "observed": 0,
+        "patterns": 1,
+        "tail": "47/60"
+      },
+      "past49": {
+        "observed": 5,
+        "patterns": 516,
+        "tail": "26/27"
+      },
+      "responses": {
+        "observed": 4,
+        "patterns": 178,
+        "tail": "179/180"
+      },
+      "state52": {
+        "observed": 5,
+        "patterns": 576,
+        "tail": "43/45"
+      },
+      "through51": {
+        "observed": 4,
+        "patterns": 130,
+        "tail": "259/270"
+      }
+    },
+    "trials": 540
+  },
+  "permute_domain": {
+    "results": {
+      "all": {
+        "observed": 6,
+        "patterns": 1612,
+        "tail": "59/72"
+      },
+      "delta52": {
+        "observed": 6,
+        "patterns": 706,
+        "tail": "11/20"
+      },
+      "only50": {
+        "observed": 4,
+        "patterns": 74,
+        "tail": "247/360"
+      },
+      "only51": {
+        "observed": 4,
+        "patterns": 60,
+        "tail": "133/180"
+      },
+      "only52": {
+        "observed": 3,
+        "patterns": 58,
+        "tail": "179/180"
+      },
+      "original": {
+        "observed": 0,
+        "patterns": 1,
+        "tail": "1/2"
+      },
+      "past49": {
+        "observed": 5,
+        "patterns": 516,
+        "tail": "173/180"
+      },
+      "responses": {
+        "observed": 4,
+        "patterns": 178,
+        "tail": "67/72"
+      },
+      "state52": {
+        "observed": 5,
+        "patterns": 576,
+        "tail": "41/45"
+      },
+      "through51": {
+        "observed": 4,
+        "patterns": 130,
+        "tail": "83/90"
+      }
+    },
+    "trials": 360
+  },
+  "summary": {
+    "bare0": {
+      "actual": {
+        "declined": [
+          3,
+          9,
+          24
+        ],
+        "selected": [
+          4,
+          2,
+          2
+        ],
+        "vs_deployed": [
+          0,
+          0,
+          44
+        ]
+      },
+      "all_late": [
+        7,
+        11,
+        26
+      ],
+      "batches": {
+        "0": {
+          "declined": [
+            0,
+            2,
+            16
+          ],
+          "selected": [
+            4,
+            0,
+            2
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            24
+          ]
+        },
+        "1": {
+          "declined": [
+            3,
+            7,
+            8
+          ],
+          "selected": [
+            0,
+            2,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            20
+          ]
+        }
+      },
+      "diverted_vs_early": [
+        0,
+        2,
+        1
+      ],
+      "diverted_vs_read": [
+        0,
+        1,
+        2
+      ],
+      "old_split": {
+        "0": [
+          3,
+          8,
+          22
+        ],
+        "1": [
+          4,
+          3,
+          4
+        ]
+      },
+      "original_timing": {
+        "50_50": {
+          "declined": [
+            4,
+            7,
+            18
+          ],
+          "selected": [
+            3,
+            4,
+            8
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            41
+          ]
+        },
+        "50_51": {
+          "declined": [
+            4,
+            7,
+            23
+          ],
+          "selected": [
+            3,
+            4,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            41
+          ]
+        },
+        "50_52": {
+          "declined": [
+            4,
+            7,
+            21
+          ],
+          "selected": [
+            3,
+            4,
+            5
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            41
+          ]
+        },
+        "51_50": {
+          "declined": [
+            3,
+            9,
+            23
+          ],
+          "selected": [
+            4,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            44
+          ]
+        },
+        "51_51": {
+          "declined": [
+            3,
+            7,
+            23
+          ],
+          "selected": [
+            4,
+            4,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            42
+          ]
+        },
+        "51_52": {
+          "declined": [
+            3,
+            9,
+            24
+          ],
+          "selected": [
+            4,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            44
+          ]
+        },
+        "52_50": {
+          "declined": [
+            4,
+            8,
+            21
+          ],
+          "selected": [
+            3,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            40
+          ]
+        },
+        "52_51": {
+          "declined": [
+            4,
+            9,
+            23
+          ],
+          "selected": [
+            3,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            41
+          ]
+        },
+        "52_52": {
+          "declined": [
+            4,
+            8,
+            19
+          ],
+          "selected": [
+            3,
+            3,
+            7
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            40
+          ]
+        }
+      },
+      "ready": 44,
+      "reuse": {
+        "all": {
+          "declined": [
+            3,
+            5,
+            7
+          ],
+          "selected": [
+            4,
+            6,
+            19
+          ],
+          "vs_deployed": [
+            3,
+            7,
+            34
+          ]
+        },
+        "change50": {
+          "declined": [
+            5,
+            5,
+            16
+          ],
+          "selected": [
+            2,
+            6,
+            10
+          ],
+          "vs_deployed": [
+            0,
+            6,
+            38
+          ]
+        },
+        "change51": {
+          "declined": [
+            3,
+            8,
+            15
+          ],
+          "selected": [
+            4,
+            3,
+            11
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            41
+          ]
+        },
+        "change52": {
+          "declined": [
+            5,
+            7,
+            14
+          ],
+          "selected": [
+            2,
+            4,
+            12
+          ],
+          "vs_deployed": [
+            1,
+            5,
+            38
+          ]
+        },
+        "delta52": {
+          "declined": [
+            3,
+            5,
+            7
+          ],
+          "selected": [
+            4,
+            6,
+            19
+          ],
+          "vs_deployed": [
+            3,
+            7,
+            34
+          ]
+        },
+        "loss50": {
+          "declined": [
+            5,
+            5,
+            16
+          ],
+          "selected": [
+            2,
+            6,
+            10
+          ],
+          "vs_deployed": [
+            0,
+            6,
+            38
+          ]
+        },
+        "loss51": {
+          "declined": [
+            3,
+            9,
+            20
+          ],
+          "selected": [
+            4,
+            2,
+            6
+          ],
+          "vs_deployed": [
+            1,
+            1,
+            42
+          ]
+        },
+        "loss52": {
+          "declined": [
+            5,
+            9,
+            16
+          ],
+          "selected": [
+            2,
+            2,
+            10
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            40
+          ]
+        },
+        "only50": {
+          "declined": [
+            2,
+            4,
+            10
+          ],
+          "selected": [
+            5,
+            7,
+            16
+          ],
+          "vs_deployed": [
+            5,
+            9,
+            30
+          ]
+        },
+        "only51": {
+          "declined": [
+            1,
+            5,
+            2
+          ],
+          "selected": [
+            6,
+            6,
+            24
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            38
+          ]
+        },
+        "only52": {
+          "declined": [
+            2,
+            4,
+            9
+          ],
+          "selected": [
+            5,
+            7,
+            17
+          ],
+          "vs_deployed": [
+            4,
+            8,
+            32
+          ]
+        },
+        "past49": {
+          "declined": [
+            5,
+            9,
+            12
+          ],
+          "selected": [
+            2,
+            2,
+            14
+          ],
+          "vs_deployed": [
+            4,
+            6,
+            34
+          ]
+        },
+        "responses": {
+          "declined": [
+            1,
+            5,
+            2
+          ],
+          "selected": [
+            6,
+            6,
+            24
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            38
+          ]
+        },
+        "state52": {
+          "declined": [
+            4,
+            8,
+            19
+          ],
+          "selected": [
+            3,
+            3,
+            7
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            40
+          ]
+        },
+        "through51": {
+          "declined": [
+            1,
+            5,
+            2
+          ],
+          "selected": [
+            6,
+            6,
+            24
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            38
+          ]
+        },
+        "win50": {
+          "declined": [
+            0,
+            2,
+            10
+          ],
+          "selected": [
+            7,
+            9,
+            16
+          ],
+          "vs_deployed": [
+            4,
+            8,
+            32
+          ]
+        },
+        "win51": {
+          "declined": [
+            4,
+            8,
+            23
+          ],
+          "selected": [
+            3,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            40
+          ]
+        },
+        "win52": {
+          "declined": [
+            4,
+            8,
+            23
+          ],
+          "selected": [
+            3,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            40
+          ]
+        }
+      },
+      "windows": {
+        "49": {
+          "declined": [
+            0,
+            2,
+            2
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            4
+          ]
+        },
+        "51": {
+          "declined": [
+            3,
+            5,
+            18
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            26
+          ]
+        },
+        "52": {
+          "declined": [
+            0,
+            2,
+            4
+          ],
+          "selected": [
+            4,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "bare1": {
+      "actual": {
+        "declined": [
+          2,
+          9,
+          19
+        ],
+        "selected": [
+          4,
+          2,
+          3
+        ],
+        "vs_deployed": [
+          0,
+          0,
+          39
+        ]
+      },
+      "all_late": [
+        6,
+        11,
+        22
+      ],
+      "batches": {
+        "0": {
+          "declined": [
+            1,
+            2,
+            12
+          ],
+          "selected": [
+            4,
+            0,
+            2
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            21
+          ]
+        },
+        "1": {
+          "declined": [
+            1,
+            7,
+            7
+          ],
+          "selected": [
+            0,
+            2,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            18
+          ]
+        }
+      },
+      "diverted_vs_early": [
+        1,
+        1,
+        1
+      ],
+      "diverted_vs_read": [
+        1,
+        1,
+        1
+      ],
+      "old_split": {
+        "0": [
+          4,
+          8,
+          18
+        ],
+        "1": [
+          2,
+          3,
+          4
+        ]
+      },
+      "original_timing": {
+        "50_50": {
+          "declined": [
+            3,
+            7,
+            14
+          ],
+          "selected": [
+            3,
+            4,
+            8
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            36
+          ]
+        },
+        "50_51": {
+          "declined": [
+            3,
+            7,
+            19
+          ],
+          "selected": [
+            3,
+            4,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            36
+          ]
+        },
+        "50_52": {
+          "declined": [
+            3,
+            7,
+            17
+          ],
+          "selected": [
+            3,
+            4,
+            5
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            36
+          ]
+        },
+        "51_50": {
+          "declined": [
+            2,
+            9,
+            19
+          ],
+          "selected": [
+            4,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            39
+          ]
+        },
+        "51_51": {
+          "declined": [
+            2,
+            7,
+            18
+          ],
+          "selected": [
+            4,
+            4,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            37
+          ]
+        },
+        "51_52": {
+          "declined": [
+            2,
+            9,
+            19
+          ],
+          "selected": [
+            4,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            39
+          ]
+        },
+        "52_50": {
+          "declined": [
+            3,
+            8,
+            17
+          ],
+          "selected": [
+            3,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            35
+          ]
+        },
+        "52_51": {
+          "declined": [
+            3,
+            9,
+            18
+          ],
+          "selected": [
+            3,
+            2,
+            4
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            36
+          ]
+        },
+        "52_52": {
+          "declined": [
+            3,
+            8,
+            15
+          ],
+          "selected": [
+            3,
+            3,
+            7
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            35
+          ]
+        }
+      },
+      "ready": 39,
+      "reuse": {
+        "all": {
+          "declined": [
+            3,
+            5,
+            8
+          ],
+          "selected": [
+            3,
+            6,
+            14
+          ],
+          "vs_deployed": [
+            2,
+            7,
+            30
+          ]
+        },
+        "change50": {
+          "declined": [
+            4,
+            5,
+            11
+          ],
+          "selected": [
+            2,
+            6,
+            11
+          ],
+          "vs_deployed": [
+            0,
+            6,
+            33
+          ]
+        },
+        "change51": {
+          "declined": [
+            3,
+            8,
+            14
+          ],
+          "selected": [
+            3,
+            3,
+            8
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            37
+          ]
+        },
+        "change52": {
+          "declined": [
+            4,
+            7,
+            10
+          ],
+          "selected": [
+            2,
+            4,
+            12
+          ],
+          "vs_deployed": [
+            1,
+            5,
+            33
+          ]
+        },
+        "delta52": {
+          "declined": [
+            3,
+            5,
+            8
+          ],
+          "selected": [
+            3,
+            6,
+            14
+          ],
+          "vs_deployed": [
+            2,
+            7,
+            30
+          ]
+        },
+        "loss50": {
+          "declined": [
+            4,
+            5,
+            11
+          ],
+          "selected": [
+            2,
+            6,
+            11
+          ],
+          "vs_deployed": [
+            0,
+            6,
+            33
+          ]
+        },
+        "loss51": {
+          "declined": [
+            3,
+            9,
+            16
+          ],
+          "selected": [
+            3,
+            2,
+            6
+          ],
+          "vs_deployed": [
+            0,
+            1,
+            38
+          ]
+        },
+        "loss52": {
+          "declined": [
+            4,
+            9,
+            12
+          ],
+          "selected": [
+            2,
+            2,
+            10
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            35
+          ]
+        },
+        "only50": {
+          "declined": [
+            2,
+            4,
+            8
+          ],
+          "selected": [
+            4,
+            7,
+            14
+          ],
+          "vs_deployed": [
+            4,
+            9,
+            26
+          ]
+        },
+        "only51": {
+          "declined": [
+            1,
+            5,
+            3
+          ],
+          "selected": [
+            5,
+            6,
+            19
+          ],
+          "vs_deployed": [
+            1,
+            4,
+            34
+          ]
+        },
+        "only52": {
+          "declined": [
+            2,
+            4,
+            7
+          ],
+          "selected": [
+            4,
+            7,
+            15
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            28
+          ]
+        },
+        "past49": {
+          "declined": [
+            5,
+            9,
+            10
+          ],
+          "selected": [
+            1,
+            2,
+            12
+          ],
+          "vs_deployed": [
+            3,
+            6,
+            30
+          ]
+        },
+        "responses": {
+          "declined": [
+            1,
+            5,
+            3
+          ],
+          "selected": [
+            5,
+            6,
+            19
+          ],
+          "vs_deployed": [
+            1,
+            4,
+            34
+          ]
+        },
+        "state52": {
+          "declined": [
+            3,
+            8,
+            15
+          ],
+          "selected": [
+            3,
+            3,
+            7
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            35
+          ]
+        },
+        "through51": {
+          "declined": [
+            1,
+            5,
+            3
+          ],
+          "selected": [
+            5,
+            6,
+            19
+          ],
+          "vs_deployed": [
+            1,
+            4,
+            34
+          ]
+        },
+        "win50": {
+          "declined": [
+            0,
+            2,
+            8
+          ],
+          "selected": [
+            6,
+            9,
+            14
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            28
+          ]
+        },
+        "win51": {
+          "declined": [
+            3,
+            8,
+            19
+          ],
+          "selected": [
+            3,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            35
+          ]
+        },
+        "win52": {
+          "declined": [
+            3,
+            8,
+            19
+          ],
+          "selected": [
+            3,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            35
+          ]
+        }
+      },
+      "windows": {
+        "49": {
+          "declined": [
+            0,
+            2,
+            2
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            4
+          ]
+        },
+        "51": {
+          "declined": [
+            2,
+            5,
+            15
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            22
+          ]
+        },
+        "52": {
+          "declined": [
+            0,
+            2,
+            2
+          ],
+          "selected": [
+            4,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            13
+          ]
+        }
+      }
+    },
+    "cut0": {
+      "actual": {
+        "declined": [
+          4,
+          12,
+          22
+        ],
+        "selected": [
+          2,
+          5,
+          4
+        ],
+        "vs_deployed": [
+          0,
+          0,
+          49
+        ]
+      },
+      "all_late": [
+        6,
+        17,
+        26
+      ],
+      "batches": {
+        "0": {
+          "declined": [
+            1,
+            6,
+            6
+          ],
+          "selected": [
+            2,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            21
+          ]
+        },
+        "1": {
+          "declined": [
+            3,
+            6,
+            16
+          ],
+          "selected": [
+            0,
+            2,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            28
+          ]
+        }
+      },
+      "diverted_vs_early": [
+        1,
+        1,
+        1
+      ],
+      "diverted_vs_read": [
+        1,
+        1,
+        1
+      ],
+      "old_split": {
+        "0": [
+          2,
+          12,
+          15
+        ],
+        "1": [
+          4,
+          5,
+          11
+        ]
+      },
+      "original_timing": {
+        "50_50": {
+          "declined": [
+            4,
+            10,
+            21
+          ],
+          "selected": [
+            2,
+            7,
+            5
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            45
+          ]
+        },
+        "50_51": {
+          "declined": [
+            4,
+            11,
+            24
+          ],
+          "selected": [
+            2,
+            6,
+            2
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            46
+          ]
+        },
+        "50_52": {
+          "declined": [
+            4,
+            10,
+            23
+          ],
+          "selected": [
+            2,
+            7,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            45
+          ]
+        },
+        "51_50": {
+          "declined": [
+            4,
+            12,
+            23
+          ],
+          "selected": [
+            2,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            49
+          ]
+        },
+        "51_51": {
+          "declined": [
+            4,
+            12,
+            22
+          ],
+          "selected": [
+            2,
+            5,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            49
+          ]
+        },
+        "51_52": {
+          "declined": [
+            4,
+            12,
+            22
+          ],
+          "selected": [
+            2,
+            5,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            49
+          ]
+        },
+        "52_50": {
+          "declined": [
+            3,
+            10,
+            23
+          ],
+          "selected": [
+            3,
+            7,
+            3
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            44
+          ]
+        },
+        "52_51": {
+          "declined": [
+            4,
+            12,
+            23
+          ],
+          "selected": [
+            2,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            1,
+            47
+          ]
+        },
+        "52_52": {
+          "declined": [
+            3,
+            10,
+            18
+          ],
+          "selected": [
+            3,
+            7,
+            8
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            44
+          ]
+        }
+      },
+      "ready": 49,
+      "reuse": {
+        "all": {
+          "declined": [
+            2,
+            8,
+            11
+          ],
+          "selected": [
+            4,
+            9,
+            15
+          ],
+          "vs_deployed": [
+            5,
+            7,
+            37
+          ]
+        },
+        "change50": {
+          "declined": [
+            4,
+            8,
+            20
+          ],
+          "selected": [
+            2,
+            9,
+            6
+          ],
+          "vs_deployed": [
+            1,
+            5,
+            43
+          ]
+        },
+        "change51": {
+          "declined": [
+            4,
+            9,
+            15
+          ],
+          "selected": [
+            2,
+            8,
+            11
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            46
+          ]
+        },
+        "change52": {
+          "declined": [
+            3,
+            8,
+            15
+          ],
+          "selected": [
+            3,
+            9,
+            11
+          ],
+          "vs_deployed": [
+            2,
+            5,
+            42
+          ]
+        },
+        "delta52": {
+          "declined": [
+            2,
+            8,
+            11
+          ],
+          "selected": [
+            4,
+            9,
+            15
+          ],
+          "vs_deployed": [
+            5,
+            7,
+            37
+          ]
+        },
+        "loss50": {
+          "declined": [
+            4,
+            8,
+            20
+          ],
+          "selected": [
+            2,
+            9,
+            6
+          ],
+          "vs_deployed": [
+            1,
+            5,
+            43
+          ]
+        },
+        "loss51": {
+          "declined": [
+            4,
+            10,
+            18
+          ],
+          "selected": [
+            2,
+            7,
+            8
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            47
+          ]
+        },
+        "loss52": {
+          "declined": [
+            3,
+            10,
+            17
+          ],
+          "selected": [
+            3,
+            7,
+            9
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            44
+          ]
+        },
+        "only50": {
+          "declined": [
+            2,
+            6,
+            7
+          ],
+          "selected": [
+            4,
+            11,
+            19
+          ],
+          "vs_deployed": [
+            8,
+            12,
+            29
+          ]
+        },
+        "only51": {
+          "declined": [
+            1,
+            3,
+            2
+          ],
+          "selected": [
+            5,
+            14,
+            24
+          ],
+          "vs_deployed": [
+            3,
+            9,
+            37
+          ]
+        },
+        "only52": {
+          "declined": [
+            3,
+            7,
+            7
+          ],
+          "selected": [
+            3,
+            10,
+            19
+          ],
+          "vs_deployed": [
+            7,
+            11,
+            31
+          ]
+        },
+        "past49": {
+          "declined": [
+            5,
+            8,
+            14
+          ],
+          "selected": [
+            1,
+            9,
+            12
+          ],
+          "vs_deployed": [
+            4,
+            9,
+            36
+          ]
+        },
+        "responses": {
+          "declined": [
+            1,
+            3,
+            2
+          ],
+          "selected": [
+            5,
+            14,
+            24
+          ],
+          "vs_deployed": [
+            3,
+            9,
+            37
+          ]
+        },
+        "state52": {
+          "declined": [
+            1,
+            12,
+            18
+          ],
+          "selected": [
+            5,
+            5,
+            8
+          ],
+          "vs_deployed": [
+            6,
+            3,
+            40
+          ]
+        },
+        "through51": {
+          "declined": [
+            1,
+            3,
+            2
+          ],
+          "selected": [
+            5,
+            14,
+            24
+          ],
+          "vs_deployed": [
+            3,
+            9,
+            37
+          ]
+        },
+        "win50": {
+          "declined": [
+            0,
+            6,
+            4
+          ],
+          "selected": [
+            6,
+            11,
+            22
+          ],
+          "vs_deployed": [
+            6,
+            8,
+            35
+          ]
+        },
+        "win51": {
+          "declined": [
+            4,
+            12,
+            23
+          ],
+          "selected": [
+            2,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            45
+          ]
+        },
+        "win52": {
+          "declined": [
+            4,
+            12,
+            23
+          ],
+          "selected": [
+            2,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            45
+          ]
+        }
+      },
+      "windows": {
+        "49": {
+          "declined": [
+            0,
+            4,
+            2
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            6
+          ]
+        },
+        "51": {
+          "declined": [
+            4,
+            7,
+            16
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            27
+          ]
+        },
+        "52": {
+          "declined": [
+            0,
+            1,
+            4
+          ],
+          "selected": [
+            2,
+            5,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            16
+          ]
+        }
+      }
+    },
+    "cut1": {
+      "actual": {
+        "declined": [
+          4,
+          11,
+          20
+        ],
+        "selected": [
+          2,
+          5,
+          4
+        ],
+        "vs_deployed": [
+          0,
+          0,
+          46
+        ]
+      },
+      "all_late": [
+        6,
+        16,
+        24
+      ],
+      "batches": {
+        "0": {
+          "declined": [
+            1,
+            5,
+            4
+          ],
+          "selected": [
+            2,
+            3,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            18
+          ]
+        },
+        "1": {
+          "declined": [
+            3,
+            6,
+            16
+          ],
+          "selected": [
+            0,
+            2,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            28
+          ]
+        }
+      },
+      "diverted_vs_early": [
+        1,
+        1,
+        1
+      ],
+      "diverted_vs_read": [
+        1,
+        1,
+        1
+      ],
+      "old_split": {
+        "0": [
+          3,
+          11,
+          14
+        ],
+        "1": [
+          3,
+          5,
+          10
+        ]
+      },
+      "original_timing": {
+        "50_50": {
+          "declined": [
+            4,
+            9,
+            19
+          ],
+          "selected": [
+            2,
+            7,
+            5
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            42
+          ]
+        },
+        "50_51": {
+          "declined": [
+            4,
+            10,
+            21
+          ],
+          "selected": [
+            2,
+            6,
+            3
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            43
+          ]
+        },
+        "50_52": {
+          "declined": [
+            4,
+            9,
+            22
+          ],
+          "selected": [
+            2,
+            7,
+            2
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            42
+          ]
+        },
+        "51_50": {
+          "declined": [
+            4,
+            11,
+            21
+          ],
+          "selected": [
+            2,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            46
+          ]
+        },
+        "51_51": {
+          "declined": [
+            4,
+            11,
+            19
+          ],
+          "selected": [
+            2,
+            5,
+            5
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            46
+          ]
+        },
+        "51_52": {
+          "declined": [
+            4,
+            11,
+            20
+          ],
+          "selected": [
+            2,
+            5,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            46
+          ]
+        },
+        "52_50": {
+          "declined": [
+            3,
+            9,
+            22
+          ],
+          "selected": [
+            3,
+            7,
+            2
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            41
+          ]
+        },
+        "52_51": {
+          "declined": [
+            4,
+            11,
+            20
+          ],
+          "selected": [
+            2,
+            5,
+            4
+          ],
+          "vs_deployed": [
+            1,
+            1,
+            44
+          ]
+        },
+        "52_52": {
+          "declined": [
+            3,
+            9,
+            18
+          ],
+          "selected": [
+            3,
+            7,
+            6
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            41
+          ]
+        }
+      },
+      "ready": 46,
+      "reuse": {
+        "all": {
+          "declined": [
+            2,
+            7,
+            10
+          ],
+          "selected": [
+            4,
+            9,
+            14
+          ],
+          "vs_deployed": [
+            5,
+            7,
+            34
+          ]
+        },
+        "change50": {
+          "declined": [
+            3,
+            7,
+            20
+          ],
+          "selected": [
+            3,
+            9,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            5,
+            39
+          ]
+        },
+        "change51": {
+          "declined": [
+            4,
+            8,
+            17
+          ],
+          "selected": [
+            2,
+            8,
+            7
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            43
+          ]
+        },
+        "change52": {
+          "declined": [
+            3,
+            7,
+            13
+          ],
+          "selected": [
+            3,
+            9,
+            11
+          ],
+          "vs_deployed": [
+            2,
+            5,
+            39
+          ]
+        },
+        "delta52": {
+          "declined": [
+            2,
+            7,
+            10
+          ],
+          "selected": [
+            4,
+            9,
+            14
+          ],
+          "vs_deployed": [
+            5,
+            7,
+            34
+          ]
+        },
+        "loss50": {
+          "declined": [
+            3,
+            7,
+            20
+          ],
+          "selected": [
+            3,
+            9,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            5,
+            39
+          ]
+        },
+        "loss51": {
+          "declined": [
+            4,
+            9,
+            18
+          ],
+          "selected": [
+            2,
+            7,
+            6
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            44
+          ]
+        },
+        "loss52": {
+          "declined": [
+            3,
+            9,
+            16
+          ],
+          "selected": [
+            3,
+            7,
+            8
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            41
+          ]
+        },
+        "only50": {
+          "declined": [
+            2,
+            6,
+            5
+          ],
+          "selected": [
+            4,
+            10,
+            19
+          ],
+          "vs_deployed": [
+            8,
+            11,
+            27
+          ]
+        },
+        "only51": {
+          "declined": [
+            1,
+            3,
+            3
+          ],
+          "selected": [
+            5,
+            13,
+            21
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            35
+          ]
+        },
+        "only52": {
+          "declined": [
+            3,
+            7,
+            6
+          ],
+          "selected": [
+            3,
+            9,
+            18
+          ],
+          "vs_deployed": [
+            7,
+            10,
+            29
+          ]
+        },
+        "past49": {
+          "declined": [
+            6,
+            8,
+            14
+          ],
+          "selected": [
+            0,
+            8,
+            10
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            35
+          ]
+        },
+        "responses": {
+          "declined": [
+            1,
+            3,
+            3
+          ],
+          "selected": [
+            5,
+            13,
+            21
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            35
+          ]
+        },
+        "state52": {
+          "declined": [
+            0,
+            11,
+            16
+          ],
+          "selected": [
+            6,
+            5,
+            8
+          ],
+          "vs_deployed": [
+            7,
+            3,
+            36
+          ]
+        },
+        "through51": {
+          "declined": [
+            1,
+            3,
+            3
+          ],
+          "selected": [
+            5,
+            13,
+            21
+          ],
+          "vs_deployed": [
+            3,
+            8,
+            35
+          ]
+        },
+        "win50": {
+          "declined": [
+            0,
+            6,
+            4
+          ],
+          "selected": [
+            6,
+            10,
+            20
+          ],
+          "vs_deployed": [
+            6,
+            7,
+            33
+          ]
+        },
+        "win51": {
+          "declined": [
+            4,
+            11,
+            22
+          ],
+          "selected": [
+            2,
+            5,
+            2
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            42
+          ]
+        },
+        "win52": {
+          "declined": [
+            4,
+            11,
+            22
+          ],
+          "selected": [
+            2,
+            5,
+            2
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            42
+          ]
+        }
+      },
+      "windows": {
+        "49": {
+          "declined": [
+            1,
+            4,
+            1
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            6
+          ]
+        },
+        "51": {
+          "declined": [
+            3,
+            6,
+            15
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            24
+          ]
+        },
+        "52": {
+          "declined": [
+            0,
+            1,
+            4
+          ],
+          "selected": [
+            2,
+            5,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            16
+          ]
+        }
+      }
+    },
+    "main0": {
+      "actual": {
+        "declined": [
+          7,
+          6,
+          27
+        ],
+        "selected": [
+          3,
+          3,
+          4
+        ],
+        "vs_deployed": [
+          0,
+          0,
+          50
+        ]
+      },
+      "all_late": [
+        10,
+        9,
+        31
+      ],
+      "batches": {
+        "0": {
+          "declined": [
+            3,
+            2,
+            14
+          ],
+          "selected": [
+            1,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            24
+          ]
+        },
+        "1": {
+          "declined": [
+            4,
+            4,
+            13
+          ],
+          "selected": [
+            2,
+            1,
+            2
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            26
+          ]
+        }
+      },
+      "diverted_vs_early": [
+        1,
+        3,
+        6
+      ],
+      "diverted_vs_read": [
+        3,
+        1,
+        6
+      ],
+      "old_split": {
+        "0": [
+          4,
+          6,
+          14
+        ],
+        "1": [
+          6,
+          3,
+          17
+        ]
+      },
+      "original_timing": {
+        "50_50": {
+          "declined": [
+            8,
+            6,
+            27
+          ],
+          "selected": [
+            2,
+            3,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            45
+          ]
+        },
+        "50_51": {
+          "declined": [
+            9,
+            7,
+            27
+          ],
+          "selected": [
+            1,
+            2,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            45
+          ]
+        },
+        "50_52": {
+          "declined": [
+            9,
+            7,
+            28
+          ],
+          "selected": [
+            1,
+            2,
+            3
+          ],
+          "vs_deployed": [
+            2,
+            3,
+            45
+          ]
+        },
+        "51_50": {
+          "declined": [
+            9,
+            6,
+            26
+          ],
+          "selected": [
+            1,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            46
+          ]
+        },
+        "51_51": {
+          "declined": [
+            7,
+            4,
+            23
+          ],
+          "selected": [
+            3,
+            5,
+            8
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            48
+          ]
+        },
+        "51_52": {
+          "declined": [
+            7,
+            6,
+            27
+          ],
+          "selected": [
+            3,
+            3,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            50
+          ]
+        },
+        "52_50": {
+          "declined": [
+            9,
+            6,
+            26
+          ],
+          "selected": [
+            1,
+            3,
+            5
+          ],
+          "vs_deployed": [
+            1,
+            3,
+            46
+          ]
+        },
+        "52_51": {
+          "declined": [
+            8,
+            6,
+            25
+          ],
+          "selected": [
+            2,
+            3,
+            6
+          ],
+          "vs_deployed": [
+            0,
+            1,
+            49
+          ]
+        },
+        "52_52": {
+          "declined": [
+            8,
+            4,
+            26
+          ],
+          "selected": [
+            2,
+            5,
+            5
+          ],
+          "vs_deployed": [
+            0,
+            3,
+            47
+          ]
+        }
+      },
+      "ready": 50,
+      "reuse": {
+        "all": {
+          "declined": [
+            1,
+            6,
+            16
+          ],
+          "selected": [
+            9,
+            3,
+            15
+          ],
+          "vs_deployed": [
+            8,
+            2,
+            40
+          ]
+        },
+        "change50": {
+          "declined": [
+            7,
+            4,
+            28
+          ],
+          "selected": [
+            3,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "change51": {
+          "declined": [
+            2,
+            3,
+            22
+          ],
+          "selected": [
+            8,
+            6,
+            9
+          ],
+          "vs_deployed": [
+            5,
+            3,
+            42
+          ]
+        },
+        "change52": {
+          "declined": [
+            4,
+            3,
+            27
+          ],
+          "selected": [
+            6,
+            6,
+            4
+          ],
+          "vs_deployed": [
+            3,
+            3,
+            44
+          ]
+        },
+        "delta52": {
+          "declined": [
+            1,
+            6,
+            16
+          ],
+          "selected": [
+            9,
+            3,
+            15
+          ],
+          "vs_deployed": [
+            8,
+            2,
+            40
+          ]
+        },
+        "loss50": {
+          "declined": [
+            7,
+            4,
+            28
+          ],
+          "selected": [
+            3,
+            5,
+            3
+          ],
+          "vs_deployed": [
+            2,
+            4,
+            44
+          ]
+        },
+        "loss51": {
+          "declined": [
+            5,
+            3,
+            26
+          ],
+          "selected": [
+            5,
+            6,
+            5
+          ],
+          "vs_deployed": [
+            3,
+            4,
+            43
+          ]
+        },
+        "loss52": {
+          "declined": [
+            6,
+            3,
+            29
+          ],
+          "selected": [
+            4,
+            6,
+            2
+          ],
+          "vs_deployed": [
+            3,
+            5,
+            42
+          ]
+        },
+        "only50": {
+          "declined": [
+            1,
+            4,
+            6
+          ],
+          "selected": [
+            9,
+            5,
+            25
+          ],
+          "vs_deployed": [
+            9,
+            5,
+            36
+          ]
+        },
+        "only51": {
+          "declined": [
+            0,
+            3,
+            6
+          ],
+          "selected": [
+            10,
+            6,
+            25
+          ],
+          "vs_deployed": [
+            7,
+            3,
+            40
+          ]
+        },
+        "only52": {
+          "declined": [
+            3,
+            5,
+            7
+          ],
+          "selected": [
+            7,
+            4,
+            24
+          ],
+          "vs_deployed": [
+            9,
+            6,
+            35
+          ]
+        },
+        "past49": {
+          "declined": [
+            4,
+            8,
+            20
+          ],
+          "selected": [
+            6,
+            1,
+            11
+          ],
+          "vs_deployed": [
+            6,
+            1,
+            43
+          ]
+        },
+        "responses": {
+          "declined": [
+            0,
+            3,
+            6
+          ],
+          "selected": [
+            10,
+            6,
+            25
+          ],
+          "vs_deployed": [
+            7,
+            3,
+            40
+          ]
+        },
+        "state52": {
+          "declined": [
+            4,
+            8,
+            22
+          ],
+          "selected": [
+            6,
+            1,
+            9
+          ],
+          "vs_deployed": [
+            7,
+            2,
+            41
+          ]
+        },
+        "through51": {
+          "declined": [
+            0,
+            3,
+            6
+          ],
+          "selected": [
+            10,
+            6,
+            25
+          ],
+          "vs_deployed": [
+            7,
+            3,
+            40
+          ]
+        },
+        "win50": {
+          "declined": [
+            0,
+            2,
+            8
+          ],
+          "selected": [
+            10,
+            7,
+            23
+          ],
+          "vs_deployed": [
+            8,
+            5,
+            37
+          ]
+        },
+        "win51": {
+          "declined": [
+            4,
+            7,
+            29
+          ],
+          "selected": [
+            6,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            5,
+            1,
+            44
+          ]
+        },
+        "win52": {
+          "declined": [
+            4,
+            7,
+            29
+          ],
+          "selected": [
+            6,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            5,
+            1,
+            44
+          ]
+        }
+      },
+      "windows": {
+        "49": {
+          "declined": [
+            1,
+            1,
+            0
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            2
+          ]
+        },
+        "51": {
+          "declined": [
+            4,
+            3,
+            17
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            24
+          ]
+        },
+        "52": {
+          "declined": [
+            2,
+            2,
+            10
+          ],
+          "selected": [
+            3,
+            3,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            24
+          ]
+        }
+      }
+    },
+    "main1": {
+      "actual": {
+        "declined": [
+          7,
+          7,
+          19
+        ],
+        "selected": [
+          2,
+          2,
+          1
+        ],
+        "vs_deployed": [
+          0,
+          0,
+          38
+        ]
+      },
+      "all_late": [
+        9,
+        9,
+        20
+      ],
+      "batches": {
+        "0": {
+          "declined": [
+            4,
+            4,
+            9
+          ],
+          "selected": [
+            2,
+            1,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            21
+          ]
+        },
+        "1": {
+          "declined": [
+            3,
+            3,
+            10
+          ],
+          "selected": [
+            0,
+            1,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            17
+          ]
+        }
+      },
+      "diverted_vs_early": [
+        0,
+        1,
+        5
+      ],
+      "diverted_vs_read": [
+        0,
+        0,
+        6
+      ],
+      "old_split": {
+        "0": [
+          4,
+          5,
+          9
+        ],
+        "1": [
+          5,
+          4,
+          11
+        ]
+      },
+      "original_timing": {
+        "50_50": {
+          "declined": [
+            7,
+            7,
+            16
+          ],
+          "selected": [
+            2,
+            2,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            34
+          ]
+        },
+        "50_51": {
+          "declined": [
+            8,
+            7,
+            18
+          ],
+          "selected": [
+            1,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            35
+          ]
+        },
+        "50_52": {
+          "declined": [
+            8,
+            7,
+            18
+          ],
+          "selected": [
+            1,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            1,
+            2,
+            35
+          ]
+        },
+        "51_50": {
+          "declined": [
+            7,
+            7,
+            18
+          ],
+          "selected": [
+            2,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            1,
+            1,
+            36
+          ]
+        },
+        "51_51": {
+          "declined": [
+            5,
+            5,
+            18
+          ],
+          "selected": [
+            4,
+            4,
+            2
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            34
+          ]
+        },
+        "51_52": {
+          "declined": [
+            7,
+            7,
+            19
+          ],
+          "selected": [
+            2,
+            2,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            38
+          ]
+        },
+        "52_50": {
+          "declined": [
+            7,
+            8,
+            18
+          ],
+          "selected": [
+            2,
+            1,
+            2
+          ],
+          "vs_deployed": [
+            1,
+            0,
+            37
+          ]
+        },
+        "52_51": {
+          "declined": [
+            7,
+            7,
+            19
+          ],
+          "selected": [
+            2,
+            2,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            38
+          ]
+        },
+        "52_52": {
+          "declined": [
+            7,
+            5,
+            16
+          ],
+          "selected": [
+            2,
+            4,
+            4
+          ],
+          "vs_deployed": [
+            0,
+            2,
+            36
+          ]
+        }
+      },
+      "ready": 38,
+      "reuse": {
+        "all": {
+          "declined": [
+            4,
+            5,
+            8
+          ],
+          "selected": [
+            5,
+            4,
+            12
+          ],
+          "vs_deployed": [
+            6,
+            5,
+            27
+          ]
+        },
+        "change50": {
+          "declined": [
+            7,
+            7,
+            16
+          ],
+          "selected": [
+            2,
+            2,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            34
+          ]
+        },
+        "change51": {
+          "declined": [
+            5,
+            2,
+            11
+          ],
+          "selected": [
+            4,
+            7,
+            9
+          ],
+          "vs_deployed": [
+            2,
+            5,
+            31
+          ]
+        },
+        "change52": {
+          "declined": [
+            5,
+            6,
+            14
+          ],
+          "selected": [
+            4,
+            3,
+            6
+          ],
+          "vs_deployed": [
+            2,
+            1,
+            35
+          ]
+        },
+        "delta52": {
+          "declined": [
+            4,
+            5,
+            8
+          ],
+          "selected": [
+            5,
+            4,
+            12
+          ],
+          "vs_deployed": [
+            6,
+            5,
+            27
+          ]
+        },
+        "loss50": {
+          "declined": [
+            7,
+            7,
+            16
+          ],
+          "selected": [
+            2,
+            2,
+            4
+          ],
+          "vs_deployed": [
+            2,
+            2,
+            34
+          ]
+        },
+        "loss51": {
+          "declined": [
+            5,
+            6,
+            12
+          ],
+          "selected": [
+            4,
+            3,
+            8
+          ],
+          "vs_deployed": [
+            2,
+            1,
+            35
+          ]
+        },
+        "loss52": {
+          "declined": [
+            5,
+            7,
+            15
+          ],
+          "selected": [
+            4,
+            2,
+            5
+          ],
+          "vs_deployed": [
+            2,
+            0,
+            36
+          ]
+        },
+        "only50": {
+          "declined": [
+            1,
+            3,
+            1
+          ],
+          "selected": [
+            8,
+            6,
+            19
+          ],
+          "vs_deployed": [
+            8,
+            6,
+            24
+          ]
+        },
+        "only51": {
+          "declined": [
+            0,
+            1,
+            2
+          ],
+          "selected": [
+            9,
+            8,
+            18
+          ],
+          "vs_deployed": [
+            7,
+            6,
+            25
+          ]
+        },
+        "only52": {
+          "declined": [
+            2,
+            4,
+            2
+          ],
+          "selected": [
+            7,
+            5,
+            18
+          ],
+          "vs_deployed": [
+            9,
+            7,
+            22
+          ]
+        },
+        "past49": {
+          "declined": [
+            5,
+            6,
+            8
+          ],
+          "selected": [
+            4,
+            3,
+            12
+          ],
+          "vs_deployed": [
+            6,
+            5,
+            27
+          ]
+        },
+        "responses": {
+          "declined": [
+            0,
+            1,
+            2
+          ],
+          "selected": [
+            9,
+            8,
+            18
+          ],
+          "vs_deployed": [
+            7,
+            6,
+            25
+          ]
+        },
+        "state52": {
+          "declined": [
+            4,
+            7,
+            13
+          ],
+          "selected": [
+            5,
+            2,
+            7
+          ],
+          "vs_deployed": [
+            5,
+            2,
+            31
+          ]
+        },
+        "through51": {
+          "declined": [
+            0,
+            1,
+            2
+          ],
+          "selected": [
+            9,
+            8,
+            18
+          ],
+          "vs_deployed": [
+            7,
+            6,
+            25
+          ]
+        },
+        "win50": {
+          "declined": [
+            2,
+            4,
+            6
+          ],
+          "selected": [
+            7,
+            5,
+            14
+          ],
+          "vs_deployed": [
+            6,
+            4,
+            28
+          ]
+        },
+        "win51": {
+          "declined": [
+            6,
+            7,
+            18
+          ],
+          "selected": [
+            3,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            2,
+            1,
+            35
+          ]
+        },
+        "win52": {
+          "declined": [
+            6,
+            7,
+            18
+          ],
+          "selected": [
+            3,
+            2,
+            2
+          ],
+          "vs_deployed": [
+            2,
+            1,
+            35
+          ]
+        }
+      },
+      "windows": {
+        "49": {
+          "declined": [
+            0,
+            0,
+            0
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "51": {
+          "declined": [
+            3,
+            3,
+            18
+          ],
+          "selected": [
+            0,
+            0,
+            0
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            24
+          ]
+        },
+        "52": {
+          "declined": [
+            4,
+            4,
+            1
+          ],
+          "selected": [
+            2,
+            2,
+            1
+          ],
+          "vs_deployed": [
+            0,
+            0,
+            14
+          ]
+        }
+      }
+    }
+  }
+}
