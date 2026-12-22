@@ -1,0 +1,976 @@
+{
+ "audit_calls": 98085,
+ "cases": [
+  {
+   "alternatives": [
+    5,
+    6,
+    1,
+    6,
+    1,
+    6,
+    5,
+    5,
+    6,
+    1,
+    6,
+    1,
+    6,
+    5
+   ],
+   "best": [
+    0,
+    1,
+    1
+   ],
+   "deployed": 5,
+   "first_excluded": false,
+   "first_required": true,
+   "joint_beats_local_retry": [
+    false,
+    false
+   ],
+   "joint_endpoint_uses": 1,
+   "joint_rank": 1,
+   "local_retry_ranks": [
+    0,
+    0
+   ],
+   "optimal": [
+    2
+   ],
+   "original": [
+    0,
+    "regression",
+    "0_1_0",
+    1,
+    0,
+    0
+   ],
+   "original_probe": [
+    3,
+    4,
+    0,
+    4,
+    1,
+    4,
+    3
+   ],
+   "paired": {
+    "bare": {
+     "best": [
+      0,
+      1,
+      1
+     ],
+     "first_excluded": false,
+     "first_required": true,
+     "joint": false,
+     "optimal": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "stages": [
+      0,
+      1,
+      1
+     ]
+    },
+    "cut": {
+     "best": [
+      0,
+      1,
+      1
+     ],
+     "first_excluded": false,
+     "first_required": true,
+     "joint": false,
+     "optimal": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "stages": [
+      0,
+      1,
+      1
+     ]
+    },
+    "mirror": {
+     "best": [
+      1,
+      1,
+      0
+     ],
+     "first_excluded": true,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      15,
+      16,
+      19
+     ],
+     "stages": [
+      5,
+      1,
+      4
+     ]
+    },
+    "other_start": {
+     "best": [
+      0,
+      0,
+      0
+     ],
+     "first_excluded": false,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      0,
+      6,
+      7,
+      13,
+      14,
+      20
+     ],
+     "stages": [
+      4,
+      4,
+      4
+     ]
+    }
+   },
+   "probes": [
+    0,
+    1,
+    2
+   ],
+   "stages": [
+    4,
+    6,
+    6
+   ],
+   "start": 1,
+   "target": [
+    1,
+    "regression",
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "alternatives": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "best": [
+    0,
+    2,
+    2
+   ],
+   "deployed": 0,
+   "first_excluded": false,
+   "first_required": true,
+   "joint_beats_local_retry": [
+    true,
+    true
+   ],
+   "joint_endpoint_uses": 1,
+   "joint_rank": 0,
+   "local_retry_ranks": [
+    2,
+    2
+   ],
+   "optimal": [
+    2
+   ],
+   "original": [
+    1,
+    "regression",
+    "1_0_0",
+    1,
+    0,
+    0
+   ],
+   "original_probe": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "paired": {
+    "bare": {
+     "best": [
+      0,
+      0,
+      0
+     ],
+     "first_excluded": false,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      0,
+      6,
+      7,
+      13,
+      14,
+      20
+     ],
+     "stages": [
+      1,
+      1,
+      1
+     ]
+    },
+    "cut": {
+     "best": [
+      0,
+      0,
+      0
+     ],
+     "first_excluded": false,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      0,
+      6,
+      7,
+      13,
+      14,
+      20
+     ],
+     "stages": [
+      1,
+      1,
+      1
+     ]
+    },
+    "mirror": {
+     "best": [
+      0,
+      0,
+      0
+     ],
+     "first_excluded": false,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18
+     ],
+     "stages": [
+      1,
+      0,
+      2
+     ]
+    },
+    "other_start": {
+     "best": [
+      0,
+      2,
+      2
+     ],
+     "first_excluded": false,
+     "first_required": true,
+     "joint": true,
+     "optimal": [
+      2
+     ],
+     "stages": [
+      1,
+      2,
+      2
+     ]
+    }
+   },
+   "probes": [
+    0,
+    1,
+    2
+   ],
+   "stages": [
+    1,
+    2,
+    2
+   ],
+   "start": 0,
+   "target": [
+    1,
+    "regression",
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "alternatives": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "best": [
+    0,
+    2,
+    2
+   ],
+   "deployed": 0,
+   "first_excluded": false,
+   "first_required": true,
+   "joint_beats_local_retry": [
+    true,
+    true
+   ],
+   "joint_endpoint_uses": 1,
+   "joint_rank": 0,
+   "local_retry_ranks": [
+    2,
+    2
+   ],
+   "optimal": [
+    2
+   ],
+   "original": [
+    1,
+    "regression",
+    "1_1_0",
+    1,
+    0,
+    0
+   ],
+   "original_probe": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "paired": {
+    "bare": {
+     "best": [
+      0,
+      0,
+      0
+     ],
+     "first_excluded": false,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      0,
+      6,
+      7,
+      13,
+      14,
+      20
+     ],
+     "stages": [
+      1,
+      1,
+      1
+     ]
+    },
+    "cut": {
+     "best": [
+      0,
+      0,
+      0
+     ],
+     "first_excluded": false,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      0,
+      6,
+      7,
+      13,
+      14,
+      20
+     ],
+     "stages": [
+      1,
+      1,
+      1
+     ]
+    },
+    "mirror": {
+     "best": [
+      2,
+      0,
+      1
+     ],
+     "first_excluded": true,
+     "first_required": false,
+     "joint": false,
+     "optimal": [
+      7,
+      13
+     ],
+     "stages": [
+      3,
+      2,
+      4
+     ]
+    },
+    "other_start": {
+     "best": [
+      0,
+      2,
+      2
+     ],
+     "first_excluded": false,
+     "first_required": true,
+     "joint": true,
+     "optimal": [
+      2
+     ],
+     "stages": [
+      1,
+      2,
+      2
+     ]
+    }
+   },
+   "probes": [
+    0,
+    1,
+    2
+   ],
+   "stages": [
+    1,
+    2,
+    2
+   ],
+   "start": 1,
+   "target": [
+    1,
+    "regression",
+    1,
+    1,
+    0
+   ]
+  }
+ ],
+ "challenge": {
+  "construct50": {
+   "mirror": {
+    "bare": {
+     "cases": 8,
+     "caught": 1,
+     "examples": {
+      "loss": [
+       0,
+       "gset",
+       "0_0_1",
+       3,
+       2,
+       2
+      ],
+      "tie": [
+       1,
+       "gset",
+       "1_1_1",
+       2,
+       1,
+       2
+      ],
+      "win": [
+       0,
+       "bicluster",
+       "0_0_1",
+       2,
+       3,
+       2
+      ]
+     },
+     "loss": 5,
+     "tie": 2,
+     "win": 1
+    },
+    "cut": {
+     "cases": 6,
+     "caught": 1,
+     "examples": {
+      "loss": [
+       1,
+       "bicluster",
+       "1_1_1",
+       0,
+       2,
+       1
+      ],
+      "tie": [
+       0,
+       "iris",
+       "0_0_1",
+       2,
+       3,
+       1
+      ],
+      "win": [
+       0,
+       "bicluster",
+       "0_0_1",
+       2,
+       3,
+       1
+      ]
+     },
+     "loss": 3,
+     "tie": 2,
+     "win": 1
+    },
+    "main": {
+     "cases": 3,
+     "caught": 0,
+     "examples": {
+      "tie": [
+       1,
+       "coverage",
+       "1_0_1",
+       1,
+       3,
+       0
+      ]
+     },
+     "loss": 0,
+     "tie": 3,
+     "win": 0
+    }
+   },
+   "native": {
+    "bare": {
+     "cases": 12,
+     "caught": 1,
+     "examples": {
+      "loss": [
+       0,
+       "bbob",
+       "0_0_0",
+       3,
+       1,
+       2
+      ],
+      "tie": [
+       0,
+       "bbob",
+       "0_0_0",
+       0,
+       0,
+       2
+      ],
+      "win": [
+       0,
+       "bicluster",
+       "0_0_0",
+       2,
+       3,
+       2
+      ]
+     },
+     "loss": 6,
+     "tie": 5,
+     "win": 1
+    },
+    "cut": {
+     "cases": 9,
+     "caught": 1,
+     "examples": {
+      "loss": [
+       1,
+       "bicluster",
+       "1_1_0",
+       0,
+       2,
+       1
+      ],
+      "tie": [
+       0,
+       "bbob",
+       "0_0_0",
+       0,
+       0,
+       1
+      ],
+      "win": [
+       0,
+       "bicluster",
+       "0_0_0",
+       2,
+       3,
+       1
+      ]
+     },
+     "loss": 3,
+     "tie": 5,
+     "win": 1
+    },
+    "main": {
+     "cases": 6,
+     "caught": 0,
+     "examples": {
+      "loss": [
+       1,
+       "iris",
+       "1_0_0",
+       0,
+       2,
+       0
+      ],
+      "tie": [
+       0,
+       "bbob",
+       "0_0_0",
+       0,
+       0,
+       0
+      ]
+     },
+     "loss": 1,
+     "tie": 5,
+     "win": 0
+    }
+   }
+  },
+  "option50": {
+   "mirror": {
+    "bare": {
+     "cases": 3,
+     "caught": 0,
+     "examples": {
+      "loss": [
+       1,
+       "packing",
+       "1_1_1",
+       1,
+       0,
+       2
+      ],
+      "tie": [
+       0,
+       "bicluster",
+       "0_0_1",
+       2,
+       3,
+       2
+      ]
+     },
+     "loss": 1,
+     "tie": 2,
+     "win": 0
+    },
+    "cut": {
+     "cases": 2,
+     "caught": 0,
+     "examples": {
+      "tie": [
+       0,
+       "communities",
+       "0_0_1",
+       0,
+       0,
+       1
+      ]
+     },
+     "loss": 0,
+     "tie": 2,
+     "win": 0
+    },
+    "main": {
+     "cases": 2,
+     "caught": 0,
+     "examples": {
+      "loss": [
+       1,
+       "communities",
+       "1_0_1",
+       0,
+       1,
+       0
+      ],
+      "tie": [
+       0,
+       "communities",
+       "0_1_1",
+       0,
+       2,
+       0
+      ]
+     },
+     "loss": 1,
+     "tie": 1,
+     "win": 0
+    }
+   },
+   "native": {
+    "bare": {
+     "cases": 5,
+     "caught": 0,
+     "examples": {
+      "loss": [
+       1,
+       "bbob",
+       "1_0_0",
+       2,
+       2,
+       2
+      ],
+      "tie": [
+       0,
+       "bicluster",
+       "0_0_0",
+       2,
+       3,
+       2
+      ]
+     },
+     "loss": 3,
+     "tie": 2,
+     "win": 0
+    },
+    "cut": {
+     "cases": 3,
+     "caught": 0,
+     "examples": {
+      "tie": [
+       0,
+       "bbob",
+       "0_0_0",
+       1,
+       0,
+       1
+      ]
+     },
+     "loss": 0,
+     "tie": 3,
+     "win": 0
+    },
+    "main": {
+     "cases": 8,
+     "caught": 3,
+     "examples": {
+      "loss": [
+       1,
+       "communities",
+       "1_0_0",
+       0,
+       1,
+       0
+      ],
+      "tie": [
+       0,
+       "bbob",
+       "0_0_0",
+       1,
+       0,
+       0
+      ],
+      "win": [
+       1,
+       "assignment",
+       "1_0_0",
+       2,
+       1,
+       0
+      ]
+     },
+     "loss": 3,
+     "tie": 1,
+     "win": 4
+    }
+   }
+  }
+ },
+ "distinct_targets": 2,
+ "timing": {
+  "bare": {
+   "counts": {
+    "excess": "-7/4",
+    "groups": 90,
+    "mean": "11/4",
+    "moved": 352,
+    "net": 1,
+    "restricted": 0,
+    "support": [
+     -71,
+     75
+    ],
+    "tail_ppm": 616435,
+    "triggered": 361,
+    "variable": 59
+   },
+   "physical": {
+    "excess": "-1/2",
+    "groups": 90,
+    "mean": "3/2",
+    "moved": 352,
+    "net": 1,
+    "restricted": 13,
+    "support": [
+     -70,
+     72
+    ],
+    "tail_ppm": 552632,
+    "triggered": 361,
+    "variable": 57
+   },
+   "physical_and_improved": {
+    "excess": "-121/36",
+    "groups": 90,
+    "mean": "157/36",
+    "moved": 352,
+    "net": 1,
+    "restricted": 53,
+    "support": [
+     -43,
+     52
+    ],
+    "tail_ppm": 726489,
+    "triggered": 361,
+    "variable": 48
+   }
+  },
+  "cut": {
+   "counts": {
+    "excess": "7/4",
+    "groups": 90,
+    "mean": "41/4",
+    "moved": 349,
+    "net": 12,
+    "restricted": 0,
+    "support": [
+     -55,
+     79
+    ],
+    "tail_ppm": 429836,
+    "triggered": 355,
+    "variable": 56
+   },
+   "physical": {
+    "excess": "14/9",
+    "groups": 90,
+    "mean": "94/9",
+    "moved": 349,
+    "net": 12,
+    "restricted": 12,
+    "support": [
+     -52,
+     78
+    ],
+    "tail_ppm": 439234,
+    "triggered": 355,
+    "variable": 55
+   },
+   "physical_and_improved": {
+    "excess": "-979/315",
+    "groups": 90,
+    "mean": "4759/315",
+    "moved": 349,
+    "net": 12,
+    "restricted": 53,
+    "support": [
+     -27,
+     58
+    ],
+    "tail_ppm": 731680,
+    "triggered": 355,
+    "variable": 47
+   }
+  },
+  "main": {
+   "counts": {
+    "excess": "-1/2",
+    "groups": 90,
+    "mean": "59/2",
+    "moved": 322,
+    "net": 29,
+    "restricted": 0,
+    "support": [
+     -41,
+     99
+    ],
+    "tail_ppm": 553304,
+    "triggered": 330,
+    "variable": 56
+   },
+   "physical": {
+    "excess": "-5/3",
+    "groups": 90,
+    "mean": "92/3",
+    "moved": 322,
+    "net": 29,
+    "restricted": 11,
+    "support": [
+     -35,
+     97
+    ],
+    "tail_ppm": 616469,
+    "triggered": 330,
+    "variable": 55
+   },
+   "physical_and_improved": {
+    "excess": "-97/20",
+    "groups": 90,
+    "mean": "677/20",
+    "moved": 322,
+    "net": 29,
+    "restricted": 59,
+    "support": [
+     -6,
+     73
+    ],
+    "tail_ppm": 819688,
+    "triggered": 330,
+    "variable": 39
+   }
+  }
+ },
+ "verified_rows": 9744
+}

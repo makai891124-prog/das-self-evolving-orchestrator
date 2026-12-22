@@ -1,0 +1,60 @@
+name: Challenge separate first and second purchase timing
+on:
+  push:
+    branches: [research/timing-v51]
+    paths:
+      - 'proofloop/renew51/*.py'
+      - '.github/workflows/renew-v51.yml'
+permissions:
+  contents: read
+jobs:
+  induction:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m proofloop.reserve51
+          python -B -m proofloop.review51 timing51
+          python -B -m proofloop.timing51.world "$RUNNER_TEMP/grid"
+          python -B -m proofloop.lookback51 "$RUNNER_TEMP/grid" --check
+          python -B -m proofloop.renew51.learn "$RUNNER_TEMP/grid"
+          python -B -m proofloop.renew51.challenge "$RUNNER_TEMP/grid"
+          python -B -m proofloop.renew51.blind seal
+          git diff --exit-code -- proofloop
+  prospective:
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [bits, bbob, cuts, iris, regression, wmodel, star, bicluster, coverage, packing, communities, maxflow, assignment, mst, gset]
+        panel: [0, 1]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Replay frozen policy and budget checks
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/py"
+          source "$RUNNER_TEMP/py/bin/activate"
+          python -m pip install networkx==3.4.2 numpy==2.2.6 scipy==1.15.3 scikit-learn==1.7.2 openpyxl==3.1.5 xlrd==2.0.2 z3-solver==4.13.4.0
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -m pip install --only-binary=:all: ioh==0.4.2
+          python -B -m proofloop.renew51.blind "${{ matrix.tag }}" "${{ matrix.panel }}"
