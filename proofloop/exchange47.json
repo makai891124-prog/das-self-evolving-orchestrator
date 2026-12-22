@@ -1,0 +1,8636 @@
+{
+ "panels": {
+  "bare_0_0": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      1,
+      0,
+      60
+     ],
+     "controls": {
+      "blind": {
+       "changed": 36,
+       "direct": [
+        1,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        61
+       ]
+      },
+      "first_only": {
+       "changed": 36,
+       "direct": [
+        1,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        61
+       ]
+      },
+      "imitate": {
+       "changed": 32,
+       "direct": [
+        1,
+        1,
+        59
+       ],
+       "vs_read": [
+        1,
+        0,
+        60
+       ]
+      },
+      "late": {
+       "changed": 25,
+       "direct": [
+        0,
+        1,
+        60
+       ],
+       "vs_read": [
+        2,
+        0,
+        59
+       ]
+      },
+      "old_binary": {
+       "changed": 23,
+       "direct": [
+        0,
+        1,
+        60
+       ],
+       "vs_read": [
+        2,
+        0,
+        59
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        61
+       ],
+       "vs_read": [
+        1,
+        0,
+        60
+       ]
+      },
+      "opposite": {
+       "changed": 61,
+       "direct": [
+        1,
+        1,
+        59
+       ],
+       "vs_read": [
+        1,
+        0,
+        60
+       ]
+      },
+      "prior": {
+       "changed": 29,
+       "direct": [
+        1,
+        1,
+        59
+       ],
+       "vs_read": [
+        2,
+        1,
+        58
+       ]
+      },
+      "refit": {
+       "changed": 24,
+       "direct": [
+        0,
+        1,
+        60
+       ],
+       "vs_read": [
+        2,
+        0,
+        59
+       ]
+      },
+      "second_only": {
+       "changed": 44,
+       "direct": [
+        0,
+        0,
+        61
+       ],
+       "vs_read": [
+        1,
+        0,
+        60
+       ]
+      },
+      "withdraw": {
+       "changed": 61,
+       "direct": [
+        3,
+        2,
+        56
+       ],
+       "vs_read": [
+        2,
+        2,
+        57
+       ]
+      }
+     },
+     "late": 36,
+     "late_vs_read": [
+      2,
+      0,
+      59
+     ],
+     "paid": 61,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 1327104,
+       "expected": "1",
+       "mobile_rows": 5,
+       "observed": 1,
+       "p": 1.0,
+       "strata": 43,
+       "support": [
+        1,
+        1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "1/3",
+       "arrangements": 144,
+       "expected": "2/3",
+       "mobile_rows": 14,
+       "observed": 1,
+       "p": 0.666666667,
+       "strata": 43,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "2/3",
+       "arrangements": 1327104,
+       "expected": "1/3",
+       "mobile_rows": 18,
+       "observed": 1,
+       "p": 0.333333333,
+       "strata": 43,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "1/3",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "1/2",
+       "arrangements": 55296,
+       "expected": "1/2",
+       "mobile_rows": 14,
+       "observed": 1,
+       "p": 0.5,
+       "strata": 43,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "1/3",
+       "arrangements": 36,
+       "expected": "2/3",
+       "mobile_rows": 10,
+       "observed": 1,
+       "p": 0.666666667,
+       "strata": 46,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      }
+     },
+     "total": 192
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      56
+     ],
+     "controls": {
+      "blind": {
+       "changed": 33,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "first_only": {
+       "changed": 33,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "imitate": {
+       "changed": 31,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "late": {
+       "changed": 25,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "old_binary": {
+       "changed": 27,
+       "direct": [
+        0,
+        1,
+        57
+       ],
+       "vs_read": [
+        0,
+        1,
+        57
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "opposite": {
+       "changed": 58,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "prior": {
+       "changed": 33,
+       "direct": [
+        2,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        3,
+        55
+       ]
+      },
+      "refit": {
+       "changed": 30,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "second_only": {
+       "changed": 43,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "withdraw": {
+       "changed": 58,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      }
+     },
+     "late": 33,
+     "late_vs_read": [
+      0,
+      2,
+      56
+     ],
+     "paid": 58,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 10616832,
+       "expected": "-2",
+       "mobile_rows": 10,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 6912,
+       "expected": "-3/2",
+       "mobile_rows": 25,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 10616832,
+       "expected": "-3/2",
+       "mobile_rows": 23,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 32768,
+       "expected": "-3/2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 1728,
+       "expected": "-2",
+       "mobile_rows": 21,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 43,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     1,
+     2,
+     116
+    ],
+    "controls": {
+     "blind": {
+      "changed": 69,
+      "direct": [
+       1,
+       2,
+       116
+      ],
+      "vs_read": [
+       0,
+       0,
+       119
+      ]
+     },
+     "first_only": {
+      "changed": 69,
+      "direct": [
+       1,
+       2,
+       116
+      ],
+      "vs_read": [
+       0,
+       0,
+       119
+      ]
+     },
+     "imitate": {
+      "changed": 63,
+      "direct": [
+       1,
+       1,
+       117
+      ],
+      "vs_read": [
+       1,
+       2,
+       116
+      ]
+     },
+     "late": {
+      "changed": 50,
+      "direct": [
+       0,
+       1,
+       118
+      ],
+      "vs_read": [
+       2,
+       2,
+       115
+      ]
+     },
+     "old_binary": {
+      "changed": 50,
+      "direct": [
+       0,
+       2,
+       117
+      ],
+      "vs_read": [
+       2,
+       1,
+       116
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       119
+      ],
+      "vs_read": [
+       1,
+       2,
+       116
+      ]
+     },
+     "opposite": {
+      "changed": 119,
+      "direct": [
+       1,
+       3,
+       115
+      ],
+      "vs_read": [
+       1,
+       0,
+       118
+      ]
+     },
+     "prior": {
+      "changed": 62,
+      "direct": [
+       3,
+       2,
+       114
+      ],
+      "vs_read": [
+       2,
+       4,
+       113
+      ]
+     },
+     "refit": {
+      "changed": 54,
+      "direct": [
+       0,
+       1,
+       118
+      ],
+      "vs_read": [
+       2,
+       2,
+       115
+      ]
+     },
+     "second_only": {
+      "changed": 87,
+      "direct": [
+       0,
+       2,
+       117
+      ],
+      "vs_read": [
+       1,
+       0,
+       118
+      ]
+     },
+     "withdraw": {
+      "changed": 119,
+      "direct": [
+       3,
+       4,
+       112
+      ],
+      "vs_read": [
+       2,
+       2,
+       115
+      ]
+     }
+    },
+    "late": 69,
+    "late_vs_read": [
+     2,
+     2,
+     115
+    ],
+    "paid": 119,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 14089640214528,
+      "expected": "-1",
+      "mobile_rows": 15,
+      "observed": -1,
+      "p": 1.0,
+      "strata": 81,
+      "support": [
+       -1,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "-1/6",
+      "arrangements": 995328,
+      "expected": "-5/6",
+      "mobile_rows": 39,
+      "observed": -1,
+      "p": 0.833333333,
+      "strata": 81,
+      "support": [
+       -2,
+       0
+      ],
+      "tail": "5/6",
+      "variable_strata": 2
+     },
+     "response": {
+      "advantage": "1/6",
+      "arrangements": 14089640214528,
+      "expected": "-7/6",
+      "mobile_rows": 41,
+      "observed": -1,
+      "p": 0.666666667,
+      "strata": 81,
+      "support": [
+       -2,
+       0
+      ],
+      "tail": "2/3",
+      "variable_strata": 2
+     },
+     "response_quota": {
+      "advantage": "0",
+      "arrangements": 1811939328,
+      "expected": "-1",
+      "mobile_rows": 31,
+      "observed": -1,
+      "p": 0.75,
+      "strata": 81,
+      "support": [
+       -2,
+       0
+      ],
+      "tail": "3/4",
+      "variable_strata": 2
+     },
+     "within_old_bit": {
+      "advantage": "1/3",
+      "arrangements": 62208,
+      "expected": "-4/3",
+      "mobile_rows": 31,
+      "observed": -1,
+      "p": 0.666666667,
+      "strata": 89,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     }
+    },
+    "total": 384
+   }
+  },
+  "bare_0_1": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      0,
+      60
+     ],
+     "controls": {
+      "blind": {
+       "changed": 39,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "first_only": {
+       "changed": 39,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "imitate": {
+       "changed": 24,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "late": {
+       "changed": 21,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "old_binary": {
+       "changed": 24,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "opposite": {
+       "changed": 60,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "prior": {
+       "changed": 26,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "refit": {
+       "changed": 34,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "second_only": {
+       "changed": 43,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "withdraw": {
+       "changed": 60,
+       "direct": [
+        2,
+        1,
+        57
+       ],
+       "vs_read": [
+        1,
+        2,
+        57
+       ]
+      }
+     },
+     "late": 39,
+     "late_vs_read": [
+      0,
+      0,
+      60
+     ],
+     "paid": 60,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 11943936,
+       "expected": "0",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 864,
+       "expected": "0",
+       "mobile_rows": 19,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 11943936,
+       "expected": "0",
+       "mobile_rows": 25,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 18432,
+       "expected": "0",
+       "mobile_rows": 17,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 864,
+       "expected": "0",
+       "mobile_rows": 19,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 41,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      58
+     ],
+     "controls": {
+      "blind": {
+       "changed": 38,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "first_only": {
+       "changed": 38,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "imitate": {
+       "changed": 28,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        0,
+        1,
+        59
+       ]
+      },
+      "late": {
+       "changed": 22,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        2,
+        58
+       ]
+      },
+      "old_binary": {
+       "changed": 28,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        0,
+        1,
+        59
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        2,
+        58
+       ]
+      },
+      "opposite": {
+       "changed": 60,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "prior": {
+       "changed": 31,
+       "direct": [
+        1,
+        1,
+        58
+       ],
+       "vs_read": [
+        0,
+        3,
+        57
+       ]
+      },
+      "refit": {
+       "changed": 32,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "second_only": {
+       "changed": 41,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "withdraw": {
+       "changed": 60,
+       "direct": [
+        2,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        2,
+        58
+       ]
+      }
+     },
+     "late": 38,
+     "late_vs_read": [
+      0,
+      2,
+      58
+     ],
+     "paid": 60,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 31850496,
+       "expected": "-2",
+       "mobile_rows": 8,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 2592,
+       "expected": "-3/2",
+       "mobile_rows": 22,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 31850496,
+       "expected": "-3/2",
+       "mobile_rows": 22,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 393216,
+       "expected": "-3/2",
+       "mobile_rows": 18,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "-1/2",
+       "arrangements": 432,
+       "expected": "-3/2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 44,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      }
+     },
+     "total": 192
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     0,
+     2,
+     118
+    ],
+    "controls": {
+     "blind": {
+      "changed": 77,
+      "direct": [
+       0,
+       2,
+       118
+      ],
+      "vs_read": [
+       0,
+       0,
+       120
+      ]
+     },
+     "first_only": {
+      "changed": 77,
+      "direct": [
+       0,
+       2,
+       118
+      ],
+      "vs_read": [
+       0,
+       0,
+       120
+      ]
+     },
+     "imitate": {
+      "changed": 52,
+      "direct": [
+       0,
+       1,
+       119
+      ],
+      "vs_read": [
+       0,
+       1,
+       119
+      ]
+     },
+     "late": {
+      "changed": 43,
+      "direct": [
+       0,
+       0,
+       120
+      ],
+      "vs_read": [
+       0,
+       2,
+       118
+      ]
+     },
+     "old_binary": {
+      "changed": 52,
+      "direct": [
+       0,
+       1,
+       119
+      ],
+      "vs_read": [
+       0,
+       1,
+       119
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       120
+      ],
+      "vs_read": [
+       0,
+       2,
+       118
+      ]
+     },
+     "opposite": {
+      "changed": 120,
+      "direct": [
+       0,
+       2,
+       118
+      ],
+      "vs_read": [
+       0,
+       0,
+       120
+      ]
+     },
+     "prior": {
+      "changed": 57,
+      "direct": [
+       1,
+       1,
+       118
+      ],
+      "vs_read": [
+       0,
+       3,
+       117
+      ]
+     },
+     "refit": {
+      "changed": 66,
+      "direct": [
+       0,
+       2,
+       118
+      ],
+      "vs_read": [
+       0,
+       0,
+       120
+      ]
+     },
+     "second_only": {
+      "changed": 84,
+      "direct": [
+       0,
+       2,
+       118
+      ],
+      "vs_read": [
+       0,
+       0,
+       120
+      ]
+     },
+     "withdraw": {
+      "changed": 120,
+      "direct": [
+       4,
+       3,
+       113
+      ],
+      "vs_read": [
+       1,
+       4,
+       115
+      ]
+     }
+    },
+    "late": 77,
+    "late_vs_read": [
+     0,
+     2,
+     118
+    ],
+    "paid": 120,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 380420285792256,
+      "expected": "-2",
+      "mobile_rows": 16,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 79,
+      "support": [
+       -2,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "-1/2",
+      "arrangements": 2239488,
+      "expected": "-3/2",
+      "mobile_rows": 41,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 79,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "-1/2",
+      "arrangements": 380420285792256,
+      "expected": "-3/2",
+      "mobile_rows": 47,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 79,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "response_quota": {
+      "advantage": "-1/2",
+      "arrangements": 7247757312,
+      "expected": "-3/2",
+      "mobile_rows": 35,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 79,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "-1/2",
+      "arrangements": 373248,
+      "expected": "-3/2",
+      "mobile_rows": 36,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 85,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     }
+    },
+    "total": 384
+   }
+  },
+  "bare_1_0": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      1,
+      0,
+      56
+     ],
+     "controls": {
+      "blind": {
+       "changed": 32,
+       "direct": [
+        1,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "first_only": {
+       "changed": 32,
+       "direct": [
+        1,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "imitate": {
+       "changed": 30,
+       "direct": [
+        1,
+        1,
+        55
+       ],
+       "vs_read": [
+        1,
+        0,
+        56
+       ]
+      },
+      "late": {
+       "changed": 25,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        2,
+        0,
+        55
+       ]
+      },
+      "old_binary": {
+       "changed": 21,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        2,
+        0,
+        55
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        57
+       ],
+       "vs_read": [
+        1,
+        0,
+        56
+       ]
+      },
+      "opposite": {
+       "changed": 57,
+       "direct": [
+        1,
+        1,
+        55
+       ],
+       "vs_read": [
+        1,
+        0,
+        56
+       ]
+      },
+      "prior": {
+       "changed": 27,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        2,
+        0,
+        55
+       ]
+      },
+      "refit": {
+       "changed": 25,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        2,
+        0,
+        55
+       ]
+      },
+      "second_only": {
+       "changed": 40,
+       "direct": [
+        0,
+        0,
+        57
+       ],
+       "vs_read": [
+        1,
+        0,
+        56
+       ]
+      },
+      "withdraw": {
+       "changed": 57,
+       "direct": [
+        3,
+        2,
+        52
+       ],
+       "vs_read": [
+        2,
+        2,
+        53
+       ]
+      }
+     },
+     "late": 32,
+     "late_vs_read": [
+      2,
+      0,
+      55
+     ],
+     "paid": 57,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 663552,
+       "expected": "1",
+       "mobile_rows": 5,
+       "observed": 1,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        1,
+        1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "1/3",
+       "arrangements": 36,
+       "expected": "2/3",
+       "mobile_rows": 10,
+       "observed": 1,
+       "p": 0.666666667,
+       "strata": 40,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "2/3",
+       "arrangements": 663552,
+       "expected": "1/3",
+       "mobile_rows": 14,
+       "observed": 1,
+       "p": 0.333333333,
+       "strata": 40,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "1/3",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "1/2",
+       "arrangements": 27648,
+       "expected": "1/2",
+       "mobile_rows": 10,
+       "observed": 1,
+       "p": 0.5,
+       "strata": 40,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "1/3",
+       "arrangements": 18,
+       "expected": "2/3",
+       "mobile_rows": 8,
+       "observed": 1,
+       "p": 0.666666667,
+       "strata": 42,
+       "support": [
+        0,
+        1
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      }
+     },
+     "total": 176
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      54
+     ],
+     "controls": {
+      "blind": {
+       "changed": 32,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "first_only": {
+       "changed": 32,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "imitate": {
+       "changed": 30,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      },
+      "late": {
+       "changed": 24,
+       "direct": [
+        1,
+        0,
+        55
+       ],
+       "vs_read": [
+        0,
+        3,
+        53
+       ]
+      },
+      "old_binary": {
+       "changed": 28,
+       "direct": [
+        1,
+        1,
+        54
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      },
+      "opposite": {
+       "changed": 56,
+       "direct": [
+        1,
+        2,
+        53
+       ],
+       "vs_read": [
+        0,
+        1,
+        55
+       ]
+      },
+      "prior": {
+       "changed": 33,
+       "direct": [
+        4,
+        2,
+        50
+       ],
+       "vs_read": [
+        1,
+        5,
+        50
+       ]
+      },
+      "refit": {
+       "changed": 26,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      },
+      "second_only": {
+       "changed": 43,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "withdraw": {
+       "changed": 56,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      }
+     },
+     "late": 32,
+     "late_vs_read": [
+      0,
+      3,
+      53
+     ],
+     "paid": 56,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 5308416,
+       "expected": "-2",
+       "mobile_rows": 9,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 1728,
+       "expected": "-3/2",
+       "mobile_rows": 21,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 5308416,
+       "expected": "-3/2",
+       "mobile_rows": 20,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 32768,
+       "expected": "-3/2",
+       "mobile_rows": 15,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 864,
+       "expected": "-2",
+       "mobile_rows": 19,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 42,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     1,
+     2,
+     110
+    ],
+    "controls": {
+     "blind": {
+      "changed": 64,
+      "direct": [
+       1,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       113
+      ]
+     },
+     "first_only": {
+      "changed": 64,
+      "direct": [
+       1,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       113
+      ]
+     },
+     "imitate": {
+      "changed": 60,
+      "direct": [
+       1,
+       1,
+       111
+      ],
+      "vs_read": [
+       1,
+       2,
+       110
+      ]
+     },
+     "late": {
+      "changed": 49,
+      "direct": [
+       1,
+       1,
+       111
+      ],
+      "vs_read": [
+       2,
+       3,
+       108
+      ]
+     },
+     "old_binary": {
+      "changed": 49,
+      "direct": [
+       1,
+       2,
+       110
+      ],
+      "vs_read": [
+       2,
+       2,
+       109
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       113
+      ],
+      "vs_read": [
+       1,
+       2,
+       110
+      ]
+     },
+     "opposite": {
+      "changed": 113,
+      "direct": [
+       2,
+       3,
+       108
+      ],
+      "vs_read": [
+       1,
+       1,
+       111
+      ]
+     },
+     "prior": {
+      "changed": 60,
+      "direct": [
+       4,
+       3,
+       106
+      ],
+      "vs_read": [
+       3,
+       5,
+       105
+      ]
+     },
+     "refit": {
+      "changed": 51,
+      "direct": [
+       0,
+       1,
+       112
+      ],
+      "vs_read": [
+       2,
+       2,
+       109
+      ]
+     },
+     "second_only": {
+      "changed": 83,
+      "direct": [
+       0,
+       2,
+       111
+      ],
+      "vs_read": [
+       1,
+       0,
+       112
+      ]
+     },
+     "withdraw": {
+      "changed": 113,
+      "direct": [
+       3,
+       4,
+       106
+      ],
+      "vs_read": [
+       2,
+       2,
+       109
+      ]
+     }
+    },
+    "late": 64,
+    "late_vs_read": [
+     2,
+     3,
+     108
+    ],
+    "paid": 113,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 3522410053632,
+      "expected": "-1",
+      "mobile_rows": 14,
+      "observed": -1,
+      "p": 1.0,
+      "strata": 77,
+      "support": [
+       -1,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "-1/6",
+      "arrangements": 62208,
+      "expected": "-5/6",
+      "mobile_rows": 31,
+      "observed": -1,
+      "p": 0.833333333,
+      "strata": 77,
+      "support": [
+       -2,
+       0
+      ],
+      "tail": "5/6",
+      "variable_strata": 2
+     },
+     "response": {
+      "advantage": "1/6",
+      "arrangements": 3522410053632,
+      "expected": "-7/6",
+      "mobile_rows": 34,
+      "observed": -1,
+      "p": 0.666666667,
+      "strata": 77,
+      "support": [
+       -2,
+       0
+      ],
+      "tail": "2/3",
+      "variable_strata": 2
+     },
+     "response_quota": {
+      "advantage": "0",
+      "arrangements": 905969664,
+      "expected": "-1",
+      "mobile_rows": 25,
+      "observed": -1,
+      "p": 0.75,
+      "strata": 77,
+      "support": [
+       -2,
+       0
+      ],
+      "tail": "3/4",
+      "variable_strata": 2
+     },
+     "within_old_bit": {
+      "advantage": "1/3",
+      "arrangements": 15552,
+      "expected": "-4/3",
+      "mobile_rows": 27,
+      "observed": -1,
+      "p": 0.666666667,
+      "strata": 84,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     }
+    },
+    "total": 352
+   }
+  },
+  "bare_1_1": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      0,
+      56
+     ],
+     "controls": {
+      "blind": {
+       "changed": 38,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "first_only": {
+       "changed": 38,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "imitate": {
+       "changed": 21,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "late": {
+       "changed": 18,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "old_binary": {
+       "changed": 20,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "opposite": {
+       "changed": 56,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "prior": {
+       "changed": 22,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "refit": {
+       "changed": 30,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "second_only": {
+       "changed": 40,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "withdraw": {
+       "changed": 56,
+       "direct": [
+        2,
+        1,
+        53
+       ],
+       "vs_read": [
+        1,
+        2,
+        53
+       ]
+      }
+     },
+     "late": 38,
+     "late_vs_read": [
+      0,
+      0,
+      56
+     ],
+     "paid": 56,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 3981312,
+       "expected": "0",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 864,
+       "expected": "0",
+       "mobile_rows": 19,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 3981312,
+       "expected": "0",
+       "mobile_rows": 24,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 9216,
+       "expected": "0",
+       "mobile_rows": 17,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 864,
+       "expected": "0",
+       "mobile_rows": 19,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      54
+     ],
+     "controls": {
+      "blind": {
+       "changed": 35,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "first_only": {
+       "changed": 35,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "imitate": {
+       "changed": 26,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        1,
+        55
+       ]
+      },
+      "late": {
+       "changed": 21,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      },
+      "old_binary": {
+       "changed": 26,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        1,
+        55
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      },
+      "opposite": {
+       "changed": 56,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "prior": {
+       "changed": 28,
+       "direct": [
+        1,
+        2,
+        53
+       ],
+       "vs_read": [
+        1,
+        3,
+        52
+       ]
+      },
+      "refit": {
+       "changed": 30,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "second_only": {
+       "changed": 42,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "withdraw": {
+       "changed": 56,
+       "direct": [
+        2,
+        2,
+        52
+       ],
+       "vs_read": [
+        0,
+        2,
+        54
+       ]
+      }
+     },
+     "late": 35,
+     "late_vs_read": [
+      0,
+      2,
+      54
+     ],
+     "paid": 56,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 11943936,
+       "expected": "-2",
+       "mobile_rows": 7,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 1944,
+       "expected": "-3/2",
+       "mobile_rows": 21,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 11943936,
+       "expected": "-3/2",
+       "mobile_rows": 20,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 294912,
+       "expected": "-3/2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "-1/2",
+       "arrangements": 432,
+       "expected": "-3/2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 41,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      }
+     },
+     "total": 176
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     0,
+     2,
+     110
+    ],
+    "controls": {
+     "blind": {
+      "changed": 73,
+      "direct": [
+       0,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       112
+      ]
+     },
+     "first_only": {
+      "changed": 73,
+      "direct": [
+       0,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       112
+      ]
+     },
+     "imitate": {
+      "changed": 47,
+      "direct": [
+       0,
+       1,
+       111
+      ],
+      "vs_read": [
+       0,
+       1,
+       111
+      ]
+     },
+     "late": {
+      "changed": 39,
+      "direct": [
+       0,
+       0,
+       112
+      ],
+      "vs_read": [
+       0,
+       2,
+       110
+      ]
+     },
+     "old_binary": {
+      "changed": 46,
+      "direct": [
+       0,
+       1,
+       111
+      ],
+      "vs_read": [
+       0,
+       1,
+       111
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       112
+      ],
+      "vs_read": [
+       0,
+       2,
+       110
+      ]
+     },
+     "opposite": {
+      "changed": 112,
+      "direct": [
+       0,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       112
+      ]
+     },
+     "prior": {
+      "changed": 50,
+      "direct": [
+       1,
+       2,
+       109
+      ],
+      "vs_read": [
+       1,
+       3,
+       108
+      ]
+     },
+     "refit": {
+      "changed": 60,
+      "direct": [
+       0,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       112
+      ]
+     },
+     "second_only": {
+      "changed": 82,
+      "direct": [
+       0,
+       2,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       112
+      ]
+     },
+     "withdraw": {
+      "changed": 112,
+      "direct": [
+       4,
+       3,
+       105
+      ],
+      "vs_read": [
+       1,
+       4,
+       107
+      ]
+     }
+    },
+    "late": 73,
+    "late_vs_read": [
+     0,
+     2,
+     110
+    ],
+    "paid": 112,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 47552535724032,
+      "expected": "-2",
+      "mobile_rows": 15,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 74,
+      "support": [
+       -2,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "-1/2",
+      "arrangements": 1679616,
+      "expected": "-3/2",
+      "mobile_rows": 40,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 74,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "-1/2",
+      "arrangements": 47552535724032,
+      "expected": "-3/2",
+      "mobile_rows": 44,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 74,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "response_quota": {
+      "advantage": "-1/2",
+      "arrangements": 2717908992,
+      "expected": "-3/2",
+      "mobile_rows": 34,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 74,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "-1/2",
+      "arrangements": 373248,
+      "expected": "-3/2",
+      "mobile_rows": 36,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 79,
+      "support": [
+       -2,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     }
+    },
+    "total": 352
+   }
+  },
+  "cut_0_0": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      1,
+      59
+     ],
+     "controls": {
+      "blind": {
+       "changed": 38,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "first_only": {
+       "changed": 38,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "imitate": {
+       "changed": 31,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        1,
+        1,
+        58
+       ]
+      },
+      "late": {
+       "changed": 22,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        1,
+        1,
+        58
+       ]
+      },
+      "old_binary": {
+       "changed": 21,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        1,
+        1,
+        58
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        60
+       ],
+       "vs_read": [
+        0,
+        1,
+        59
+       ]
+      },
+      "opposite": {
+       "changed": 60,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        1,
+        0,
+        59
+       ]
+      },
+      "prior": {
+       "changed": 26,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        1,
+        1,
+        58
+       ]
+      },
+      "refit": {
+       "changed": 22,
+       "direct": [
+        0,
+        2,
+        58
+       ],
+       "vs_read": [
+        1,
+        0,
+        59
+       ]
+      },
+      "second_only": {
+       "changed": 44,
+       "direct": [
+        0,
+        1,
+        59
+       ],
+       "vs_read": [
+        0,
+        0,
+        60
+       ]
+      },
+      "withdraw": {
+       "changed": 60,
+       "direct": [
+        3,
+        2,
+        55
+       ],
+       "vs_read": [
+        1,
+        3,
+        56
+       ]
+      }
+     },
+     "late": 38,
+     "late_vs_read": [
+      1,
+      1,
+      58
+     ],
+     "paid": 60,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 95551488,
+       "expected": "-1",
+       "mobile_rows": 9,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -1,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 288,
+       "expected": "-1/2",
+       "mobile_rows": 16,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 95551488,
+       "expected": "-1/2",
+       "mobile_rows": 25,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 41472,
+       "expected": "-1/2",
+       "mobile_rows": 14,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "-1/2",
+       "arrangements": 144,
+       "expected": "-1/2",
+       "mobile_rows": 14,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      }
+     },
+     "total": 192
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      56
+     ],
+     "controls": {
+      "blind": {
+       "changed": 37,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "first_only": {
+       "changed": 37,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "imitate": {
+       "changed": 33,
+       "direct": [
+        0,
+        1,
+        57
+       ],
+       "vs_read": [
+        0,
+        1,
+        57
+       ]
+      },
+      "late": {
+       "changed": 21,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "old_binary": {
+       "changed": 25,
+       "direct": [
+        0,
+        1,
+        57
+       ],
+       "vs_read": [
+        0,
+        1,
+        57
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "opposite": {
+       "changed": 58,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "prior": {
+       "changed": 31,
+       "direct": [
+        2,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        4,
+        54
+       ]
+      },
+      "refit": {
+       "changed": 28,
+       "direct": [
+        0,
+        0,
+        58
+       ],
+       "vs_read": [
+        0,
+        2,
+        56
+       ]
+      },
+      "second_only": {
+       "changed": 40,
+       "direct": [
+        0,
+        2,
+        56
+       ],
+       "vs_read": [
+        0,
+        0,
+        58
+       ]
+      },
+      "withdraw": {
+       "changed": 58,
+       "direct": [
+        3,
+        3,
+        52
+       ],
+       "vs_read": [
+        1,
+        3,
+        54
+       ]
+      }
+     },
+     "late": 37,
+     "late_vs_read": [
+      0,
+      2,
+      56
+     ],
+     "paid": 58,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 5971968,
+       "expected": "-2",
+       "mobile_rows": 9,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 3888,
+       "expected": "-3/2",
+       "mobile_rows": 23,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 5971968,
+       "expected": "-3/2",
+       "mobile_rows": 20,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 32768,
+       "expected": "-3/2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 576,
+       "expected": "-2",
+       "mobile_rows": 18,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 46,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     0,
+     3,
+     115
+    ],
+    "controls": {
+     "blind": {
+      "changed": 75,
+      "direct": [
+       0,
+       3,
+       115
+      ],
+      "vs_read": [
+       0,
+       0,
+       118
+      ]
+     },
+     "first_only": {
+      "changed": 75,
+      "direct": [
+       0,
+       3,
+       115
+      ],
+      "vs_read": [
+       0,
+       0,
+       118
+      ]
+     },
+     "imitate": {
+      "changed": 64,
+      "direct": [
+       0,
+       2,
+       116
+      ],
+      "vs_read": [
+       1,
+       2,
+       115
+      ]
+     },
+     "late": {
+      "changed": 43,
+      "direct": [
+       0,
+       1,
+       117
+      ],
+      "vs_read": [
+       1,
+       3,
+       114
+      ]
+     },
+     "old_binary": {
+      "changed": 46,
+      "direct": [
+       0,
+       2,
+       116
+      ],
+      "vs_read": [
+       1,
+       2,
+       115
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       118
+      ],
+      "vs_read": [
+       0,
+       3,
+       115
+      ]
+     },
+     "opposite": {
+      "changed": 118,
+      "direct": [
+       0,
+       4,
+       114
+      ],
+      "vs_read": [
+       1,
+       0,
+       117
+      ]
+     },
+     "prior": {
+      "changed": 57,
+      "direct": [
+       2,
+       2,
+       114
+      ],
+      "vs_read": [
+       1,
+       5,
+       112
+      ]
+     },
+     "refit": {
+      "changed": 50,
+      "direct": [
+       0,
+       2,
+       116
+      ],
+      "vs_read": [
+       1,
+       2,
+       115
+      ]
+     },
+     "second_only": {
+      "changed": 84,
+      "direct": [
+       0,
+       3,
+       115
+      ],
+      "vs_read": [
+       0,
+       0,
+       118
+      ]
+     },
+     "withdraw": {
+      "changed": 118,
+      "direct": [
+       6,
+       5,
+       107
+      ],
+      "vs_read": [
+       2,
+       6,
+       110
+      ]
+     }
+    },
+    "late": 75,
+    "late_vs_read": [
+     1,
+     3,
+     114
+    ],
+    "paid": 118,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 570630428688384,
+      "expected": "-3",
+      "mobile_rows": 18,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 78,
+      "support": [
+       -3,
+       -3
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "-1",
+      "arrangements": 1119744,
+      "expected": "-2",
+      "mobile_rows": 39,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 78,
+      "support": [
+       -3,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 2
+     },
+     "response": {
+      "advantage": "-1",
+      "arrangements": 570630428688384,
+      "expected": "-2",
+      "mobile_rows": 45,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 78,
+      "support": [
+       -3,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 2
+     },
+     "response_quota": {
+      "advantage": "-1",
+      "arrangements": 1358954496,
+      "expected": "-2",
+      "mobile_rows": 31,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 78,
+      "support": [
+       -3,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 2
+     },
+     "within_old_bit": {
+      "advantage": "-1/2",
+      "arrangements": 82944,
+      "expected": "-5/2",
+      "mobile_rows": 32,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 86,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     }
+    },
+    "total": 384
+   }
+  },
+  "cut_0_1": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      1,
+      1,
+      55
+     ],
+     "controls": {
+      "blind": {
+       "changed": 40,
+       "direct": [
+        1,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "first_only": {
+       "changed": 40,
+       "direct": [
+        1,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "imitate": {
+       "changed": 24,
+       "direct": [
+        1,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        1,
+        56
+       ]
+      },
+      "late": {
+       "changed": 17,
+       "direct": [
+        0,
+        0,
+        57
+       ],
+       "vs_read": [
+        1,
+        1,
+        55
+       ]
+      },
+      "old_binary": {
+       "changed": 23,
+       "direct": [
+        1,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        1,
+        56
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        57
+       ],
+       "vs_read": [
+        1,
+        1,
+        55
+       ]
+      },
+      "opposite": {
+       "changed": 57,
+       "direct": [
+        1,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "prior": {
+       "changed": 25,
+       "direct": [
+        2,
+        0,
+        55
+       ],
+       "vs_read": [
+        0,
+        2,
+        55
+       ]
+      },
+      "refit": {
+       "changed": 31,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        1,
+        0,
+        56
+       ]
+      },
+      "second_only": {
+       "changed": 46,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        1,
+        0,
+        56
+       ]
+      },
+      "withdraw": {
+       "changed": 57,
+       "direct": [
+        3,
+        1,
+        53
+       ],
+       "vs_read": [
+        0,
+        2,
+        55
+       ]
+      }
+     },
+     "late": 40,
+     "late_vs_read": [
+      1,
+      1,
+      55
+     ],
+     "paid": 57,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 1327104,
+       "expected": "0",
+       "mobile_rows": 6,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "1/2",
+       "arrangements": 32,
+       "expected": "-1/2",
+       "mobile_rows": 10,
+       "observed": 0,
+       "p": 0.5,
+       "strata": 39,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "1/2",
+       "arrangements": 1327104,
+       "expected": "-1/2",
+       "mobile_rows": 15,
+       "observed": 0,
+       "p": 0.5,
+       "strata": 39,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "1/2",
+       "arrangements": 18432,
+       "expected": "-1/2",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 0.5,
+       "strata": 39,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 16,
+       "expected": "0",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 41,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      55
+     ],
+     "controls": {
+      "blind": {
+       "changed": 31,
+       "direct": [
+        0,
+        2,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "first_only": {
+       "changed": 31,
+       "direct": [
+        0,
+        2,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "imitate": {
+       "changed": 30,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        0,
+        1,
+        56
+       ]
+      },
+      "late": {
+       "changed": 26,
+       "direct": [
+        1,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        3,
+        54
+       ]
+      },
+      "old_binary": {
+       "changed": 29,
+       "direct": [
+        0,
+        1,
+        56
+       ],
+       "vs_read": [
+        0,
+        1,
+        56
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        57
+       ],
+       "vs_read": [
+        0,
+        2,
+        55
+       ]
+      },
+      "opposite": {
+       "changed": 57,
+       "direct": [
+        1,
+        2,
+        54
+       ],
+       "vs_read": [
+        0,
+        1,
+        56
+       ]
+      },
+      "prior": {
+       "changed": 33,
+       "direct": [
+        0,
+        2,
+        55
+       ],
+       "vs_read": [
+        1,
+        2,
+        54
+       ]
+      },
+      "refit": {
+       "changed": 28,
+       "direct": [
+        1,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        2,
+        55
+       ]
+      },
+      "second_only": {
+       "changed": 37,
+       "direct": [
+        0,
+        2,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        57
+       ]
+      },
+      "withdraw": {
+       "changed": 57,
+       "direct": [
+        2,
+        2,
+        53
+       ],
+       "vs_read": [
+        0,
+        2,
+        55
+       ]
+      }
+     },
+     "late": 31,
+     "late_vs_read": [
+      0,
+      3,
+      54
+     ],
+     "paid": 57,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 15925248,
+       "expected": "-2",
+       "mobile_rows": 8,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 5184,
+       "expected": "-2",
+       "mobile_rows": 23,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 15925248,
+       "expected": "-2",
+       "mobile_rows": 20,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 393216,
+       "expected": "-2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 38,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 288,
+       "expected": "-2",
+       "mobile_rows": 15,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 43,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     1,
+     3,
+     110
+    ],
+    "controls": {
+     "blind": {
+      "changed": 71,
+      "direct": [
+       1,
+       3,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       114
+      ]
+     },
+     "first_only": {
+      "changed": 71,
+      "direct": [
+       1,
+       3,
+       110
+      ],
+      "vs_read": [
+       0,
+       0,
+       114
+      ]
+     },
+     "imitate": {
+      "changed": 54,
+      "direct": [
+       1,
+       1,
+       112
+      ],
+      "vs_read": [
+       0,
+       2,
+       112
+      ]
+     },
+     "late": {
+      "changed": 43,
+      "direct": [
+       1,
+       0,
+       113
+      ],
+      "vs_read": [
+       1,
+       4,
+       109
+      ]
+     },
+     "old_binary": {
+      "changed": 52,
+      "direct": [
+       1,
+       1,
+       112
+      ],
+      "vs_read": [
+       0,
+       2,
+       112
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       114
+      ],
+      "vs_read": [
+       1,
+       3,
+       110
+      ]
+     },
+     "opposite": {
+      "changed": 114,
+      "direct": [
+       2,
+       3,
+       109
+      ],
+      "vs_read": [
+       0,
+       1,
+       113
+      ]
+     },
+     "prior": {
+      "changed": 58,
+      "direct": [
+       2,
+       2,
+       110
+      ],
+      "vs_read": [
+       1,
+       4,
+       109
+      ]
+     },
+     "refit": {
+      "changed": 59,
+      "direct": [
+       1,
+       2,
+       111
+      ],
+      "vs_read": [
+       1,
+       2,
+       111
+      ]
+     },
+     "second_only": {
+      "changed": 83,
+      "direct": [
+       0,
+       3,
+       111
+      ],
+      "vs_read": [
+       1,
+       0,
+       113
+      ]
+     },
+     "withdraw": {
+      "changed": 114,
+      "direct": [
+       5,
+       3,
+       106
+      ],
+      "vs_read": [
+       0,
+       4,
+       110
+      ]
+     }
+    },
+    "late": 71,
+    "late_vs_read": [
+     1,
+     4,
+     109
+    ],
+    "paid": 114,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 21134460321792,
+      "expected": "-2",
+      "mobile_rows": 14,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 77,
+      "support": [
+       -2,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "1/2",
+      "arrangements": 165888,
+      "expected": "-5/2",
+      "mobile_rows": 33,
+      "observed": -2,
+      "p": 0.5,
+      "strata": 77,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "1/2",
+      "arrangements": 21134460321792,
+      "expected": "-5/2",
+      "mobile_rows": 35,
+      "observed": -2,
+      "p": 0.5,
+      "strata": 77,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "response_quota": {
+      "advantage": "1/2",
+      "arrangements": 7247757312,
+      "expected": "-5/2",
+      "mobile_rows": 25,
+      "observed": -2,
+      "p": 0.5,
+      "strata": 77,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "0",
+      "arrangements": 4608,
+      "expected": "-2",
+      "mobile_rows": 23,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 84,
+      "support": [
+       -2,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     }
+    },
+    "total": 384
+   }
+  },
+  "cut_1_0": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      1,
+      55
+     ],
+     "controls": {
+      "blind": {
+       "changed": 33,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "first_only": {
+       "changed": 33,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "imitate": {
+       "changed": 31,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        1,
+        1,
+        54
+       ]
+      },
+      "late": {
+       "changed": 23,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        1,
+        1,
+        54
+       ]
+      },
+      "old_binary": {
+       "changed": 20,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        1,
+        1,
+        54
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        56
+       ],
+       "vs_read": [
+        0,
+        1,
+        55
+       ]
+      },
+      "opposite": {
+       "changed": 56,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        1,
+        0,
+        55
+       ]
+      },
+      "prior": {
+       "changed": 25,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        1,
+        1,
+        54
+       ]
+      },
+      "refit": {
+       "changed": 22,
+       "direct": [
+        0,
+        2,
+        54
+       ],
+       "vs_read": [
+        1,
+        0,
+        55
+       ]
+      },
+      "second_only": {
+       "changed": 40,
+       "direct": [
+        0,
+        1,
+        55
+       ],
+       "vs_read": [
+        0,
+        0,
+        56
+       ]
+      },
+      "withdraw": {
+       "changed": 56,
+       "direct": [
+        3,
+        2,
+        51
+       ],
+       "vs_read": [
+        1,
+        3,
+        52
+       ]
+      }
+     },
+     "late": 33,
+     "late_vs_read": [
+      1,
+      1,
+      54
+     ],
+     "paid": 56,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 143327232,
+       "expected": "-1",
+       "mobile_rows": 9,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        -1,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/3",
+       "arrangements": 216,
+       "expected": "-2/3",
+       "mobile_rows": 15,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/3",
+       "arrangements": 143327232,
+       "expected": "-2/3",
+       "mobile_rows": 24,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/3",
+       "arrangements": 62208,
+       "expected": "-2/3",
+       "mobile_rows": 13,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "-1/3",
+       "arrangements": 108,
+       "expected": "-2/3",
+       "mobile_rows": 13,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      }
+     },
+     "total": 176
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      53
+     ],
+     "controls": {
+      "blind": {
+       "changed": 36,
+       "direct": [
+        0,
+        2,
+        53
+       ],
+       "vs_read": [
+        0,
+        0,
+        55
+       ]
+      },
+      "first_only": {
+       "changed": 36,
+       "direct": [
+        0,
+        2,
+        53
+       ],
+       "vs_read": [
+        0,
+        0,
+        55
+       ]
+      },
+      "imitate": {
+       "changed": 31,
+       "direct": [
+        0,
+        1,
+        54
+       ],
+       "vs_read": [
+        0,
+        1,
+        54
+       ]
+      },
+      "late": {
+       "changed": 19,
+       "direct": [
+        1,
+        0,
+        54
+       ],
+       "vs_read": [
+        0,
+        3,
+        52
+       ]
+      },
+      "old_binary": {
+       "changed": 26,
+       "direct": [
+        1,
+        1,
+        53
+       ],
+       "vs_read": [
+        0,
+        2,
+        53
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        55
+       ],
+       "vs_read": [
+        0,
+        2,
+        53
+       ]
+      },
+      "opposite": {
+       "changed": 55,
+       "direct": [
+        1,
+        2,
+        52
+       ],
+       "vs_read": [
+        0,
+        1,
+        54
+       ]
+      },
+      "prior": {
+       "changed": 30,
+       "direct": [
+        4,
+        1,
+        50
+       ],
+       "vs_read": [
+        0,
+        6,
+        49
+       ]
+      },
+      "refit": {
+       "changed": 26,
+       "direct": [
+        0,
+        0,
+        55
+       ],
+       "vs_read": [
+        0,
+        2,
+        53
+       ]
+      },
+      "second_only": {
+       "changed": 38,
+       "direct": [
+        0,
+        2,
+        53
+       ],
+       "vs_read": [
+        0,
+        0,
+        55
+       ]
+      },
+      "withdraw": {
+       "changed": 55,
+       "direct": [
+        3,
+        3,
+        49
+       ],
+       "vs_read": [
+        1,
+        3,
+        51
+       ]
+      }
+     },
+     "late": 36,
+     "late_vs_read": [
+      0,
+      3,
+      52
+     ],
+     "paid": 55,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 11943936,
+       "expected": "-2",
+       "mobile_rows": 10,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 3888,
+       "expected": "-3/2",
+       "mobile_rows": 23,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 11943936,
+       "expected": "-3/2",
+       "mobile_rows": 21,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "-1/2",
+       "arrangements": 32768,
+       "expected": "-3/2",
+       "mobile_rows": 17,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 576,
+       "expected": "-2",
+       "mobile_rows": 18,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 43,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     0,
+     3,
+     108
+    ],
+    "controls": {
+     "blind": {
+      "changed": 69,
+      "direct": [
+       0,
+       3,
+       108
+      ],
+      "vs_read": [
+       0,
+       0,
+       111
+      ]
+     },
+     "first_only": {
+      "changed": 69,
+      "direct": [
+       0,
+       3,
+       108
+      ],
+      "vs_read": [
+       0,
+       0,
+       111
+      ]
+     },
+     "imitate": {
+      "changed": 62,
+      "direct": [
+       0,
+       2,
+       109
+      ],
+      "vs_read": [
+       1,
+       2,
+       108
+      ]
+     },
+     "late": {
+      "changed": 42,
+      "direct": [
+       1,
+       1,
+       109
+      ],
+      "vs_read": [
+       1,
+       4,
+       106
+      ]
+     },
+     "old_binary": {
+      "changed": 46,
+      "direct": [
+       1,
+       2,
+       108
+      ],
+      "vs_read": [
+       1,
+       3,
+       107
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       111
+      ],
+      "vs_read": [
+       0,
+       3,
+       108
+      ]
+     },
+     "opposite": {
+      "changed": 111,
+      "direct": [
+       1,
+       4,
+       106
+      ],
+      "vs_read": [
+       1,
+       1,
+       109
+      ]
+     },
+     "prior": {
+      "changed": 55,
+      "direct": [
+       4,
+       2,
+       105
+      ],
+      "vs_read": [
+       1,
+       7,
+       103
+      ]
+     },
+     "refit": {
+      "changed": 48,
+      "direct": [
+       0,
+       2,
+       109
+      ],
+      "vs_read": [
+       1,
+       2,
+       108
+      ]
+     },
+     "second_only": {
+      "changed": 78,
+      "direct": [
+       0,
+       3,
+       108
+      ],
+      "vs_read": [
+       0,
+       0,
+       111
+      ]
+     },
+     "withdraw": {
+      "changed": 111,
+      "direct": [
+       6,
+       5,
+       100
+      ],
+      "vs_read": [
+       2,
+       6,
+       103
+      ]
+     }
+    },
+    "late": 69,
+    "late_vs_read": [
+     1,
+     4,
+     106
+    ],
+    "paid": 111,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 1711891286065152,
+      "expected": "-3",
+      "mobile_rows": 19,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 70,
+      "support": [
+       -3,
+       -3
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "-5/6",
+      "arrangements": 839808,
+      "expected": "-13/6",
+      "mobile_rows": 38,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 70,
+      "support": [
+       -3,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 2
+     },
+     "response": {
+      "advantage": "-5/6",
+      "arrangements": 1711891286065152,
+      "expected": "-13/6",
+      "mobile_rows": 45,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 70,
+      "support": [
+       -3,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 2
+     },
+     "response_quota": {
+      "advantage": "-5/6",
+      "arrangements": 2038431744,
+      "expected": "-13/6",
+      "mobile_rows": 30,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 70,
+      "support": [
+       -3,
+       -1
+      ],
+      "tail": "1",
+      "variable_strata": 2
+     },
+     "within_old_bit": {
+      "advantage": "-1/3",
+      "arrangements": 62208,
+      "expected": "-8/3",
+      "mobile_rows": 31,
+      "observed": -3,
+      "p": 1.0,
+      "strata": 79,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     }
+    },
+    "total": 352
+   }
+  },
+  "cut_1_1": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      1,
+      1,
+      50
+     ],
+     "controls": {
+      "blind": {
+       "changed": 36,
+       "direct": [
+        1,
+        1,
+        50
+       ],
+       "vs_read": [
+        0,
+        0,
+        52
+       ]
+      },
+      "first_only": {
+       "changed": 36,
+       "direct": [
+        1,
+        1,
+        50
+       ],
+       "vs_read": [
+        0,
+        0,
+        52
+       ]
+      },
+      "imitate": {
+       "changed": 20,
+       "direct": [
+        1,
+        0,
+        51
+       ],
+       "vs_read": [
+        0,
+        1,
+        51
+       ]
+      },
+      "late": {
+       "changed": 16,
+       "direct": [
+        0,
+        0,
+        52
+       ],
+       "vs_read": [
+        1,
+        1,
+        50
+       ]
+      },
+      "old_binary": {
+       "changed": 20,
+       "direct": [
+        1,
+        0,
+        51
+       ],
+       "vs_read": [
+        0,
+        1,
+        51
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        52
+       ],
+       "vs_read": [
+        1,
+        1,
+        50
+       ]
+      },
+      "opposite": {
+       "changed": 52,
+       "direct": [
+        1,
+        1,
+        50
+       ],
+       "vs_read": [
+        0,
+        0,
+        52
+       ]
+      },
+      "prior": {
+       "changed": 22,
+       "direct": [
+        1,
+        0,
+        51
+       ],
+       "vs_read": [
+        0,
+        1,
+        51
+       ]
+      },
+      "refit": {
+       "changed": 29,
+       "direct": [
+        0,
+        1,
+        51
+       ],
+       "vs_read": [
+        1,
+        0,
+        51
+       ]
+      },
+      "second_only": {
+       "changed": 40,
+       "direct": [
+        0,
+        1,
+        51
+       ],
+       "vs_read": [
+        1,
+        0,
+        51
+       ]
+      },
+      "withdraw": {
+       "changed": 52,
+       "direct": [
+        3,
+        1,
+        48
+       ],
+       "vs_read": [
+        0,
+        2,
+        50
+       ]
+      }
+     },
+     "late": 36,
+     "late_vs_read": [
+      1,
+      1,
+      50
+     ],
+     "paid": 52,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 884736,
+       "expected": "0",
+       "mobile_rows": 6,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "1/2",
+       "arrangements": 32,
+       "expected": "-1/2",
+       "mobile_rows": 10,
+       "observed": 0,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "1/2",
+       "arrangements": 884736,
+       "expected": "-1/2",
+       "mobile_rows": 14,
+       "observed": 0,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "1/2",
+       "arrangements": 18432,
+       "expected": "-1/2",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 16,
+       "expected": "0",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    },
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      52
+     ],
+     "controls": {
+      "blind": {
+       "changed": 29,
+       "direct": [
+        0,
+        2,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "first_only": {
+       "changed": 29,
+       "direct": [
+        0,
+        2,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "imitate": {
+       "changed": 28,
+       "direct": [
+        0,
+        1,
+        53
+       ],
+       "vs_read": [
+        0,
+        1,
+        53
+       ]
+      },
+      "late": {
+       "changed": 25,
+       "direct": [
+        1,
+        0,
+        53
+       ],
+       "vs_read": [
+        0,
+        3,
+        51
+       ]
+      },
+      "old_binary": {
+       "changed": 29,
+       "direct": [
+        0,
+        1,
+        53
+       ],
+       "vs_read": [
+        0,
+        1,
+        53
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        54
+       ],
+       "vs_read": [
+        0,
+        2,
+        52
+       ]
+      },
+      "opposite": {
+       "changed": 54,
+       "direct": [
+        1,
+        2,
+        51
+       ],
+       "vs_read": [
+        0,
+        1,
+        53
+       ]
+      },
+      "prior": {
+       "changed": 32,
+       "direct": [
+        0,
+        2,
+        52
+       ],
+       "vs_read": [
+        1,
+        2,
+        51
+       ]
+      },
+      "refit": {
+       "changed": 26,
+       "direct": [
+        1,
+        1,
+        52
+       ],
+       "vs_read": [
+        0,
+        2,
+        52
+       ]
+      },
+      "second_only": {
+       "changed": 37,
+       "direct": [
+        0,
+        2,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "withdraw": {
+       "changed": 54,
+       "direct": [
+        2,
+        2,
+        50
+       ],
+       "vs_read": [
+        0,
+        2,
+        52
+       ]
+      }
+     },
+     "late": 29,
+     "late_vs_read": [
+      0,
+      3,
+      51
+     ],
+     "paid": 54,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 7962624,
+       "expected": "-2",
+       "mobile_rows": 8,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 2592,
+       "expected": "-2",
+       "mobile_rows": 21,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 7962624,
+       "expected": "-2",
+       "mobile_rows": 18,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 196608,
+       "expected": "-2",
+       "mobile_rows": 15,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 36,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 288,
+       "expected": "-2",
+       "mobile_rows": 15,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     1,
+     3,
+     102
+    ],
+    "controls": {
+     "blind": {
+      "changed": 65,
+      "direct": [
+       1,
+       3,
+       102
+      ],
+      "vs_read": [
+       0,
+       0,
+       106
+      ]
+     },
+     "first_only": {
+      "changed": 65,
+      "direct": [
+       1,
+       3,
+       102
+      ],
+      "vs_read": [
+       0,
+       0,
+       106
+      ]
+     },
+     "imitate": {
+      "changed": 48,
+      "direct": [
+       1,
+       1,
+       104
+      ],
+      "vs_read": [
+       0,
+       2,
+       104
+      ]
+     },
+     "late": {
+      "changed": 41,
+      "direct": [
+       1,
+       0,
+       105
+      ],
+      "vs_read": [
+       1,
+       4,
+       101
+      ]
+     },
+     "old_binary": {
+      "changed": 49,
+      "direct": [
+       1,
+       1,
+       104
+      ],
+      "vs_read": [
+       0,
+       2,
+       104
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       106
+      ],
+      "vs_read": [
+       1,
+       3,
+       102
+      ]
+     },
+     "opposite": {
+      "changed": 106,
+      "direct": [
+       2,
+       3,
+       101
+      ],
+      "vs_read": [
+       0,
+       1,
+       105
+      ]
+     },
+     "prior": {
+      "changed": 54,
+      "direct": [
+       1,
+       2,
+       103
+      ],
+      "vs_read": [
+       1,
+       3,
+       102
+      ]
+     },
+     "refit": {
+      "changed": 55,
+      "direct": [
+       1,
+       2,
+       103
+      ],
+      "vs_read": [
+       1,
+       2,
+       103
+      ]
+     },
+     "second_only": {
+      "changed": 77,
+      "direct": [
+       0,
+       3,
+       103
+      ],
+      "vs_read": [
+       1,
+       0,
+       105
+      ]
+     },
+     "withdraw": {
+      "changed": 106,
+      "direct": [
+       5,
+       3,
+       98
+      ],
+      "vs_read": [
+       0,
+       4,
+       102
+      ]
+     }
+    },
+    "late": 65,
+    "late_vs_read": [
+     1,
+     4,
+     101
+    ],
+    "paid": 106,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 7044820107264,
+      "expected": "-2",
+      "mobile_rows": 14,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 70,
+      "support": [
+       -2,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "1/2",
+      "arrangements": 82944,
+      "expected": "-5/2",
+      "mobile_rows": 31,
+      "observed": -2,
+      "p": 0.5,
+      "strata": 70,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "1/2",
+      "arrangements": 7044820107264,
+      "expected": "-5/2",
+      "mobile_rows": 32,
+      "observed": -2,
+      "p": 0.5,
+      "strata": 70,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "response_quota": {
+      "advantage": "1/2",
+      "arrangements": 3623878656,
+      "expected": "-5/2",
+      "mobile_rows": 23,
+      "observed": -2,
+      "p": 0.5,
+      "strata": 70,
+      "support": [
+       -3,
+       -2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "0",
+      "arrangements": 4608,
+      "expected": "-2",
+      "mobile_rows": 23,
+      "observed": -2,
+      "p": 1.0,
+      "strata": 76,
+      "support": [
+       -2,
+       -2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     }
+    },
+    "total": 352
+   }
+  },
+  "main_0_0": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      1,
+      36
+     ],
+     "controls": {
+      "blind": {
+       "changed": 23,
+       "direct": [
+        0,
+        1,
+        36
+       ],
+       "vs_read": [
+        0,
+        0,
+        37
+       ]
+      },
+      "first_only": {
+       "changed": 23,
+       "direct": [
+        0,
+        1,
+        36
+       ],
+       "vs_read": [
+        0,
+        0,
+        37
+       ]
+      },
+      "imitate": {
+       "changed": 10,
+       "direct": [
+        0,
+        0,
+        37
+       ],
+       "vs_read": [
+        0,
+        1,
+        36
+       ]
+      },
+      "late": {
+       "changed": 14,
+       "direct": [
+        0,
+        0,
+        37
+       ],
+       "vs_read": [
+        0,
+        1,
+        36
+       ]
+      },
+      "old_binary": {
+       "changed": 18,
+       "direct": [
+        0,
+        0,
+        37
+       ],
+       "vs_read": [
+        0,
+        1,
+        36
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        37
+       ],
+       "vs_read": [
+        0,
+        1,
+        36
+       ]
+      },
+      "opposite": {
+       "changed": 37,
+       "direct": [
+        0,
+        1,
+        36
+       ],
+       "vs_read": [
+        0,
+        0,
+        37
+       ]
+      },
+      "prior": {
+       "changed": 19,
+       "direct": [
+        0,
+        0,
+        37
+       ],
+       "vs_read": [
+        0,
+        1,
+        36
+       ]
+      },
+      "refit": {
+       "changed": 16,
+       "direct": [
+        0,
+        0,
+        37
+       ],
+       "vs_read": [
+        0,
+        1,
+        36
+       ]
+      },
+      "second_only": {
+       "changed": 26,
+       "direct": [
+        0,
+        1,
+        36
+       ],
+       "vs_read": [
+        0,
+        0,
+        37
+       ]
+      },
+      "withdraw": {
+       "changed": 37,
+       "direct": [
+        0,
+        1,
+        36
+       ],
+       "vs_read": [
+        0,
+        0,
+        37
+       ]
+      }
+     },
+     "late": 23,
+     "late_vs_read": [
+      0,
+      1,
+      36
+     ],
+     "paid": 37,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "-1/2",
+       "arrangements": 768,
+       "expected": "-1/2",
+       "mobile_rows": 3,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 28,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 24,
+       "expected": "-1",
+       "mobile_rows": 9,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 28,
+       "support": [
+        -1,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 768,
+       "expected": "-1",
+       "mobile_rows": 12,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 28,
+       "support": [
+        -1,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 96,
+       "expected": "-1",
+       "mobile_rows": 9,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 28,
+       "support": [
+        -1,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 12,
+       "expected": "-1",
+       "mobile_rows": 7,
+       "observed": -1,
+       "p": 1.0,
+       "strata": 30,
+       "support": [
+        -1,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    },
+    {
+     "actual_vs_read": [
+      3,
+      0,
+      46
+     ],
+     "controls": {
+      "blind": {
+       "changed": 32,
+       "direct": [
+        3,
+        0,
+        46
+       ],
+       "vs_read": [
+        0,
+        0,
+        49
+       ]
+      },
+      "first_only": {
+       "changed": 32,
+       "direct": [
+        3,
+        0,
+        46
+       ],
+       "vs_read": [
+        0,
+        0,
+        49
+       ]
+      },
+      "imitate": {
+       "changed": 22,
+       "direct": [
+        2,
+        0,
+        47
+       ],
+       "vs_read": [
+        1,
+        0,
+        48
+       ]
+      },
+      "late": {
+       "changed": 17,
+       "direct": [
+        0,
+        0,
+        49
+       ],
+       "vs_read": [
+        3,
+        0,
+        46
+       ]
+      },
+      "old_binary": {
+       "changed": 18,
+       "direct": [
+        1,
+        0,
+        48
+       ],
+       "vs_read": [
+        2,
+        0,
+        47
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        49
+       ],
+       "vs_read": [
+        3,
+        0,
+        46
+       ]
+      },
+      "opposite": {
+       "changed": 49,
+       "direct": [
+        3,
+        0,
+        46
+       ],
+       "vs_read": [
+        0,
+        0,
+        49
+       ]
+      },
+      "prior": {
+       "changed": 25,
+       "direct": [
+        3,
+        0,
+        46
+       ],
+       "vs_read": [
+        2,
+        2,
+        45
+       ]
+      },
+      "refit": {
+       "changed": 22,
+       "direct": [
+        0,
+        0,
+        49
+       ],
+       "vs_read": [
+        3,
+        0,
+        46
+       ]
+      },
+      "second_only": {
+       "changed": 39,
+       "direct": [
+        3,
+        0,
+        46
+       ],
+       "vs_read": [
+        0,
+        0,
+        49
+       ]
+      },
+      "withdraw": {
+       "changed": 49,
+       "direct": [
+        4,
+        0,
+        45
+       ],
+       "vs_read": [
+        0,
+        1,
+        48
+       ]
+      }
+     },
+     "late": 32,
+     "late_vs_read": [
+      3,
+      0,
+      46
+     ],
+     "paid": 49,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "1/2",
+       "arrangements": 147456,
+       "expected": "5/2",
+       "mobile_rows": 7,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "quota": {
+       "advantage": "1/2",
+       "arrangements": 384,
+       "expected": "5/2",
+       "mobile_rows": 17,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "1/2",
+       "arrangements": 147456,
+       "expected": "5/2",
+       "mobile_rows": 18,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "1/2",
+       "arrangements": 3072,
+       "expected": "5/2",
+       "mobile_rows": 13,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 16,
+       "expected": "3",
+       "mobile_rows": 8,
+       "observed": 3,
+       "p": 1.0,
+       "strata": 40,
+       "support": [
+        3,
+        3
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     3,
+     1,
+     82
+    ],
+    "controls": {
+     "blind": {
+      "changed": 55,
+      "direct": [
+       3,
+       1,
+       82
+      ],
+      "vs_read": [
+       0,
+       0,
+       86
+      ]
+     },
+     "first_only": {
+      "changed": 55,
+      "direct": [
+       3,
+       1,
+       82
+      ],
+      "vs_read": [
+       0,
+       0,
+       86
+      ]
+     },
+     "imitate": {
+      "changed": 32,
+      "direct": [
+       2,
+       0,
+       84
+      ],
+      "vs_read": [
+       1,
+       1,
+       84
+      ]
+     },
+     "late": {
+      "changed": 31,
+      "direct": [
+       0,
+       0,
+       86
+      ],
+      "vs_read": [
+       3,
+       1,
+       82
+      ]
+     },
+     "old_binary": {
+      "changed": 36,
+      "direct": [
+       1,
+       0,
+       85
+      ],
+      "vs_read": [
+       2,
+       1,
+       83
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       86
+      ],
+      "vs_read": [
+       3,
+       1,
+       82
+      ]
+     },
+     "opposite": {
+      "changed": 86,
+      "direct": [
+       3,
+       1,
+       82
+      ],
+      "vs_read": [
+       0,
+       0,
+       86
+      ]
+     },
+     "prior": {
+      "changed": 44,
+      "direct": [
+       3,
+       0,
+       83
+      ],
+      "vs_read": [
+       2,
+       3,
+       81
+      ]
+     },
+     "refit": {
+      "changed": 38,
+      "direct": [
+       0,
+       0,
+       86
+      ],
+      "vs_read": [
+       3,
+       1,
+       82
+      ]
+     },
+     "second_only": {
+      "changed": 65,
+      "direct": [
+       3,
+       1,
+       82
+      ],
+      "vs_read": [
+       0,
+       0,
+       86
+      ]
+     },
+     "withdraw": {
+      "changed": 86,
+      "direct": [
+       4,
+       1,
+       81
+      ],
+      "vs_read": [
+       0,
+       1,
+       85
+      ]
+     }
+    },
+    "late": 55,
+    "late_vs_read": [
+     3,
+     1,
+     82
+    ],
+    "paid": 86,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 113246208,
+      "expected": "2",
+      "mobile_rows": 10,
+      "observed": 2,
+      "p": 0.75,
+      "strata": 62,
+      "support": [
+       1,
+       3
+      ],
+      "tail": "3/4",
+      "variable_strata": 2
+     },
+     "quota": {
+      "advantage": "1/2",
+      "arrangements": 9216,
+      "expected": "3/2",
+      "mobile_rows": 26,
+      "observed": 2,
+      "p": 0.5,
+      "strata": 62,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "1/2",
+      "arrangements": 113246208,
+      "expected": "3/2",
+      "mobile_rows": 30,
+      "observed": 2,
+      "p": 0.5,
+      "strata": 62,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "response_quota": {
+      "advantage": "1/2",
+      "arrangements": 294912,
+      "expected": "3/2",
+      "mobile_rows": 22,
+      "observed": 2,
+      "p": 0.5,
+      "strata": 62,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "0",
+      "arrangements": 192,
+      "expected": "2",
+      "mobile_rows": 15,
+      "observed": 2,
+      "p": 1.0,
+      "strata": 70,
+      "support": [
+       2,
+       2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     }
+    },
+    "total": 384
+   }
+  },
+  "main_0_1": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      1,
+      1,
+      44
+     ],
+     "controls": {
+      "blind": {
+       "changed": 34,
+       "direct": [
+        1,
+        1,
+        44
+       ],
+       "vs_read": [
+        0,
+        0,
+        46
+       ]
+      },
+      "first_only": {
+       "changed": 34,
+       "direct": [
+        1,
+        1,
+        44
+       ],
+       "vs_read": [
+        0,
+        0,
+        46
+       ]
+      },
+      "imitate": {
+       "changed": 19,
+       "direct": [
+        1,
+        0,
+        45
+       ],
+       "vs_read": [
+        0,
+        1,
+        45
+       ]
+      },
+      "late": {
+       "changed": 12,
+       "direct": [
+        1,
+        1,
+        44
+       ],
+       "vs_read": [
+        2,
+        2,
+        42
+       ]
+      },
+      "old_binary": {
+       "changed": 21,
+       "direct": [
+        1,
+        1,
+        44
+       ],
+       "vs_read": [
+        2,
+        2,
+        42
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        46
+       ],
+       "vs_read": [
+        1,
+        1,
+        44
+       ]
+      },
+      "opposite": {
+       "changed": 46,
+       "direct": [
+        2,
+        2,
+        42
+       ],
+       "vs_read": [
+        1,
+        1,
+        44
+       ]
+      },
+      "prior": {
+       "changed": 23,
+       "direct": [
+        1,
+        2,
+        43
+       ],
+       "vs_read": [
+        3,
+        2,
+        41
+       ]
+      },
+      "refit": {
+       "changed": 22,
+       "direct": [
+        1,
+        1,
+        44
+       ],
+       "vs_read": [
+        1,
+        1,
+        44
+       ]
+      },
+      "second_only": {
+       "changed": 35,
+       "direct": [
+        2,
+        2,
+        42
+       ],
+       "vs_read": [
+        1,
+        1,
+        44
+       ]
+      },
+      "withdraw": {
+       "changed": 46,
+       "direct": [
+        2,
+        2,
+        42
+       ],
+       "vs_read": [
+        1,
+        1,
+        44
+       ]
+      }
+     },
+     "late": 34,
+     "late_vs_read": [
+      2,
+      2,
+      42
+     ],
+     "paid": 46,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 41472,
+       "expected": "0",
+       "mobile_rows": 4,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 33,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "1/3",
+       "arrangements": 36,
+       "expected": "-1/3",
+       "mobile_rows": 10,
+       "observed": 0,
+       "p": 0.666666667,
+       "strata": 33,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "1/3",
+       "arrangements": 41472,
+       "expected": "-1/3",
+       "mobile_rows": 13,
+       "observed": 0,
+       "p": 0.666666667,
+       "strata": 33,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "1/3",
+       "arrangements": 2304,
+       "expected": "-1/3",
+       "mobile_rows": 10,
+       "observed": 0,
+       "p": 0.666666667,
+       "strata": 33,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "1/3",
+       "arrangements": 24,
+       "expected": "-1/3",
+       "mobile_rows": 9,
+       "observed": 0,
+       "p": 0.666666667,
+       "strata": 35,
+       "support": [
+        -1,
+        0
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      }
+     },
+     "total": 192
+    },
+    {
+     "actual_vs_read": [
+      2,
+      0,
+      52
+     ],
+     "controls": {
+      "blind": {
+       "changed": 38,
+       "direct": [
+        2,
+        0,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "first_only": {
+       "changed": 38,
+       "direct": [
+        2,
+        0,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "imitate": {
+       "changed": 21,
+       "direct": [
+        2,
+        0,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "late": {
+       "changed": 16,
+       "direct": [
+        0,
+        0,
+        54
+       ],
+       "vs_read": [
+        2,
+        0,
+        52
+       ]
+      },
+      "old_binary": {
+       "changed": 16,
+       "direct": [
+        1,
+        0,
+        53
+       ],
+       "vs_read": [
+        1,
+        0,
+        53
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        54
+       ],
+       "vs_read": [
+        2,
+        0,
+        52
+       ]
+      },
+      "opposite": {
+       "changed": 54,
+       "direct": [
+        2,
+        0,
+        52
+       ],
+       "vs_read": [
+        0,
+        0,
+        54
+       ]
+      },
+      "prior": {
+       "changed": 21,
+       "direct": [
+        1,
+        2,
+        51
+       ],
+       "vs_read": [
+        3,
+        1,
+        50
+       ]
+      },
+      "refit": {
+       "changed": 25,
+       "direct": [
+        1,
+        0,
+        53
+       ],
+       "vs_read": [
+        1,
+        0,
+        53
+       ]
+      },
+      "second_only": {
+       "changed": 37,
+       "direct": [
+        1,
+        0,
+        53
+       ],
+       "vs_read": [
+        1,
+        0,
+        53
+       ]
+      },
+      "withdraw": {
+       "changed": 54,
+       "direct": [
+        2,
+        2,
+        50
+       ],
+       "vs_read": [
+        3,
+        1,
+        50
+       ]
+      }
+     },
+     "late": 38,
+     "late_vs_read": [
+      2,
+      0,
+      52
+     ],
+     "paid": 54,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 73728,
+       "expected": "2",
+       "mobile_rows": 7,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 36,
+       "expected": "2",
+       "mobile_rows": 10,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 73728,
+       "expected": "2",
+       "mobile_rows": 12,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 1536,
+       "expected": "2",
+       "mobile_rows": 7,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 39,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 6,
+       "expected": "2",
+       "mobile_rows": 5,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 42,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 192
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     3,
+     1,
+     96
+    ],
+    "controls": {
+     "blind": {
+      "changed": 72,
+      "direct": [
+       3,
+       1,
+       96
+      ],
+      "vs_read": [
+       0,
+       0,
+       100
+      ]
+     },
+     "first_only": {
+      "changed": 72,
+      "direct": [
+       3,
+       1,
+       96
+      ],
+      "vs_read": [
+       0,
+       0,
+       100
+      ]
+     },
+     "imitate": {
+      "changed": 40,
+      "direct": [
+       3,
+       0,
+       97
+      ],
+      "vs_read": [
+       0,
+       1,
+       99
+      ]
+     },
+     "late": {
+      "changed": 28,
+      "direct": [
+       1,
+       1,
+       98
+      ],
+      "vs_read": [
+       4,
+       2,
+       94
+      ]
+     },
+     "old_binary": {
+      "changed": 37,
+      "direct": [
+       2,
+       1,
+       97
+      ],
+      "vs_read": [
+       3,
+       2,
+       95
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       100
+      ],
+      "vs_read": [
+       3,
+       1,
+       96
+      ]
+     },
+     "opposite": {
+      "changed": 100,
+      "direct": [
+       4,
+       2,
+       94
+      ],
+      "vs_read": [
+       1,
+       1,
+       98
+      ]
+     },
+     "prior": {
+      "changed": 44,
+      "direct": [
+       2,
+       4,
+       94
+      ],
+      "vs_read": [
+       6,
+       3,
+       91
+      ]
+     },
+     "refit": {
+      "changed": 47,
+      "direct": [
+       2,
+       1,
+       97
+      ],
+      "vs_read": [
+       2,
+       1,
+       97
+      ]
+     },
+     "second_only": {
+      "changed": 72,
+      "direct": [
+       3,
+       2,
+       95
+      ],
+      "vs_read": [
+       2,
+       1,
+       97
+      ]
+     },
+     "withdraw": {
+      "changed": 100,
+      "direct": [
+       4,
+       4,
+       92
+      ],
+      "vs_read": [
+       4,
+       2,
+       94
+      ]
+     }
+    },
+    "late": 72,
+    "late_vs_read": [
+     4,
+     2,
+     94
+    ],
+    "paid": 100,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "0",
+      "arrangements": 3057647616,
+      "expected": "2",
+      "mobile_rows": 11,
+      "observed": 2,
+      "p": 1.0,
+      "strata": 72,
+      "support": [
+       2,
+       2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "quota": {
+      "advantage": "1/3",
+      "arrangements": 1296,
+      "expected": "5/3",
+      "mobile_rows": 20,
+      "observed": 2,
+      "p": 0.666666667,
+      "strata": 72,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "1/3",
+      "arrangements": 3057647616,
+      "expected": "5/3",
+      "mobile_rows": 25,
+      "observed": 2,
+      "p": 0.666666667,
+      "strata": 72,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     },
+     "response_quota": {
+      "advantage": "1/3",
+      "arrangements": 3538944,
+      "expected": "5/3",
+      "mobile_rows": 17,
+      "observed": 2,
+      "p": 0.666666667,
+      "strata": 72,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "1/3",
+      "arrangements": 144,
+      "expected": "5/3",
+      "mobile_rows": 14,
+      "observed": 2,
+      "p": 0.666666667,
+      "strata": 77,
+      "support": [
+       1,
+       2
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     }
+    },
+    "total": 384
+   }
+  },
+  "main_1_0": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      0,
+      39
+     ],
+     "controls": {
+      "blind": {
+       "changed": 18,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "first_only": {
+       "changed": 18,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "imitate": {
+       "changed": 18,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "late": {
+       "changed": 21,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "old_binary": {
+       "changed": 21,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "opposite": {
+       "changed": 39,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "prior": {
+       "changed": 27,
+       "direct": [
+        0,
+        1,
+        38
+       ],
+       "vs_read": [
+        1,
+        0,
+        38
+       ]
+      },
+      "refit": {
+       "changed": 20,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "second_only": {
+       "changed": 26,
+       "direct": [
+        0,
+        0,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        39
+       ]
+      },
+      "withdraw": {
+       "changed": 39,
+       "direct": [
+        0,
+        2,
+        37
+       ],
+       "vs_read": [
+        2,
+        0,
+        37
+       ]
+      }
+     },
+     "late": 18,
+     "late_vs_read": [
+      0,
+      0,
+      39
+     ],
+     "paid": 39,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 3072,
+       "expected": "0",
+       "mobile_rows": 3,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 29,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "0",
+       "arrangements": 32,
+       "expected": "0",
+       "mobile_rows": 10,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 29,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response": {
+       "advantage": "0",
+       "arrangements": 3072,
+       "expected": "0",
+       "mobile_rows": 12,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 29,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 576,
+       "expected": "0",
+       "mobile_rows": 10,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 29,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 16,
+       "expected": "0",
+       "mobile_rows": 8,
+       "observed": 0,
+       "p": 1.0,
+       "strata": 31,
+       "support": [
+        0,
+        0
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    },
+    {
+     "actual_vs_read": [
+      3,
+      1,
+      46
+     ],
+     "controls": {
+      "blind": {
+       "changed": 27,
+       "direct": [
+        3,
+        1,
+        46
+       ],
+       "vs_read": [
+        0,
+        0,
+        50
+       ]
+      },
+      "first_only": {
+       "changed": 27,
+       "direct": [
+        3,
+        1,
+        46
+       ],
+       "vs_read": [
+        0,
+        0,
+        50
+       ]
+      },
+      "imitate": {
+       "changed": 30,
+       "direct": [
+        3,
+        2,
+        45
+       ],
+       "vs_read": [
+        2,
+        1,
+        47
+       ]
+      },
+      "late": {
+       "changed": 23,
+       "direct": [
+        0,
+        2,
+        48
+       ],
+       "vs_read": [
+        5,
+        1,
+        44
+       ]
+      },
+      "old_binary": {
+       "changed": 28,
+       "direct": [
+        1,
+        2,
+        47
+       ],
+       "vs_read": [
+        4,
+        1,
+        45
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        50
+       ],
+       "vs_read": [
+        3,
+        1,
+        46
+       ]
+      },
+      "opposite": {
+       "changed": 50,
+       "direct": [
+        3,
+        3,
+        44
+       ],
+       "vs_read": [
+        2,
+        0,
+        48
+       ]
+      },
+      "prior": {
+       "changed": 33,
+       "direct": [
+        4,
+        3,
+        43
+       ],
+       "vs_read": [
+        5,
+        4,
+        41
+       ]
+      },
+      "refit": {
+       "changed": 29,
+       "direct": [
+        0,
+        3,
+        47
+       ],
+       "vs_read": [
+        5,
+        0,
+        45
+       ]
+      },
+      "second_only": {
+       "changed": 34,
+       "direct": [
+        1,
+        2,
+        47
+       ],
+       "vs_read": [
+        3,
+        0,
+        47
+       ]
+      },
+      "withdraw": {
+       "changed": 50,
+       "direct": [
+        4,
+        3,
+        43
+       ],
+       "vs_read": [
+        2,
+        1,
+        47
+       ]
+      }
+     },
+     "late": 27,
+     "late_vs_read": [
+      5,
+      1,
+      44
+     ],
+     "paid": 50,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "-1/2",
+       "arrangements": 294912,
+       "expected": "5/2",
+       "mobile_rows": 10,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 32,
+       "expected": "5/2",
+       "mobile_rows": 10,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "1",
+       "arrangements": 294912,
+       "expected": "1",
+       "mobile_rows": 11,
+       "observed": 2,
+       "p": 0.25,
+       "strata": 34,
+       "support": [
+        0,
+        2
+       ],
+       "tail": "1/4",
+       "variable_strata": 2
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 6144,
+       "expected": "2",
+       "mobile_rows": 4,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 34,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 8,
+       "expected": "2",
+       "mobile_rows": 6,
+       "observed": 2,
+       "p": 1.0,
+       "strata": 42,
+       "support": [
+        2,
+        2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     3,
+     1,
+     85
+    ],
+    "controls": {
+     "blind": {
+      "changed": 45,
+      "direct": [
+       3,
+       1,
+       85
+      ],
+      "vs_read": [
+       0,
+       0,
+       89
+      ]
+     },
+     "first_only": {
+      "changed": 45,
+      "direct": [
+       3,
+       1,
+       85
+      ],
+      "vs_read": [
+       0,
+       0,
+       89
+      ]
+     },
+     "imitate": {
+      "changed": 48,
+      "direct": [
+       3,
+       2,
+       84
+      ],
+      "vs_read": [
+       2,
+       1,
+       86
+      ]
+     },
+     "late": {
+      "changed": 44,
+      "direct": [
+       0,
+       2,
+       87
+      ],
+      "vs_read": [
+       5,
+       1,
+       83
+      ]
+     },
+     "old_binary": {
+      "changed": 49,
+      "direct": [
+       1,
+       2,
+       86
+      ],
+      "vs_read": [
+       4,
+       1,
+       84
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       89
+      ],
+      "vs_read": [
+       3,
+       1,
+       85
+      ]
+     },
+     "opposite": {
+      "changed": 89,
+      "direct": [
+       3,
+       3,
+       83
+      ],
+      "vs_read": [
+       2,
+       0,
+       87
+      ]
+     },
+     "prior": {
+      "changed": 60,
+      "direct": [
+       4,
+       4,
+       81
+      ],
+      "vs_read": [
+       6,
+       4,
+       79
+      ]
+     },
+     "refit": {
+      "changed": 49,
+      "direct": [
+       0,
+       3,
+       86
+      ],
+      "vs_read": [
+       5,
+       0,
+       84
+      ]
+     },
+     "second_only": {
+      "changed": 60,
+      "direct": [
+       1,
+       2,
+       86
+      ],
+      "vs_read": [
+       3,
+       0,
+       86
+      ]
+     },
+     "withdraw": {
+      "changed": 89,
+      "direct": [
+       4,
+       5,
+       80
+      ],
+      "vs_read": [
+       4,
+       1,
+       84
+      ]
+     }
+    },
+    "late": 45,
+    "late_vs_read": [
+     5,
+     1,
+     83
+    ],
+    "paid": 89,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "-1/2",
+      "arrangements": 905969664,
+      "expected": "5/2",
+      "mobile_rows": 13,
+      "observed": 2,
+      "p": 1.0,
+      "strata": 63,
+      "support": [
+       2,
+       3
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "quota": {
+      "advantage": "-1/2",
+      "arrangements": 1024,
+      "expected": "5/2",
+      "mobile_rows": 20,
+      "observed": 2,
+      "p": 1.0,
+      "strata": 63,
+      "support": [
+       2,
+       3
+      ],
+      "tail": "1",
+      "variable_strata": 1
+     },
+     "response": {
+      "advantage": "1",
+      "arrangements": 905969664,
+      "expected": "1",
+      "mobile_rows": 23,
+      "observed": 2,
+      "p": 0.25,
+      "strata": 63,
+      "support": [
+       0,
+       2
+      ],
+      "tail": "1/4",
+      "variable_strata": 2
+     },
+     "response_quota": {
+      "advantage": "0",
+      "arrangements": 3538944,
+      "expected": "2",
+      "mobile_rows": 14,
+      "observed": 2,
+      "p": 1.0,
+      "strata": 63,
+      "support": [
+       2,
+       2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     },
+     "within_old_bit": {
+      "advantage": "0",
+      "arrangements": 128,
+      "expected": "2",
+      "mobile_rows": 14,
+      "observed": 2,
+      "p": 1.0,
+      "strata": 73,
+      "support": [
+       2,
+       2
+      ],
+      "tail": "1",
+      "variable_strata": 0
+     }
+    },
+    "total": 352
+   }
+  },
+  "main_1_1": {
+   "batches": [
+    {
+     "actual_vs_read": [
+      0,
+      2,
+      39
+     ],
+     "controls": {
+      "blind": {
+       "changed": 19,
+       "direct": [
+        0,
+        2,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        41
+       ]
+      },
+      "first_only": {
+       "changed": 19,
+       "direct": [
+        0,
+        2,
+        39
+       ],
+       "vs_read": [
+        0,
+        0,
+        41
+       ]
+      },
+      "imitate": {
+       "changed": 18,
+       "direct": [
+        0,
+        1,
+        40
+       ],
+       "vs_read": [
+        1,
+        2,
+        38
+       ]
+      },
+      "late": {
+       "changed": 22,
+       "direct": [
+        1,
+        3,
+        37
+       ],
+       "vs_read": [
+        3,
+        3,
+        35
+       ]
+      },
+      "old_binary": {
+       "changed": 21,
+       "direct": [
+        1,
+        2,
+        38
+       ],
+       "vs_read": [
+        2,
+        3,
+        36
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        41
+       ],
+       "vs_read": [
+        0,
+        2,
+        39
+       ]
+      },
+      "opposite": {
+       "changed": 41,
+       "direct": [
+        1,
+        5,
+        35
+       ],
+       "vs_read": [
+        3,
+        1,
+        37
+       ]
+      },
+      "prior": {
+       "changed": 27,
+       "direct": [
+        1,
+        2,
+        38
+       ],
+       "vs_read": [
+        2,
+        3,
+        36
+       ]
+      },
+      "refit": {
+       "changed": 21,
+       "direct": [
+        1,
+        4,
+        36
+       ],
+       "vs_read": [
+        3,
+        2,
+        36
+       ]
+      },
+      "second_only": {
+       "changed": 22,
+       "direct": [
+        0,
+        3,
+        38
+       ],
+       "vs_read": [
+        1,
+        0,
+        40
+       ]
+      },
+      "withdraw": {
+       "changed": 41,
+       "direct": [
+        1,
+        4,
+        36
+       ],
+       "vs_read": [
+        2,
+        1,
+        38
+       ]
+      }
+     },
+     "late": 19,
+     "late_vs_read": [
+      3,
+      3,
+      35
+     ],
+     "paid": 41,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "0",
+       "arrangements": 2048,
+       "expected": "-2",
+       "mobile_rows": 7,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 30,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "quota": {
+       "advantage": "-1/2",
+       "arrangements": 16,
+       "expected": "-3/2",
+       "mobile_rows": 8,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 30,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response": {
+       "advantage": "-1/2",
+       "arrangements": 2048,
+       "expected": "-3/2",
+       "mobile_rows": 5,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 30,
+       "support": [
+        -2,
+        -1
+       ],
+       "tail": "1",
+       "variable_strata": 1
+      },
+      "response_quota": {
+       "advantage": "0",
+       "arrangements": 64,
+       "expected": "-2",
+       "mobile_rows": 0,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 30,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      },
+      "within_old_bit": {
+       "advantage": "0",
+       "arrangements": 4,
+       "expected": "-2",
+       "mobile_rows": 4,
+       "observed": -2,
+       "p": 1.0,
+       "strata": 37,
+       "support": [
+        -2,
+        -2
+       ],
+       "tail": "1",
+       "variable_strata": 0
+      }
+     },
+     "total": 176
+    },
+    {
+     "actual_vs_read": [
+      3,
+      0,
+      41
+     ],
+     "controls": {
+      "blind": {
+       "changed": 26,
+       "direct": [
+        3,
+        0,
+        41
+       ],
+       "vs_read": [
+        0,
+        0,
+        44
+       ]
+      },
+      "first_only": {
+       "changed": 26,
+       "direct": [
+        3,
+        0,
+        41
+       ],
+       "vs_read": [
+        0,
+        0,
+        44
+       ]
+      },
+      "imitate": {
+       "changed": 20,
+       "direct": [
+        3,
+        0,
+        41
+       ],
+       "vs_read": [
+        1,
+        1,
+        42
+       ]
+      },
+      "late": {
+       "changed": 18,
+       "direct": [
+        1,
+        1,
+        42
+       ],
+       "vs_read": [
+        4,
+        1,
+        39
+       ]
+      },
+      "old_binary": {
+       "changed": 22,
+       "direct": [
+        2,
+        1,
+        41
+       ],
+       "vs_read": [
+        3,
+        1,
+        40
+       ]
+      },
+      "only_response": {
+       "changed": 0,
+       "direct": [
+        0,
+        0,
+        44
+       ],
+       "vs_read": [
+        3,
+        0,
+        41
+       ]
+      },
+      "opposite": {
+       "changed": 44,
+       "direct": [
+        4,
+        1,
+        39
+       ],
+       "vs_read": [
+        1,
+        1,
+        42
+       ]
+      },
+      "prior": {
+       "changed": 25,
+       "direct": [
+        4,
+        1,
+        39
+       ],
+       "vs_read": [
+        3,
+        3,
+        38
+       ]
+      },
+      "refit": {
+       "changed": 22,
+       "direct": [
+        1,
+        1,
+        42
+       ],
+       "vs_read": [
+        4,
+        1,
+        39
+       ]
+      },
+      "second_only": {
+       "changed": 26,
+       "direct": [
+        2,
+        1,
+        41
+       ],
+       "vs_read": [
+        3,
+        1,
+        40
+       ]
+      },
+      "withdraw": {
+       "changed": 44,
+       "direct": [
+        4,
+        1,
+        39
+       ],
+       "vs_read": [
+        1,
+        1,
+        42
+       ]
+      }
+     },
+     "late": 26,
+     "late_vs_read": [
+      4,
+      1,
+      39
+     ],
+     "paid": 44,
+     "proxy_bit_mismatch": 0,
+     "tests": {
+      "history": {
+       "advantage": "1/3",
+       "arrangements": 165888,
+       "expected": "8/3",
+       "mobile_rows": 5,
+       "observed": 3,
+       "p": 0.666666667,
+       "strata": 29,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "2/3",
+       "variable_strata": 1
+      },
+      "quota": {
+       "advantage": "1/2",
+       "arrangements": 144,
+       "expected": "5/2",
+       "mobile_rows": 14,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 29,
+       "support": [
+        1,
+        4
+       ],
+       "tail": "1/2",
+       "variable_strata": 3
+      },
+      "response": {
+       "advantage": "5/6",
+       "arrangements": 165888,
+       "expected": "13/6",
+       "mobile_rows": 11,
+       "observed": 3,
+       "p": 0.333333333,
+       "strata": 29,
+       "support": [
+        1,
+        3
+       ],
+       "tail": "1/3",
+       "variable_strata": 2
+      },
+      "response_quota": {
+       "advantage": "1/2",
+       "arrangements": 24576,
+       "expected": "5/2",
+       "mobile_rows": 8,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 29,
+       "support": [
+        2,
+        3
+       ],
+       "tail": "1/2",
+       "variable_strata": 1
+      },
+      "within_old_bit": {
+       "advantage": "1/2",
+       "arrangements": 36,
+       "expected": "5/2",
+       "mobile_rows": 10,
+       "observed": 3,
+       "p": 0.5,
+       "strata": 34,
+       "support": [
+        1,
+        4
+       ],
+       "tail": "1/2",
+       "variable_strata": 3
+      }
+     },
+     "total": 176
+    }
+   ],
+   "combined": {
+    "actual_vs_read": [
+     3,
+     2,
+     80
+    ],
+    "controls": {
+     "blind": {
+      "changed": 45,
+      "direct": [
+       3,
+       2,
+       80
+      ],
+      "vs_read": [
+       0,
+       0,
+       85
+      ]
+     },
+     "first_only": {
+      "changed": 45,
+      "direct": [
+       3,
+       2,
+       80
+      ],
+      "vs_read": [
+       0,
+       0,
+       85
+      ]
+     },
+     "imitate": {
+      "changed": 38,
+      "direct": [
+       3,
+       1,
+       81
+      ],
+      "vs_read": [
+       2,
+       3,
+       80
+      ]
+     },
+     "late": {
+      "changed": 40,
+      "direct": [
+       2,
+       4,
+       79
+      ],
+      "vs_read": [
+       7,
+       4,
+       74
+      ]
+     },
+     "old_binary": {
+      "changed": 43,
+      "direct": [
+       3,
+       3,
+       79
+      ],
+      "vs_read": [
+       5,
+       4,
+       76
+      ]
+     },
+     "only_response": {
+      "changed": 0,
+      "direct": [
+       0,
+       0,
+       85
+      ],
+      "vs_read": [
+       3,
+       2,
+       80
+      ]
+     },
+     "opposite": {
+      "changed": 85,
+      "direct": [
+       5,
+       6,
+       74
+      ],
+      "vs_read": [
+       4,
+       2,
+       79
+      ]
+     },
+     "prior": {
+      "changed": 52,
+      "direct": [
+       5,
+       3,
+       77
+      ],
+      "vs_read": [
+       5,
+       6,
+       74
+      ]
+     },
+     "refit": {
+      "changed": 43,
+      "direct": [
+       2,
+       5,
+       78
+      ],
+      "vs_read": [
+       7,
+       3,
+       75
+      ]
+     },
+     "second_only": {
+      "changed": 48,
+      "direct": [
+       2,
+       4,
+       79
+      ],
+      "vs_read": [
+       4,
+       1,
+       80
+      ]
+     },
+     "withdraw": {
+      "changed": 85,
+      "direct": [
+       5,
+       5,
+       75
+      ],
+      "vs_read": [
+       3,
+       2,
+       80
+      ]
+     }
+    },
+    "late": 45,
+    "late_vs_read": [
+     7,
+     4,
+     74
+    ],
+    "paid": 85,
+    "proxy_bit_mismatch": 0,
+    "tests": {
+     "history": {
+      "advantage": "1/3",
+      "arrangements": 339738624,
+      "expected": "2/3",
+      "mobile_rows": 12,
+      "observed": 1,
+      "p": 0.666666667,
+      "strata": 59,
+      "support": [
+       0,
+       1
+      ],
+      "tail": "2/3",
+      "variable_strata": 1
+     },
+     "quota": {
+      "advantage": "0",
+      "arrangements": 2304,
+      "expected": "1",
+      "mobile_rows": 22,
+      "observed": 1,
+      "p": 0.694444444,
+      "strata": 59,
+      "support": [
+       -1,
+       3
+      ],
+      "tail": "25/36",
+      "variable_strata": 4
+     },
+     "response": {
+      "advantage": "1/3",
+      "arrangements": 339738624,
+      "expected": "2/3",
+      "mobile_rows": 16,
+      "observed": 1,
+      "p": 0.583333333,
+      "strata": 59,
+      "support": [
+       -1,
+       2
+      ],
+      "tail": "7/12",
+      "variable_strata": 3
+     },
+     "response_quota": {
+      "advantage": "1/2",
+      "arrangements": 1572864,
+      "expected": "1/2",
+      "mobile_rows": 8,
+      "observed": 1,
+      "p": 0.5,
+      "strata": 59,
+      "support": [
+       0,
+       1
+      ],
+      "tail": "1/2",
+      "variable_strata": 1
+     },
+     "within_old_bit": {
+      "advantage": "1/2",
+      "arrangements": 144,
+      "expected": "1/2",
+      "mobile_rows": 14,
+      "observed": 1,
+      "p": 0.5,
+      "strata": 71,
+      "support": [
+       -1,
+       2
+      ],
+      "tail": "1/2",
+      "variable_strata": 3
+     }
+    },
+    "total": 352
+   }
+  }
+ },
+ "primary": {
+  "advantage": "1/2",
+  "arrangements": 9216,
+  "expected": "3/2",
+  "mobile_rows": 26,
+  "observed": 2,
+  "p": 0.5,
+  "strata": 62,
+  "support": [
+   1,
+   2
+  ],
+  "tail": "1/2",
+  "variable_strata": 1
+ },
+ "tail_at_most_005": false
+}
