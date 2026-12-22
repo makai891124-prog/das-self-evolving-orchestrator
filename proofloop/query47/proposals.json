@@ -1,0 +1,42 @@
+{
+ "programs": [
+  {
+   "src": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)",
+   "signature": "33464dc81722c8295c41336cecdb4ee7c08f4926c45e2f3fff72c7ef5501ad71",
+   "cells": 5
+  },
+  {
+   "src": "def bucket(r, p):\n    return (p[0] < min(r)) * 1 + (p[1] > 0) * 2 + (p[2] > 0) * 4 + (p[3] > 0) * 8",
+   "signature": "56abac3be34ae5aa6cb9686256000b0c3ca5ccb1ae699832f824ecf4d6aed7ce",
+   "cells": 16
+  }
+ ],
+ "log": [
+  {
+   "src": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)",
+   "signature": "33464dc81722c8295c41336cecdb4ee7c08f4926c45e2f3fff72c7ef5501ad71",
+   "cells": 5
+  },
+  {
+   "rejected": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)",
+   "reason": "ValueError"
+  },
+  {
+   "src": "def bucket(r, p):\n    return (p[0] < min(r)) * 1 + (p[1] > 0) * 2 + (p[2] > 0) * 4 + (p[3] > 0) * 8",
+   "signature": "56abac3be34ae5aa6cb9686256000b0c3ca5ccb1ae699832f824ecf4d6aed7ce",
+   "cells": 16
+  }
+ ]
+}

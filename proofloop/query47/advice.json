@@ -1,0 +1,17 @@
+{
+ "critic0": {
+  "utc": "2026-12-22T05:45:52.662712+00:00",
+  "digest": "e791c4565a87105d68b9e61ae6758177ae7b7f0c3a3809a2242370b2b67100c5",
+  "answer": "The probe's response must clearly indicate a significant improvement or differentiation, providing enough information to justify reversing the earlier choice.  \r\n\r\nA very short final answer:  \r\nThe probe's response must clearly indicate a better option than the current choice."
+ },
+ "critic1": {
+  "utc": "2026-12-22T05:46:05.687468+00:00",
+  "digest": "d0955c79b5106b18b5d58ecb6a450ae7137dd5062299f413a7c160de9ddae539",
+  "answer": "To falsify the value of buying information, conduct a matched comparison between the incremental value of the probe and a naive, baseline method (e.g., random sampling or a simple heuristic). If the probe does not significantly outperform the baseline, its incremental value is demonstrated.  \r\n\r\n**Short Answer:** Compare the probe's incremental value against a naive baseline to falsify its necessity."
+ },
+ "critic2": {
+  "utc": "2026-12-22T05:46:16.156045+00:00",
+  "digest": "41ae6bb64a7a062150bc3c958d218b7995623f82404d1cd3a5415042e52bb4a2",
+  "answer": "The incremental value of a response should be compared to historical ranks using performance metrics like accuracy or lift to determine if it adds real value beyond sampling."
+ }
+}

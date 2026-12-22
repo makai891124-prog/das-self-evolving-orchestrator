@@ -1,0 +1,32 @@
+{
+ "bucket0": {
+  "sha": "6083335f0fa6c79c7cbe1d20bc9e70df64cf06a276b652bb0e02e4b5b92a8c8b",
+  "utc": "2026-12-22T05:46:28.009321+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)\n```"
+ },
+ "bucket1": {
+  "sha": "b7e581fe6b15e235915cec34a916c82e2b7bbce6c7872d764f3ea6dbfc49dd40",
+  "utc": "2026-12-22T05:46:33.831219+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)\n```"
+ },
+ "bucket2": {
+  "sha": "a6ced37059b4cd47752d32fa3ffe8cfd88151dd20f3dc23cd78d573aa4ad3988",
+  "utc": "2026-12-22T05:46:39.762896+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)\n```"
+ },
+ "bucket3": {
+  "sha": "5b0b8e5cf048268a72f324adc80431c586cf4f6549051ac7796d4083dc146c29",
+  "utc": "2026-12-22T05:46:46.287838+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)\n```"
+ },
+ "bucket4": {
+  "sha": "197c0e7650fd9fbeabdcbe664b9d17ef00df3713afeb66f292ca92c526af4bcb",
+  "utc": "2026-12-22T05:46:53.150896+00:00",
+  "text": "def bucket(r, p):\n    return (p[0] < min(r)) + (p[1] > 0) + (p[2] > 0) + (p[3] > 0)"
+ },
+ "bucket5": {
+  "sha": "7344df1046986c26cdaa05e66b5fdbe59512e45412c689a420cee0c369dac7ce",
+  "utc": "2026-12-22T05:46:59.735672+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (p[0] < min(r)) * 1 + (p[1] > 0) * 2 + (p[2] > 0) * 4 + (p[3] > 0) * 8\n```"
+ }
+}

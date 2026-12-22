@@ -1,0 +1,2698 @@
+{
+  "constant_early": {
+    "early": 359,
+    "eligible": 359,
+    "vs_deployed": [
+      17,
+      17,
+      325
+    ],
+    "vs_other_timing": [
+      21,
+      22,
+      316
+    ],
+    "vs_v43": [
+      17,
+      22,
+      320
+    ]
+  },
+  "constant_late": {
+    "early": 0,
+    "eligible": 359,
+    "vs_deployed": [
+      5,
+      4,
+      350
+    ],
+    "vs_other_timing": [
+      22,
+      21,
+      316
+    ],
+    "vs_v43": [
+      2,
+      9,
+      348
+    ]
+  },
+  "held": {
+    "batch": {
+      "min_tests": {
+        "early": 142,
+        "eligible": 359,
+        "errors_if_unseen_early": 22,
+        "read_if_unseen_vs_v43": [
+          8,
+          13,
+          338
+        ],
+        "unseen": [
+          2,
+          4,
+          53
+        ],
+        "unseen_decisive": 6,
+        "vs_deployed": [
+          10,
+          8,
+          341
+        ],
+        "vs_other_timing": [
+          23,
+          20,
+          316
+        ],
+        "vs_v43": [
+          8,
+          13,
+          338
+        ]
+      },
+      "old_bit": {
+        "early": 0,
+        "eligible": 359,
+        "errors_if_unseen_early": 21,
+        "read_if_unseen_vs_v43": [
+          2,
+          9,
+          348
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          5,
+          4,
+          350
+        ],
+        "vs_other_timing": [
+          22,
+          21,
+          316
+        ],
+        "vs_v43": [
+          2,
+          9,
+          348
+        ]
+      },
+      "one_test": {
+        "early": 217,
+        "eligible": 359,
+        "errors_if_unseen_early": 24,
+        "read_if_unseen_vs_v43": [
+          9,
+          18,
+          332
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          11,
+          13,
+          335
+        ],
+        "vs_other_timing": [
+          19,
+          24,
+          316
+        ],
+        "vs_v43": [
+          9,
+          18,
+          332
+        ]
+      },
+      "one_value": {
+        "early": 60,
+        "eligible": 359,
+        "errors_if_unseen_early": 21,
+        "read_if_unseen_vs_v43": [
+          4,
+          9,
+          346
+        ],
+        "unseen": [
+          12,
+          9,
+          225
+        ],
+        "unseen_decisive": 21,
+        "vs_deployed": [
+          7,
+          9,
+          343
+        ],
+        "vs_other_timing": [
+          19,
+          24,
+          316
+        ],
+        "vs_v43": [
+          5,
+          14,
+          340
+        ]
+      },
+      "two_values": {
+        "early": 93,
+        "eligible": 359,
+        "errors_if_unseen_early": 22,
+        "read_if_unseen_vs_v43": [
+          1,
+          8,
+          350
+        ],
+        "unseen": [
+          12,
+          8,
+          164
+        ],
+        "unseen_decisive": 20,
+        "vs_deployed": [
+          8,
+          12,
+          339
+        ],
+        "vs_other_timing": [
+          17,
+          26,
+          316
+        ],
+        "vs_v43": [
+          2,
+          14,
+          343
+        ]
+      }
+    },
+    "design": {
+      "min_tests": {
+        "early": 162,
+        "eligible": 359,
+        "errors_if_unseen_early": 23,
+        "read_if_unseen_vs_v43": [
+          8,
+          17,
+          334
+        ],
+        "unseen": [
+          2,
+          0,
+          19
+        ],
+        "unseen_decisive": 2,
+        "vs_deployed": [
+          10,
+          13,
+          336
+        ],
+        "vs_other_timing": [
+          18,
+          25,
+          316
+        ],
+        "vs_v43": [
+          8,
+          18,
+          333
+        ]
+      },
+      "old_bit": {
+        "early": 178,
+        "eligible": 359,
+        "errors_if_unseen_early": 26,
+        "read_if_unseen_vs_v43": [
+          9,
+          21,
+          329
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          8,
+          12,
+          339
+        ],
+        "vs_other_timing": [
+          17,
+          26,
+          316
+        ],
+        "vs_v43": [
+          9,
+          21,
+          329
+        ]
+      },
+      "one_test": {
+        "early": 174,
+        "eligible": 359,
+        "errors_if_unseen_early": 25,
+        "read_if_unseen_vs_v43": [
+          8,
+          16,
+          335
+        ],
+        "unseen": [
+          2,
+          2,
+          31
+        ],
+        "unseen_decisive": 4,
+        "vs_deployed": [
+          11,
+          14,
+          334
+        ],
+        "vs_other_timing": [
+          18,
+          25,
+          316
+        ],
+        "vs_v43": [
+          8,
+          17,
+          334
+        ]
+      },
+      "one_value": {
+        "early": 82,
+        "eligible": 359,
+        "errors_if_unseen_early": 19,
+        "read_if_unseen_vs_v43": [
+          2,
+          9,
+          348
+        ],
+        "unseen": [
+          9,
+          4,
+          122
+        ],
+        "unseen_decisive": 13,
+        "vs_deployed": [
+          6,
+          8,
+          345
+        ],
+        "vs_other_timing": [
+          19,
+          24,
+          316
+        ],
+        "vs_v43": [
+          2,
+          13,
+          344
+        ]
+      },
+      "two_values": {
+        "early": 90,
+        "eligible": 359,
+        "errors_if_unseen_early": 22,
+        "read_if_unseen_vs_v43": [
+          6,
+          11,
+          342
+        ],
+        "unseen": [
+          7,
+          8,
+          190
+        ],
+        "unseen_decisive": 15,
+        "vs_deployed": [
+          9,
+          8,
+          342
+        ],
+        "vs_other_timing": [
+          22,
+          21,
+          316
+        ],
+        "vs_v43": [
+          6,
+          13,
+          340
+        ]
+      }
+    },
+    "domain": {
+      "min_tests": {
+        "early": 162,
+        "eligible": 359,
+        "errors_if_unseen_early": 23,
+        "read_if_unseen_vs_v43": [
+          8,
+          13,
+          338
+        ],
+        "unseen": [
+          3,
+          4,
+          53
+        ],
+        "unseen_decisive": 7,
+        "vs_deployed": [
+          9,
+          9,
+          341
+        ],
+        "vs_other_timing": [
+          21,
+          22,
+          316
+        ],
+        "vs_v43": [
+          8,
+          14,
+          337
+        ]
+      },
+      "old_bit": {
+        "early": 72,
+        "eligible": 359,
+        "errors_if_unseen_early": 29,
+        "read_if_unseen_vs_v43": [
+          4,
+          19,
+          336
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          1,
+          8,
+          350
+        ],
+        "vs_other_timing": [
+          14,
+          29,
+          316
+        ],
+        "vs_v43": [
+          4,
+          19,
+          336
+        ]
+      },
+      "one_test": {
+        "early": 131,
+        "eligible": 359,
+        "errors_if_unseen_early": 25,
+        "read_if_unseen_vs_v43": [
+          6,
+          16,
+          337
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          4,
+          7,
+          348
+        ],
+        "vs_other_timing": [
+          18,
+          25,
+          316
+        ],
+        "vs_v43": [
+          6,
+          16,
+          337
+        ]
+      },
+      "one_value": {
+        "early": 81,
+        "eligible": 359,
+        "errors_if_unseen_early": 17,
+        "read_if_unseen_vs_v43": [
+          6,
+          1,
+          352
+        ],
+        "unseen": [
+          13,
+          14,
+          183
+        ],
+        "unseen_decisive": 27,
+        "vs_deployed": [
+          10,
+          4,
+          345
+        ],
+        "vs_other_timing": [
+          27,
+          16,
+          316
+        ],
+        "vs_v43": [
+          7,
+          9,
+          343
+        ]
+      },
+      "two_values": {
+        "early": 22,
+        "eligible": 359,
+        "errors_if_unseen_early": 17,
+        "read_if_unseen_vs_v43": [
+          3,
+          1,
+          355
+        ],
+        "unseen": [
+          17,
+          15,
+          260
+        ],
+        "unseen_decisive": 32,
+        "vs_deployed": [
+          7,
+          4,
+          348
+        ],
+        "vs_other_timing": [
+          24,
+          19,
+          316
+        ],
+        "vs_v43": [
+          4,
+          9,
+          346
+        ]
+      }
+    },
+    "in_sample": {
+      "min_tests": {
+        "early": 198,
+        "eligible": 359,
+        "errors_if_unseen_early": 0,
+        "read_if_unseen_vs_v43": [
+          18,
+          2,
+          339
+        ],
+        "unseen": [
+          0,
+          0,
+          41
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          22,
+          0,
+          337
+        ],
+        "vs_other_timing": [
+          43,
+          0,
+          316
+        ],
+        "vs_v43": [
+          18,
+          2,
+          339
+        ]
+      },
+      "old_bit": {
+        "early": 0,
+        "eligible": 359,
+        "errors_if_unseen_early": 21,
+        "read_if_unseen_vs_v43": [
+          2,
+          9,
+          348
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          5,
+          4,
+          350
+        ],
+        "vs_other_timing": [
+          22,
+          21,
+          316
+        ],
+        "vs_v43": [
+          2,
+          9,
+          348
+        ]
+      },
+      "one_test": {
+        "early": 167,
+        "eligible": 359,
+        "errors_if_unseen_early": 13,
+        "read_if_unseen_vs_v43": [
+          14,
+          10,
+          335
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          13,
+          4,
+          342
+        ],
+        "vs_other_timing": [
+          30,
+          13,
+          316
+        ],
+        "vs_v43": [
+          14,
+          10,
+          335
+        ]
+      },
+      "one_value": {
+        "early": 98,
+        "eligible": 359,
+        "errors_if_unseen_early": 3,
+        "read_if_unseen_vs_v43": [
+          16,
+          3,
+          340
+        ],
+        "unseen": [
+          0,
+          0,
+          177
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          20,
+          1,
+          338
+        ],
+        "vs_other_timing": [
+          40,
+          3,
+          316
+        ],
+        "vs_v43": [
+          16,
+          3,
+          340
+        ]
+      },
+      "two_values": {
+        "early": 37,
+        "eligible": 359,
+        "errors_if_unseen_early": 0,
+        "read_if_unseen_vs_v43": [
+          17,
+          2,
+          340
+        ],
+        "unseen": [
+          0,
+          0,
+          278
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          22,
+          0,
+          337
+        ],
+        "vs_other_timing": [
+          43,
+          0,
+          316
+        ],
+        "vs_v43": [
+          18,
+          2,
+          339
+        ]
+      }
+    },
+    "unit": {
+      "min_tests": {
+        "early": 170,
+        "eligible": 359,
+        "errors_if_unseen_early": 29,
+        "read_if_unseen_vs_v43": [
+          7,
+          13,
+          339
+        ],
+        "unseen": [
+          3,
+          8,
+          61
+        ],
+        "unseen_decisive": 11,
+        "vs_deployed": [
+          5,
+          7,
+          347
+        ],
+        "vs_other_timing": [
+          19,
+          24,
+          316
+        ],
+        "vs_v43": [
+          7,
+          15,
+          337
+        ]
+      },
+      "old_bit": {
+        "early": 42,
+        "eligible": 359,
+        "errors_if_unseen_early": 33,
+        "read_if_unseen_vs_v43": [
+          3,
+          22,
+          334
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          7,
+          18,
+          334
+        ],
+        "vs_other_timing": [
+          10,
+          33,
+          316
+        ],
+        "vs_v43": [
+          3,
+          22,
+          334
+        ]
+      },
+      "one_test": {
+        "early": 174,
+        "eligible": 359,
+        "errors_if_unseen_early": 31,
+        "read_if_unseen_vs_v43": [
+          6,
+          22,
+          331
+        ],
+        "unseen": [
+          0,
+          0,
+          0
+        ],
+        "unseen_decisive": 0,
+        "vs_deployed": [
+          9,
+          18,
+          332
+        ],
+        "vs_other_timing": [
+          12,
+          31,
+          316
+        ],
+        "vs_v43": [
+          6,
+          22,
+          331
+        ]
+      },
+      "one_value": {
+        "early": 87,
+        "eligible": 359,
+        "errors_if_unseen_early": 15,
+        "read_if_unseen_vs_v43": [
+          9,
+          3,
+          347
+        ],
+        "unseen": [
+          10,
+          10,
+          180
+        ],
+        "unseen_decisive": 20,
+        "vs_deployed": [
+          11,
+          4,
+          344
+        ],
+        "vs_other_timing": [
+          28,
+          15,
+          316
+        ],
+        "vs_v43": [
+          9,
+          8,
+          342
+        ]
+      },
+      "two_values": {
+        "early": 22,
+        "eligible": 359,
+        "errors_if_unseen_early": 20,
+        "read_if_unseen_vs_v43": [
+          2,
+          4,
+          353
+        ],
+        "unseen": [
+          17,
+          14,
+          275
+        ],
+        "unseen_decisive": 31,
+        "vs_deployed": [
+          5,
+          6,
+          348
+        ],
+        "vs_other_timing": [
+          20,
+          23,
+          316
+        ],
+        "vs_v43": [
+          3,
+          12,
+          344
+        ]
+      }
+    }
+  },
+  "oracle": {
+    "early": 21,
+    "eligible": 359,
+    "vs_deployed": [
+      22,
+      0,
+      337
+    ],
+    "vs_other_timing": [
+      43,
+      0,
+      316
+    ],
+    "vs_v43": [
+      18,
+      2,
+      339
+    ]
+  },
+  "pair_null": {
+    "cell_counts": {
+      "37": 4,
+      "38": 8,
+      "39": 8,
+      "40": 11,
+      "41": 33,
+      "42": 30,
+      "43": 18
+    },
+    "distinct": 42,
+    "expected": "1335188961349/16335243540",
+    "perfect": 112
+  },
+  "panels": {
+    "bare0": {
+      "deployed": {
+        "early": 100,
+        "eligible": 347,
+        "vs_deployed": [
+          0,
+          0,
+          347
+        ],
+        "vs_other_timing": [
+          19,
+          15,
+          313
+        ],
+        "vs_v43": [
+          9,
+          10,
+          328
+        ]
+      },
+      "direct": [
+        14,
+        20,
+        313
+      ],
+      "distinct_tie": 64,
+      "eligible": 347,
+      "old_bit": [
+        [
+          8,
+          13,
+          226
+        ],
+        [
+          6,
+          7,
+          87
+        ]
+      ],
+      "old_floor": 14,
+      "point_change": [
+        [
+          6,
+          7,
+          271
+        ],
+        [
+          8,
+          13,
+          42
+        ]
+      ],
+      "root_floor": 0,
+      "same_path": 249,
+      "transfer": {
+        "min_tests": {
+          "early": 201,
+          "eligible": 347,
+          "errors_if_unseen_early": 16,
+          "read_if_unseen_vs_v43": [
+            7,
+            8,
+            332
+          ],
+          "unseen": [
+            2,
+            2,
+            27
+          ],
+          "unseen_decisive": 4,
+          "vs_deployed": [
+            8,
+            9,
+            330
+          ],
+          "vs_other_timing": [
+            18,
+            16,
+            313
+          ],
+          "vs_v43": [
+            7,
+            9,
+            331
+          ]
+        },
+        "old_bit": {
+          "early": 0,
+          "eligible": 347,
+          "errors_if_unseen_early": 14,
+          "read_if_unseen_vs_v43": [
+            8,
+            8,
+            331
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            7,
+            6,
+            334
+          ],
+          "vs_other_timing": [
+            20,
+            14,
+            313
+          ],
+          "vs_v43": [
+            8,
+            8,
+            331
+          ]
+        },
+        "one_test": {
+          "early": 170,
+          "eligible": 347,
+          "errors_if_unseen_early": 17,
+          "read_if_unseen_vs_v43": [
+            9,
+            13,
+            325
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            5,
+            7,
+            335
+          ],
+          "vs_other_timing": [
+            17,
+            17,
+            313
+          ],
+          "vs_v43": [
+            9,
+            13,
+            325
+          ]
+        },
+        "one_value": {
+          "early": 76,
+          "eligible": 347,
+          "errors_if_unseen_early": 17,
+          "read_if_unseen_vs_v43": [
+            2,
+            1,
+            344
+          ],
+          "unseen": [
+            10,
+            14,
+            175
+          ],
+          "unseen_decisive": 24,
+          "vs_deployed": [
+            9,
+            7,
+            331
+          ],
+          "vs_other_timing": [
+            21,
+            13,
+            313
+          ],
+          "vs_v43": [
+            7,
+            7,
+            333
+          ]
+        },
+        "two_values": {
+          "early": 18,
+          "eligible": 347,
+          "errors_if_unseen_early": 18,
+          "read_if_unseen_vs_v43": [
+            1,
+            0,
+            346
+          ],
+          "unseen": [
+            13,
+            17,
+            285
+          ],
+          "unseen_decisive": 30,
+          "vs_deployed": [
+            8,
+            7,
+            332
+          ],
+          "vs_other_timing": [
+            20,
+            14,
+            313
+          ],
+          "vs_v43": [
+            8,
+            7,
+            332
+          ]
+        }
+      }
+    },
+    "bare1": {
+      "deployed": {
+        "early": 82,
+        "eligible": 321,
+        "vs_deployed": [
+          0,
+          0,
+          321
+        ],
+        "vs_other_timing": [
+          18,
+          14,
+          289
+        ],
+        "vs_v43": [
+          7,
+          8,
+          306
+        ]
+      },
+      "direct": [
+        12,
+        20,
+        289
+      ],
+      "distinct_tie": 57,
+      "eligible": 321,
+      "old_bit": [
+        [
+          8,
+          14,
+          217
+        ],
+        [
+          4,
+          6,
+          72
+        ]
+      ],
+      "old_floor": 12,
+      "point_change": [
+        [
+          5,
+          7,
+          251
+        ],
+        [
+          7,
+          13,
+          38
+        ]
+      ],
+      "root_floor": 0,
+      "same_path": 232,
+      "transfer": {
+        "min_tests": {
+          "early": 182,
+          "eligible": 321,
+          "errors_if_unseen_early": 16,
+          "read_if_unseen_vs_v43": [
+            6,
+            9,
+            306
+          ],
+          "unseen": [
+            2,
+            1,
+            25
+          ],
+          "unseen_decisive": 3,
+          "vs_deployed": [
+            6,
+            9,
+            306
+          ],
+          "vs_other_timing": [
+            15,
+            17,
+            289
+          ],
+          "vs_v43": [
+            6,
+            10,
+            305
+          ]
+        },
+        "old_bit": {
+          "early": 0,
+          "eligible": 321,
+          "errors_if_unseen_early": 12,
+          "read_if_unseen_vs_v43": [
+            8,
+            7,
+            306
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            6,
+            4,
+            311
+          ],
+          "vs_other_timing": [
+            20,
+            12,
+            289
+          ],
+          "vs_v43": [
+            8,
+            7,
+            306
+          ]
+        },
+        "one_test": {
+          "early": 145,
+          "eligible": 321,
+          "errors_if_unseen_early": 19,
+          "read_if_unseen_vs_v43": [
+            7,
+            14,
+            300
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            3,
+            8,
+            310
+          ],
+          "vs_other_timing": [
+            13,
+            19,
+            289
+          ],
+          "vs_v43": [
+            7,
+            14,
+            300
+          ]
+        },
+        "one_value": {
+          "early": 72,
+          "eligible": 321,
+          "errors_if_unseen_early": 17,
+          "read_if_unseen_vs_v43": [
+            2,
+            1,
+            318
+          ],
+          "unseen": [
+            7,
+            13,
+            158
+          ],
+          "unseen_decisive": 20,
+          "vs_deployed": [
+            8,
+            5,
+            308
+          ],
+          "vs_other_timing": [
+            21,
+            11,
+            289
+          ],
+          "vs_v43": [
+            7,
+            6,
+            308
+          ]
+        },
+        "two_values": {
+          "early": 19,
+          "eligible": 321,
+          "errors_if_unseen_early": 18,
+          "read_if_unseen_vs_v43": [
+            1,
+            0,
+            320
+          ],
+          "unseen": [
+            11,
+            17,
+            260
+          ],
+          "unseen_decisive": 28,
+          "vs_deployed": [
+            7,
+            5,
+            309
+          ],
+          "vs_other_timing": [
+            20,
+            12,
+            289
+          ],
+          "vs_v43": [
+            8,
+            6,
+            307
+          ]
+        }
+      }
+    },
+    "cut0": {
+      "deployed": {
+        "early": 101,
+        "eligible": 341,
+        "vs_deployed": [
+          0,
+          0,
+          341
+        ],
+        "vs_other_timing": [
+          22,
+          18,
+          301
+        ],
+        "vs_v43": [
+          10,
+          13,
+          318
+        ]
+      },
+      "direct": [
+        16,
+        24,
+        301
+      ],
+      "distinct_tie": 68,
+      "eligible": 341,
+      "old_bit": [
+        [
+          10,
+          16,
+          214
+        ],
+        [
+          6,
+          8,
+          87
+        ]
+      ],
+      "old_floor": 16,
+      "point_change": [
+        [
+          4,
+          9,
+          259
+        ],
+        [
+          12,
+          15,
+          42
+        ]
+      ],
+      "root_floor": 0,
+      "same_path": 233,
+      "transfer": {
+        "min_tests": {
+          "early": 204,
+          "eligible": 341,
+          "errors_if_unseen_early": 18,
+          "read_if_unseen_vs_v43": [
+            6,
+            9,
+            326
+          ],
+          "unseen": [
+            5,
+            3,
+            26
+          ],
+          "unseen_decisive": 8,
+          "vs_deployed": [
+            11,
+            13,
+            317
+          ],
+          "vs_other_timing": [
+            20,
+            20,
+            301
+          ],
+          "vs_v43": [
+            8,
+            11,
+            322
+          ]
+        },
+        "old_bit": {
+          "early": 0,
+          "eligible": 341,
+          "errors_if_unseen_early": 16,
+          "read_if_unseen_vs_v43": [
+            11,
+            10,
+            320
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            8,
+            6,
+            327
+          ],
+          "vs_other_timing": [
+            24,
+            16,
+            301
+          ],
+          "vs_v43": [
+            11,
+            10,
+            320
+          ]
+        },
+        "one_test": {
+          "early": 184,
+          "eligible": 341,
+          "errors_if_unseen_early": 19,
+          "read_if_unseen_vs_v43": [
+            8,
+            12,
+            321
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            7,
+            8,
+            326
+          ],
+          "vs_other_timing": [
+            21,
+            19,
+            301
+          ],
+          "vs_v43": [
+            8,
+            12,
+            321
+          ]
+        },
+        "one_value": {
+          "early": 68,
+          "eligible": 341,
+          "errors_if_unseen_early": 25,
+          "read_if_unseen_vs_v43": [
+            3,
+            5,
+            333
+          ],
+          "unseen": [
+            8,
+            18,
+            178
+          ],
+          "unseen_decisive": 26,
+          "vs_deployed": [
+            11,
+            8,
+            322
+          ],
+          "vs_other_timing": [
+            25,
+            15,
+            301
+          ],
+          "vs_v43": [
+            12,
+            10,
+            319
+          ]
+        },
+        "two_values": {
+          "early": 20,
+          "eligible": 341,
+          "errors_if_unseen_early": 21,
+          "read_if_unseen_vs_v43": [
+            1,
+            0,
+            340
+          ],
+          "unseen": [
+            15,
+            20,
+            271
+          ],
+          "unseen_decisive": 35,
+          "vs_deployed": [
+            9,
+            7,
+            325
+          ],
+          "vs_other_timing": [
+            24,
+            16,
+            301
+          ],
+          "vs_v43": [
+            11,
+            9,
+            321
+          ]
+        }
+      }
+    },
+    "cut1": {
+      "deployed": {
+        "early": 81,
+        "eligible": 313,
+        "vs_deployed": [
+          0,
+          0,
+          313
+        ],
+        "vs_other_timing": [
+          21,
+          19,
+          273
+        ],
+        "vs_v43": [
+          9,
+          12,
+          292
+        ]
+      },
+      "direct": [
+        18,
+        22,
+        273
+      ],
+      "distinct_tie": 57,
+      "eligible": 313,
+      "old_bit": [
+        [
+          12,
+          15,
+          205
+        ],
+        [
+          6,
+          7,
+          68
+        ]
+      ],
+      "old_floor": 18,
+      "point_change": [
+        [
+          4,
+          8,
+          237
+        ],
+        [
+          14,
+          14,
+          36
+        ]
+      ],
+      "root_floor": 0,
+      "same_path": 216,
+      "transfer": {
+        "min_tests": {
+          "early": 179,
+          "eligible": 313,
+          "errors_if_unseen_early": 18,
+          "read_if_unseen_vs_v43": [
+            6,
+            9,
+            298
+          ],
+          "unseen": [
+            5,
+            2,
+            27
+          ],
+          "unseen_decisive": 7,
+          "vs_deployed": [
+            10,
+            12,
+            291
+          ],
+          "vs_other_timing": [
+            19,
+            21,
+            273
+          ],
+          "vs_v43": [
+            8,
+            11,
+            294
+          ]
+        },
+        "old_bit": {
+          "early": 0,
+          "eligible": 313,
+          "errors_if_unseen_early": 18,
+          "read_if_unseen_vs_v43": [
+            10,
+            10,
+            293
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            7,
+            6,
+            300
+          ],
+          "vs_other_timing": [
+            22,
+            18,
+            273
+          ],
+          "vs_v43": [
+            10,
+            10,
+            293
+          ]
+        },
+        "one_test": {
+          "early": 158,
+          "eligible": 313,
+          "errors_if_unseen_early": 20,
+          "read_if_unseen_vs_v43": [
+            8,
+            12,
+            293
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            6,
+            7,
+            300
+          ],
+          "vs_other_timing": [
+            20,
+            20,
+            273
+          ],
+          "vs_v43": [
+            8,
+            12,
+            293
+          ]
+        },
+        "one_value": {
+          "early": 66,
+          "eligible": 313,
+          "errors_if_unseen_early": 25,
+          "read_if_unseen_vs_v43": [
+            3,
+            5,
+            305
+          ],
+          "unseen": [
+            8,
+            16,
+            158
+          ],
+          "unseen_decisive": 24,
+          "vs_deployed": [
+            10,
+            8,
+            295
+          ],
+          "vs_other_timing": [
+            23,
+            17,
+            273
+          ],
+          "vs_v43": [
+            11,
+            10,
+            292
+          ]
+        },
+        "two_values": {
+          "early": 20,
+          "eligible": 313,
+          "errors_if_unseen_early": 19,
+          "read_if_unseen_vs_v43": [
+            1,
+            0,
+            312
+          ],
+          "unseen": [
+            17,
+            18,
+            240
+          ],
+          "unseen_decisive": 35,
+          "vs_deployed": [
+            8,
+            7,
+            298
+          ],
+          "vs_other_timing": [
+            22,
+            18,
+            273
+          ],
+          "vs_v43": [
+            10,
+            9,
+            294
+          ]
+        }
+      }
+    },
+    "main0": {
+      "deployed": {
+        "early": 104,
+        "eligible": 359,
+        "vs_deployed": [
+          0,
+          0,
+          359
+        ],
+        "vs_other_timing": [
+          21,
+          22,
+          316
+        ],
+        "vs_v43": [
+          5,
+          12,
+          342
+        ]
+      },
+      "direct": [
+        21,
+        22,
+        316
+      ],
+      "distinct_tie": 71,
+      "eligible": 359,
+      "old_bit": [
+        [
+          17,
+          17,
+          221
+        ],
+        [
+          4,
+          5,
+          95
+        ]
+      ],
+      "old_floor": 21,
+      "point_change": [
+        [
+          3,
+          1,
+          271
+        ],
+        [
+          18,
+          21,
+          45
+        ]
+      ],
+      "root_floor": 0,
+      "same_path": 245,
+      "transfer": {
+        "min_tests": {
+          "early": 198,
+          "eligible": 359,
+          "errors_if_unseen_early": 0,
+          "read_if_unseen_vs_v43": [
+            18,
+            2,
+            339
+          ],
+          "unseen": [
+            0,
+            0,
+            41
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            22,
+            0,
+            337
+          ],
+          "vs_other_timing": [
+            43,
+            0,
+            316
+          ],
+          "vs_v43": [
+            18,
+            2,
+            339
+          ]
+        },
+        "old_bit": {
+          "early": 0,
+          "eligible": 359,
+          "errors_if_unseen_early": 21,
+          "read_if_unseen_vs_v43": [
+            2,
+            9,
+            348
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            5,
+            4,
+            350
+          ],
+          "vs_other_timing": [
+            22,
+            21,
+            316
+          ],
+          "vs_v43": [
+            2,
+            9,
+            348
+          ]
+        },
+        "one_test": {
+          "early": 167,
+          "eligible": 359,
+          "errors_if_unseen_early": 13,
+          "read_if_unseen_vs_v43": [
+            14,
+            10,
+            335
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            13,
+            4,
+            342
+          ],
+          "vs_other_timing": [
+            30,
+            13,
+            316
+          ],
+          "vs_v43": [
+            14,
+            10,
+            335
+          ]
+        },
+        "one_value": {
+          "early": 98,
+          "eligible": 359,
+          "errors_if_unseen_early": 3,
+          "read_if_unseen_vs_v43": [
+            16,
+            3,
+            340
+          ],
+          "unseen": [
+            0,
+            0,
+            177
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            20,
+            1,
+            338
+          ],
+          "vs_other_timing": [
+            40,
+            3,
+            316
+          ],
+          "vs_v43": [
+            16,
+            3,
+            340
+          ]
+        },
+        "two_values": {
+          "early": 37,
+          "eligible": 359,
+          "errors_if_unseen_early": 0,
+          "read_if_unseen_vs_v43": [
+            17,
+            2,
+            340
+          ],
+          "unseen": [
+            0,
+            0,
+            278
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            22,
+            0,
+            337
+          ],
+          "vs_other_timing": [
+            43,
+            0,
+            316
+          ],
+          "vs_v43": [
+            18,
+            2,
+            339
+          ]
+        }
+      }
+    },
+    "main1": {
+      "deployed": {
+        "early": 95,
+        "eligible": 275,
+        "vs_deployed": [
+          0,
+          0,
+          275
+        ],
+        "vs_other_timing": [
+          12,
+          23,
+          240
+        ],
+        "vs_v43": [
+          5,
+          12,
+          258
+        ]
+      },
+      "direct": [
+        24,
+        11,
+        240
+      ],
+      "distinct_tie": 44,
+      "eligible": 275,
+      "old_bit": [
+        [
+          16,
+          4,
+          160
+        ],
+        [
+          8,
+          7,
+          80
+        ]
+      ],
+      "old_floor": 11,
+      "point_change": [
+        [
+          6,
+          2,
+          211
+        ],
+        [
+          18,
+          9,
+          29
+        ]
+      ],
+      "root_floor": 0,
+      "same_path": 196,
+      "transfer": {
+        "min_tests": {
+          "early": 134,
+          "eligible": 275,
+          "errors_if_unseen_early": 19,
+          "read_if_unseen_vs_v43": [
+            8,
+            7,
+            260
+          ],
+          "unseen": [
+            5,
+            5,
+            39
+          ],
+          "unseen_decisive": 10,
+          "vs_deployed": [
+            14,
+            10,
+            251
+          ],
+          "vs_other_timing": [
+            16,
+            19,
+            240
+          ],
+          "vs_v43": [
+            9,
+            12,
+            254
+          ]
+        },
+        "old_bit": {
+          "early": 0,
+          "eligible": 275,
+          "errors_if_unseen_early": 24,
+          "read_if_unseen_vs_v43": [
+            5,
+            13,
+            257
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            7,
+            8,
+            260
+          ],
+          "vs_other_timing": [
+            11,
+            24,
+            240
+          ],
+          "vs_v43": [
+            5,
+            13,
+            257
+          ]
+        },
+        "one_test": {
+          "early": 117,
+          "eligible": 275,
+          "errors_if_unseen_early": 14,
+          "read_if_unseen_vs_v43": [
+            11,
+            9,
+            255
+          ],
+          "unseen": [
+            0,
+            0,
+            0
+          ],
+          "unseen_decisive": 0,
+          "vs_deployed": [
+            13,
+            4,
+            258
+          ],
+          "vs_other_timing": [
+            21,
+            14,
+            240
+          ],
+          "vs_v43": [
+            11,
+            9,
+            255
+          ]
+        },
+        "one_value": {
+          "early": 65,
+          "eligible": 275,
+          "errors_if_unseen_early": 17,
+          "read_if_unseen_vs_v43": [
+            0,
+            6,
+            269
+          ],
+          "unseen": [
+            14,
+            8,
+            137
+          ],
+          "unseen_decisive": 22,
+          "vs_deployed": [
+            9,
+            9,
+            257
+          ],
+          "vs_other_timing": [
+            12,
+            23,
+            240
+          ],
+          "vs_v43": [
+            4,
+            11,
+            260
+          ]
+        },
+        "two_values": {
+          "early": 7,
+          "eligible": 275,
+          "errors_if_unseen_early": 10,
+          "read_if_unseen_vs_v43": [
+            3,
+            0,
+            272
+          ],
+          "unseen": [
+            20,
+            10,
+            231
+          ],
+          "unseen_decisive": 30,
+          "vs_deployed": [
+            10,
+            7,
+            258
+          ],
+          "vs_other_timing": [
+            15,
+            20,
+            240
+          ],
+          "vs_v43": [
+            8,
+            12,
+            255
+          ]
+        }
+      }
+    }
+  },
+  "sample": {
+    "direction_hidden": [
+      [
+        "iris",
+        "1_1_0",
+        0,
+        2
+      ],
+      [
+        "iris",
+        "1_1_0",
+        0,
+        3
+      ]
+    ],
+    "groups": {
+      "batch": {
+        "0": [
+          [
+            9,
+            9,
+            102
+          ],
+          [
+            3,
+            4,
+            58
+          ]
+        ],
+        "1": [
+          [
+            8,
+            8,
+            119
+          ],
+          [
+            1,
+            1,
+            37
+          ]
+        ]
+      },
+      "design": {
+        "0": [
+          [
+            7,
+            8,
+            116
+          ],
+          [
+            0,
+            4,
+            43
+          ]
+        ],
+        "1": [
+          [
+            10,
+            9,
+            105
+          ],
+          [
+            4,
+            1,
+            52
+          ]
+        ]
+      },
+      "domain": {
+        "bbob": [
+          [
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        "bicluster": [
+          [
+            3,
+            0,
+            43
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "bits": [
+          [
+            0,
+            2,
+            14
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "communities": [
+          [
+            0,
+            0,
+            30
+          ],
+          [
+            0,
+            0,
+            12
+          ]
+        ],
+        "coverage": [
+          [
+            3,
+            0,
+            7
+          ],
+          [
+            1,
+            0,
+            14
+          ]
+        ],
+        "cuts": [
+          [
+            0,
+            0,
+            28
+          ],
+          [
+            0,
+            0,
+            7
+          ]
+        ],
+        "iris": [
+          [
+            8,
+            8,
+            25
+          ],
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        "packing": [
+          [
+            0,
+            3,
+            18
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        "regression": [
+          [
+            3,
+            3,
+            29
+          ],
+          [
+            1,
+            0,
+            10
+          ]
+        ],
+        "star": [
+          [
+            0,
+            1,
+            15
+          ],
+          [
+            2,
+            4,
+            13
+          ]
+        ],
+        "wmodel": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "paired": 6,
+    "reversal": [
+      {
+        "different": [
+          32,
+          41,
+          42,
+          48,
+          57,
+          60,
+          69,
+          75,
+          77,
+          84,
+          86,
+          87
+        ],
+        "ids": [
+          [
+            "iris",
+            "0_0_0",
+            1,
+            0
+          ],
+          [
+            "iris",
+            "0_1_0",
+            1,
+            0
+          ]
+        ],
+        "law": [
+          1,
+          1
+        ],
+        "relative": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "score": [
+          9,
+          9
+        ]
+      },
+      {
+        "different": [
+          2,
+          3,
+          4,
+          5,
+          9,
+          16,
+          17,
+          22,
+          30,
+          33,
+          39,
+          42,
+          44,
+          47,
+          48,
+          50,
+          56,
+          57,
+          59,
+          62,
+          69,
+          71,
+          74,
+          75,
+          77,
+          78,
+          83,
+          84,
+          86,
+          87,
+          89
+        ],
+        "ids": [
+          [
+            "regression",
+            "0_0_0",
+            1,
+            1
+          ],
+          [
+            "regression",
+            "0_1_0",
+            1,
+            1
+          ]
+        ],
+        "law": [
+          3,
+          3
+        ],
+        "relative": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "score": [
+          10,
+          11
+        ]
+      },
+      {
+        "different": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          30,
+          33,
+          35,
+          39,
+          41,
+          42,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60,
+          62,
+          66,
+          68,
+          69,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          87,
+          89,
+          90,
+          91,
+          92
+        ],
+        "ids": [
+          [
+            "star",
+            "0_0_0",
+            0,
+            2
+          ],
+          [
+            "star",
+            "0_1_0",
+            0,
+            2
+          ]
+        ],
+        "law": [
+          1,
+          3
+        ],
+        "relative": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "score": [
+          10,
+          52
+        ]
+      }
+    ],
+    "targets": 37,
+    "units": 25
+  },
+  "selection": {
+    "above": [
+      39,
+      45
+    ],
+    "below": [
+      4,
+      271
+    ],
+    "test": [
+      17,
+      0
+    ]
+  },
+  "train": {
+    "min_tests": {
+      "cells": 29,
+      "errors": 0,
+      "spec": [
+        [],
+        [
+          [
+            77,
+            -16
+          ],
+          [
+            84,
+            16
+          ],
+          [
+            35,
+            8
+          ],
+          [
+            78,
+            31
+          ],
+          [
+            44,
+            7
+          ]
+        ]
+      ]
+    },
+    "old_bit": {
+      "cells": 2,
+      "errors": 21,
+      "spec": [
+        [],
+        []
+      ]
+    },
+    "one_test": {
+      "cells": 4,
+      "errors": 13,
+      "spec": [
+        [],
+        [
+          [
+            77,
+            -16
+          ]
+        ]
+      ]
+    },
+    "one_value": {
+      "cells": 29,
+      "errors": 3,
+      "spec": [
+        [
+          57
+        ],
+        []
+      ]
+    },
+    "two_values": {
+      "cells": 37,
+      "errors": 0,
+      "spec": [
+        [
+          33,
+          77
+        ],
+        []
+      ]
+    }
+  },
+  "with_bit": {
+    "conflicts": 309,
+    "distinct": 517,
+    "retained": 422,
+    "tests": [
+      [
+        77,
+        -16
+      ],
+      [
+        84,
+        16
+      ],
+      [
+        35,
+        8
+      ],
+      [
+        78,
+        31
+      ],
+      [
+        44,
+        7
+      ]
+    ],
+    "visits": [
+      1,
+      31,
+      1351,
+      74006,
+      396
+    ]
+  },
+  "without_bit": {
+    "conflicts": 462,
+    "distinct": 519,
+    "retained": 479,
+    "tests": [
+      [
+        77,
+        -16
+      ],
+      [
+        57,
+        27
+      ],
+      [
+        60,
+        42
+      ],
+      [
+        71,
+        -2
+      ],
+      [
+        33,
+        17
+      ]
+    ],
+    "visits": [
+      1,
+      35,
+      1565,
+      86491,
+      67680
+    ]
+  }
+}
