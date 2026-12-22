@@ -1,0 +1,930 @@
+{
+ "retain49-0-cut": {
+  "chosen": {
+   "n": 672,
+   "available": [
+    99,
+    87,
+    94,
+    392
+   ],
+   "effective": [
+    8,
+    32,
+    17,
+    615
+   ],
+   "common_success": 5,
+   "same_probe_summary": 2,
+   "winner_flips": [
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "regression",
+     "1_1_0",
+     1,
+     1
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "bbob",
+     "0_0_0",
+     2,
+     2
+    ],
+    [
+     "bicluster",
+     "1_0_0",
+     2,
+     2
+    ],
+    [
+     "communities",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "regression",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "regression",
+     "1_1_0",
+     1,
+     1
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_0",
+     0,
+     2
+    ]
+   ]
+  },
+  "reset": {
+   "n": 672,
+   "available": [
+    99,
+    87,
+    94,
+    392
+   ],
+   "effective": [
+    8,
+    27,
+    17,
+    620
+   ],
+   "common_success": 3,
+   "same_probe_summary": 2,
+   "winner_flips": [
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "regression",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "bbob",
+     "0_0_0",
+     2,
+     2
+    ],
+    [
+     "bicluster",
+     "1_0_0",
+     2,
+     2
+    ],
+    [
+     "communities",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "regression",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "regression",
+     "1_1_0",
+     1,
+     1
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_0",
+     0,
+     2
+    ]
+   ]
+  },
+  "far": {
+   "n": 672,
+   "available": [
+    129,
+    88,
+    106,
+    349
+   ],
+   "effective": [
+    6,
+    28,
+    26,
+    612
+   ],
+   "common_success": 3,
+   "same_probe_summary": 4,
+   "winner_flips": [
+    [
+     "star",
+     "0_1_0",
+     0,
+     0
+    ]
+   ],
+   "joint_targets": [
+    [
+     "bbob",
+     "0_0_0",
+     2,
+     2
+    ],
+    [
+     "communities",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     3
+    ],
+    [
+     "iris",
+     "0_0_0",
+     2,
+     3
+    ],
+    [
+     "star",
+     "0_1_0",
+     0,
+     0
+    ],
+    [
+     "star",
+     "1_0_0",
+     0,
+     2
+    ]
+   ]
+  },
+  "paired_available": {
+   "kept": 79,
+   "created": 50,
+   "lost": 20,
+   "neither": 523
+  },
+  "paired_effective": {
+   "kept": 3,
+   "created": 3,
+   "lost": 5,
+   "neither": 661
+  }
+ },
+ "retain49-0-bare": {
+  "chosen": {
+   "n": 672,
+   "available": [
+    81,
+    105,
+    95,
+    391
+   ],
+   "effective": [
+    7,
+    33,
+    16,
+    616
+   ],
+   "common_success": 4,
+   "same_probe_summary": 2,
+   "winner_flips": [
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "bicluster",
+     "1_0_0",
+     2,
+     2
+    ],
+    [
+     "communities",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "packing",
+     "0_1_0",
+     2,
+     0
+    ],
+    [
+     "regression",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_0",
+     0,
+     2
+    ]
+   ]
+  },
+  "reset": {
+   "n": 672,
+   "available": [
+    81,
+    105,
+    95,
+    391
+   ],
+   "effective": [
+    7,
+    28,
+    16,
+    621
+   ],
+   "common_success": 3,
+   "same_probe_summary": 2,
+   "winner_flips": [
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "regression",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "bicluster",
+     "1_0_0",
+     2,
+     2
+    ],
+    [
+     "communities",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     1
+    ],
+    [
+     "packing",
+     "0_1_0",
+     2,
+     0
+    ],
+    [
+     "regression",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "star",
+     "0_0_0",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_0",
+     0,
+     2
+    ]
+   ]
+  },
+  "far": {
+   "n": 672,
+   "available": [
+    109,
+    108,
+    109,
+    346
+   ],
+   "effective": [
+    7,
+    27,
+    26,
+    612
+   ],
+   "common_success": 4,
+   "same_probe_summary": 2,
+   "winner_flips": [
+    [
+     "iris",
+     "0_0_0",
+     0,
+     2
+    ],
+    [
+     "star",
+     "0_0_0",
+     2,
+     3
+    ],
+    [
+     "star",
+     "0_1_0",
+     0,
+     0
+    ]
+   ],
+   "joint_targets": [
+    [
+     "communities",
+     "1_0_0",
+     1,
+     0
+    ],
+    [
+     "coverage",
+     "1_1_0",
+     2,
+     3
+    ],
+    [
+     "iris",
+     "0_0_0",
+     0,
+     2
+    ],
+    [
+     "packing",
+     "0_1_0",
+     2,
+     0
+    ],
+    [
+     "star",
+     "0_0_0",
+     2,
+     3
+    ],
+    [
+     "star",
+     "0_1_0",
+     0,
+     0
+    ],
+    [
+     "star",
+     "1_0_0",
+     0,
+     2
+    ]
+   ]
+  },
+  "paired_available": {
+   "kept": 64,
+   "created": 45,
+   "lost": 17,
+   "neither": 546
+  },
+  "paired_effective": {
+   "kept": 3,
+   "created": 4,
+   "lost": 4,
+   "neither": 661
+  }
+ },
+ "retain49-1-cut": {
+  "chosen": {
+   "n": 624,
+   "available": [
+    97,
+    94,
+    74,
+    359
+   ],
+   "effective": [
+    5,
+    31,
+    16,
+    572
+   ],
+   "common_success": 3,
+   "same_probe_summary": 1,
+   "winner_flips": [
+    [
+     "packing",
+     "1_1_1",
+     0,
+     3
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "assignment",
+     "0_1_1",
+     2,
+     3
+    ],
+    [
+     "assignment",
+     "1_0_1",
+     1,
+     3
+    ],
+    [
+     "packing",
+     "1_1_1",
+     0,
+     3
+    ],
+    [
+     "star",
+     "0_0_1",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ]
+  },
+  "reset": {
+   "n": 624,
+   "available": [
+    97,
+    94,
+    74,
+    359
+   ],
+   "effective": [
+    4,
+    27,
+    18,
+    575
+   ],
+   "common_success": 2,
+   "same_probe_summary": 1,
+   "winner_flips": [
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "assignment",
+     "0_1_1",
+     2,
+     3
+    ],
+    [
+     "packing",
+     "1_1_1",
+     0,
+     3
+    ],
+    [
+     "star",
+     "0_0_1",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ]
+  },
+  "far": {
+   "n": 624,
+   "available": [
+    111,
+    101,
+    96,
+    316
+   ],
+   "effective": [
+    4,
+    34,
+    25,
+    561
+   ],
+   "common_success": 3,
+   "same_probe_summary": 1,
+   "winner_flips": [
+    [
+     "iris",
+     "1_1_1",
+     1,
+     1
+    ]
+   ],
+   "joint_targets": [
+    [
+     "coverage",
+     "1_1_1",
+     2,
+     3
+    ],
+    [
+     "iris",
+     "1_1_1",
+     1,
+     1
+    ],
+    [
+     "packing",
+     "1_1_1",
+     0,
+     3
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     1
+    ]
+   ]
+  },
+  "paired_available": {
+   "kept": 81,
+   "created": 30,
+   "lost": 16,
+   "neither": 497
+  },
+  "paired_effective": {
+   "kept": 1,
+   "created": 3,
+   "lost": 3,
+   "neither": 617
+  }
+ },
+ "retain49-1-bare": {
+  "chosen": {
+   "n": 624,
+   "available": [
+    87,
+    104,
+    70,
+    363
+   ],
+   "effective": [
+    2,
+    34,
+    18,
+    570
+   ],
+   "common_success": 1,
+   "same_probe_summary": 1,
+   "winner_flips": [
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "star",
+     "0_0_1",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ]
+  },
+  "reset": {
+   "n": 624,
+   "available": [
+    87,
+    104,
+    70,
+    363
+   ],
+   "effective": [
+    2,
+    29,
+    19,
+    574
+   ],
+   "common_success": 0,
+   "same_probe_summary": 1,
+   "winner_flips": [
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ],
+   "joint_targets": [
+    [
+     "star",
+     "0_0_1",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     2
+    ]
+   ]
+  },
+  "far": {
+   "n": 624,
+   "available": [
+    101,
+    111,
+    94,
+    318
+   ],
+   "effective": [
+    2,
+    36,
+    29,
+    557
+   ],
+   "common_success": 2,
+   "same_probe_summary": 1,
+   "winner_flips": [],
+   "joint_targets": [
+    [
+     "coverage",
+     "1_1_1",
+     2,
+     3
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     1
+    ]
+   ]
+  },
+  "paired_available": {
+   "kept": 69,
+   "created": 32,
+   "lost": 18,
+   "neither": 505
+  },
+  "paired_effective": {
+   "kept": 0,
+   "created": 2,
+   "lost": 2,
+   "neither": 620
+  }
+ },
+ "reopen49-0-cut": {
+  "chosen": {
+   "n": 448,
+   "available": [
+    10,
+    27,
+    35,
+    376
+   ],
+   "effective": [
+    0,
+    11,
+    10,
+    427
+   ],
+   "common_success": 0,
+   "same_probe_summary": 0,
+   "winner_flips": [],
+   "joint_targets": []
+  }
+ },
+ "reopen49-0-bare": {
+  "chosen": {
+   "n": 448,
+   "available": [
+    7,
+    30,
+    34,
+    377
+   ],
+   "effective": [
+    0,
+    11,
+    13,
+    424
+   ],
+   "common_success": 0,
+   "same_probe_summary": 0,
+   "winner_flips": [],
+   "joint_targets": []
+  }
+ },
+ "reopen49-1-cut": {
+  "chosen": {
+   "n": 416,
+   "available": [
+    13,
+    29,
+    34,
+    340
+   ],
+   "effective": [
+    3,
+    12,
+    9,
+    392
+   ],
+   "common_success": 1,
+   "same_probe_summary": 1,
+   "winner_flips": [
+    [
+     "maxflow",
+     "0_0_1",
+     0,
+     0
+    ]
+   ],
+   "joint_targets": [
+    [
+     "maxflow",
+     "0_0_1",
+     0,
+     0
+    ],
+    [
+     "packing",
+     "0_0_1",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     3
+    ]
+   ]
+  }
+ },
+ "reopen49-1-bare": {
+  "chosen": {
+   "n": 416,
+   "available": [
+    10,
+    32,
+    34,
+    340
+   ],
+   "effective": [
+    2,
+    13,
+    14,
+    387
+   ],
+   "common_success": 1,
+   "same_probe_summary": 1,
+   "winner_flips": [],
+   "joint_targets": [
+    [
+     "packing",
+     "0_0_1",
+     0,
+     2
+    ],
+    [
+     "star",
+     "1_0_1",
+     0,
+     3
+    ]
+   ]
+  }
+ }
+}
