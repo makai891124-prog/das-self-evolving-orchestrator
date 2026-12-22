@@ -1,0 +1,117 @@
+{
+ "native": {
+  "pairs": {
+   "simple": [
+    124,
+    193,
+    915
+   ],
+   "direct": [
+    288,
+    367,
+    577
+   ],
+   "local": [
+    449,
+    352,
+    431
+   ],
+   "retry": [
+    411,
+    376,
+    445
+   ]
+  },
+  "families": {
+   "simple": [
+    12,
+    20,
+    45
+   ],
+   "direct": [
+    23,
+    29,
+    25
+   ],
+   "local": [
+    35,
+    19,
+    23
+   ],
+   "retry": [
+    32,
+    20,
+    25
+   ]
+  },
+  "wide": [
+   [
+    "iris",
+    "1_0_0",
+    5,
+    1
+   ],
+   [
+    "iris",
+    "1_1_0",
+    5,
+    1
+   ]
+  ],
+  "distinct_wide": 1,
+  "checks": {
+   "gain_rank_disagreement": 0
+  }
+ },
+ "mirror": {
+  "pairs": {
+   "simple": [
+    181,
+    238,
+    429
+   ],
+   "direct": [
+    181,
+    238,
+    429
+   ],
+   "local": [
+    341,
+    237,
+    270
+   ],
+   "retry": [
+    305,
+    256,
+    287
+   ]
+  },
+  "families": {
+   "simple": [
+    18,
+    24,
+    11
+   ],
+   "direct": [
+    18,
+    24,
+    11
+   ],
+   "local": [
+    29,
+    15,
+    9
+   ],
+   "retry": [
+    25,
+    17,
+    11
+   ]
+  },
+  "wide": [],
+  "distinct_wide": 0,
+  "checks": {
+   "gain_rank_disagreement": 0
+  }
+ }
+}
