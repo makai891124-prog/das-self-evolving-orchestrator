@@ -1,0 +1,200 @@
+{
+ "alternatives": [
+  {
+   "src": "def access(r,p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 0:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    28,
+    69,
+    186
+   ],
+   "changes": 283,
+   "counterexample": [
+    "bits",
+    "0_1_0",
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 1:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    25,
+    41,
+    217
+   ],
+   "changes": 283,
+   "counterexample": [
+    "bits",
+    "0_1_1",
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 2:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    15,
+    33,
+    235
+   ],
+   "changes": 283,
+   "counterexample": [
+    "bits",
+    "0_1_1",
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 3:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    10,
+    22,
+    251
+   ],
+   "changes": 283,
+   "counterexample": [
+    "bits",
+    "1_0_0",
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 4:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    2,
+    12,
+    269
+   ],
+   "changes": 283,
+   "counterexample": [
+    "cuts",
+    "1_1_0",
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -0:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -2:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -3:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -4:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 0:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 2:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 3:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  },
+  {
+   "src": "def access(r, p):\n    if len(p) < 5:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 4:\n        return 2\n    return 3",
+   "score": [
+    0,
+    0,
+    283
+   ],
+   "changes": 0,
+   "counterexample": null
+  }
+ ],
+ "challenger": {
+  "src": "def access(r, p):\n    if len(p) < 4:\n        return 0\n    if min(r) < -1:\n        return 1\n    if max(r) > 1:\n        return 2\n    return 3",
+  "score": [
+   2,
+   12,
+   269
+  ],
+  "changes": 283,
+  "counterexample": [
+   "cuts",
+   "1_1_0",
+   0,
+   1,
+   0
+  ]
+ }
+}

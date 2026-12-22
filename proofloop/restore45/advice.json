@@ -1,0 +1,17 @@
+{
+ "critic0": {
+  "utc": "2026-12-22T04:14:28.605936+00:00",
+  "digest": "b800ef0b0810a2848ebf80700672264cb4810d0bfd4e31f6e1efa0eebaa9983e",
+  "answer": ""
+ },
+ "critic1": {
+  "utc": "2026-12-22T04:14:37.790215+00:00",
+  "digest": "8be27d13ebeaa586ca2023c34261afbf8ab6ff479ac8d57648b916c97eeb53b1",
+  "answer": "Temporarily pause a hidden successful trial, resume it after a set period, and ensure it's not suppressed permanently."
+ },
+ "critic2": {
+  "utc": "2026-12-22T04:14:47.007382+00:00",
+  "digest": "577a49547124190cb4657a8fd3a59e19d9eedc345f628053caa471ef6b7686be",
+  "answer": "Restoring hidden trials allows the search policy to leverage past successes, enhancing performance without new evidence. A negative control identifies scenarios where this approach isn't beneficial, refining the policy. \r\n\r\nA search policy can benefit by restoring hidden trials, using historical successes to improve without fresh data. A negative control helps validate this approach's effectiveness."
+ }
+}

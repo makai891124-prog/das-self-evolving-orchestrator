@@ -1,0 +1,130 @@
+[
+ {
+  "t": "bits",
+  "b": 0,
+  "n": 64,
+  "states": 2867,
+  "calls": 6631,
+  "sha": "85af06a36b537a3938feadf90f6152e4b678fd70b7a98708df274f927e10b952"
+ },
+ {
+  "t": "bits",
+  "b": 1,
+  "n": 65,
+  "states": 2591,
+  "calls": 5366,
+  "sha": "54a6066455791349104f3261ba6f63dbafde40df232414db5f36cdb00338fe82"
+ },
+ {
+  "t": "bbob",
+  "b": 0,
+  "n": 17,
+  "states": 778,
+  "calls": 1729,
+  "sha": "f0475d0563ebcd9bf01ed4a65e7bedc4298aeb1519d5814f29563649c751ede9"
+ },
+ {
+  "t": "bbob",
+  "b": 1,
+  "n": 19,
+  "states": 1170,
+  "calls": 2685,
+  "sha": "34d8ec017515cc43dfd255e06dd6b04012c7da8ad80669f6df4c968482fa7bb7"
+ },
+ {
+  "t": "cuts",
+  "b": 0,
+  "n": 103,
+  "states": 3868,
+  "calls": 7818,
+  "sha": "6c90301187a43946c53fe849406b8b1634dfc1dad7f3492569f2d0d48d2c4f3a"
+ },
+ {
+  "t": "cuts",
+  "b": 1,
+  "n": 88,
+  "states": 3902,
+  "calls": 8915,
+  "sha": "7e33151ed038376a35b9d408ff4cdd4a223c15de0b8307146f5815f5829b86c0"
+ },
+ {
+  "t": "iris",
+  "b": 0,
+  "n": 110,
+  "states": 14018,
+  "calls": 42981,
+  "sha": "0d709e3fdbd8629a1447c65528af5342e198a1e467ad4428107037797c2c5e7c"
+ },
+ {
+  "t": "iris",
+  "b": 1,
+  "n": 81,
+  "states": 9789,
+  "calls": 28280,
+  "sha": "2dfcea2053de73e061227c86540a2267c0929f1422c4b0a7ecdbb927acaec51c"
+ },
+ {
+  "t": "regression",
+  "b": 0,
+  "n": 113,
+  "states": 3465,
+  "calls": 6489,
+  "sha": "dda3ce5dbad8864cc815a81223e8e8dbb3304bd14630b6f5acff3246bd277dcb"
+ },
+ {
+  "t": "regression",
+  "b": 1,
+  "n": 99,
+  "states": 3376,
+  "calls": 6306,
+  "sha": "2105553c533ad830548062794a99c6deab8dc080ba29742d033967872ce4fb6a"
+ },
+ {
+  "t": "wmodel",
+  "b": 0,
+  "n": 12,
+  "states": 1678,
+  "calls": 5174,
+  "sha": "0410d7a29fdc942e400450624922d2897f1d5a36378d2c613081915538f28045"
+ },
+ {
+  "t": "wmodel",
+  "b": 1,
+  "n": 12,
+  "states": 1660,
+  "calls": 5852,
+  "sha": "ac15d6cf5c80ea62c49d9c282ed40fdfb71400f8963c79dd9529bd24c07800fd"
+ },
+ {
+  "t": "star",
+  "b": 0,
+  "n": 115,
+  "states": 7282,
+  "calls": 16559,
+  "sha": "faf37fa6db507104a3d42898743eb11112f2fc3113fc1c5e64fa6dc3045e4939"
+ },
+ {
+  "t": "star",
+  "b": 1,
+  "n": 111,
+  "states": 5611,
+  "calls": 11464,
+  "sha": "bba138e74e0166b01ad73adb8ce41444f207ced4df4e7b2d001d369b6937d54a"
+ },
+ {
+  "t": "bicluster",
+  "b": 0,
+  "n": 90,
+  "states": 3025,
+  "calls": 5656,
+  "sha": "ab561bcdc5d9830b7a1ef2c90c2177817a924a85e3e1aa432351c95cbfb84cc9"
+ },
+ {
+  "t": "bicluster",
+  "b": 1,
+  "n": 103,
+  "states": 3745,
+  "calls": 7485,
+  "sha": "f32759dd968b49e0fa8aaf8e16a76c57bf4d87b3ab2b583b7ae7e8375993a462"
+ }
+]
