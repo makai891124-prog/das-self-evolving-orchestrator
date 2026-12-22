@@ -1,0 +1,1060 @@
+{
+  "certificate": [
+    {
+      "best_constant": 81,
+      "deployed_prefix": [
+        73,
+        2,
+        405
+      ],
+      "lower": [
+        [
+          "cuts",
+          "1_0_0",
+          2,
+          3
+        ],
+        [
+          "iris",
+          "0_0_0",
+          2,
+          0
+        ],
+        [
+          "star",
+          "0_0_0",
+          2,
+          1
+        ],
+        [
+          "iris",
+          "0_1_0",
+          2,
+          2
+        ]
+      ],
+      "menu": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "order_conflicts": 4,
+      "steps": 1,
+      "supports": 10
+    },
+    {
+      "best_constant": 62,
+      "deployed_prefix": [
+        44,
+        3,
+        433
+      ],
+      "lower": [
+        [
+          "coverage",
+          "0_1_0",
+          1,
+          1
+        ],
+        [
+          "cuts",
+          "0_0_0",
+          0,
+          2
+        ],
+        [
+          "packing",
+          "0_1_0",
+          1,
+          2
+        ],
+        [
+          "packing",
+          "0_0_0",
+          1,
+          3
+        ],
+        [
+          "iris",
+          "0_0_0",
+          1,
+          1
+        ],
+        [
+          "bits",
+          "1_1_0",
+          0,
+          2
+        ]
+      ],
+      "menu": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "order_conflicts": 7,
+      "steps": 2,
+      "supports": 54
+    },
+    {
+      "best_constant": 57,
+      "deployed_prefix": [
+        30,
+        3,
+        447
+      ],
+      "lower": [
+        [
+          "regression",
+          "1_0_0",
+          1,
+          1
+        ],
+        [
+          "iris",
+          "1_1_0",
+          1,
+          0
+        ],
+        [
+          "iris",
+          "0_0_0",
+          1,
+          1
+        ],
+        [
+          "packing",
+          "0_0_0",
+          1,
+          3
+        ],
+        [
+          "star",
+          "1_0_0",
+          1,
+          2
+        ],
+        [
+          "packing",
+          "0_1_0",
+          1,
+          2
+        ],
+        [
+          "coverage",
+          "0_1_0",
+          1,
+          1
+        ],
+        [
+          "cuts",
+          "0_0_0",
+          0,
+          2
+        ]
+      ],
+      "menu": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          3
+        ]
+      ],
+      "order_conflicts": 7,
+      "steps": 3,
+      "supports": 83
+    },
+    {
+      "best_constant": 49,
+      "deployed_prefix": [
+        16,
+        4,
+        460
+      ],
+      "lower": [
+        [
+          "regression",
+          "1_0_0",
+          1,
+          1
+        ],
+        [
+          "iris",
+          "1_1_0",
+          1,
+          0
+        ],
+        [
+          "iris",
+          "0_0_0",
+          1,
+          1
+        ],
+        [
+          "packing",
+          "0_0_0",
+          1,
+          3
+        ],
+        [
+          "coverage",
+          "0_1_0",
+          1,
+          1
+        ],
+        [
+          "packing",
+          "0_1_0",
+          1,
+          2
+        ],
+        [
+          "star",
+          "1_0_0",
+          1,
+          2
+        ],
+        [
+          "cuts",
+          "0_0_0",
+          0,
+          2
+        ]
+      ],
+      "menu": [
+        [
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "order_conflicts": 9,
+      "steps": 4,
+      "supports": 96
+    },
+    {
+      "best_constant": 47,
+      "deployed_prefix": [
+        4,
+        6,
+        470
+      ],
+      "lower": [
+        [
+          "packing",
+          "0_1_0",
+          1,
+          2
+        ],
+        [
+          "regression",
+          "1_0_0",
+          1,
+          1
+        ],
+        [
+          "iris",
+          "1_1_0",
+          1,
+          0
+        ],
+        [
+          "star",
+          "1_0_0",
+          1,
+          2
+        ],
+        [
+          "iris",
+          "0_0_0",
+          1,
+          1
+        ],
+        [
+          "packing",
+          "0_0_0",
+          1,
+          3
+        ],
+        [
+          "coverage",
+          "0_1_0",
+          1,
+          1
+        ],
+        [
+          "cuts",
+          "0_0_0",
+          0,
+          2
+        ]
+      ],
+      "menu": [
+        [
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          2,
+          3,
+          3
+        ]
+      ],
+      "order_conflicts": 9,
+      "steps": 5,
+      "supports": 96
+    }
+  ],
+  "constant": [
+    {
+      "choice": [
+        480,
+        0,
+        0,
+        0
+      ],
+      "ideal_tail": [
+        73,
+        0,
+        407
+      ],
+      "no_opportunity": [
+        0,
+        0,
+        371
+      ],
+      "read_tail": [
+        0,
+        0,
+        480
+      ]
+    },
+    {
+      "choice": [
+        0,
+        480,
+        0,
+        0
+      ],
+      "ideal_tail": [
+        76,
+        11,
+        393
+      ],
+      "no_opportunity": [
+        0,
+        10,
+        361
+      ],
+      "read_tail": [
+        12,
+        17,
+        451
+      ]
+    },
+    {
+      "choice": [
+        0,
+        0,
+        480,
+        0
+      ],
+      "ideal_tail": [
+        81,
+        76,
+        323
+      ],
+      "no_opportunity": [
+        0,
+        69,
+        302
+      ],
+      "read_tail": [
+        14,
+        105,
+        361
+      ]
+    },
+    {
+      "choice": [
+        0,
+        0,
+        0,
+        480
+      ],
+      "ideal_tail": [
+        79,
+        73,
+        328
+      ],
+      "no_opportunity": [
+        0,
+        67,
+        304
+      ],
+      "read_tail": [
+        15,
+        109,
+        356
+      ]
+    }
+  ],
+  "counterexamples": {
+    "pairwise_only": [
+      {
+        "id": [
+          "packing",
+          "1_1_0",
+          1,
+          2
+        ],
+        "support": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": [
+          "star",
+          "1_0_0",
+          1,
+          2
+        ],
+        "support": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": [
+          "bicluster",
+          "0_1_0",
+          0,
+          0
+        ],
+        "support": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "win_vs_nonloss": [
+      [
+        {
+          "forced_loss": [],
+          "id": [
+            "iris",
+            "0_0_0",
+            1,
+            1
+          ],
+          "support": [
+            2,
+            3
+          ]
+        },
+        {
+          "forced_loss": [
+            2,
+            3
+          ],
+          "id": [
+            "iris",
+            "1_0_0",
+            1,
+            3
+          ],
+          "support": []
+        }
+      ],
+      [
+        {
+          "forced_loss": [
+            2,
+            3
+          ],
+          "id": [
+            "iris",
+            "0_0_0",
+            2,
+            2
+          ],
+          "support": []
+        },
+        {
+          "forced_loss": [],
+          "id": [
+            "iris",
+            "0_1_0",
+            2,
+            2
+          ],
+          "support": [
+            2
+          ]
+        }
+      ],
+      [
+        {
+          "forced_loss": [
+            1,
+            2,
+            3
+          ],
+          "id": [
+            "bicluster",
+            "1_0_0",
+            1,
+            2
+          ],
+          "support": []
+        },
+        {
+          "forced_loss": [],
+          "id": [
+            "bicluster",
+            "1_1_0",
+            1,
+            2
+          ],
+          "support": [
+            1
+          ]
+        }
+      ]
+    ]
+  },
+  "groups": 60,
+  "joint": {
+    "choice": [
+      466,
+      9,
+      4,
+      1
+    ],
+    "ideal_tail": [
+      73,
+      2,
+      405
+    ],
+    "no_opportunity": [
+      0,
+      1,
+      370
+    ],
+    "read_tail": [
+      2,
+      3,
+      475
+    ]
+  },
+  "loss_by_availability": {
+    "available": [
+      4,
+      1,
+      104
+    ],
+    "unavailable": [
+      0,
+      5,
+      366
+    ]
+  },
+  "matched": {
+    "counts": {
+      "fallback": 104,
+      "fallback_global": 76,
+      "fallback_held": 70,
+      "hit": 5,
+      "hit_global": 5,
+      "hit_held": 3
+    },
+    "tie_errors": [
+      [
+        "iris",
+        "0_1_0",
+        2,
+        2
+      ],
+      [
+        "regression",
+        "0_0_0",
+        1,
+        3
+      ]
+    ]
+  },
+  "paired": {
+    "fixed_anchor": {
+      "control_vs_original": [
+        14,
+        105,
+        361
+      ],
+      "joint_vs_control": [
+        106,
+        14,
+        360
+      ],
+      "same_label": [
+        4,
+        1,
+        360
+      ]
+    },
+    "global_best": {
+      "control_vs_original": [
+        21,
+        35,
+        424
+      ],
+      "joint_vs_control": [
+        37,
+        23,
+        420
+      ],
+      "same_label": [
+        2,
+        0,
+        420
+      ]
+    },
+    "old": {
+      "control_vs_original": [
+        0,
+        0,
+        480
+      ],
+      "joint_vs_control": [
+        4,
+        6,
+        470
+      ],
+      "same_label": [
+        0,
+        0,
+        470
+      ]
+    },
+    "single": {
+      "control_vs_original": [
+        96,
+        121,
+        263
+      ],
+      "joint_vs_control": [
+        122,
+        99,
+        259
+      ],
+      "same_label": [
+        1,
+        2,
+        259
+      ]
+    }
+  },
+  "training": {
+    "ceiling": {
+      "domain": {
+        "choice": [
+          461,
+          4,
+          4,
+          11
+        ],
+        "distinct_models": 4,
+        "ideal_tail": [
+          73,
+          6,
+          401
+        ],
+        "no_opportunity": [
+          0,
+          6,
+          365
+        ],
+        "read_tail": [
+          1,
+          9,
+          470
+        ]
+      },
+      "fields": [
+        0,
+        4,
+        6,
+        7,
+        9
+      ],
+      "in_sample": {
+        "choice": [
+          425,
+          14,
+          2,
+          39
+        ],
+        "distinct_models": 1,
+        "ideal_tail": [
+          101,
+          1,
+          378
+        ],
+        "no_opportunity": [
+          0,
+          1,
+          370
+        ],
+        "read_tail": [
+          13,
+          13,
+          454
+        ]
+      },
+      "unit": {
+        "choice": [
+          452,
+          3,
+          2,
+          23
+        ],
+        "distinct_models": 3,
+        "ideal_tail": [
+          71,
+          5,
+          404
+        ],
+        "no_opportunity": [
+          0,
+          5,
+          366
+        ],
+        "read_tail": [
+          0,
+          8,
+          472
+        ]
+      }
+    },
+    "pulse": {
+      "domain": {
+        "choice": [
+          472,
+          4,
+          4,
+          0
+        ],
+        "distinct_models": 4,
+        "ideal_tail": [
+          72,
+          5,
+          403
+        ],
+        "no_opportunity": [
+          0,
+          4,
+          367
+        ],
+        "read_tail": [
+          0,
+          5,
+          475
+        ]
+      },
+      "fields": [
+        0,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "in_sample": {
+        "choice": [
+          450,
+          19,
+          8,
+          3
+        ],
+        "distinct_models": 1,
+        "ideal_tail": [
+          84,
+          0,
+          396
+        ],
+        "no_opportunity": [
+          0,
+          0,
+          371
+        ],
+        "read_tail": [
+          22,
+          0,
+          458
+        ]
+      },
+      "unit": {
+        "choice": [
+          463,
+          7,
+          10,
+          0
+        ],
+        "distinct_models": 6,
+        "ideal_tail": [
+          73,
+          8,
+          399
+        ],
+        "no_opportunity": [
+          0,
+          7,
+          364
+        ],
+        "read_tail": [
+          0,
+          10,
+          470
+        ]
+      }
+    },
+    "retain": {
+      "domain": {
+        "choice": [
+          1,
+          50,
+          429,
+          0
+        ],
+        "distinct_models": 3,
+        "ideal_tail": [
+          76,
+          65,
+          339
+        ],
+        "no_opportunity": [
+          0,
+          58,
+          313
+        ],
+        "read_tail": [
+          12,
+          91,
+          377
+        ]
+      },
+      "fields": [
+        4,
+        6,
+        7,
+        9
+      ],
+      "in_sample": {
+        "choice": [
+          14,
+          48,
+          417,
+          1
+        ],
+        "distinct_models": 1,
+        "ideal_tail": [
+          107,
+          56,
+          317
+        ],
+        "no_opportunity": [
+          0,
+          56,
+          315
+        ],
+        "read_tail": [
+          19,
+          82,
+          379
+        ]
+      },
+      "unit": {
+        "choice": [
+          5,
+          22,
+          453,
+          0
+        ],
+        "distinct_models": 3,
+        "ideal_tail": [
+          78,
+          68,
+          334
+        ],
+        "no_opportunity": [
+          0,
+          61,
+          310
+        ],
+        "read_tail": [
+          13,
+          96,
+          371
+        ]
+      }
+    }
+  },
+  "winning_groups": 41
+}

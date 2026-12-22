@@ -1,0 +1,48 @@
+{
+ "programs": [
+  {
+   "src": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    if r[0] < 0 and r[1] > 0:\n        return 3\n    return 4",
+   "signature": "3d91e4787b1fcbff25d3102442370d2192a5e639fbf08b2b0580f37289caaaba",
+   "cells": 4
+  },
+  {
+   "src": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    return 3",
+   "signature": "e7fd89803b9eb30fab62b14d06775014c4f68441b3bd8048f020a5120c7819f3",
+   "cells": 3
+  },
+  {
+   "src": "def bucket(r, p):\n    if r[0] < 0 and all(x < 0 for x in r[1:]):\n        return 0\n    if r[0] > 0 and all(x > 0 for x in r[1:]):\n        return 1\n    if r[0] < 0 and any(x > 0 for x in r[1:]):\n        return 2\n    return 3",
+   "signature": "f7832f6cd0bf41e6c5ea68e968bbcbf5a75e414a796f66f201031c58bad95958",
+   "cells": 4
+  }
+ ],
+ "log": [
+  {
+   "src": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    if r[0] < 0 and r[1] > 0:\n        return 3\n    return 4",
+   "signature": "3d91e4787b1fcbff25d3102442370d2192a5e639fbf08b2b0580f37289caaaba",
+   "cells": 4
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n   ",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n   ",
+   "reason": "ValueError"
+  },
+  {
+   "rejected": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n   ",
+   "reason": "ValueError"
+  },
+  {
+   "src": "def bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    return 3",
+   "signature": "e7fd89803b9eb30fab62b14d06775014c4f68441b3bd8048f020a5120c7819f3",
+   "cells": 3
+  },
+  {
+   "src": "def bucket(r, p):\n    if r[0] < 0 and all(x < 0 for x in r[1:]):\n        return 0\n    if r[0] > 0 and all(x > 0 for x in r[1:]):\n        return 1\n    if r[0] < 0 and any(x > 0 for x in r[1:]):\n        return 2\n    return 3",
+   "signature": "f7832f6cd0bf41e6c5ea68e968bbcbf5a75e414a796f66f201031c58bad95958",
+   "cells": 4
+  }
+ ]
+}

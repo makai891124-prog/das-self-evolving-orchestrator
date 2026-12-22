@@ -1,0 +1,32 @@
+{
+ "bucket0": {
+  "sha": "d4b602bd110ec5525a1ba7941c493aadfc34441239dca61d6b410427479a7c76",
+  "utc": "2026-12-22T04:50:14.692212+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    if r[0] < 0 and r[1] > 0:\n        return 3\n    return 4\n```"
+ },
+ "bucket1": {
+  "sha": "c0958e740d0836f7094e009ea0db4aee8eac42316fbea55d55a486ca2a5612a0",
+  "utc": "2026-12-22T04:50:21.507587+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    if r[0] < 0 and r[1] > 0:\n        return 3\n    return 4\n```"
+ },
+ "bucket2": {
+  "sha": "ece66e104ea93a0b470a8829e6c738f94d016e9d94fa06cce5ff023ee92c47a5",
+  "utc": "2026-12-22T04:50:28.580776+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    if r[0] < 0 and r[1] > 0:\n        return 3\n    return 4\n```"
+ },
+ "bucket3": {
+  "sha": "4f92d101f94200df12ce6abc2806eb98a219c012dc476b343b1642bc80d201be",
+  "utc": "2026-12-22T04:50:35.675363+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    if r[0] < 0 and r[1] > 0:\n        return 3\n    return 4\n```"
+ },
+ "bucket4": {
+  "sha": "d813dd57df5287e02458b75eaf235c61fe74fb3a4dc968d37f108fa4925930bc",
+  "utc": "2026-12-22T04:50:42.455636+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if len(r) == 1:\n        return 0\n    if r[0] < 0 and r[1] < 0:\n        return 1\n    if r[0] > 0 and r[1] > 0:\n        return 2\n    return 3\n```"
+ },
+ "bucket5": {
+  "sha": "93c114d50b9c8b72a9f7c098aacbd76708153224004b4bb952d00d557231ae29",
+  "utc": "2026-12-22T04:50:49.202057+00:00",
+  "text": "```python\ndef bucket(r, p):\n    if r[0] < 0 and all(x < 0 for x in r[1:]):\n        return 0\n    if r[0] > 0 and all(x > 0 for x in r[1:]):\n        return 1\n    if r[0] < 0 and any(x > 0 for x in r[1:]):\n        return 2\n    return 3\n```"
+ }
+}
