@@ -1,0 +1,6 @@
+{
+ "scores": [
+  "def value(x):\n    return max(0, x[0] - x[1] + x[2] - x[3] - x[4] - abs(x[5]) - x[6] - x[7] - x[8] - x[9])"
+ ],
+ "control": "def shuffle(n, t):\n    return [(i + t) % n for i in range(n)]"
+}
