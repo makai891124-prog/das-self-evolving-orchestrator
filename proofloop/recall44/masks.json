@@ -1,0 +1,40 @@
+{
+ "log": [
+  {
+   "code": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "hidden": 969
+  },
+  {
+   "rejected": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "reason": "duplicate"
+  },
+  {
+   "rejected": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "reason": "duplicate"
+  },
+  {
+   "rejected": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "reason": "duplicate"
+  },
+  {
+   "rejected": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "reason": "duplicate"
+  },
+  {
+   "rejected": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "reason": "duplicate"
+  },
+  {
+   "rejected": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "reason": "duplicate"
+  }
+ ],
+ "accepted": [
+  {
+   "code": "def keep(r):\n    return [1 if x <= 0 else 0 for x in r]",
+   "sig": "fa0ee7f85cf9783c34ea42a8d0d5a521db8ccd09c689685a50707588990475a9",
+   "index": 0
+  }
+ ],
+ "tests": 320
+}

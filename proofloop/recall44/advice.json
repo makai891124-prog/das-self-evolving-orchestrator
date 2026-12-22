@@ -1,0 +1,17 @@
+{
+ "critic0": {
+  "utc": "2026-12-22T03:35:51.253600+00:00",
+  "digest": "06b4c5ce3e3526767c28192f8e447bbf8039cb83b36863e5f3f48d9f980bab42",
+  "answer": "Hiding successful trials can prevent interference and encourage exploration, potentially improving search outcomes."
+ },
+ "critic1": {
+  "utc": "2026-12-22T03:36:03.137587+00:00",
+  "digest": "c1b5fec520684d8a6ad9044b45d2c368bc1cc11d9315be81c8f8ff98f5cf2ee0",
+  "answer": "Retain trials with performance above a checkpoint threshold, ensuring recent and effective trials influence the generator."
+ },
+ "critic2": {
+  "utc": "2026-12-22T03:36:17.080359+00:00",
+  "digest": "e990fb3d54c0f194f66af933c33df37c4b1fed856df60a96c61095c366dce7c2",
+  "answer": "To distinguish between evidence-based and luck-based checkpoint releases, design a matched test comparing two groups: one releasing checkpoints based on evidence (e.g., middle actions or added controllers) and another based on random selection. Track outcomes such as successful repairs of losses. If the evidence group shows better performance, it suggests evidence-driven decisions; if outcomes are similar, luck may play a role."
+ }
+}

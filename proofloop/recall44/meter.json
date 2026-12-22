@@ -1,0 +1,146 @@
+{
+ "parts": [
+  {
+   "tag": "bits",
+   "b": 0,
+   "n": 168,
+   "cost": 52792,
+   "sha": "62e94fea037ae8c4772a20e506e4d8da1b3decc701df675103a813124f77c4aa"
+  },
+  {
+   "tag": "bits",
+   "b": 1,
+   "n": 168,
+   "cost": 52836,
+   "sha": "48466e6b77cb889c49901cd465e4354cf4b5a22a0ecf85ea93d66d39a8d827b3"
+  },
+  {
+   "tag": "bbob",
+   "b": 0,
+   "n": 120,
+   "cost": 34582,
+   "sha": "e4e3e1c159b754c291d1450e9637b636edd8167ac8adc1e84f7e36a8318366f3"
+  },
+  {
+   "tag": "bbob",
+   "b": 1,
+   "n": 120,
+   "cost": 36561,
+   "sha": "66d43f17823709016b20ef0cbea5ef3e2ab311a668fe43345f8355a7deb941bf"
+  },
+  {
+   "tag": "digits",
+   "b": 0,
+   "n": 56,
+   "cost": 18476,
+   "sha": "e99708a1f563775f4c23f8966871c1b542a9a58643afef4a6fe164a6ef91bf37"
+  },
+  {
+   "tag": "digits",
+   "b": 1,
+   "n": 56,
+   "cost": 17540,
+   "sha": "d0c418584193f4b20fe50ad36940e03e09e85593c4b4cc405b05c850fe8b231b"
+  },
+  {
+   "tag": "cuts",
+   "b": 0,
+   "n": 84,
+   "cost": 28036,
+   "sha": "ecea3f433756f09c947c4983814322e6c8225e55fd84983d71a20b91b9888f45"
+  },
+  {
+   "tag": "cuts",
+   "b": 1,
+   "n": 84,
+   "cost": 26428,
+   "sha": "01d33d728372ed2b70a0fefbb0b96a9a2fffdb649d2ed5a060fa9df94fb0cb73"
+  },
+  {
+   "tag": "iris",
+   "b": 0,
+   "n": 84,
+   "cost": 26813,
+   "sha": "2407eb7fba316dd77a6ae0717d9cb93bd55e2a73e0a5d1ae635ac70ebbe81540"
+  },
+  {
+   "tag": "iris",
+   "b": 1,
+   "n": 84,
+   "cost": 27241,
+   "sha": "3b835b5baa208d413774b568423be18c84b32067ced809a9060194b7988446fb"
+  },
+  {
+   "tag": "independent",
+   "b": 0,
+   "n": 84,
+   "cost": 28852,
+   "sha": "93d061d54f3d8b5d2bc4f8d748b25c17050efda6da2d640d0156ce6012879263"
+  },
+  {
+   "tag": "independent",
+   "b": 1,
+   "n": 84,
+   "cost": 28056,
+   "sha": "da7cec7368fa27791ca5b1c9505dbb680107ba5b94cc75ba385d6b7c43b2386c"
+  },
+  {
+   "tag": "matching",
+   "b": 0,
+   "n": 84,
+   "cost": 26967,
+   "sha": "e3a6e536fc78ad1f4a6fdbeea3328e57b8f0f71f8a2750e37d29567fa387e5ae"
+  },
+  {
+   "tag": "matching",
+   "b": 1,
+   "n": 84,
+   "cost": 26978,
+   "sha": "5c9e9f69a481765bc1f0cb3853230a934ccf53153300dd2b1921964dad4a820f"
+  },
+  {
+   "tag": "regression",
+   "b": 0,
+   "n": 84,
+   "cost": 27913,
+   "sha": "4490c77554cc18a10b93dca6440872e4e4d10cdb802a515414bda6a7140cb8ea"
+  },
+  {
+   "tag": "regression",
+   "b": 1,
+   "n": 84,
+   "cost": 26988,
+   "sha": "fff6bba59bec79e70d20b235bc5580b4577d879e0878d42bf8937550a2641755"
+  },
+  {
+   "tag": "medoids",
+   "b": 0,
+   "n": 84,
+   "cost": 27749,
+   "sha": "af24b39f5daf292c09b7af07c7bb216154b9f84f3dc9f2f9f212c7b5aeae3db6"
+  },
+  {
+   "tag": "medoids",
+   "b": 1,
+   "n": 84,
+   "cost": 26437,
+   "sha": "274a7ec6a6cb6988a4b22f697c8f180e1aed7dfdbf0dd694ac34fe844426da4a"
+  },
+  {
+   "tag": "classifier",
+   "b": 0,
+   "n": 84,
+   "cost": 27403,
+   "sha": "3c4aa263095311ddebc7930be0389e0ecbe09480134e6605636253839d23724e"
+  },
+  {
+   "tag": "classifier",
+   "b": 1,
+   "n": 84,
+   "cost": 27570,
+   "sha": "0ad312156a914869e964be81a4a0ea59bf585ce1fdb6e2292cbee834610825b5"
+  }
+ ],
+ "n": 1864,
+ "calls": 596218
+}
