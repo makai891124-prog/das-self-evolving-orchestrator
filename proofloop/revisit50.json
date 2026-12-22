@@ -1,0 +1,7882 @@
+{
+ "reopen49": {
+  "alignment": {
+   "bare_mirror": {
+    "common_targets": 1,
+    "counts": {
+     "available": [
+      8,
+      29,
+      36,
+      343
+     ],
+     "blocked": [
+      3,
+      32,
+      22,
+      359
+     ],
+     "decisive": [
+      1,
+      10,
+      15,
+      390
+     ],
+     "expanded": [
+      87,
+      73,
+      60,
+      196
+     ],
+     "gain": [
+      22,
+      43,
+      38,
+      313
+     ],
+     "pair": [
+      4,
+      23,
+      17,
+      372
+     ],
+     "ready": [
+      56,
+      70,
+      69,
+      221
+     ]
+    },
+    "directions": [
+     [
+      1,
+      1
+     ]
+    ],
+    "expanded_common_slot": 79,
+    "focal_joint": [
+     [
+      "regression",
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     1,
+     1,
+     8,
+     0,
+     2,
+     3,
+     4
+    ],
+    "gains_common_slot": 16,
+    "left_event_transitions": {
+     "same_direction": 1,
+     "same_point": 10
+    },
+    "n": 416,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "same_direction": 1,
+     "same_point": 14
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 0
+   },
+   "bare_mirror_other_start": {
+    "common_targets": 0,
+    "counts": {
+     "available": [
+      6,
+      31,
+      38,
+      341
+     ],
+     "blocked": [
+      3,
+      32,
+      22,
+      359
+     ],
+     "decisive": [
+      0,
+      11,
+      16,
+      389
+     ],
+     "expanded": [
+      86,
+      74,
+      61,
+      195
+     ],
+     "gain": [
+      21,
+      44,
+      39,
+      312
+     ],
+     "pair": [
+      5,
+      22,
+      16,
+      373
+     ],
+     "ready": [
+      49,
+      77,
+      76,
+      214
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 84,
+    "focal_joint": [],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     2,
+     3,
+     4
+    ],
+    "gains_common_slot": 14,
+    "left_event_transitions": {
+     "same_point": 11
+    },
+    "n": 416,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "same_point": 15
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "bare_mirrored_both": {
+    "common_targets": 2,
+    "counts": {
+     "available": [
+      10,
+      32,
+      34,
+      340
+     ],
+     "blocked": [
+      5,
+      20,
+      20,
+      371
+     ],
+     "decisive": [
+      2,
+      13,
+      14,
+      387
+     ],
+     "expanded": [
+      72,
+      69,
+      75,
+      200
+     ],
+     "gain": [
+      28,
+      42,
+      32,
+      314
+     ],
+     "pair": [
+      6,
+      10,
+      15,
+      385
+     ],
+     "ready": [
+      63,
+      55,
+      62,
+      236
+     ]
+    },
+    "directions": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      -1
+     ]
+    ],
+    "expanded_common_slot": 66,
+    "focal_joint": [
+     [
+      "packing",
+      0,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      "star",
+      1,
+      0,
+      3,
+      0,
+      1
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     13,
+     0,
+     3,
+     3,
+     4
+    ],
+    "gains_common_slot": 21,
+    "left_event_transitions": {
+     "different_points_tied": 3,
+     "same_direction": 2,
+     "same_point": 10
+    },
+    "n": 416,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 2,
+     "same_direction": 2,
+     "same_point": 12
+    },
+    "same_nonzero_direction": 2,
+    "same_probe_summary": 1
+   },
+   "bare_other_start": {
+    "common_targets": 0,
+    "counts": {
+     "available": [
+      6,
+      31,
+      35,
+      376
+     ],
+     "blocked": [
+      3,
+      33,
+      22,
+      390
+     ],
+     "decisive": [
+      0,
+      11,
+      13,
+      424
+     ],
+     "expanded": [
+      88,
+      77,
+      62,
+      221
+     ],
+     "gain": [
+      20,
+      48,
+      37,
+      343
+     ],
+     "pair": [
+      5,
+      22,
+      15,
+      406
+     ],
+     "ready": [
+      48,
+      83,
+      74,
+      243
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 85,
+    "focal_joint": [],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     2,
+     3,
+     4
+    ],
+    "gains_common_slot": 14,
+    "left_event_transitions": {
+     "same_point": 11
+    },
+    "n": 448,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "same_point": 12
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "bare_same": {
+    "common_targets": 0,
+    "counts": {
+     "available": [
+      7,
+      30,
+      34,
+      377
+     ],
+     "blocked": [
+      3,
+      33,
+      22,
+      390
+     ],
+     "decisive": [
+      0,
+      11,
+      13,
+      424
+     ],
+     "expanded": [
+      91,
+      74,
+      59,
+      224
+     ],
+     "gain": [
+      21,
+      47,
+      36,
+      344
+     ],
+     "pair": [
+      4,
+      23,
+      16,
+      405
+     ],
+     "ready": [
+      56,
+      75,
+      66,
+      251
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 82,
+    "focal_joint": [],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     2,
+     3,
+     4
+    ],
+    "gains_common_slot": 15,
+    "left_event_transitions": {
+     "same_point": 11
+    },
+    "n": 448,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "same_point": 12
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "cut_mirror": {
+    "common_targets": 1,
+    "counts": {
+     "available": [
+      11,
+      26,
+      36,
+      343
+     ],
+     "blocked": [
+      3,
+      32,
+      23,
+      358
+     ],
+     "decisive": [
+      1,
+      10,
+      11,
+      394
+     ],
+     "expanded": [
+      85,
+      75,
+      56,
+      200
+     ],
+     "gain": [
+      23,
+      42,
+      46,
+      305
+     ],
+     "pair": [
+      3,
+      24,
+      16,
+      373
+     ],
+     "ready": [
+      58,
+      68,
+      71,
+      219
+     ]
+    },
+    "directions": [
+     [
+      1,
+      1
+     ]
+    ],
+    "expanded_common_slot": 75,
+    "focal_joint": [
+     [
+      "regression",
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     1,
+     1,
+     7,
+     0,
+     1,
+     2,
+     6
+    ],
+    "gains_common_slot": 16,
+    "left_event_transitions": {
+     "different_points_tied": 1,
+     "same_direction": 1,
+     "same_point": 9
+    },
+    "n": 416,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "same_direction": 1,
+     "same_point": 10
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 0
+   },
+   "cut_mirror_other_start": {
+    "common_targets": 0,
+    "counts": {
+     "available": [
+      4,
+      33,
+      43,
+      336
+     ],
+     "blocked": [
+      4,
+      31,
+      22,
+      359
+     ],
+     "decisive": [
+      0,
+      11,
+      12,
+      393
+     ],
+     "expanded": [
+      77,
+      83,
+      64,
+      192
+     ],
+     "gain": [
+      17,
+      48,
+      52,
+      299
+     ],
+     "pair": [
+      1,
+      26,
+      18,
+      371
+     ],
+     "ready": [
+      50,
+      76,
+      79,
+      211
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 73,
+    "focal_joint": [],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     6,
+     0,
+     1,
+     1,
+     4
+    ],
+    "gains_common_slot": 11,
+    "left_event_transitions": {
+     "same_point": 11
+    },
+    "n": 416,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "same_point": 12
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "cut_mirrored_both": {
+    "common_targets": 3,
+    "counts": {
+     "available": [
+      13,
+      29,
+      34,
+      340
+     ],
+     "blocked": [
+      4,
+      21,
+      22,
+      369
+     ],
+     "decisive": [
+      3,
+      12,
+      9,
+      392
+     ],
+     "expanded": [
+      67,
+      74,
+      74,
+      201
+     ],
+     "gain": [
+      27,
+      43,
+      42,
+      304
+     ],
+     "pair": [
+      4,
+      12,
+      15,
+      385
+     ],
+     "ready": [
+      62,
+      56,
+      67,
+      231
+     ]
+    },
+    "directions": [
+     [
+      -1,
+      1
+     ],
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      -1
+     ]
+    ],
+    "expanded_common_slot": 59,
+    "focal_joint": [
+     [
+      "maxflow",
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      "packing",
+      0,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      "star",
+      1,
+      0,
+      3,
+      0,
+      1
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     12,
+     0,
+     2,
+     2,
+     5
+    ],
+    "gains_common_slot": 20,
+    "left_event_transitions": {
+     "different_points_tied": 3,
+     "opposite_direction": 1,
+     "same_direction": 2,
+     "same_point": 9
+    },
+    "n": 416,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "opposite_direction": 1,
+     "same_direction": 2,
+     "same_point": 9
+    },
+    "same_nonzero_direction": 2,
+    "same_probe_summary": 1
+   },
+   "cut_other_start": {
+    "common_targets": 0,
+    "counts": {
+     "available": [
+      4,
+      33,
+      41,
+      370
+     ],
+     "blocked": [
+      5,
+      31,
+      27,
+      385
+     ],
+     "decisive": [
+      0,
+      11,
+      10,
+      427
+     ],
+     "expanded": [
+      82,
+      83,
+      69,
+      214
+     ],
+     "gain": [
+      17,
+      51,
+      52,
+      328
+     ],
+     "pair": [
+      1,
+      26,
+      19,
+      402
+     ],
+     "ready": [
+      52,
+      79,
+      86,
+      231
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 77,
+    "focal_joint": [],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     6,
+     0,
+     1,
+     1,
+     4
+    ],
+    "gains_common_slot": 11,
+    "left_event_transitions": {
+     "same_point": 11
+    },
+    "n": 448,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "same_point": 10
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "cut_same": {
+    "common_targets": 0,
+    "counts": {
+     "available": [
+      10,
+      27,
+      35,
+      376
+     ],
+     "blocked": [
+      4,
+      32,
+      28,
+      384
+     ],
+     "decisive": [
+      0,
+      11,
+      10,
+      427
+     ],
+     "expanded": [
+      89,
+      76,
+      62,
+      221
+     ],
+     "gain": [
+      23,
+      45,
+      46,
+      334
+     ],
+     "pair": [
+      3,
+      24,
+      17,
+      404
+     ],
+     "ready": [
+      62,
+      69,
+      76,
+      241
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 79,
+    "focal_joint": [],
+    "gain_by_slot": [
+     0,
+     0,
+     1,
+     7,
+     0,
+     1,
+     2,
+     6
+    ],
+    "gains_common_slot": 16,
+    "left_event_transitions": {
+     "different_points_tied": 1,
+     "same_point": 10
+    },
+    "n": 448,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "same_point": 9
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "main_mirror": {
+    "common_targets": 2,
+    "counts": {
+     "available": [
+      10,
+      27,
+      32,
+      347
+     ],
+     "blocked": [
+      9,
+      26,
+      16,
+      365
+     ],
+     "decisive": [
+      2,
+      9,
+      13,
+      392
+     ],
+     "expanded": [
+      100,
+      60,
+      41,
+      215
+     ],
+     "gain": [
+      27,
+      38,
+      43,
+      308
+     ],
+     "pair": [
+      7,
+      20,
+      9,
+      380
+     ],
+     "ready": [
+      62,
+      64,
+      56,
+      234
+     ]
+    },
+    "directions": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "expanded_common_slot": 94,
+    "focal_joint": [
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "star",
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     1,
+     1,
+     11,
+     0,
+     2,
+     3,
+     8
+    ],
+    "gains_common_slot": 23,
+    "left_event_transitions": {
+     "same_direction": 2,
+     "same_point": 9
+    },
+    "n": 416,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "different_points_tied": 2,
+     "same_direction": 2,
+     "same_point": 11
+    },
+    "same_nonzero_direction": 2,
+    "same_probe_summary": 0
+   },
+   "main_mirror_other_start": {
+    "common_targets": 1,
+    "counts": {
+     "available": [
+      6,
+      31,
+      36,
+      343
+     ],
+     "blocked": [
+      7,
+      28,
+      18,
+      363
+     ],
+     "decisive": [
+      1,
+      10,
+      14,
+      391
+     ],
+     "expanded": [
+      94,
+      66,
+      47,
+      209
+     ],
+     "gain": [
+      27,
+      38,
+      43,
+      308
+     ],
+     "pair": [
+      5,
+      22,
+      11,
+      378
+     ],
+     "ready": [
+      49,
+      77,
+      69,
+      221
+     ]
+    },
+    "directions": [
+     [
+      -1,
+      1
+     ]
+    ],
+    "expanded_common_slot": 87,
+    "focal_joint": [
+     [
+      "star",
+      0,
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     11,
+     0,
+     3,
+     3,
+     3
+    ],
+    "gains_common_slot": 17,
+    "left_event_transitions": {
+     "different_points_tied": 1,
+     "opposite_direction": 1,
+     "same_point": 9
+    },
+    "n": 416,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "different_points_tied": 1,
+     "opposite_direction": 1,
+     "same_point": 13
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   },
+   "main_other_start": {
+    "common_targets": 1,
+    "counts": {
+     "available": [
+      5,
+      14,
+      13,
+      192
+     ],
+     "blocked": [
+      8,
+      8,
+      12,
+      196
+     ],
+     "decisive": [
+      1,
+      4,
+      5,
+      214
+     ],
+     "expanded": [
+      60,
+      19,
+      26,
+      119
+     ],
+     "gain": [
+      15,
+      22,
+      16,
+      171
+     ],
+     "pair": [
+      4,
+      12,
+      7,
+      201
+     ],
+     "ready": [
+      36,
+      28,
+      31,
+      129
+     ]
+    },
+    "directions": [
+     [
+      1,
+      -1
+     ]
+    ],
+    "expanded_common_slot": 56,
+    "focal_joint": [
+     [
+      "star",
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     3,
+     0,
+     1,
+     1,
+     7
+    ],
+    "gains_common_slot": 11,
+    "left_event_transitions": {
+     "opposite_direction": 1,
+     "same_point": 4
+    },
+    "n": 224,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "opposite_direction": 1,
+     "same_point": 5
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 0
+   }
+  },
+  "cases": [
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "assignment",
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "assignment",
+     1,
+     1,
+     3,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "cut",
+    "idx": [
+     "bicluster",
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3,
+     7
+    ]
+   },
+   {
+    "direction": -1,
+    "front": "cut",
+    "idx": [
+     "bicluster",
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "cut",
+    "idx": [
+     "bicluster",
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": 1,
+    "front": "cut",
+    "idx": [
+     "communities",
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "communities",
+     0,
+     1,
+     2,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     2,
+     3,
+     6,
+     7
+    ]
+   },
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "cuts",
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3
+    ]
+   },
+   {
+    "direction": -1,
+    "front": "main",
+    "idx": [
+     "iris",
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "cut",
+    "idx": [
+     "iris",
+     1,
+     0,
+     2,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3,
+     7
+    ]
+   },
+   {
+    "direction": 1,
+    "front": "cut",
+    "idx": [
+     "maxflow",
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "partner_available": true,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "main",
+    "idx": [
+     "mst",
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "partner_available": true,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "cut",
+    "idx": [
+     "packing",
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "main",
+    "idx": [
+     "packing",
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": 1,
+    "front": "cut",
+    "idx": [
+     "regression",
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3,
+     7
+    ]
+   },
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "regression",
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3,
+     7
+    ]
+   },
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "regression",
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "direction": 1,
+    "front": "main",
+    "idx": [
+     "star",
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     7
+    ]
+   },
+   {
+    "direction": -1,
+    "front": "main",
+    "idx": [
+     "star",
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": []
+   },
+   {
+    "direction": -1,
+    "front": "cut",
+    "idx": [
+     "star",
+     1,
+     0,
+     3,
+     0,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "direction": 1,
+    "front": "cut",
+    "idx": [
+     "star",
+     1,
+     1,
+     2,
+     1,
+     0
+    ],
+    "partner_available": false,
+    "partner_slots": [
+     3
+    ]
+   }
+  ],
+  "common_gain_cases": [
+   {
+    "idx": [
+     "bbob",
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    "slots": [
+     2
+    ]
+   },
+   {
+    "idx": [
+     "communities",
+     1,
+     1,
+     2,
+     0,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   },
+   {
+    "idx": [
+     "coverage",
+     0,
+     0,
+     2,
+     1,
+     0
+    ],
+    "slots": [
+     6
+    ]
+   },
+   {
+    "idx": [
+     "cuts",
+     1,
+     1,
+     2,
+     0,
+     0
+    ],
+    "slots": [
+     7
+    ]
+   },
+   {
+    "idx": [
+     "cuts",
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   },
+   {
+    "idx": [
+     "cuts",
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "slots": [
+     7
+    ]
+   },
+   {
+    "idx": [
+     "iris",
+     1,
+     1,
+     3,
+     1,
+     0
+    ],
+    "slots": [
+     5,
+     6
+    ]
+   },
+   {
+    "idx": [
+     "packing",
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "slots": [
+     7
+    ]
+   },
+   {
+    "idx": [
+     "packing",
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   },
+   {
+    "idx": [
+     "packing",
+     1,
+     1,
+     3,
+     0,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   },
+   {
+    "idx": [
+     "packing",
+     1,
+     0,
+     3,
+     1,
+     0
+    ],
+    "slots": [
+     7
+    ]
+   },
+   {
+    "idx": [
+     "regression",
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "slots": [
+     7
+    ]
+   },
+   {
+    "idx": [
+     "regression",
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "slots": [
+     7
+    ]
+   },
+   {
+    "idx": [
+     "star",
+     1,
+     1,
+     2,
+     0,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   },
+   {
+    "idx": [
+     "star",
+     1,
+     1,
+     3,
+     0,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   },
+   {
+    "idx": [
+     "star",
+     1,
+     1,
+     2,
+     1,
+     0
+    ],
+    "slots": [
+     3
+    ]
+   }
+  ],
+  "common_gain_sensitivity": {
+   "bare": {
+    "expected": "13/2",
+    "groups": 56,
+    "lower_tail": "98303/98304",
+    "observed": 15,
+    "prob_zero": "81/131072",
+    "prob_zero_decimal": 0.00061798095703125,
+    "support": [
+     0,
+     17
+    ],
+    "upper_tail": "11/98304",
+    "variable_groups": 11
+   },
+   "cross_start": {
+    "expected": "7",
+    "groups": 56,
+    "lower_tail": "49219739/50331648",
+    "observed": 11,
+    "prob_zero": "729/4194304",
+    "prob_zero_decimal": 0.00017380714416503906,
+    "support": [
+     0,
+     20
+    ],
+    "upper_tail": "51879871/905969664",
+    "variable_groups": 14
+   },
+   "mirror": {
+    "expected": "35/4",
+    "groups": 52,
+    "lower_tail": "805303505/805306368",
+    "observed": 20,
+    "prob_zero": "35721/536870912",
+    "prob_zero_decimal": 6.653554737567902e-05,
+    "support": [
+     0,
+     26
+    ],
+    "upper_tail": "3806201/173946175488",
+    "variable_groups": 18
+   },
+   "without_maxflow_star": {
+    "expected": "21/4",
+    "groups": 48,
+    "lower_tail": "301981525/301989888",
+    "observed": 13,
+    "prob_zero": "19683/8388608",
+    "prob_zero_decimal": 0.0023463964462280273,
+    "support": [
+     0,
+     17
+    ],
+    "upper_tail": "65423/301989888",
+    "variable_groups": 14
+   }
+  },
+  "focal": "decisive",
+  "levels": {
+   "batch": {
+    "both": 3,
+    "left": 8,
+    "right": 7,
+    "shared": [
+     [
+      "communities",
+      0
+     ],
+     [
+      "packing",
+      0
+     ],
+     [
+      "regression",
+      0
+     ]
+    ]
+   },
+   "domain": {
+    "both": 5,
+    "left": 8,
+    "right": 7,
+    "shared": [
+     [
+      "communities"
+     ],
+     [
+      "iris"
+     ],
+     [
+      "packing"
+     ],
+     [
+      "regression"
+     ],
+     [
+      "star"
+     ]
+    ]
+   },
+   "prior": {
+    "both": 1,
+    "left": 10,
+    "right": 9,
+    "shared": [
+     [
+      "regression",
+      0,
+      0
+     ]
+    ]
+   },
+   "prior_start": {
+    "both": 0,
+    "left": 11,
+    "right": 10,
+    "shared": []
+   },
+   "target": {
+    "both": 0,
+    "left": 10,
+    "right": 9,
+    "shared": []
+   }
+  },
+  "naive_zero": 0.7778935743754585,
+  "recurrence": {
+   "either": {
+    "bare": {
+     "focal_targets": [
+      [
+       "packing",
+       0,
+       0,
+       2
+      ],
+      [
+       "regression",
+       0,
+       1,
+       2
+      ],
+      [
+       "star",
+       1,
+       0,
+       3
+      ]
+     ],
+     "joint": 3,
+     "right": 15,
+     "same_configuration": 2
+    },
+    "cut": {
+     "focal_targets": [
+      [
+       "maxflow",
+       0,
+       0,
+       0
+      ],
+      [
+       "packing",
+       0,
+       0,
+       2
+      ],
+      [
+       "regression",
+       0,
+       1,
+       2
+      ],
+      [
+       "star",
+       1,
+       0,
+       3
+      ]
+     ],
+     "joint": 4,
+     "right": 11,
+     "same_configuration": 3
+    },
+    "main": 23,
+    "n": 224
+   },
+   "original": {
+    "bare": {
+     "focal_targets": [],
+     "joint": 0,
+     "right": 12,
+     "same_configuration": 0
+    },
+    "cut": {
+     "focal_targets": [],
+     "joint": 0,
+     "right": 9,
+     "same_configuration": 0
+    },
+    "main": 10,
+    "n": 224
+   }
+  },
+  "slot_risks": [
+   {
+    "both_lose": 0,
+    "both_win": 0,
+    "cut": [
+     0,
+     0,
+     448
+    ],
+    "main": [
+     0,
+     0,
+     448
+    ],
+    "opposite": 0,
+    "slot": 0
+   },
+   {
+    "both_lose": 0,
+    "both_win": 0,
+    "cut": [
+     4,
+     6,
+     438
+    ],
+    "main": [
+     7,
+     4,
+     437
+    ],
+    "opposite": 0,
+    "slot": 1
+   },
+   {
+    "both_lose": 2,
+    "both_win": 1,
+    "cut": [
+     9,
+     24,
+     415
+    ],
+    "main": [
+     7,
+     28,
+     413
+    ],
+    "opposite": 2,
+    "slot": 2
+   },
+   {
+    "both_lose": 37,
+    "both_win": 7,
+    "cut": [
+     30,
+     89,
+     329
+    ],
+    "main": [
+     27,
+     103,
+     318
+    ],
+    "opposite": 15,
+    "slot": 3
+   },
+   {
+    "both_lose": 0,
+    "both_win": 0,
+    "cut": [
+     0,
+     0,
+     448
+    ],
+    "main": [
+     0,
+     0,
+     448
+    ],
+    "opposite": 0,
+    "slot": 4
+   },
+   {
+    "both_lose": 2,
+    "both_win": 1,
+    "cut": [
+     6,
+     11,
+     431
+    ],
+    "main": [
+     8,
+     19,
+     421
+    ],
+    "opposite": 0,
+    "slot": 5
+   },
+   {
+    "both_lose": 4,
+    "both_win": 2,
+    "cut": [
+     9,
+     36,
+     403
+    ],
+    "main": [
+     10,
+     39,
+     399
+    ],
+    "opposite": 1,
+    "slot": 6
+   },
+   {
+    "both_lose": 39,
+    "both_win": 6,
+    "cut": [
+     26,
+     93,
+     329
+    ],
+    "main": [
+     28,
+     105,
+     315
+    ],
+    "opposite": 13,
+    "slot": 7
+   }
+  ],
+  "source_manifest": "17160ab8ad9f28fb81fa51e3f0ca1e1525cb274f353682a1454c12a8d7e3501c",
+  "stage_counts": {
+   "available": 37,
+   "blocked": 36,
+   "decisive": 11,
+   "expanded": 165,
+   "pair": 27,
+   "ready": 131
+  },
+  "tests": {
+   "bare": {
+    "expected": "1/4",
+    "feasible": [
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "iris",
+       0,
+       1
+      ]
+     }
+    ],
+    "groups": 56,
+    "lower_tail": "3/4",
+    "observed": 0,
+    "prob_zero": "3/4",
+    "prob_zero_decimal": 0.75,
+    "support": [
+     0,
+     1
+    ],
+    "upper_tail": "1",
+    "variable_groups": 1
+   },
+   "common_fixed_gain": {
+    "expected": "95/6",
+    "feasible": [
+     {
+      "hist": {
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bbob",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 4
+      },
+      "observed": 1,
+      "source": [
+       "communities",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "coverage",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "2": 2
+      },
+      "observed": 2,
+      "source": [
+       "cuts",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "iris",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 1,
+       "2": 1
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 1
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 2
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "2": 2
+      },
+      "observed": 2,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "3": 4
+      },
+      "observed": 3,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 56,
+    "lower_tail": "5/6",
+    "observed": 16,
+    "prob_zero": "0",
+    "prob_zero_decimal": 0.0,
+    "support": [
+     15,
+     17
+    ],
+    "upper_tail": "2/3",
+    "variable_groups": 2
+   },
+   "common_fixed_offer_mask": {
+    "expected": "161/12",
+    "feasible": [
+     {
+      "hist": {
+       "0": 2,
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "bbob",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "communities",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "coverage",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "2": 1
+      },
+      "observed": 2,
+      "source": [
+       "cuts",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 1
+      },
+      "observed": 1,
+      "source": [
+       "iris",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 1
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 1,
+       "1": 4,
+       "2": 1
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 2
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "2": 1
+      },
+      "observed": 2,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "3": 1
+      },
+      "observed": 3,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 56,
+    "lower_tail": "431/432",
+    "observed": 16,
+    "prob_zero": "0",
+    "prob_zero_decimal": 0.0,
+    "support": [
+     11,
+     17
+    ],
+    "upper_tail": "13/432",
+    "variable_groups": 5
+   },
+   "cut": {
+    "expected": "0",
+    "feasible": [],
+    "groups": 56,
+    "lower_tail": "1",
+    "observed": 0,
+    "prob_zero": "1",
+    "prob_zero_decimal": 1.0,
+    "support": [
+     0,
+     0
+    ],
+    "upper_tail": "1",
+    "variable_groups": 0
+   },
+   "cut_common_gain": {
+    "expected": "27/4",
+    "feasible": [
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bbob",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "bits",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "communities",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "communities",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "coverage",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 8,
+       "1": 8,
+       "2": 8
+      },
+      "observed": 2,
+      "source": [
+       "cuts",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "iris",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 8,
+       "1": 14,
+       "2": 2
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 8,
+       "2": 8,
+       "3": 4
+      },
+      "observed": 3,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 56,
+    "lower_tail": "28311397/28311552",
+    "observed": 16,
+    "prob_zero": "6561/16777216",
+    "prob_zero_decimal": 0.0003910660743713379,
+    "support": [
+     0,
+     20
+    ],
+    "upper_tail": "83665/1811939328",
+    "variable_groups": 15
+   },
+   "cut_condition_availability": {
+    "expected": "0",
+    "feasible": [],
+    "groups": 56,
+    "lower_tail": "1",
+    "observed": 0,
+    "prob_zero": "1",
+    "prob_zero_decimal": 1.0,
+    "support": [
+     0,
+     0
+    ],
+    "upper_tail": "1",
+    "variable_groups": 0
+   },
+   "cut_expanded": {
+    "expected": "147/2",
+    "feasible": [
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "assignment",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bbob",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bbob",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 6,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "bbob",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 6,
+       "1": 6,
+       "2": 12
+      },
+      "observed": 2,
+      "source": [
+       "bicluster",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 16,
+       "2": 4
+      },
+      "observed": 1,
+      "source": [
+       "bicluster",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bicluster",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "3": 12,
+       "4": 12
+      },
+      "observed": 4,
+      "source": [
+       "bicluster",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "3": 12,
+       "4": 12
+      },
+      "observed": 4,
+      "source": [
+       "bits",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "2": 12
+      },
+      "observed": 2,
+      "source": [
+       "bits",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 16,
+       "2": 4
+      },
+      "observed": 2,
+      "source": [
+       "communities",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 6,
+       "2": 6,
+       "3": 12
+      },
+      "observed": 1,
+      "source": [
+       "communities",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 8,
+       "2": 8,
+       "3": 8
+      },
+      "observed": 1,
+      "source": [
+       "communities",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "2": 14,
+       "3": 8,
+       "4": 2
+      },
+      "observed": 4,
+      "source": [
+       "communities",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 16,
+       "2": 4
+      },
+      "observed": 1,
+      "source": [
+       "coverage",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 16,
+       "2": 4
+      },
+      "observed": 0,
+      "source": [
+       "cuts",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 6,
+       "2": 18
+      },
+      "observed": 2,
+      "source": [
+       "cuts",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 8,
+       "1": 8,
+       "2": 8
+      },
+      "observed": 2,
+      "source": [
+       "cuts",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "5": 24
+      },
+      "observed": 5,
+      "source": [
+       "iris",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 0,
+      "source": [
+       "iris",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "2": 12,
+       "3": 12
+      },
+      "observed": 3,
+      "source": [
+       "iris",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 6,
+       "1": 18
+      },
+      "observed": 1,
+      "source": [
+       "iris",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 0,
+      "source": [
+       "maxflow",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "2": 12
+      },
+      "observed": 2,
+      "source": [
+       "maxflow",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 6,
+       "1": 6,
+       "2": 12
+      },
+      "observed": 2,
+      "source": [
+       "mst",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "mst",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "mst",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "3": 12,
+       "4": 12
+      },
+      "observed": 4,
+      "source": [
+       "mst",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 2,
+       "1": 6,
+       "2": 12,
+       "3": 4
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 2,
+       "1": 6,
+       "2": 12,
+       "3": 4
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "3": 12,
+       "4": 12
+      },
+      "observed": 4,
+      "source": [
+       "packing",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "3": 24
+      },
+      "observed": 3,
+      "source": [
+       "packing",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "4": 12,
+       "5": 12
+      },
+      "observed": 5,
+      "source": [
+       "regression",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 6,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "regression",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "1": 2,
+       "2": 10,
+       "3": 10,
+       "4": 2
+      },
+      "observed": 3,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 2,
+       "2": 10,
+       "3": 10,
+       "4": 2
+      },
+      "observed": 3,
+      "source": [
+       "regression",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "2": 6,
+       "3": 18
+      },
+      "observed": 3,
+      "source": [
+       "star",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "4": 12,
+       "5": 12
+      },
+      "observed": 5,
+      "source": [
+       "star",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "2": 12
+      },
+      "observed": 2,
+      "source": [
+       "star",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "4": 12,
+       "5": 12
+      },
+      "observed": 5,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 56,
+    "lower_tail": "398887383012457618103/398899581594900627456",
+    "observed": 89,
+    "prob_zero": "0",
+    "prob_zero_decimal": 0.0,
+    "support": [
+     42,
+     105
+    ],
+    "upper_tail": "48833898366134057/531866108793200836608",
+    "variable_groups": 39
+   },
+   "cut_gain": {
+    "expected": "15",
+    "feasible": [
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bbob",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "bits",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "communities",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 4,
+       "1": 16,
+       "2": 4
+      },
+      "observed": 2,
+      "source": [
+       "communities",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "coverage",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 8,
+       "1": 8,
+       "2": 8
+      },
+      "observed": 2,
+      "source": [
+       "cuts",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "iris",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "iris",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "maxflow",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "mst",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "2": 6
+      },
+      "observed": 0,
+      "source": [
+       "mst",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 2,
+       "1": 14,
+       "2": 8
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "1": 8,
+       "2": 14,
+       "3": 2
+      },
+      "observed": 3,
+      "source": [
+       "packing",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "packing",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 6,
+       "1": 18
+      },
+      "observed": 1,
+      "source": [
+       "regression",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 6,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "regression",
+       1,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 6,
+       "1": 12,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "star",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "2": 12,
+       "3": 12
+      },
+      "observed": 3,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 56,
+    "lower_tail": "2781265997173/2783138807808",
+    "observed": 23,
+    "prob_zero": "0",
+    "prob_zero_decimal": 0.0,
+    "support": [
+     3,
+     32
+    ],
+    "upper_tail": "3306491977/1391569403904",
+    "variable_groups": 22
+   },
+   "same_family": {
+    "expected": "5/16",
+    "groups": 14,
+    "prob_zero": "23625/32768",
+    "prob_zero_decimal": 0.720977783203125,
+    "support": [
+     0,
+     4
+    ],
+    "variable_groups": 4
+   },
+   "same_family_batch": {
+    "expected": "1/4",
+    "groups": 28,
+    "prob_zero": "49/64",
+    "prob_zero_decimal": 0.765625,
+    "support": [
+     0,
+     2
+    ],
+    "variable_groups": 2
+   }
+  }
+ },
+ "retain49": {
+  "alignment": {
+   "bare_mirror": {
+    "common_targets": 4,
+    "counts": {
+     "available": [
+      8,
+      54,
+      30,
+      532
+     ],
+     "blocked": [
+      5,
+      36,
+      31,
+      552
+     ],
+     "decisive": [
+      3,
+      14,
+      15,
+      592
+     ],
+     "expanded": [
+      127,
+      113,
+      105,
+      279
+     ],
+     "gain": [
+      38,
+      57,
+      74,
+      455
+     ],
+     "pair": [
+      7,
+      32,
+      13,
+      572
+     ],
+     "ready": [
+      71,
+      97,
+      86,
+      370
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 109,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "regression",
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     1,
+     1,
+     7,
+     0,
+     1,
+     1,
+     9
+    ],
+    "gains_common_slot": 17,
+    "left_event_transitions": {
+     "no_menu": 20,
+     "now_wins": 3,
+     "other_tie": 13,
+     "still_blocked": 5
+    },
+    "n": 624,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "no_menu": 23,
+     "now_wins": 4,
+     "other_tie": 4,
+     "still_blocked": 5
+    },
+    "same_nonzero_direction": 2,
+    "same_probe_summary": 1
+   },
+   "bare_mirror_other_start": {
+    "common_targets": 6,
+    "counts": {
+     "available": [
+      9,
+      53,
+      29,
+      533
+     ],
+     "blocked": [
+      7,
+      34,
+      29,
+      554
+     ],
+     "decisive": [
+      1,
+      16,
+      17,
+      590
+     ],
+     "expanded": [
+      118,
+      122,
+      114,
+      270
+     ],
+     "gain": [
+      36,
+      59,
+      76,
+      453
+     ],
+     "pair": [
+      2,
+      37,
+      18,
+      567
+     ],
+     "ready": [
+      68,
+      100,
+      89,
+      367
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 101,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "regression",
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     7
+    ],
+    "gains_common_slot": 14,
+    "left_event_transitions": {
+     "no_menu": 24,
+     "now_wins": 1,
+     "other_tie": 9,
+     "still_blocked": 7
+    },
+    "n": 624,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "no_menu": 22,
+     "now_wins": 3,
+     "other_tie": 4,
+     "still_blocked": 7
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 1
+   },
+   "bare_mirrored_both": {
+    "common_targets": 5,
+    "counts": {
+     "available": [
+      13,
+      58,
+      25,
+      528
+     ],
+     "blocked": [
+      6,
+      33,
+      30,
+      555
+     ],
+     "decisive": [
+      5,
+      27,
+      13,
+      579
+     ],
+     "expanded": [
+      125,
+      110,
+      107,
+      282
+     ],
+     "gain": [
+      47,
+      71,
+      65,
+      441
+     ],
+     "pair": [
+      2,
+      34,
+      18,
+      570
+     ],
+     "ready": [
+      87,
+      104,
+      70,
+      363
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 102,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      "packing",
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      "star",
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     13,
+     0,
+     0,
+     0,
+     17
+    ],
+    "gains_common_slot": 29,
+    "left_event_transitions": {
+     "no_menu": 18,
+     "now_wins": 1,
+     "other_tie": 14,
+     "still_blocked": 6
+    },
+    "n": 624,
+    "opposite_direction": 2,
+    "right_event_transitions": {
+     "no_menu": 20,
+     "now_wins": 2,
+     "other_tie": 8,
+     "still_blocked": 6
+    },
+    "same_nonzero_direction": 3,
+    "same_probe_summary": 2
+   },
+   "bare_other_start": {
+    "common_targets": 6,
+    "counts": {
+     "available": [
+      11,
+      55,
+      31,
+      575
+     ],
+     "blocked": [
+      7,
+      38,
+      35,
+      592
+     ],
+     "decisive": [
+      1,
+      16,
+      19,
+      636
+     ],
+     "expanded": [
+      124,
+      133,
+      119,
+      296
+     ],
+     "gain": [
+      34,
+      70,
+      77,
+      491
+     ],
+     "pair": [
+      2,
+      38,
+      21,
+      611
+     ],
+     "ready": [
+      75,
+      111,
+      101,
+      385
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 106,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "regression",
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     7
+    ],
+    "gains_common_slot": 14,
+    "left_event_transitions": {
+     "no_menu": 28,
+     "now_wins": 1,
+     "other_tie": 9,
+     "still_blocked": 7
+    },
+    "n": 672,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "no_menu": 27,
+     "now_wins": 3,
+     "other_tie": 5,
+     "still_blocked": 7
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 1
+   },
+   "bare_same": {
+    "common_targets": 4,
+    "counts": {
+     "available": [
+      8,
+      58,
+      34,
+      572
+     ],
+     "blocked": [
+      5,
+      40,
+      37,
+      590
+     ],
+     "decisive": [
+      3,
+      14,
+      17,
+      638
+     ],
+     "expanded": [
+      135,
+      122,
+      108,
+      307
+     ],
+     "gain": [
+      37,
+      67,
+      74,
+      494
+     ],
+     "pair": [
+      7,
+      33,
+      16,
+      616
+     ],
+     "ready": [
+      81,
+      105,
+      95,
+      391
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 116,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "regression",
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     1,
+     1,
+     8,
+     0,
+     1,
+     1,
+     8
+    ],
+    "gains_common_slot": 17,
+    "left_event_transitions": {
+     "no_menu": 23,
+     "now_wins": 3,
+     "other_tie": 14,
+     "still_blocked": 5
+    },
+    "n": 672,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "no_menu": 28,
+     "now_wins": 4,
+     "other_tie": 5,
+     "still_blocked": 5
+    },
+    "same_nonzero_direction": 2,
+    "same_probe_summary": 1
+   },
+   "cut_mirror": {
+    "common_targets": 5,
+    "counts": {
+     "available": [
+      13,
+      49,
+      54,
+      508
+     ],
+     "blocked": [
+      6,
+      35,
+      29,
+      554
+     ],
+     "decisive": [
+      1,
+      16,
+      20,
+      587
+     ],
+     "expanded": [
+      129,
+      111,
+      98,
+      286
+     ],
+     "gain": [
+      36,
+      59,
+      62,
+      467
+     ],
+     "pair": [
+      7,
+      32,
+      14,
+      571
+     ],
+     "ready": [
+      83,
+      85,
+      88,
+      368
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 113,
+    "focal_joint": [
+     [
+      "bits",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      1,
+      0
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     8,
+     0,
+     1,
+     2,
+     10
+    ],
+    "gains_common_slot": 19,
+    "left_event_transitions": {
+     "no_menu": 18,
+     "now_wins": 4,
+     "other_tie": 13,
+     "still_blocked": 6
+    },
+    "n": 624,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "no_menu": 21,
+     "now_wins": 3,
+     "other_tie": 5,
+     "still_blocked": 6
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 2
+   },
+   "cut_mirror_other_start": {
+    "common_targets": 7,
+    "counts": {
+     "available": [
+      14,
+      48,
+      53,
+      509
+     ],
+     "blocked": [
+      8,
+      33,
+      27,
+      556
+     ],
+     "decisive": [
+      1,
+      16,
+      20,
+      587
+     ],
+     "expanded": [
+      126,
+      114,
+      101,
+      283
+     ],
+     "gain": [
+      37,
+      58,
+      61,
+      468
+     ],
+     "pair": [
+      4,
+      35,
+      17,
+      568
+     ],
+     "ready": [
+      73,
+      95,
+      98,
+      358
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 108,
+    "focal_joint": [
+     [
+      "bits",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     1,
+     7
+    ],
+    "gains_common_slot": 15,
+    "left_event_transitions": {
+     "no_menu": 22,
+     "now_wins": 1,
+     "other_tie": 10,
+     "still_blocked": 8
+    },
+    "n": 624,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "no_menu": 20,
+     "now_wins": 3,
+     "other_tie": 4,
+     "still_blocked": 8
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 0
+   },
+   "cut_mirrored_both": {
+    "common_targets": 5,
+    "counts": {
+     "available": [
+      21,
+      50,
+      46,
+      507
+     ],
+     "blocked": [
+      6,
+      33,
+      29,
+      556
+     ],
+     "decisive": [
+      7,
+      25,
+      14,
+      578
+     ],
+     "expanded": [
+      131,
+      104,
+      96,
+      293
+     ],
+     "gain": [
+      51,
+      67,
+      47,
+      459
+     ],
+     "pair": [
+      5,
+      31,
+      16,
+      572
+     ],
+     "ready": [
+      97,
+      94,
+      74,
+      359
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 109,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      "packing",
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      "star",
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     1,
+     0,
+     13,
+     0,
+     0,
+     0,
+     17
+    ],
+    "gains_common_slot": 29,
+    "left_event_transitions": {
+     "no_menu": 18,
+     "now_wins": 1,
+     "other_tie": 14,
+     "still_blocked": 6
+    },
+    "n": 624,
+    "opposite_direction": 3,
+    "right_event_transitions": {
+     "no_menu": 21,
+     "now_wins": 1,
+     "other_tie": 7,
+     "still_blocked": 6
+    },
+    "same_nonzero_direction": 4,
+    "same_probe_summary": 3
+   },
+   "cut_other_start": {
+    "common_targets": 7,
+    "counts": {
+     "available": [
+      17,
+      49,
+      55,
+      551
+     ],
+     "blocked": [
+      8,
+      37,
+      28,
+      599
+     ],
+     "decisive": [
+      1,
+      16,
+      21,
+      634
+     ],
+     "expanded": [
+      137,
+      120,
+      107,
+      308
+     ],
+     "gain": [
+      41,
+      63,
+      66,
+      502
+     ],
+     "pair": [
+      3,
+      37,
+      22,
+      610
+     ],
+     "ready": [
+      88,
+      98,
+      105,
+      381
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 117,
+    "focal_joint": [
+     [
+      "bits",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     10,
+     0,
+     1,
+     1,
+     7
+    ],
+    "gains_common_slot": 18,
+    "left_event_transitions": {
+     "no_menu": 23,
+     "now_wins": 3,
+     "other_tie": 11,
+     "still_blocked": 8
+    },
+    "n": 672,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "no_menu": 20,
+     "now_wins": 4,
+     "other_tie": 4,
+     "still_blocked": 8
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 0
+   },
+   "cut_same": {
+    "common_targets": 5,
+    "counts": {
+     "available": [
+      15,
+      51,
+      57,
+      549
+     ],
+     "blocked": [
+      6,
+      39,
+      30,
+      597
+     ],
+     "decisive": [
+      1,
+      16,
+      21,
+      634
+     ],
+     "expanded": [
+      144,
+      113,
+      100,
+      315
+     ],
+     "gain": [
+      42,
+      62,
+      65,
+      503
+     ],
+     "pair": [
+      8,
+      32,
+      17,
+      615
+     ],
+     "ready": [
+      99,
+      87,
+      94,
+      392
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 126,
+    "focal_joint": [
+     [
+      "bits",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      1,
+      0
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     11,
+     0,
+     2,
+     2,
+     10
+    ],
+    "gains_common_slot": 22,
+    "left_event_transitions": {
+     "no_menu": 20,
+     "now_wins": 4,
+     "other_tie": 15,
+     "still_blocked": 6
+    },
+    "n": 672,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "no_menu": 21,
+     "now_wins": 4,
+     "other_tie": 5,
+     "still_blocked": 6
+    },
+    "same_nonzero_direction": 0,
+    "same_probe_summary": 2
+   },
+   "main_mirror": {
+    "common_targets": 9,
+    "counts": {
+     "available": [
+      24,
+      38,
+      47,
+      515
+     ],
+     "blocked": [
+      10,
+      31,
+      29,
+      554
+     ],
+     "decisive": [
+      5,
+      12,
+      27,
+      580
+     ],
+     "expanded": [
+      163,
+      77,
+      72,
+      312
+     ],
+     "gain": [
+      48,
+      47,
+      70,
+      459
+     ],
+     "pair": [
+      13,
+      26,
+      23,
+      562
+     ],
+     "ready": [
+      98,
+      70,
+      93,
+      363
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 150,
+    "focal_joint": [
+     [
+      "coverage",
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "iris",
+      1,
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      "maxflow",
+      1,
+      1,
+      3,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "packing",
+      1,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "regression",
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "star",
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "star",
+      1,
+      1,
+      3,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     1,
+     15,
+     0,
+     2,
+     1,
+     17
+    ],
+    "gains_common_slot": 35,
+    "left_event_transitions": {
+     "no_menu": 18,
+     "now_wins": 5,
+     "other_tie": 8,
+     "still_blocked": 10
+    },
+    "n": 624,
+    "opposite_direction": 1,
+    "right_event_transitions": {
+     "no_menu": 20,
+     "now_wins": 1,
+     "other_tie": 8,
+     "still_blocked": 10
+    },
+    "same_nonzero_direction": 4,
+    "same_probe_summary": 3
+   },
+   "main_mirror_other_start": {
+    "common_targets": 7,
+    "counts": {
+     "available": [
+      19,
+      43,
+      52,
+      510
+     ],
+     "blocked": [
+      8,
+      33,
+      31,
+      552
+     ],
+     "decisive": [
+      3,
+      14,
+      29,
+      578
+     ],
+     "expanded": [
+      144,
+      96,
+      91,
+      293
+     ],
+     "gain": [
+      37,
+      58,
+      81,
+      448
+     ],
+     "pair": [
+      10,
+      29,
+      26,
+      559
+     ],
+     "ready": [
+      78,
+      90,
+      113,
+      343
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 132,
+    "focal_joint": [
+     [
+      "cuts",
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      "maxflow",
+      1,
+      1,
+      3,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      "regression",
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      "star",
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "star",
+      1,
+      1,
+      3,
+      1,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     2,
+     8,
+     0,
+     1,
+     0,
+     11
+    ],
+    "gains_common_slot": 22,
+    "left_event_transitions": {
+     "no_menu": 19,
+     "now_wins": 7,
+     "other_tie": 7,
+     "still_blocked": 8
+    },
+    "n": 624,
+    "opposite_direction": 2,
+    "right_event_transitions": {
+     "no_menu": 23,
+     "other_tie": 8,
+     "still_blocked": 8
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 1
+   },
+   "main_other_start": {
+    "common_targets": 10,
+    "counts": {
+     "available": [
+      13,
+      19,
+      21,
+      283
+     ],
+     "blocked": [
+      10,
+      11,
+      14,
+      301
+     ],
+     "decisive": [
+      1,
+      8,
+      7,
+      320
+     ],
+     "expanded": [
+      88,
+      42,
+      39,
+      167
+     ],
+     "gain": [
+      22,
+      34,
+      26,
+      254
+     ],
+     "pair": [
+      7,
+      20,
+      6,
+      303
+     ],
+     "ready": [
+      54,
+      40,
+      38,
+      204
+     ]
+    },
+    "directions": [],
+    "expanded_common_slot": 85,
+    "focal_joint": [
+     [
+      "bbob",
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      "maxflow",
+      1,
+      1,
+      3,
+      0,
+      0
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      1,
+      2,
+      3,
+      0,
+      0
+     ],
+     [
+      "regression",
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "regression",
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      "star",
+      1,
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      "star",
+      1,
+      1,
+      3,
+      0,
+      0
+     ]
+    ],
+    "gain_by_slot": [
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     1,
+     10
+    ],
+    "gains_common_slot": 20,
+    "left_event_transitions": {
+     "no_menu": 8,
+     "other_tie": 3,
+     "still_blocked": 10
+    },
+    "n": 336,
+    "opposite_direction": 0,
+    "right_event_transitions": {
+     "no_menu": 9,
+     "now_wins": 1,
+     "other_tie": 4,
+     "still_blocked": 10
+    },
+    "same_nonzero_direction": 1,
+    "same_probe_summary": 3
+   }
+  },
+  "focal": "blocked",
+  "levels": {
+   "batch": {
+    "both": 11,
+    "left": 19,
+    "right": 15,
+    "shared": [
+     [
+      "bicluster",
+      0
+     ],
+     [
+      "bits",
+      0
+     ],
+     [
+      "cuts",
+      0
+     ],
+     [
+      "cuts",
+      1
+     ],
+     [
+      "iris",
+      0
+     ],
+     [
+      "iris",
+      1
+     ],
+     [
+      "mst",
+      1
+     ],
+     [
+      "packing",
+      0
+     ],
+     [
+      "regression",
+      1
+     ],
+     [
+      "star",
+      0
+     ],
+     [
+      "star",
+      1
+     ]
+    ]
+   },
+   "domain": {
+    "both": 10,
+    "left": 13,
+    "right": 10,
+    "shared": [
+     [
+      "bicluster"
+     ],
+     [
+      "bits"
+     ],
+     [
+      "communities"
+     ],
+     [
+      "cuts"
+     ],
+     [
+      "iris"
+     ],
+     [
+      "maxflow"
+     ],
+     [
+      "mst"
+     ],
+     [
+      "packing"
+     ],
+     [
+      "regression"
+     ],
+     [
+      "star"
+     ]
+    ]
+   },
+   "prior": {
+    "both": 15,
+    "left": 29,
+    "right": 25,
+    "shared": [
+     [
+      "bicluster",
+      0,
+      0
+     ],
+     [
+      "bits",
+      0,
+      1
+     ],
+     [
+      "cuts",
+      0,
+      1
+     ],
+     [
+      "cuts",
+      1,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      2
+     ],
+     [
+      "iris",
+      0,
+      2
+     ],
+     [
+      "mst",
+      1,
+      0
+     ],
+     [
+      "mst",
+      1,
+      2
+     ],
+     [
+      "packing",
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1
+     ],
+     [
+      "regression",
+      1,
+      0
+     ],
+     [
+      "regression",
+      1,
+      2
+     ],
+     [
+      "star",
+      0,
+      1
+     ],
+     [
+      "star",
+      1,
+      0
+     ],
+     [
+      "star",
+      1,
+      1
+     ]
+    ]
+   },
+   "prior_start": {
+    "both": 15,
+    "left": 44,
+    "right": 33,
+    "shared": [
+     [
+      "bits",
+      0,
+      1,
+      1
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      0
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      1
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1
+     ],
+     [
+      "iris",
+      0,
+      2,
+      1
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0
+     ],
+     [
+      "mst",
+      1,
+      2,
+      1
+     ],
+     [
+      "packing",
+      0,
+      0,
+      1
+     ],
+     [
+      "packing",
+      0,
+      1,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1
+     ],
+     [
+      "regression",
+      1,
+      0,
+      0
+     ],
+     [
+      "regression",
+      1,
+      2,
+      0
+     ],
+     [
+      "star",
+      0,
+      1,
+      1
+     ],
+     [
+      "star",
+      1,
+      0,
+      1
+     ],
+     [
+      "star",
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "target": {
+    "both": 7,
+    "left": 35,
+    "right": 28,
+    "shared": [
+     [
+      "bits",
+      0,
+      1,
+      1
+     ],
+     [
+      "cuts",
+      0,
+      1,
+      0
+     ],
+     [
+      "cuts",
+      1,
+      0,
+      2
+     ],
+     [
+      "cuts",
+      1,
+      2,
+      1
+     ],
+     [
+      "mst",
+      1,
+      0,
+      0
+     ],
+     [
+      "packing",
+      0,
+      1,
+      1
+     ],
+     [
+      "star",
+      1,
+      0,
+      1
+     ]
+    ]
+   }
+  },
+  "recurrence": {
+   "either": {
+    "bare": {
+     "focal_targets": [
+      [
+       "cuts",
+       0,
+       1,
+       0
+      ],
+      [
+       "cuts",
+       1,
+       0,
+       2
+      ],
+      [
+       "cuts",
+       1,
+       2,
+       1
+      ],
+      [
+       "iris",
+       1,
+       0,
+       0
+      ],
+      [
+       "packing",
+       0,
+       0,
+       1
+      ],
+      [
+       "packing",
+       0,
+       1,
+       1
+      ],
+      [
+       "regression",
+       0,
+       0,
+       1
+      ],
+      [
+       "regression",
+       1,
+       0,
+       3
+      ],
+      [
+       "star",
+       0,
+       1,
+       1
+      ],
+      [
+       "star",
+       1,
+       0,
+       1
+      ]
+     ],
+     "joint": 10,
+     "right": 33,
+     "same_configuration": 7
+    },
+    "cut": {
+     "focal_targets": [
+      [
+       "bits",
+       0,
+       1,
+       1
+      ],
+      [
+       "cuts",
+       0,
+       1,
+       0
+      ],
+      [
+       "cuts",
+       1,
+       0,
+       2
+      ],
+      [
+       "cuts",
+       1,
+       2,
+       1
+      ],
+      [
+       "mst",
+       1,
+       0,
+       0
+      ],
+      [
+       "packing",
+       0,
+       0,
+       1
+      ],
+      [
+       "packing",
+       0,
+       1,
+       1
+      ],
+      [
+       "regression",
+       1,
+       0,
+       3
+      ],
+      [
+       "star",
+       0,
+       1,
+       1
+      ],
+      [
+       "star",
+       1,
+       0,
+       1
+      ]
+     ],
+     "joint": 10,
+     "right": 29,
+     "same_configuration": 8
+    },
+    "main": 59,
+    "n": 336
+   },
+   "original": {
+    "bare": {
+     "focal_targets": [
+      [
+       "cuts",
+       0,
+       1,
+       0
+      ],
+      [
+       "cuts",
+       1,
+       0,
+       2
+      ],
+      [
+       "cuts",
+       1,
+       2,
+       1
+      ],
+      [
+       "packing",
+       0,
+       1,
+       1
+      ],
+      [
+       "regression",
+       0,
+       0,
+       1
+      ],
+      [
+       "star",
+       1,
+       0,
+       1
+      ]
+     ],
+     "joint": 6,
+     "right": 33,
+     "same_configuration": 4
+    },
+    "cut": {
+     "focal_targets": [
+      [
+       "bits",
+       0,
+       1,
+       1
+      ],
+      [
+       "cuts",
+       0,
+       1,
+       0
+      ],
+      [
+       "cuts",
+       1,
+       0,
+       2
+      ],
+      [
+       "cuts",
+       1,
+       2,
+       1
+      ],
+      [
+       "mst",
+       1,
+       0,
+       0
+      ],
+      [
+       "packing",
+       0,
+       1,
+       1
+      ],
+      [
+       "star",
+       1,
+       0,
+       1
+      ]
+     ],
+     "joint": 7,
+     "right": 28,
+     "same_configuration": 5
+    },
+    "main": 35,
+    "n": 336
+   }
+  },
+  "reservations": {
+   "by_domain": {
+    "assignment": 1,
+    "bbob": 4,
+    "bicluster": 1,
+    "bits": 1,
+    "communities": 1,
+    "coverage": 2,
+    "cuts": 6,
+    "iris": 4,
+    "maxflow": 2,
+    "mst": 4,
+    "packing": 6,
+    "regression": 7,
+    "star": 6
+   },
+   "cases": [
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "assignment",
+      "1_0_0",
+      1,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 47,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "bbob",
+      "0_0_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 66,
+       "nonlosing_paths": 6,
+       "paths": 36,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "bbob",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      1,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 3,
+       "paths": 36,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 3,
+       "paths": 12,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 1,
+       "paths": 4,
+       "versus_read": 1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "bbob",
+      "1_0_0",
+      1,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 48,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "bbob",
+      "1_1_0",
+      2,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 99,
+       "nonlosing_paths": 0,
+       "paths": 15,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 9,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "bicluster",
+      "0_0_0",
+      0,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 8,
+       "nonlosing_paths": 3,
+       "paths": 30,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 8,
+       "nonlosing_paths": 1,
+       "paths": 10,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 5,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "bits",
+      "0_1_0",
+      1,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 77,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 11,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "communities",
+      "1_1_0",
+      2,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 96,
+       "nonlosing_paths": 2,
+       "paths": 41,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 18,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "coverage",
+      "0_0_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 40,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 14,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 5,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "coverage",
+      "0_1_0",
+      0,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 91,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 22,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 5,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "cuts",
+      "0_0_0",
+      0,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 98,
+       "nonlosing_paths": 3,
+       "paths": 36,
+       "versus_read": 0
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "cuts",
+      "0_0_0",
+      1,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "cuts",
+      "0_1_0",
+      1,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 49,
+       "nonlosing_paths": 10,
+       "paths": 96,
+       "versus_read": 0
+      },
+      "52": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 24,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 6,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "cuts",
+      "1_0_0",
+      2,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "cuts",
+      "1_1_0",
+      0,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 96,
+       "nonlosing_paths": 6,
+       "paths": 30,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "cuts",
+      "1_1_0",
+      2,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "iris",
+      "0_1_0",
+      2,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 98,
+       "nonlosing_paths": 3,
+       "paths": 36,
+       "versus_read": 0
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "iris",
+      "1_0_0",
+      2,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 56,
+       "nonlosing_paths": 8,
+       "paths": 29,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 11,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "iris",
+      "1_1_0",
+      0,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 103,
+       "nonlosing_paths": 23,
+       "paths": 77,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 1,
+       "nonlosing_paths": 3,
+       "paths": 15,
+       "versus_read": 0
+      },
+      "53": {
+       "best_slot": 1,
+       "nonlosing_paths": 1,
+       "paths": 5,
+       "versus_read": 0
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "iris",
+      "1_1_0",
+      2,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 96,
+       "nonlosing_paths": 12,
+       "paths": 23,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 8,
+       "nonlosing_paths": 1,
+       "paths": 11,
+       "versus_read": 0
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "maxflow",
+      "1_0_0",
+      1,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 96,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 24,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 6,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "maxflow",
+      "1_1_0",
+      1,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 26,
+       "nonlosing_paths": 4,
+       "paths": 90,
+       "versus_read": 0
+      },
+      "52": {
+       "best_slot": 26,
+       "nonlosing_paths": 1,
+       "paths": 23,
+       "versus_read": 0
+      },
+      "53": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 6,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "mst",
+      "1_0_0",
+      0,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 39,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "mst",
+      "1_0_0",
+      2,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 24,
+       "nonlosing_paths": 6,
+       "paths": 36,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 24,
+       "nonlosing_paths": 2,
+       "paths": 12,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "mst",
+      "1_1_0",
+      0,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "mst",
+      "1_1_0",
+      2,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "packing",
+      "0_0_0",
+      1,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 82,
+       "nonlosing_paths": 0,
+       "paths": 39,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "packing",
+      "0_1_0",
+      0,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 16,
+       "nonlosing_paths": 0,
+       "paths": 78,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 16,
+       "nonlosing_paths": 0,
+       "paths": 21,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "packing",
+      "0_1_0",
+      1,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "packing",
+      "1_0_0",
+      2,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 36,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "packing",
+      "1_1_0",
+      1,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 30,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 12,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "packing",
+      "1_1_0",
+      2,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 16,
+       "nonlosing_paths": 0,
+       "paths": 39,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 16,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "regression",
+      "0_0_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 26,
+       "nonlosing_paths": 10,
+       "paths": 55,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 26,
+       "nonlosing_paths": 4,
+       "paths": 25,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 1,
+       "nonlosing_paths": 0,
+       "paths": 5,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      10,
+      "regression",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 80,
+       "nonlosing_paths": 0,
+       "paths": 43,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 15,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "regression",
+      "1_0_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 9,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "regression",
+      "1_0_0",
+      1,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 8,
+       "nonlosing_paths": 1,
+       "paths": 14,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 8,
+       "nonlosing_paths": 1,
+       "paths": 10,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 5,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "regression",
+      "1_0_0",
+      2,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 9,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "regression",
+      "1_1_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 24,
+       "nonlosing_paths": 0,
+       "paths": 39,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 24,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "regression",
+      "1_1_0",
+      1,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 123,
+       "nonlosing_paths": 5,
+       "paths": 30,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 24,
+       "nonlosing_paths": 1,
+       "paths": 12,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      10,
+      "star",
+      "0_1_0",
+      1,
+      0,
+      0
+     ],
+     "read_without_ban": [
+      1,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 27,
+       "nonlosing_paths": 6,
+       "paths": 41,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 27,
+       "nonlosing_paths": 3,
+       "paths": 13,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 1,
+       "paths": 4,
+       "versus_read": 1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "star",
+      "1_0_0",
+      0,
+      1,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 17,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 11,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 3,
+       "nonlosing_paths": 0,
+       "paths": 3,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "star",
+      "1_0_0",
+      0,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 99,
+       "nonlosing_paths": 2,
+       "paths": 40,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "star",
+      "1_0_0",
+      1,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 8,
+       "nonlosing_paths": 4,
+       "paths": 57,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 8,
+       "nonlosing_paths": 1,
+       "paths": 12,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4,
+      5
+     ],
+     "id": [
+      11,
+      "star",
+      "1_1_0",
+      0,
+      2,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      0,
+      0
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 7,
+       "nonlosing_paths": 0,
+       "paths": 39,
+       "versus_read": -1
+      },
+      "52": {
+       "best_slot": 7,
+       "nonlosing_paths": 0,
+       "paths": 13,
+       "versus_read": -1
+      },
+      "53": {
+       "best_slot": 7,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    },
+    {
+     "fallback_slots": [
+      4
+     ],
+     "id": [
+      11,
+      "star",
+      "1_1_0",
+      1,
+      3,
+      0
+     ],
+     "read_without_ban": [
+      0,
+      1,
+      1
+     ],
+     "terminal": 2,
+     "without_point": {
+      "51": {
+       "best_slot": 8,
+       "nonlosing_paths": 7,
+       "paths": 49,
+       "versus_read": 1
+      },
+      "52": {
+       "best_slot": 8,
+       "nonlosing_paths": 2,
+       "paths": 12,
+       "versus_read": 1
+      },
+      "53": {
+       "best_slot": 2,
+       "nonlosing_paths": 0,
+       "paths": 4,
+       "versus_read": -1
+      }
+     }
+    }
+   ],
+   "distinct_targets": 35,
+   "fallback_counts": {
+    "1": 19,
+    "2": 26
+   },
+   "strict_losses_by_target": {
+    "51": 20,
+    "52": 27,
+    "53": 33
+   },
+   "without_ban": {
+    "51": [
+     16,
+     0,
+     29
+    ],
+    "52": [
+     9,
+     0,
+     36
+    ],
+    "53": [
+     2,
+     0,
+     43
+    ]
+   },
+   "without_point": {
+    "51": [
+     16,
+     25,
+     4
+    ],
+    "52": [
+     9,
+     33,
+     3
+    ],
+    "53": [
+     2,
+     42,
+     1
+    ]
+   }
+  },
+  "source_manifest": "52db8bbf77a87cf80fbfcf2eb14b5d2a537aed19d6fafff4552f8f4bd2c23a5e",
+  "stage_counts": {
+   "available": 66,
+   "blocked": 45,
+   "decisive": 17,
+   "expanded": 257,
+   "pair": 40,
+   "ready": 186
+  },
+  "tests": {
+   "bare": {
+    "expected": "17/4",
+    "feasible": [
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "bbob",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       1,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "iris",
+       0,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 0,
+      "source": [
+       "iris",
+       1,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 0,
+      "source": [
+       "mst",
+       1,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 6,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "regression",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 84,
+    "lower_tail": "808029/1048576",
+    "observed": 5,
+    "prob_zero": "6561/1048576",
+    "prob_zero_decimal": 0.006257057189941406,
+    "support": [
+     0,
+     13
+    ],
+    "upper_tail": "899729/2097152",
+    "variable_groups": 12
+   },
+   "cut": {
+    "expected": "17/4",
+    "feasible": [
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "bits",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "cuts",
+       1,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "iris",
+       0,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 1,
+      "source": [
+       "mst",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "mst",
+       1,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "packing",
+       0,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 6,
+       "2": 6
+      },
+      "observed": 2,
+      "source": [
+       "packing",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "regression",
+       1,
+       2
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       0,
+       1
+      ]
+     },
+     {
+      "hist": {
+       "0": 18,
+       "1": 6
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       1,
+       0
+      ]
+     },
+     {
+      "hist": {
+       "0": 12,
+       "1": 12
+      },
+      "observed": 0,
+      "source": [
+       "star",
+       1,
+       1
+      ]
+     }
+    ],
+    "groups": 84,
+    "lower_tail": "29403/32768",
+    "observed": 6,
+    "prob_zero": "59049/8388608",
+    "prob_zero_decimal": 0.007039189338684082,
+    "support": [
+     0,
+     14
+    ],
+    "upper_tail": "3911095/16777216",
+    "variable_groups": 13
+   }
+  }
+ }
+}
