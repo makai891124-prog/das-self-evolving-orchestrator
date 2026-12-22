@@ -1,0 +1,445 @@
+{
+ "frontier": [
+  {
+   "theta": 150,
+   "result": [
+    10,
+    4,
+    1530
+   ],
+   "actions": 31,
+   "necessary": 0,
+   "example": [
+    [
+     "coverage",
+     "0_0_0",
+     3,
+     2,
+     1
+    ],
+    192
+   ],
+   "weight": 8
+  },
+  {
+   "theta": 10,
+   "result": [
+    24,
+    25,
+    1495
+   ],
+   "actions": 150,
+   "necessary": 1,
+   "example": [
+    [
+     "iris",
+     "1_0_0",
+     0,
+     0,
+     1
+    ],
+    4
+   ],
+   "weight": 4
+  },
+  {
+   "theta": 10,
+   "result": [
+    35,
+    39,
+    1470
+   ],
+   "actions": 282,
+   "necessary": 3,
+   "example": [
+    [
+     "iris",
+     "1_0_0",
+     0,
+     0,
+     1
+    ],
+    4
+   ],
+   "weight": 8
+  },
+  {
+   "theta": 10,
+   "result": [
+    35,
+    39,
+    1470
+   ],
+   "actions": 282,
+   "necessary": 3,
+   "example": [
+    [
+     "iris",
+     "1_0_0",
+     0,
+     0,
+     1
+    ],
+    4
+   ],
+   "weight": 8
+  },
+  {
+   "theta": -60,
+   "result": [
+    58,
+    71,
+    1415
+   ],
+   "actions": 463,
+   "necessary": 4,
+   "example": [
+    [
+     "bits",
+     "1_1_1",
+     3,
+     3,
+     0
+    ],
+    1
+   ],
+   "weight": 2
+  },
+  {
+   "theta": -90,
+   "result": [
+    90,
+    108,
+    1346
+   ],
+   "actions": 668,
+   "necessary": 6,
+   "example": [
+    [
+     "bits",
+     "1_1_1",
+     3,
+     3,
+     0
+    ],
+    1
+   ],
+   "weight": 2
+  },
+  {
+   "theta": -90,
+   "result": [
+    90,
+    108,
+    1346
+   ],
+   "actions": 668,
+   "necessary": 6,
+   "example": [
+    [
+     "bits",
+     "1_1_1",
+     3,
+     3,
+     0
+    ],
+    1
+   ],
+   "weight": 2
+  },
+  {
+   "theta": -100,
+   "result": [
+    102,
+    122,
+    1320
+   ],
+   "actions": 735,
+   "necessary": 8,
+   "example": [
+    [
+     "bits",
+     "1_0_0",
+     3,
+     3,
+     0
+    ],
+    320
+   ],
+   "weight": 4
+  },
+  {
+   "theta": -100,
+   "result": [
+    102,
+    122,
+    1320
+   ],
+   "actions": 735,
+   "necessary": 8,
+   "example": [
+    [
+     "bits",
+     "1_0_0",
+     3,
+     3,
+     0
+    ],
+    320
+   ],
+   "weight": 4
+  },
+  {
+   "theta": -20,
+   "result": [
+    72,
+    112,
+    1360
+   ],
+   "actions": 686,
+   "necessary": 10,
+   "example": [
+    [
+     "bits",
+     "1_0_0",
+     3,
+     3,
+     0
+    ],
+    512
+   ],
+   "weight": 16
+  },
+  {
+   "theta": -20,
+   "result": [
+    72,
+    112,
+    1360
+   ],
+   "actions": 686,
+   "necessary": 10,
+   "example": [
+    [
+     "bits",
+     "1_0_0",
+     3,
+     3,
+     0
+    ],
+    512
+   ],
+   "weight": 16
+  },
+  {
+   "theta": 80,
+   "result": [
+    64,
+    146,
+    1334
+   ],
+   "actions": 735,
+   "necessary": 11,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 32
+  },
+  {
+   "theta": -20,
+   "result": [
+    89,
+    200,
+    1255
+   ],
+   "actions": 972,
+   "necessary": 12,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 32
+  },
+  {
+   "theta": -100,
+   "result": [
+    121,
+    234,
+    1189
+   ],
+   "actions": 1179,
+   "necessary": 13,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 32
+  },
+  {
+   "theta": 300,
+   "result": [
+    58,
+    172,
+    1314
+   ],
+   "actions": 788,
+   "necessary": 14,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 64
+  },
+  {
+   "theta": 200,
+   "result": [
+    66,
+    210,
+    1268
+   ],
+   "actions": 898,
+   "necessary": 15,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 64
+  },
+  {
+   "theta": 70,
+   "result": [
+    87,
+    246,
+    1211
+   ],
+   "actions": 1075,
+   "necessary": 17,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 64
+  },
+  {
+   "theta": 70,
+   "result": [
+    87,
+    246,
+    1211
+   ],
+   "actions": 1075,
+   "necessary": 17,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 64
+  },
+  {
+   "theta": -70,
+   "result": [
+    115,
+    277,
+    1152
+   ],
+   "actions": 1259,
+   "necessary": 19,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 64
+  },
+  {
+   "theta": -70,
+   "result": [
+    115,
+    277,
+    1152
+   ],
+   "actions": 1259,
+   "necessary": 19,
+   "example": [
+    [
+     "bits",
+     "0_0_0",
+     1,
+     2,
+     0
+    ],
+    768
+   ],
+   "weight": 64
+  }
+ ],
+ "selected": {
+  "theta": 10,
+  "result": [
+   24,
+   25,
+   1495
+  ],
+  "actions": 150,
+  "necessary": 1,
+  "example": [
+   [
+    "iris",
+    "1_0_0",
+    0,
+    0,
+    1
+   ],
+   4
+  ],
+  "weight": 4
+ }
+}
