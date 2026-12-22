@@ -1,0 +1,38 @@
+{
+ "history": [
+  {
+   "rule": "def value(x):\n    return abs(x[3] - x[4])",
+   "levels": 73,
+   "separation": 66
+  },
+  {
+   "rule": "def value(x):\n    return abs(x[3] - x[4])",
+   "levels": 73,
+   "separation": 66
+  },
+  {
+   "rule": "def value(x):\n    return abs(x[3] - x[4])",
+   "levels": 73,
+   "separation": 66
+  },
+  {
+   "rule": "def value(x):\n    return abs(x[3] - x[4]) + abs(x[1] - x[10])",
+   "levels": 140,
+   "separation": 68
+  },
+  {
+   "rule": "def value(x):\n    return abs(x[3] - x[4]) + abs(x[1] - x[10])",
+   "levels": 140,
+   "separation": 68
+  },
+  {
+   "rule": "def value(x):\n    return abs(x[3] - x[4]) + abs(x[1] - x[10])",
+   "levels": 140,
+   "separation": 68
+  }
+ ],
+ "accepted": [
+  "def value(x):\n    return abs(x[3] - x[4])",
+  "def value(x):\n    return abs(x[3] - x[4]) + abs(x[1] - x[10])"
+ ]
+}

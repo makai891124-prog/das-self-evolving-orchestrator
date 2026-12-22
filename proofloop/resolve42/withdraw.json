@@ -1,0 +1,1984 @@
+{
+ "restricted": [
+  [
+   1,
+   97,
+   [
+    25,
+    14,
+    1,
+    0
+   ],
+   [
+    8,
+    25,
+    1,
+    0
+   ]
+  ],
+  [
+   16,
+   0,
+   2,
+   1
+  ],
+  [
+   8,
+   5,
+   0,
+   1
+  ],
+  [
+   25,
+   119,
+   0,
+   2
+  ],
+  [
+   16,
+   0,
+   2,
+   1
+  ]
+ ],
+ "single": [
+  0,
+  [
+   16,
+   1,
+   1,
+   3
+  ],
+  1,
+  2,
+  3
+ ],
+ "fit_net": 224,
+ "trace": [
+  {
+   "round": 1,
+   "source": 1,
+   "arm": "full",
+   "before": "9736ba849bc2ff1fcc3de36f327addcc2f8d70a9a17e11a1312264e3e1e2fd99",
+   "manifest": "697376ea8b4cfffcaa7719638bcc575337921482ac642c318330281351f9a806",
+   "checks": [
+    {
+     "net": -13,
+     "worst": -16,
+     "by_domain": {
+      "bits": -4,
+      "bbob": -3,
+      "cuts": -4,
+      "digits": 3,
+      "iris": 0,
+      "independent": -5
+     },
+     "criterion": -43,
+     "risks": 9
+    },
+    {
+     "net": 3,
+     "worst": -1,
+     "by_domain": {
+      "bits": -2,
+      "bbob": 1,
+      "cuts": 4,
+      "digits": 3,
+      "iris": 0,
+      "independent": -3
+     },
+     "criterion": 5,
+     "risks": 4
+    },
+    {
+     "net": -4,
+     "worst": -7,
+     "by_domain": {
+      "bits": 0,
+      "bbob": -2,
+      "cuts": -4,
+      "digits": 3,
+      "iris": 2,
+      "independent": -3
+     },
+     "criterion": -16,
+     "risks": 8
+    },
+    {
+     "net": -5,
+     "worst": -6,
+     "by_domain": {
+      "bits": -2,
+      "bbob": 1,
+      "cuts": 1,
+      "digits": 0,
+      "iris": 1,
+      "independent": -6
+     },
+     "criterion": -18,
+     "risks": 19
+    }
+   ],
+   "edit": 1,
+   "attempts": [
+    {
+     "round": 1,
+     "source": 1,
+     "issue": "2>2",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+     "forecast_and_result": [
+      [
+       "bits/1/0/1/0",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/1/1",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/1/2",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/1/3",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/11/0",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/11/1",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/11/2",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/11/3",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/16/0",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/16/1",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/16/2",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/16/3",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/0/21/0",
+       0,
+       10,
+       -1
+      ],
+      [
+       "bits/1/0/21/1",
+       0,
+       10,
+       -1
+      ],
+      [
+       "bits/1/0/21/3",
+       0,
+       10,
+       -1
+      ],
+      [
+       "bits/1/1/1/0",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/1/1",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/1/2",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/1/3",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/11/0",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/11/1",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/11/2",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/11/3",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/16/0",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/16/1",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/16/2",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/16/3",
+       1,
+       10,
+       0
+      ],
+      [
+       "bits/1/1/21/0",
+       0,
+       10,
+       -1
+      ],
+      [
+       "bits/1/1/21/1",
+       0,
+       10,
+       1
+      ],
+      [
+       "bits/1/1/21/3",
+       0,
+       10,
+       -1
+      ],
+      [
+       "bbob/1/0/11/0",
+       0,
+       10,
+       1
+      ],
+      [
+       "bbob/1/0/11/2",
+       0,
+       10,
+       -1
+      ],
+      [
+       "bbob/1/0/21/3",
+       5,
+       10,
+       1
+      ],
+      [
+       "bbob/1/1/11/0",
+       0,
+       10,
+       1
+      ],
+      [
+       "bbob/1/1/11/1",
+       1,
+       10,
+       1
+      ],
+      [
+       "bbob/1/1/11/2",
+       0,
+       10,
+       1
+      ],
+      [
+       "bbob/1/1/21/3",
+       5,
+       10,
+       1
+      ],
+      [
+       "cuts/1/0/6/0",
+       0,
+       10,
+       1
+      ],
+      [
+       "cuts/1/0/6/1",
+       0,
+       10,
+       -1
+      ],
+      [
+       "cuts/1/0/6/2",
+       4,
+       10,
+       -1
+      ],
+      [
+       "cuts/1/0/6/3",
+       0,
+       10,
+       1
+      ],
+      [
+       "cuts/1/1/1/2",
+       0,
+       10,
+       0
+      ],
+      [
+       "cuts/1/1/6/0",
+       0,
+       10,
+       1
+      ],
+      [
+       "cuts/1/1/6/1",
+       0,
+       10,
+       -1
+      ],
+      [
+       "cuts/1/1/6/2",
+       0,
+       10,
+       1
+      ],
+      [
+       "cuts/1/1/6/3",
+       0,
+       10,
+       1
+      ],
+      [
+       "independent/1/0/6/0",
+       0,
+       10,
+       -1
+      ],
+      [
+       "independent/1/0/6/2",
+       0,
+       10,
+       1
+      ],
+      [
+       "independent/1/1/6/0",
+       0,
+       10,
+       -1
+      ],
+      [
+       "independent/1/1/6/2",
+       0,
+       10,
+       1
+      ]
+     ],
+     "net": 3,
+     "by_domain": {
+      "bits": -4,
+      "bbob": 5,
+      "cuts": 2,
+      "independent": 0
+     },
+     "column": 10,
+     "damage": -6
+    },
+    {
+     "round": 1,
+     "source": 1,
+     "issue": "0>2",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+     "forecast_and_result": [
+      [
+       "bits/1/0/6/0",
+       1,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/6/1",
+       1,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/6/2",
+       4,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/6/3",
+       1,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/21/2",
+       0,
+       2,
+       1
+      ],
+      [
+       "bits/1/1/6/0",
+       1,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/6/1",
+       1,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/6/2",
+       4,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/6/3",
+       1,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/21/2",
+       4,
+       2,
+       1
+      ],
+      [
+       "bbob/1/0/1/1",
+       5,
+       2,
+       1
+      ],
+      [
+       "bbob/1/0/1/2",
+       1,
+       2,
+       -1
+      ],
+      [
+       "bbob/1/0/6/0",
+       5,
+       2,
+       -1
+      ],
+      [
+       "bbob/1/0/6/3",
+       1,
+       2,
+       1
+      ],
+      [
+       "bbob/1/0/11/3",
+       1,
+       2,
+       0
+      ],
+      [
+       "bbob/1/0/16/2",
+       0,
+       2,
+       0
+      ],
+      [
+       "bbob/1/0/16/3",
+       0,
+       2,
+       0
+      ],
+      [
+       "bbob/1/0/21/1",
+       5,
+       2,
+       0
+      ],
+      [
+       "bbob/1/1/1/1",
+       5,
+       2,
+       1
+      ],
+      [
+       "bbob/1/1/1/2",
+       1,
+       2,
+       -1
+      ],
+      [
+       "bbob/1/1/6/0",
+       5,
+       2,
+       -1
+      ],
+      [
+       "bbob/1/1/6/3",
+       1,
+       2,
+       1
+      ],
+      [
+       "bbob/1/1/11/3",
+       1,
+       2,
+       0
+      ],
+      [
+       "bbob/1/1/16/2",
+       0,
+       2,
+       0
+      ],
+      [
+       "bbob/1/1/21/1",
+       5,
+       2,
+       0
+      ],
+      [
+       "iris/1/0/1/0",
+       5,
+       2,
+       -1
+      ],
+      [
+       "iris/1/0/1/2",
+       1,
+       2,
+       -1
+      ],
+      [
+       "iris/1/0/1/3",
+       4,
+       2,
+       0
+      ],
+      [
+       "iris/1/0/6/0",
+       1,
+       2,
+       1
+      ],
+      [
+       "iris/1/0/6/1",
+       1,
+       2,
+       0
+      ],
+      [
+       "iris/1/0/6/2",
+       5,
+       2,
+       0
+      ],
+      [
+       "iris/1/0/6/3",
+       5,
+       2,
+       1
+      ],
+      [
+       "iris/1/1/1/0",
+       5,
+       2,
+       -1
+      ],
+      [
+       "iris/1/1/1/2",
+       1,
+       2,
+       -1
+      ],
+      [
+       "iris/1/1/1/3",
+       4,
+       2,
+       0
+      ],
+      [
+       "iris/1/1/6/0",
+       1,
+       2,
+       1
+      ],
+      [
+       "iris/1/1/6/1",
+       5,
+       2,
+       1
+      ],
+      [
+       "iris/1/1/6/3",
+       5,
+       2,
+       1
+      ],
+      [
+       "independent/1/0/6/1",
+       0,
+       2,
+       -1
+      ],
+      [
+       "independent/1/0/6/3",
+       0,
+       2,
+       -1
+      ],
+      [
+       "independent/1/1/6/1",
+       0,
+       2,
+       1
+      ],
+      [
+       "independent/1/1/6/3",
+       0,
+       2,
+       -1
+      ]
+     ],
+     "net": 1,
+     "by_domain": {
+      "bits": 2,
+      "bbob": 0,
+      "iris": 1,
+      "independent": -2
+     },
+     "column": 10,
+     "damage": -6
+    },
+    {
+     "round": 1,
+     "source": 1,
+     "issue": "1>2",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+     "forecast_and_result": [
+      [
+       "bbob/1/0/1/0",
+       5,
+       6,
+       -1
+      ],
+      [
+       "bbob/1/0/11/1",
+       5,
+       6,
+       -1
+      ],
+      [
+       "bbob/1/1/1/0",
+       5,
+       6,
+       -1
+      ],
+      [
+       "bbob/1/1/16/3",
+       0,
+       6,
+       -1
+      ]
+     ],
+     "net": -4,
+     "by_domain": {
+      "bbob": -4
+     },
+     "column": 10,
+     "damage": -6
+    },
+    {
+     "round": 1,
+     "source": 1,
+     "issue": "1>0",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+     "forecast_and_result": [
+      [
+       "bbob/1/0/1/3",
+       1,
+       4,
+       1
+      ],
+      [
+       "bbob/1/0/6/1",
+       5,
+       4,
+       0
+      ],
+      [
+       "bbob/1/0/6/2",
+       5,
+       4,
+       -1
+      ],
+      [
+       "bbob/1/0/16/0",
+       1,
+       4,
+       1
+      ],
+      [
+       "bbob/1/0/16/1",
+       0,
+       4,
+       0
+      ],
+      [
+       "bbob/1/0/21/0",
+       5,
+       4,
+       0
+      ],
+      [
+       "bbob/1/0/21/2",
+       1,
+       4,
+       -1
+      ],
+      [
+       "bbob/1/1/1/3",
+       1,
+       4,
+       -1
+      ],
+      [
+       "bbob/1/1/6/1",
+       5,
+       4,
+       0
+      ],
+      [
+       "bbob/1/1/6/2",
+       1,
+       4,
+       1
+      ],
+      [
+       "bbob/1/1/16/0",
+       1,
+       4,
+       1
+      ],
+      [
+       "bbob/1/1/16/1",
+       0,
+       4,
+       0
+      ],
+      [
+       "bbob/1/1/21/0",
+       5,
+       4,
+       0
+      ],
+      [
+       "bbob/1/1/21/2",
+       5,
+       4,
+       -1
+      ],
+      [
+       "digits/1/0/1/1",
+       5,
+       4,
+       0
+      ],
+      [
+       "digits/1/1/1/1",
+       5,
+       4,
+       1
+      ],
+      [
+       "digits/1/1/1/2",
+       5,
+       4,
+       0
+      ]
+     ],
+     "net": 1,
+     "by_domain": {
+      "bbob": 0,
+      "digits": 1
+     },
+     "column": 10,
+     "damage": -6
+    },
+    {
+     "round": 1,
+     "source": 1,
+     "issue": "2>0",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+     "forecast_and_result": [
+      [
+       "cuts/1/0/1/2",
+       0,
+       8,
+       1
+      ],
+      [
+       "cuts/1/0/1/3",
+       4,
+       8,
+       1
+      ],
+      [
+       "cuts/1/1/1/3",
+       4,
+       8,
+       0
+      ]
+     ],
+     "net": 2,
+     "by_domain": {
+      "cuts": 2
+     },
+     "column": 10,
+     "damage": -6
+    },
+    {
+     "round": 1,
+     "source": 1,
+     "issue": "0>0",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+     "forecast_and_result": [
+      [
+       "digits/1/0/1/0",
+       5,
+       0,
+       0
+      ],
+      [
+       "digits/1/0/1/2",
+       4,
+       0,
+       0
+      ],
+      [
+       "digits/1/0/1/3",
+       4,
+       0,
+       0
+      ],
+      [
+       "digits/1/0/6/0",
+       1,
+       0,
+       0
+      ],
+      [
+       "digits/1/0/6/1",
+       1,
+       0,
+       1
+      ],
+      [
+       "digits/1/0/6/2",
+       1,
+       0,
+       0
+      ],
+      [
+       "digits/1/0/6/3",
+       1,
+       0,
+       0
+      ],
+      [
+       "digits/1/1/1/0",
+       5,
+       0,
+       0
+      ],
+      [
+       "digits/1/1/1/3",
+       5,
+       0,
+       1
+      ],
+      [
+       "digits/1/1/6/0",
+       1,
+       0,
+       0
+      ],
+      [
+       "digits/1/1/6/1",
+       1,
+       0,
+       0
+      ],
+      [
+       "digits/1/1/6/2",
+       4,
+       0,
+       1
+      ],
+      [
+       "digits/1/1/6/3",
+       1,
+       0,
+       -1
+      ],
+      [
+       "iris/1/0/1/1",
+       5,
+       0,
+       -1
+      ],
+      [
+       "iris/1/1/1/1",
+       1,
+       0,
+       -1
+      ],
+      [
+       "iris/1/1/6/2",
+       5,
+       0,
+       1
+      ],
+      [
+       "independent/1/1/1/0",
+       4,
+       0,
+       -1
+      ]
+     ],
+     "net": 0,
+     "by_domain": {
+      "digits": 2,
+      "iris": -1,
+      "independent": -1
+     },
+     "column": 10,
+     "damage": -6
+    }
+   ],
+   "counterfactuals": [
+    {
+     "column": 6,
+     "damage": 18,
+     "gain": 43,
+     "loss": 25,
+     "changed": 109
+    },
+    {
+     "column": 10,
+     "damage": -6,
+     "gain": 12,
+     "loss": 18,
+     "changed": 35
+    },
+    {
+     "column": 16,
+     "damage": -4,
+     "gain": 3,
+     "loss": 7,
+     "changed": 21
+    },
+    {
+     "column": 20,
+     "damage": -1,
+     "gain": 40,
+     "loss": 41,
+     "changed": 123
+    },
+    {
+     "column": 22,
+     "damage": 0,
+     "gain": 32,
+     "loss": 32,
+     "changed": 115
+    }
+   ],
+   "after": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985"
+  },
+  {
+   "round": 2,
+   "source": 1,
+   "arm": "full",
+   "before": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+   "manifest": "dc5cabb888afd6fa899d457903af8eede87fd1213f3172a12eaf67f09a57f846",
+   "checks": [
+    {
+     "net": -3,
+     "worst": -7,
+     "by_domain": {
+      "bits": 4,
+      "bbob": -6,
+      "cuts": 2,
+      "digits": -3,
+      "iris": 1,
+      "independent": -1
+     },
+     "criterion": -20,
+     "risks": 62
+    },
+    {
+     "net": -11,
+     "worst": -12,
+     "by_domain": {
+      "bits": 1,
+      "bbob": -6,
+      "cuts": 1,
+      "digits": -4,
+      "iris": -1,
+      "independent": -2
+     },
+     "criterion": -42,
+     "risks": 69
+    },
+    {
+     "net": -16,
+     "worst": -20,
+     "by_domain": {
+      "bits": 4,
+      "bbob": -9,
+      "cuts": 0,
+      "digits": -4,
+      "iris": -5,
+      "independent": -2
+     },
+     "criterion": -60,
+     "risks": 70
+    },
+    {
+     "net": -6,
+     "worst": -8,
+     "by_domain": {
+      "bits": 2,
+      "bbob": 2,
+      "cuts": 2,
+      "digits": -4,
+      "iris": -5,
+      "independent": -3
+     },
+     "criterion": -27,
+     "risks": 57
+    }
+   ],
+   "edit": null,
+   "attempts": [],
+   "after": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985"
+  },
+  {
+   "round": 3,
+   "source": 1,
+   "arm": "full",
+   "before": "29c1b1ac6fa9b6e98bc4bc719bcf4a997683d85b7fc0563b4756dec3f5e6d985",
+   "manifest": "7eb00991cea42eec256a0a3aaed00d3b1f6b753b3a2c9761c7aadb0e4dfa1913",
+   "checks": [
+    {
+     "net": 11,
+     "worst": -3,
+     "by_domain": {
+      "bits": 2,
+      "bbob": 14,
+      "cuts": -2,
+      "digits": 0,
+      "iris": -1,
+      "independent": -2
+     },
+     "criterion": 14,
+     "risks": 46
+    },
+    {
+     "net": 0,
+     "worst": -9,
+     "by_domain": {
+      "bits": 2,
+      "bbob": 9,
+      "cuts": -2,
+      "digits": 0,
+      "iris": -2,
+      "independent": -7
+     },
+     "criterion": -14,
+     "risks": 44
+    },
+    {
+     "net": 13,
+     "worst": -1,
+     "by_domain": {
+      "bits": 0,
+      "bbob": 14,
+      "cuts": -1,
+      "digits": 0,
+      "iris": 2,
+      "independent": -2
+     },
+     "criterion": 20,
+     "risks": 40
+    },
+    {
+     "net": 6,
+     "worst": -5,
+     "by_domain": {
+      "bits": -1,
+      "bbob": 11,
+      "cuts": 0,
+      "digits": -1,
+      "iris": 0,
+      "independent": -3
+     },
+     "criterion": 4,
+     "risks": 28
+    }
+   ],
+   "edit": 2,
+   "attempts": [
+    {
+     "round": 3,
+     "source": 1,
+     "issue": "0>2",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7",
+     "forecast_and_result": [
+      [
+       "bits/1/0/8/1",
+       10,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/8/2",
+       10,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/13/0",
+       6,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/13/1",
+       6,
+       2,
+       0
+      ],
+      [
+       "bits/1/0/13/3",
+       6,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/8/0",
+       10,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/8/2",
+       10,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/13/0",
+       6,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/13/1",
+       6,
+       2,
+       0
+      ],
+      [
+       "bits/1/1/13/3",
+       6,
+       2,
+       0
+      ],
+      [
+       "bbob/1/1/8/3",
+       6,
+       2,
+       -1
+      ],
+      [
+       "cuts/1/0/3/2",
+       10,
+       2,
+       0
+      ]
+     ],
+     "net": -1,
+     "by_domain": {
+      "bits": 0,
+      "bbob": -1,
+      "cuts": 0
+     },
+     "column": 25,
+     "damage": 1
+    },
+    {
+     "round": 3,
+     "source": 1,
+     "issue": "1>1",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7",
+     "forecast_and_result": [
+      [
+       "bits/1/0/13/2",
+       2,
+       5,
+       0
+      ],
+      [
+       "bits/1/1/13/2",
+       2,
+       5,
+       0
+      ],
+      [
+       "bits/1/1/23/2",
+       2,
+       5,
+       -1
+      ],
+      [
+       "bbob/1/0/3/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/3/1",
+       4,
+       5,
+       0
+      ],
+      [
+       "bbob/1/0/3/3",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/8/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/8/1",
+       4,
+       5,
+       0
+      ],
+      [
+       "bbob/1/0/8/2",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/8/3",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/13/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/13/1",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/13/3",
+       4,
+       5,
+       0
+      ],
+      [
+       "bbob/1/0/18/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/18/2",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/18/3",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/0/23/0",
+       2,
+       5,
+       0
+      ],
+      [
+       "bbob/1/0/23/1",
+       6,
+       5,
+       0
+      ],
+      [
+       "bbob/1/0/23/2",
+       4,
+       5,
+       0
+      ],
+      [
+       "bbob/1/0/23/3",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/3/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/3/1",
+       4,
+       5,
+       0
+      ],
+      [
+       "bbob/1/1/3/2",
+       6,
+       5,
+       0
+      ],
+      [
+       "bbob/1/1/8/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/8/1",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/8/2",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/13/0",
+       4,
+       5,
+       -1
+      ],
+      [
+       "bbob/1/1/13/1",
+       4,
+       5,
+       0
+      ],
+      [
+       "bbob/1/1/13/2",
+       2,
+       5,
+       -1
+      ],
+      [
+       "bbob/1/1/13/3",
+       4,
+       5,
+       -1
+      ],
+      [
+       "bbob/1/1/18/0",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/18/1",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/18/2",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/18/3",
+       2,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/23/0",
+       4,
+       5,
+       1
+      ],
+      [
+       "bbob/1/1/23/1",
+       6,
+       5,
+       0
+      ],
+      [
+       "bbob/1/1/23/2",
+       4,
+       5,
+       -1
+      ],
+      [
+       "bbob/1/1/23/3",
+       2,
+       5,
+       1
+      ],
+      [
+       "iris/1/0/8/1",
+       2,
+       5,
+       0
+      ],
+      [
+       "iris/1/0/8/2",
+       2,
+       5,
+       0
+      ],
+      [
+       "iris/1/0/8/3",
+       4,
+       5,
+       1
+      ],
+      [
+       "iris/1/1/8/1",
+       2,
+       5,
+       1
+      ],
+      [
+       "iris/1/1/8/2",
+       0,
+       5,
+       0
+      ]
+     ],
+     "net": 18,
+     "by_domain": {
+      "bits": -1,
+      "bbob": 17,
+      "iris": 2
+     },
+     "column": 25,
+     "damage": 1
+    },
+    {
+     "round": 3,
+     "source": 1,
+     "issue": "0>1",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7",
+     "forecast_and_result": [
+      [
+       "bits/1/0/23/0",
+       0,
+       1,
+       1
+      ],
+      [
+       "bits/1/0/23/1",
+       2,
+       1,
+       -1
+      ],
+      [
+       "bits/1/0/23/2",
+       2,
+       1,
+       1
+      ],
+      [
+       "bits/1/0/23/3",
+       2,
+       1,
+       1
+      ],
+      [
+       "bits/1/1/23/0",
+       2,
+       1,
+       -1
+      ],
+      [
+       "bits/1/1/23/1",
+       2,
+       1,
+       -1
+      ],
+      [
+       "bits/1/1/23/3",
+       4,
+       1,
+       1
+      ],
+      [
+       "cuts/1/0/3/0",
+       8,
+       1,
+       -1
+      ],
+      [
+       "cuts/1/1/3/0",
+       8,
+       1,
+       -1
+      ],
+      [
+       "cuts/1/1/3/2",
+       10,
+       1,
+       1
+      ],
+      [
+       "digits/1/0/3/0",
+       0,
+       1,
+       1
+      ],
+      [
+       "digits/1/0/3/1",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/0/3/2",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/0/3/3",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/0/8/0",
+       0,
+       1,
+       -1
+      ],
+      [
+       "digits/1/0/8/1",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/0/8/2",
+       4,
+       1,
+       0
+      ],
+      [
+       "digits/1/0/8/3",
+       0,
+       1,
+       1
+      ],
+      [
+       "digits/1/1/3/0",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/1/3/1",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/1/3/2",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/1/3/3",
+       0,
+       1,
+       -1
+      ],
+      [
+       "digits/1/1/8/0",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/1/8/1",
+       0,
+       1,
+       0
+      ],
+      [
+       "digits/1/1/8/2",
+       4,
+       1,
+       0
+      ],
+      [
+       "digits/1/1/8/3",
+       0,
+       1,
+       0
+      ],
+      [
+       "iris/1/0/3/0",
+       2,
+       1,
+       -1
+      ],
+      [
+       "iris/1/0/8/0",
+       2,
+       1,
+       -1
+      ],
+      [
+       "iris/1/1/3/1",
+       2,
+       1,
+       1
+      ],
+      [
+       "iris/1/1/3/3",
+       2,
+       1,
+       0
+      ],
+      [
+       "iris/1/1/8/0",
+       2,
+       1,
+       0
+      ],
+      [
+       "iris/1/1/8/3",
+       2,
+       1,
+       1
+      ],
+      [
+       "independent/1/0/3/0",
+       2,
+       1,
+       -1
+      ],
+      [
+       "independent/1/0/3/1",
+       10,
+       1,
+       -1
+      ],
+      [
+       "independent/1/0/3/2",
+       2,
+       1,
+       1
+      ],
+      [
+       "independent/1/0/3/3",
+       10,
+       1,
+       1
+      ],
+      [
+       "independent/1/1/3/0",
+       2,
+       1,
+       -1
+      ],
+      [
+       "independent/1/1/3/1",
+       10,
+       1,
+       -1
+      ],
+      [
+       "independent/1/1/3/2",
+       2,
+       1,
+       1
+      ],
+      [
+       "independent/1/1/3/3",
+       8,
+       1,
+       -1
+      ]
+     ],
+     "net": -2,
+     "by_domain": {
+      "bits": 1,
+      "cuts": -1,
+      "digits": 0,
+      "iris": 0,
+      "independent": -2
+     },
+     "column": 25,
+     "damage": 1
+    },
+    {
+     "round": 3,
+     "source": 1,
+     "issue": "1>0",
+     "rationale": "Test second-half retention or replacement against the incoming route on paid prefixes",
+     "program": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7",
+     "forecast_and_result": [
+      [
+       "bbob/1/0/3/2",
+       6,
+       4,
+       1
+      ],
+      [
+       "bbob/1/0/13/2",
+       2,
+       4,
+       -1
+      ],
+      [
+       "bbob/1/0/18/1",
+       2,
+       4,
+       -1
+      ],
+      [
+       "bbob/1/1/3/3",
+       2,
+       4,
+       -1
+      ],
+      [
+       "cuts/1/0/3/1",
+       10,
+       4,
+       -1
+      ],
+      [
+       "cuts/1/0/3/3",
+       8,
+       4,
+       1
+      ],
+      [
+       "cuts/1/1/3/1",
+       10,
+       4,
+       1
+      ],
+      [
+       "cuts/1/1/3/3",
+       10,
+       4,
+       -1
+      ]
+     ],
+     "net": -2,
+     "by_domain": {
+      "bbob": -2,
+      "cuts": 0
+     },
+     "column": 25,
+     "damage": 1
+    }
+   ],
+   "counterfactuals": [
+    {
+     "column": 1,
+     "damage": 13,
+     "gain": 36,
+     "loss": 23,
+     "changed": 111
+    },
+    {
+     "column": 8,
+     "damage": 19,
+     "gain": 31,
+     "loss": 12,
+     "changed": 52
+    },
+    {
+     "column": 16,
+     "damage": 4,
+     "gain": 24,
+     "loss": 20,
+     "changed": 77
+    },
+    {
+     "column": 25,
+     "damage": 1,
+     "gain": 17,
+     "loss": 16,
+     "changed": 88
+    }
+   ],
+   "after": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7"
+  },
+  {
+   "round": 4,
+   "source": 1,
+   "arm": "full",
+   "before": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7",
+   "manifest": "fa7c7bc0860f371135392f90b798305734f2a26c1afd6ea77eaeda0236c14e41",
+   "checks": [
+    {
+     "net": -11,
+     "worst": -12,
+     "by_domain": {
+      "bits": 0,
+      "bbob": -3,
+      "cuts": -2,
+      "digits": -1,
+      "iris": 1,
+      "independent": -6
+     },
+     "criterion": -38,
+     "risks": 32
+    },
+    {
+     "net": -10,
+     "worst": -11,
+     "by_domain": {
+      "bits": 0,
+      "bbob": -3,
+      "cuts": -5,
+      "digits": 1,
+      "iris": 0,
+      "independent": -3
+     },
+     "criterion": -36,
+     "risks": 43
+    },
+    {
+     "net": -6,
+     "worst": -6,
+     "by_domain": {
+      "bits": 0,
+      "bbob": -3,
+      "cuts": -3,
+      "digits": 0,
+      "iris": 0,
+      "independent": 0
+     },
+     "criterion": -22,
+     "risks": 36
+    },
+    {
+     "net": 3,
+     "worst": -2,
+     "by_domain": {
+      "bits": 2,
+      "bbob": 0,
+      "cuts": -2,
+      "digits": 1,
+      "iris": 5,
+      "independent": -3
+     },
+     "criterion": 0,
+     "risks": 34
+    }
+   ],
+   "edit": null,
+   "attempts": [],
+   "after": "f49f3462afdbded9fa156adede6396eb0c81a975d1eb9b22d507ac29443e72a7"
+  }
+ ]
+}
