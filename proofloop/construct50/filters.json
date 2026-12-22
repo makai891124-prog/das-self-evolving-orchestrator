@@ -1,0 +1,49 @@
+{
+ "log": [
+  {
+   "reject": "ValueError"
+  },
+  {
+   "src": "def bucket(r,p): return (r[0]-r[1])*(p[0]-p[1])",
+   "signature": "dfbf6ae4033fea1be538288dc8c3e6f3705ed9dcd0dd5bf8b44a2affaabb3f57"
+  },
+  {
+   "src": "def bucket(r,p): return int(r[0] * p[2] - r[1] * p[1])",
+   "signature": "2ff30e1db31c32d7ff75aa63c5067c161ef52f36e2b0e978fac126b347b38721"
+  },
+  {
+   "src": "def bucket(r,p):\n    return int(r[2] - (r[0] + r[1]) * (p[0] or p[1] or p[2] or p[3]))",
+   "signature": "b811cb6779a616dda1b0d270c606f18b0530b939afa2e97ce1c8f6d28bfd775e"
+  },
+  {
+   "src": "def bucket(r,p): return (r[2] > p[3]) * (p[1] - p[0])",
+   "signature": "8ff8583112ad19cb191b3ab4e79bd9df2062e0a5da955ae8b6fee72b73e47e7a"
+  },
+  {
+   "src": "def bucket(r, p):\n    return (r[2] + (p[1] - p[0]) * (abs(r[0] - r[1]) - abs(p[1] - p[0])))",
+   "signature": "9e065cde2113cb251a84d7661e979ed00c98590e8819927bb847c454897c61f1"
+  }
+ ],
+ "programs": [
+  {
+   "src": "def bucket(r,p): return (r[0]-r[1])*(p[0]-p[1])",
+   "signature": "dfbf6ae4033fea1be538288dc8c3e6f3705ed9dcd0dd5bf8b44a2affaabb3f57"
+  },
+  {
+   "src": "def bucket(r,p): return int(r[0] * p[2] - r[1] * p[1])",
+   "signature": "2ff30e1db31c32d7ff75aa63c5067c161ef52f36e2b0e978fac126b347b38721"
+  },
+  {
+   "src": "def bucket(r,p):\n    return int(r[2] - (r[0] + r[1]) * (p[0] or p[1] or p[2] or p[3]))",
+   "signature": "b811cb6779a616dda1b0d270c606f18b0530b939afa2e97ce1c8f6d28bfd775e"
+  },
+  {
+   "src": "def bucket(r,p): return (r[2] > p[3]) * (p[1] - p[0])",
+   "signature": "8ff8583112ad19cb191b3ab4e79bd9df2062e0a5da955ae8b6fee72b73e47e7a"
+  },
+  {
+   "src": "def bucket(r, p):\n    return (r[2] + (p[1] - p[0]) * (abs(r[0] - r[1]) - abs(p[1] - p[0])))",
+   "signature": "9e065cde2113cb251a84d7661e979ed00c98590e8819927bb847c454897c61f1"
+  }
+ ]
+}

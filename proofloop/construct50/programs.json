@@ -1,0 +1,29 @@
+{
+ "log": [
+  {
+   "reject": "ValueError"
+  },
+  {
+   "reject": "SyntaxError"
+  },
+  {
+   "reject": "TypeError"
+  },
+  {
+   "src": "def bucket(r, p):\n    best = max(r[0], r[1])\n    diff = abs(best - r[0]) - abs(best - r[1])\n    evidence = r[2]\n    last_diff = p[0]\n    last_improved = p[1]\n    last_changed = p[2]\n    old_proposal = p[3]\n    \n    if diff > 0 and evidence > 0 and last_diff != 0 and last_improved != 0 and last_changed != 0 and old_proposal != 0:\n        return 1\n    else:\n        return -1",
+   "signature": "cd7a82c9690733b0f2627242100e21e78c054d6ac4dcea6acc443959bdf7db5c"
+  },
+  {
+   "reject": "ValueError"
+  },
+  {
+   "reject": "SyntaxError"
+  }
+ ],
+ "programs": [
+  {
+   "src": "def bucket(r, p):\n    best = max(r[0], r[1])\n    diff = abs(best - r[0]) - abs(best - r[1])\n    evidence = r[2]\n    last_diff = p[0]\n    last_improved = p[1]\n    last_changed = p[2]\n    old_proposal = p[3]\n    \n    if diff > 0 and evidence > 0 and last_diff != 0 and last_improved != 0 and last_changed != 0 and old_proposal != 0:\n        return 1\n    else:\n        return -1",
+   "signature": "cd7a82c9690733b0f2627242100e21e78c054d6ac4dcea6acc443959bdf7db5c"
+  }
+ ]
+}

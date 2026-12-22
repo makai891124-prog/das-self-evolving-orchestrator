@@ -1,0 +1,27 @@
+{
+ "repair0": {
+  "sha": "c1cb67822acb4cf4af6c2376337206d22541c2cda8d779382c6e1d8e811da37c",
+  "utc": "2026-12-22T08:39:35.828866+00:00",
+  "text": "def bucket(r,p): return (r[0]-r[1])*(p[0]-p[1])"
+ },
+ "repair1": {
+  "sha": "82063467e726e346b39942eaca679e07db59256a03af5e3af144da6d6efb4b70",
+  "utc": "2026-12-22T08:39:41.965197+00:00",
+  "text": "def bucket(r,p): return int(r[0] * p[2] - r[1] * p[1])"
+ },
+ "repair2": {
+  "sha": "1035decde0def684bbd3f81bd62f7de5d5c2e19e446c0f7d251a1d803827d043",
+  "utc": "2026-12-22T08:39:48.312000+00:00",
+  "text": "```python\ndef bucket(r,p):\n    return int(r[2] - (r[0] + r[1]) * (p[0] or p[1] or p[2] or p[3]))\n```"
+ },
+ "repair3": {
+  "sha": "cc1e1246fb8755e95a85c1faaa0c4e0ad8933d3eca413db7f085989d48f1245d",
+  "utc": "2026-12-22T08:39:54.879510+00:00",
+  "text": "```python\ndef bucket(r,p): return (r[2] > p[3]) * (p[1] - p[0])\n```"
+ },
+ "repair4": {
+  "sha": "35251403772d332617472d5b1efbcbd0423057bd20afe4df6fbb01f170026627",
+  "utc": "2026-12-22T08:40:01.289279+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (r[2] + (p[1] - p[0]) * (abs(r[0] - r[1]) - abs(p[1] - p[0])))\n```"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "priority0": {
+  "sha": "e35c556108a70aad81966755ef5a862f3dc17a846c01c034cb8ad2f971c3e514",
+  "utc": "2026-12-22T08:37:52.732481+00:00",
+  "text": "```python\ndef bucket(r, p):\n    best = max(r[0], r[1])\n    diff = r[0] - best\n    evidence = r[2]\n    last_diff = p[0]\n    last_improved = p[1]\n    last_changed = p[2]\n    old_proposal = p[3]\n    \n    if diff > 0:\n        return -1\n    elif diff < 0:\n        return 1\n    elif evidence < 0:\n        return -1\n    elif evidence > 0:\n        return 1\n    elif last_diff != 0:\n        return -1\n    elif last_improved != 0:\n        return 1\n    elif last_changed != 0:\n        return -1"
+ },
+ "priority1": {
+  "sha": "f5f657707e1be87727852f707d0f1d9d8b30610da6222a717637fe8918c112c0",
+  "utc": "2026-12-22T08:37:59.839741+00:00",
+  "text": "```python\ndef bucket(r, p):\n    best = max(r[0], r[1])\n    worst = min(r[0], r[1])\n    diff = best - worst\n    evidence = r[2]\n    last_diff = p[0]\n    last_improved = p[1]\n    last_changed = p[2]\n    old_proposal_diff = p[3]\n    \n    if last_diff == 0 and last_improved == 0 and last_changed == 0 and old_proposal_diff == 0:\n        return 0  # No changes made, no priority\n    \n    if evidence < 0:\n        return -1  # Evidence against changing, low priority\n    \n    if last_diff == 1 and last_improved == 1 and"
+ },
+ "priority2": {
+  "sha": "c9c99f50a16ecfb0287ed7ca902bd7b1e77eec35393d4f52165efb233d17ef09",
+  "utc": "2026-12-22T08:38:07.188655+00:00",
+  "text": "```python\ndef bucket(r, p):\n    best = max(r[0], r[1])\n    top8 = sum(r[0][:8])\n    worst8 = sum(r[1][:8])\n    evidence = r[2]\n    last_diff = p[0]\n    last_improved = p[1]\n    last_changed = p[2]\n    old_proposal_diff = p[3]\n    \n    if evidence < 0:\n        return evidence + 1\n    elif last_diff != 0:\n        return -last_diff\n    elif last_improved != 0:\n        return -last_improved\n    elif last_changed != 0:\n        return -last_changed\n    elif old_proposal_diff != 0:\n        return -old_proposal"
+ },
+ "priority3": {
+  "sha": "f9a3e04aa93c8b18bfb1eed9a16fbe61da5e1e9600b8c7336dc9780499bbb283",
+  "utc": "2026-12-22T08:38:14.211185+00:00",
+  "text": "```python\ndef bucket(r, p):\n    best = max(r[0], r[1])\n    diff = abs(best - r[0]) - abs(best - r[1])\n    evidence = r[2]\n    last_diff = p[0]\n    last_improved = p[1]\n    last_changed = p[2]\n    old_proposal = p[3]\n    \n    if diff > 0 and evidence > 0 and last_diff != 0 and last_improved != 0 and last_changed != 0 and old_proposal != 0:\n        return 1\n    else:\n        return -1\n```"
+ },
+ "priority4": {
+  "sha": "aa974cbc687ff049dc0aaf3b24d91d5afcd34feae694fb75d3694a88c6327ca6",
+  "utc": "2026-12-22T08:38:21.727786+00:00",
+  "text": "```python\ndef bucket(r, p):\n    # Calculate the difference between the current point and the best paid point\n    diff = r[0] - r[1]\n    # Determine if the last point differs from the best\n    last_diff = p[0]\n    # Determine if the last point improved\n    last_improved = p[1]\n    # Determine if the last point changed this coordinate\n    last_changed = p[2]\n    # Determine if the old proposal differs here\n    old_proposal_diff = p[3]\n    \n    # Calculate the potential improvement if flipping the coordinate\n    potential_improvement = diff + (last_diff * 2) + (last_changed * 4) - (old_proposal_diff * 8)"
+ },
+ "priority5": {
+  "sha": "4f8b0f37884176ed6cd649b095dfe2e9486f74527d45133134c07429216b5792",
+  "utc": "2026-12-22T08:38:29.121026+00:00",
+  "text": "```python\ndef bucket(r, p):\n    # Calculate the top 8 and worst 8 points differing from the best\n    top_8 = sorted(r[0], key=lambda x: abs(x - r[1][0]))[:8]\n    worst_8 = sorted(r[0], key=lambda x: abs(x - r[1][0]))[-8:]\n    \n    # Calculate the evidence for changing the coordinate\n    evidence = r[2]\n    \n    # Calculate the last point differences\n    last_point_diff = p[0]\n    \n    # Calculate the last improved and last changed\n    last_improved = p[1]\n    last_changed = p[2]\n    \n    # Calculate the old proposal difference\n    old_proposal_diff = p[3"
+ }
+}
