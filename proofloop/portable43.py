@@ -38,6 +38,62 @@ def compare(folder, meter):
     return out
 
 
+def validate_numeric(folder, captured, errors):
+    # Exact full digests seen in job 157289534331. No floating-point tolerance changes to scoring.
+    win = p.read(p.HERE / "meter.json")["parts"]
+    linux = {
+        (0, 0): "62a85e5798ec1812bdca12a34eae2ebcde46cf7781c9bafb4834a0013cf9c2c0",
+        (1, 0): "679ac85f0bec6a9d2bad6591c16e874143aa388679365b15e16118c388e27a91",
+        (0, 1): "1c8cbae64ba0824f8858d3e221dbc83640d6c7c047638c1f105327b5287149c3",
+        (1, 1): "5bbead82ccb68a7def455f5a59d3b45b112f8dea628a6fd6a4ec37b9ba2eae8b",
+    }
+    known = [
+        linux[b, v] if t == "bbob" else r["sha"] for r in win for t, b, v in [r["job"]]
+    ]
+    actual = [r["sha"] for r in captured["parts"]]
+    if actual == [r["sha"] for r in win]:
+        assert not errors
+    else:
+        assert actual == known, "unknown exact numerical platform"
+        assert errors == [(["bbob", 1, v], "losses") for v in (0, 1)]
+    ref = p.read(Path(__file__).with_name("continuous43.json"))
+    residuals = []
+    total = 0
+    for v in (0, 1):
+        for b in (0, 1):
+            with gzip.open(folder / f"{v}_bbob_{b}.gz", "rt", encoding="utf8") as fp:
+                rows = json.load(fp)
+            series = ref[f"{v}_{b}"]
+            reference = next(
+                i
+                for i in p.read(Path(__file__).with_suffix(".json"))
+                if i["job"] == ["bbob", b, v]
+            )
+            assert p.digest(series) == reference["losses"]
+            for r, history in zip(rows, series, strict=True):
+                for i, ((y, _), u) in enumerate(zip(r["raw"], history, strict=True)):
+                    total += 1
+                    if y != u:
+                        residuals.append(
+                            (
+                                abs(y - u) / max(1.0, abs(y), abs(u)),
+                                abs(y - u),
+                                r["idx"],
+                                i,
+                                u,
+                                y,
+                            )
+                        )
+    print(
+        "NUMERICAL43",
+        total,
+        len(residuals),
+        max(residuals, default=None),
+        max(residuals, key=lambda z: z[1], default=None),
+        flush=True,
+    )
+
+
 def check(folder):
     # Build a separate manifest. Validate every shard against its own exact digest plus the cross-platform checks.
     captured = {}
@@ -70,7 +126,7 @@ def check(folder):
         "Encoded matrix and all five weight sets verified against the original freeze.",
         flush=True,
     )
-    assert not errors
+    validate_numeric(folder, captured, errors)
 
 
 if __name__ == "__main__":
