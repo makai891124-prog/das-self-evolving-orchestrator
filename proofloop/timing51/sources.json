@@ -1,0 +1,32 @@
+{
+ "fork0": {
+  "sha": "12d909f3e4af72f58f5e1940536e9ea4431e9f608e3732a3e1be4d391d3bc1b4",
+  "utc": "2026-12-22T09:43:02.840169+00:00",
+  "text": "def bucket(r,p): return (r[2] < 0 and p[1] == 0 and p[2] == 0 and p[3] == 0)"
+ },
+ "fork1": {
+  "sha": "a284829777fcb2734830c2097fe75d61458a71fb6c74c47f5c26c3879d6c53ae",
+  "utc": "2026-12-22T09:43:09.177370+00:00",
+  "text": "def bucket(r,p):\n    return int((r[0] < 0 and (p[0] or p[1] or p[2])) or (r[1] < 0 and (p[0] or p[1] or p[2])) or (r[2] < 0 and (p[0] or p[1] or p[2])))"
+ },
+ "fork2": {
+  "sha": "d028b45ee8d75df2e51eae05f903c8925fedb573434315f46082c0861d9cf300",
+  "utc": "2026-12-22T09:43:14.996395+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return (r[0] < 0 and r[1] < 0 and p[1] == 0) - (r[2] < 0 and p[2] == 0)\n```"
+ },
+ "fork3": {
+  "sha": "a2f396f7bb467778d1f8cc73831fa336283aca778f0e3944f6ed041470c4a094",
+  "utc": "2026-12-22T09:43:20.874254+00:00",
+  "text": "```python\ndef bucket(r,p):\n    return int(r[2] < 0 and (p[0] or p[2]) and not p[1] and p[3])\n```"
+ },
+ "fork4": {
+  "sha": "23ac1b2e09d86be9e623c18eb09ddf84a13829560075ea95822a9c7a70480c50",
+  "utc": "2026-12-22T09:43:26.810817+00:00",
+  "text": "```python\ndef bucket(r, p):\n    return int(r[2] < 0 and p[0] == 0 and p[1] == 0 and p[2] == 0 and p[3] == 0)\n```"
+ },
+ "fork5": {
+  "sha": "9140d58a5ea7644233e7faf2d341f340c6d6a5ac5e299fca26032ce54878be17",
+  "utc": "2026-12-22T09:43:32.622785+00:00",
+  "text": "def bucket(r,p): return (r[0]<r[1] and r[1]<r[2] and p[0]==0 and p[1]==0)"
+ }
+}

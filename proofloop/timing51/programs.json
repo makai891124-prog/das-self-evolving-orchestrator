@@ -1,0 +1,26 @@
+[
+ {
+  "src": "def bucket(r,p): return (r[2] < 0 and p[1] == 0 and p[2] == 0 and p[3] == 0)",
+  "signature": "3a440aabacb76763fdf4c4050cd17cd0915350d4a571431ed68d657f9f78ea0f"
+ },
+ {
+  "src": "def bucket(r,p):\n    return int((r[0] < 0 and (p[0] or p[1] or p[2])) or (r[1] < 0 and (p[0] or p[1] or p[2])) or (r[2] < 0 and (p[0] or p[1] or p[2])))",
+  "signature": "ddf08755d5fbf74ce5676c1cc2fd191c1de4804cbbfdd323a25eeb7bc899980c"
+ },
+ {
+  "src": "def bucket(r, p):\n    return (r[0] < 0 and r[1] < 0 and p[1] == 0) - (r[2] < 0 and p[2] == 0)",
+  "signature": "7921aac449d84bfac6a075292d5d6110c4450a30a1fb0aebe5ca42c2dea33814"
+ },
+ {
+  "src": "def bucket(r,p):\n    return int(r[2] < 0 and (p[0] or p[2]) and not p[1] and p[3])",
+  "signature": "5dd5c3ea5e9662b5922c7b96636707f36bc857b0fa0ce17a31cebd3f41893796"
+ },
+ {
+  "src": "def bucket(r, p):\n    return int(r[2] < 0 and p[0] == 0 and p[1] == 0 and p[2] == 0 and p[3] == 0)",
+  "signature": "88dd90ccb9d1991038f2e732ce235a55327265474601e4cc7b249af3cc242b99"
+ },
+ {
+  "src": "def bucket(r,p): return (r[0]<r[1] and r[1]<r[2] and p[0]==0 and p[1]==0)",
+  "signature": "73af6a4c7fe7fff476934043f084cfec4675ff9c015a5b3c8f8f4fe6a1679967"
+ }
+]

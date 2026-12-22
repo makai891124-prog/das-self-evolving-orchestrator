@@ -1,0 +1,17 @@
+{
+ "critic0": {
+  "utc": "2026-12-22T09:42:27.111143+00:00",
+  "digest": "3cecbad2135f4e4adbd4c79d6d22a8926cdd304a5533e173d9d4dc53712873ea",
+  "answer": "A falsifiable signal for when one short-lived sacrifice can open a better follow-up point is observing a sustained improvement in performance after sacrificing a short-term action, based on already paid ranks and distances. Exploration is a count effect if increasing exploration frequency directly correlates with outcomes without considering the quality of explored options."
+ },
+ "critic1": {
+  "utc": "2026-12-22T09:42:38.637746+00:00",
+  "digest": "e085408707de61b141e8a53667f7b4862dd7eec851b2a8eddf23c280796bf66a",
+  "answer": "A short-lived sacrifice can be justified if it leads to a better follow-up point, even if the initial point is losing."
+ },
+ "critic2": {
+  "utc": "2026-12-22T09:42:51.251913+00:00",
+  "digest": "c3d29d6bb7c8eba2c9f4681564692a9c8d76e547c85f789fa54b3cfd2edf5440",
+  "answer": "The falsifiable signal involves using the controller's recent performance (ranks) and remaining distance to decide when a sacrifice is worthwhile. If the controller's rank is high and the remaining distance is significant, it's better to make a sacrifice now for a better follow-up point."
+ }
+}
