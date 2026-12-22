@@ -1,0 +1,1424 @@
+{
+ "bare": {
+  "cases": [
+   {
+    "differences": [
+     16,
+     17,
+     22
+    ],
+    "left": {
+     "arm": "bare",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      2,
+      -2,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 0,
+     "j": 3,
+     "key": "1_0_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      1,
+      -1,
+      -3,
+      -2
+     ],
+     "shape": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "sizes": [
+      128,
+      0,
+      0,
+      0
+     ],
+     "support": [
+      0
+     ],
+     "t": "regression"
+    },
+    "right": {
+     "arm": "bare",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      2,
+      -2,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 0,
+     "j": 3,
+     "key": "1_1_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      1,
+      -1,
+      -3,
+      -2
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "sizes": [
+      0,
+      0,
+      128,
+      128
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "regression"
+    }
+   },
+   {
+    "differences": [
+     16,
+     22
+    ],
+    "left": {
+     "arm": "bare",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      3,
+      -3,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 1,
+     "key": "0_1_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      -1,
+      1,
+      -2,
+      -3
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "sizes": [
+      128,
+      128,
+      0,
+      0
+     ],
+     "support": [
+      0,
+      1
+     ],
+     "t": "bicluster"
+    },
+    "right": {
+     "arm": "bare",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      3,
+      -3,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 2,
+     "key": "1_0_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      -1,
+      1,
+      -2,
+      -3
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      3
+     ],
+     "sizes": [
+      0,
+      0,
+      64,
+      64
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "bicluster"
+    }
+   },
+   {
+    "differences": [
+     16,
+     22
+    ],
+    "left": {
+     "arm": "bare",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      3,
+      -3,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 2,
+     "key": "1_0_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      -1,
+      1,
+      -2,
+      -3
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      3
+     ],
+     "sizes": [
+      0,
+      0,
+      64,
+      64
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "bicluster"
+    },
+    "right": {
+     "arm": "bare",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      3,
+      -3,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 0,
+     "key": "1_1_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      -1,
+      1,
+      -2,
+      -3
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "sizes": [
+      32,
+      32,
+      0,
+      0
+     ],
+     "support": [
+      0,
+      1
+     ],
+     "t": "packing"
+    }
+   }
+  ],
+  "necessary": 29,
+  "opportunities": 90,
+  "retained": 53,
+  "splits": {
+   "17": {
+    "cells": 77,
+    "conflict": 1,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 65,
+    "upper": 89
+   },
+   "18": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "19": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "20": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "21": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "22": {
+    "cells": 75,
+    "conflict": 0,
+    "fallback": 82,
+    "held": 56,
+    "n": 90,
+    "pairs": 0,
+    "singleton": 60,
+    "upper": 90
+   },
+   "23": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "24": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "25": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "26": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   }
+  },
+  "stats": {
+   "all": {
+    "cells": 1,
+    "conflict": 1,
+    "fallback": 0,
+    "held": 70,
+    "n": 90,
+    "pairs": 496,
+    "singleton": 0,
+    "upper": 70
+   },
+   "both": {
+    "cells": 79,
+    "conflict": 0,
+    "fallback": 82,
+    "held": 56,
+    "n": 90,
+    "pairs": 0,
+    "singleton": 68,
+    "upper": 90
+   },
+   "law": {
+    "cells": 3,
+    "conflict": 2,
+    "fallback": 0,
+    "held": 67,
+    "n": 90,
+    "pairs": 373,
+    "singleton": 0,
+    "upper": 72
+   },
+   "observed": {
+    "cells": 75,
+    "conflict": 0,
+    "fallback": 76,
+    "held": 57,
+    "n": 90,
+    "pairs": 0,
+    "singleton": 62,
+    "upper": 90
+   },
+   "order": {
+    "cells": 72,
+    "conflict": 2,
+    "fallback": 79,
+    "held": 56,
+    "n": 90,
+    "pairs": 3,
+    "singleton": 55,
+    "upper": 88
+   },
+   "shape": {
+    "cells": 5,
+    "conflict": 3,
+    "fallback": 1,
+    "held": 64,
+    "n": 90,
+    "pairs": 272,
+    "singleton": 1,
+    "upper": 70
+   }
+  }
+ },
+ "cut": {
+  "cases": [
+   {
+    "differences": [],
+    "left": {
+     "arm": "cut",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      0,
+      -1,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 2,
+     "j": 1,
+     "key": "0_1_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      -3,
+      -2,
+      1,
+      -1
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "sizes": [
+      50,
+      50,
+      0,
+      0
+     ],
+     "support": [
+      0,
+      1
+     ],
+     "t": "regression"
+    },
+    "right": {
+     "arm": "cut",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      0,
+      -1,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 2,
+     "j": 1,
+     "key": "1_0_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      -3,
+      -2,
+      1,
+      -1
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "sizes": [
+      0,
+      0,
+      64,
+      64
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "star"
+    }
+   },
+   {
+    "differences": [
+     16,
+     22
+    ],
+    "left": {
+     "arm": "cut",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      3,
+      -3,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 1,
+     "key": "0_1_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      -1,
+      1,
+      -2,
+      -3
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "sizes": [
+      128,
+      128,
+      0,
+      0
+     ],
+     "support": [
+      0,
+      1
+     ],
+     "t": "bicluster"
+    },
+    "right": {
+     "arm": "cut",
+     "chosen": 0,
+     "features": [
+      3,
+      4,
+      -3,
+      1,
+      -5,
+      3,
+      3,
+      -3,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 2,
+     "key": "1_0_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      -1,
+      1,
+      -2,
+      -3
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      3
+     ],
+     "sizes": [
+      0,
+      0,
+      64,
+      64
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "bicluster"
+    }
+   }
+  ],
+  "necessary": 24,
+  "opportunities": 90,
+  "retained": 52,
+  "splits": {
+   "17": {
+    "cells": 81,
+    "conflict": 2,
+    "fallback": 78,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 72,
+    "upper": 88
+   },
+   "18": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "19": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "20": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "21": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "22": {
+    "cells": 81,
+    "conflict": 1,
+    "fallback": 82,
+    "held": 52,
+    "n": 90,
+    "pairs": 1,
+    "singleton": 72,
+    "upper": 89
+   },
+   "23": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "24": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "25": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "26": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   }
+  },
+  "stats": {
+   "all": {
+    "cells": 1,
+    "conflict": 1,
+    "fallback": 0,
+    "held": 49,
+    "n": 90,
+    "pairs": 618,
+    "singleton": 0,
+    "upper": 63
+   },
+   "both": {
+    "cells": 83,
+    "conflict": 1,
+    "fallback": 82,
+    "held": 52,
+    "n": 90,
+    "pairs": 1,
+    "singleton": 76,
+    "upper": 89
+   },
+   "law": {
+    "cells": 2,
+    "conflict": 2,
+    "fallback": 0,
+    "held": 67,
+    "n": 90,
+    "pairs": 379,
+    "singleton": 0,
+    "upper": 68
+   },
+   "observed": {
+    "cells": 78,
+    "conflict": 2,
+    "fallback": 74,
+    "held": 53,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 68,
+    "upper": 88
+   },
+   "order": {
+    "cells": 77,
+    "conflict": 2,
+    "fallback": 76,
+    "held": 51,
+    "n": 90,
+    "pairs": 2,
+    "singleton": 64,
+    "upper": 88
+   },
+   "shape": {
+    "cells": 4,
+    "conflict": 3,
+    "fallback": 0,
+    "held": 61,
+    "n": 90,
+    "pairs": 304,
+    "singleton": 0,
+    "upper": 67
+   }
+  }
+ },
+ "main": {
+  "cases": [
+   {
+    "differences": [
+     17,
+     22
+    ],
+    "left": {
+     "arm": "main",
+     "chosen": 0,
+     "features": [
+      3,
+      5,
+      -5,
+      -1,
+      -15,
+      5,
+      4,
+      -5,
+      5,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 0,
+     "j": 1,
+     "key": "0_0_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      -2,
+      -1,
+      -3,
+      -4,
+      -5
+     ],
+     "shape": [
+      0,
+      1,
+      2,
+      2
+     ],
+     "sizes": [
+      128,
+      0,
+      0,
+      0
+     ],
+     "support": [
+      0
+     ],
+     "t": "bicluster"
+    },
+    "right": {
+     "arm": "main",
+     "chosen": 0,
+     "features": [
+      3,
+      5,
+      -5,
+      -1,
+      -15,
+      5,
+      4,
+      -5,
+      5,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 1,
+     "key": "0_0_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      -2,
+      -1,
+      -3,
+      -4,
+      -5
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      3
+     ],
+     "sizes": [
+      0,
+      0,
+      128,
+      128
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "bicluster"
+    }
+   },
+   {
+    "differences": [
+     17,
+     22
+    ],
+    "left": {
+     "arm": "main",
+     "chosen": 0,
+     "features": [
+      3,
+      5,
+      -5,
+      -1,
+      -15,
+      5,
+      4,
+      -5,
+      5,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 1,
+     "j": 1,
+     "key": "0_0_0",
+     "law": 3,
+     "necessary": true,
+     "r": [
+      -2,
+      -1,
+      -3,
+      -4,
+      -5
+     ],
+     "shape": [
+      0,
+      0,
+      2,
+      3
+     ],
+     "sizes": [
+      0,
+      0,
+      128,
+      128
+     ],
+     "support": [
+      2,
+      3
+     ],
+     "t": "bicluster"
+    },
+    "right": {
+     "arm": "main",
+     "chosen": 0,
+     "features": [
+      3,
+      5,
+      -5,
+      -1,
+      -15,
+      5,
+      4,
+      -5,
+      5,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 0,
+     "j": 1,
+     "key": "0_1_0",
+     "law": 3,
+     "necessary": false,
+     "r": [
+      -2,
+      -1,
+      -3,
+      -4,
+      -5
+     ],
+     "shape": [
+      0,
+      1,
+      2,
+      2
+     ],
+     "sizes": [
+      128,
+      0,
+      0,
+      0
+     ],
+     "support": [
+      0
+     ],
+     "t": "bicluster"
+    }
+   }
+  ],
+  "necessary": 28,
+  "opportunities": 109,
+  "retained": 73,
+  "splits": {
+   "17": {
+    "cells": 101,
+    "conflict": 0,
+    "fallback": 104,
+    "held": 73,
+    "n": 109,
+    "pairs": 0,
+    "singleton": 94,
+    "upper": 109
+   },
+   "18": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "19": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "20": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "21": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "22": {
+    "cells": 101,
+    "conflict": 0,
+    "fallback": 104,
+    "held": 73,
+    "n": 109,
+    "pairs": 0,
+    "singleton": 94,
+    "upper": 109
+   },
+   "23": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "24": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "25": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "26": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   }
+  },
+  "stats": {
+   "all": {
+    "cells": 1,
+    "conflict": 1,
+    "fallback": 0,
+    "held": 81,
+    "n": 109,
+    "pairs": 770,
+    "singleton": 0,
+    "upper": 81
+   },
+   "both": {
+    "cells": 101,
+    "conflict": 0,
+    "fallback": 104,
+    "held": 73,
+    "n": 109,
+    "pairs": 0,
+    "singleton": 94,
+    "upper": 109
+   },
+   "law": {
+    "cells": 2,
+    "conflict": 2,
+    "fallback": 0,
+    "held": 79,
+    "n": 109,
+    "pairs": 431,
+    "singleton": 0,
+    "upper": 81
+   },
+   "observed": {
+    "cells": 96,
+    "conflict": 1,
+    "fallback": 94,
+    "held": 74,
+    "n": 109,
+    "pairs": 1,
+    "singleton": 84,
+    "upper": 108
+   },
+   "order": {
+    "cells": 100,
+    "conflict": 1,
+    "fallback": 101,
+    "held": 71,
+    "n": 109,
+    "pairs": 2,
+    "singleton": 93,
+    "upper": 108
+   },
+   "shape": {
+    "cells": 5,
+    "conflict": 4,
+    "fallback": 1,
+    "held": 75,
+    "n": 109,
+    "pairs": 288,
+    "singleton": 1,
+    "upper": 84
+   }
+  }
+ }
+}
