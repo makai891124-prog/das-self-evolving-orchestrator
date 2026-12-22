@@ -1,0 +1,314 @@
+{
+ "note": "Development-only diagnosis of pair discrimination. Run with the folder containing old grid shards.\n\nNo new evaluations. The dictionary was generated adaptively on A. Group reselection\nand null randomization hold it fixed and cannot remove this source of selection.\nB uses the same contrast on spent histories, with a different prefix controller.\nNeither panel is a new blind test. A pairwise ordering is not a deployable decision.\n",
+ "counts": "ordered, reversed, tied. B keys are mirror bit then bare bit.",
+ "champion": "add(center(sub(X,low(rank(X)))),first(X))",
+ "reduced": "first(X) with the implicit scalar mean",
+ "rows": 4464,
+ "mismatches": {
+  "rounded": 48,
+  "encoded": 0,
+  "rounded_bits_256": 48
+ },
+ "A": {
+  "pairs": 45,
+  "groups": 35,
+  "first": [
+   33,
+   12,
+   0
+  ],
+  "voters": [
+   40,
+   1,
+   4
+  ],
+  "first_binary": [
+   25,
+   5,
+   0
+  ],
+  "reflected_first_binary": [
+   5,
+   25,
+   0
+  ],
+  "pilot_rows": [
+   [
+    33,
+    12,
+    0
+   ],
+   [
+    26,
+    18,
+    1
+   ],
+   [
+    25,
+    17,
+    3
+   ],
+   [
+    20,
+    23,
+    2
+   ],
+   [
+    26,
+    15,
+    4
+   ],
+   [
+    25,
+    18,
+    2
+   ],
+   [
+    23,
+    21,
+    1
+   ],
+   [
+    26,
+    17,
+    2
+   ],
+   [
+    22,
+    21,
+    2
+   ],
+   [
+    26,
+    16,
+    3
+   ],
+   [
+    29,
+    16,
+    0
+   ],
+   [
+    22,
+    21,
+    2
+   ]
+  ]
+ },
+ "B": {
+  "00": {
+   "pairs": 26,
+   "groups": 25,
+   "first": [
+    14,
+    11,
+    1
+   ],
+   "voters": [
+    12,
+    10,
+    4
+   ],
+   "first_binary": [
+    6,
+    7,
+    1
+   ],
+   "reflected_first_binary": [
+    7,
+    6,
+    1
+   ],
+   "pilot_rows": [
+    [
+     14,
+     11,
+     1
+    ],
+    [
+     13,
+     12,
+     1
+    ],
+    [
+     17,
+     9,
+     0
+    ],
+    [
+     11,
+     13,
+     2
+    ],
+    [
+     16,
+     10,
+     0
+    ],
+    [
+     11,
+     13,
+     2
+    ],
+    [
+     14,
+     12,
+     0
+    ],
+    [
+     14,
+     11,
+     1
+    ],
+    [
+     19,
+     7,
+     0
+    ],
+    [
+     14,
+     12,
+     0
+    ],
+    [
+     10,
+     16,
+     0
+    ],
+    [
+     15,
+     11,
+     0
+    ]
+   ]
+  },
+  "01": {
+   "pairs": 0,
+   "groups": 0,
+   "first": null,
+   "voters": null,
+   "reason": "No matched contrast with initial law 1 or 3"
+  },
+  "10": {
+   "pairs": 4,
+   "groups": 4,
+   "first": [
+    2,
+    2,
+    0
+   ],
+   "voters": [
+    2,
+    2,
+    0
+   ],
+   "first_binary": [
+    2,
+    2,
+    0
+   ],
+   "reflected_first_binary": [
+    2,
+    2,
+    0
+   ],
+   "pilot_rows": [
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     1,
+     3,
+     0
+    ],
+    [
+     3,
+     1,
+     0
+    ],
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     1,
+     3,
+     0
+    ]
+   ]
+  },
+  "11": {
+   "pairs": 0,
+   "groups": 0,
+   "first": null,
+   "voters": null,
+   "reason": "No matched contrast with initial law 1 or 3"
+  }
+ },
+ "dictionary": {
+  "programs": 331,
+  "directions": 205,
+  "up_to_sign": 192
+ },
+ "reselect": {
+  "signed_winners": {
+   "+add(center(sub(X,low(rank(X)))),first(X))": 33,
+   "-flip(diff(rank(X)))": 1,
+   "+diff(add(flip(X),sign(X)))": 1
+  },
+  "outcomes": [
+   29,
+   15,
+   1
+  ],
+  "voters": [
+   26,
+   15,
+   4
+  ]
+ },
+ "conditional_label_swaps": {
+  "seed": 43017,
+  "trials": 8192,
+  "match_fixed_first": 62,
+  "match_reselected_penalized_score": 2371
+ }
+}
