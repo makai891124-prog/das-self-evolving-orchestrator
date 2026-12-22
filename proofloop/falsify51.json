@@ -1,0 +1,4607 @@
+{
+ "timing51": {
+  "native": {
+   "main": {
+    "actual": {
+     "counts": {
+      "upper": 90,
+      "opened": 242,
+      "unique_pair": 345,
+      "unique_program": 20,
+      "strict": 90,
+      "direct": 0,
+      "loss": 118,
+      "reversal": 12,
+      "harm": 100,
+      "bridge": 26,
+      "bridge_hit": 10,
+      "multi": 7,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 2,
+      "default_caught": 0,
+      "aligned": 1,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 268,
+      "tied": 85
+     },
+     "vs": {
+      "v49": [
+       262,
+       480,
+       218
+      ],
+      "v50": [
+       165,
+       628,
+       167
+      ],
+      "original": [
+       0,
+       960,
+       0
+      ],
+      "pre_at_probe": [
+       100,
+       829,
+       31
+      ],
+      "walk_at_probe": [
+       190,
+       709,
+       61
+      ],
+      "joint_at_probe": [
+       39,
+       871,
+       50
+      ],
+      "anchor_at_probe": [
+       37,
+       873,
+       50
+      ],
+      "switch_strict": [
+       37,
+       873,
+       50
+      ],
+      "read_at_probe": [
+       159,
+       656,
+       145
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       3,
+       107,
+       8
+      ],
+      "walk_at_probe": [
+       32,
+       75,
+       11
+      ],
+      "joint_at_probe": [
+       3,
+       108,
+       7
+      ],
+      "v49": [
+       12,
+       6,
+       100
+      ]
+     },
+     "examples": {
+      "aligned": [
+       [
+        5,
+        "packing",
+        "1_1_0",
+        3,
+        2,
+        0
+       ]
+      ],
+      "hit_and_needed": [
+       [
+        4,
+        "gset",
+        "0_0_0",
+        1,
+        1,
+        0
+       ]
+      ],
+      "bridge_hit": [
+       [
+        5,
+        "cuts",
+        "1_1_0",
+        0,
+        1,
+        0
+       ],
+       [
+        4,
+        "regression",
+        "0_1_0",
+        0,
+        2,
+        0
+       ],
+       [
+        4,
+        "regression",
+        "0_1_0",
+        1,
+        3,
+        0
+       ]
+      ],
+      "rare": [
+       [
+        4,
+        "coverage",
+        "0_0_0",
+        0,
+        3,
+        0
+       ],
+       [
+        5,
+        "packing",
+        "1_1_0",
+        3,
+        2,
+        0
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 79,
+     "net": 44,
+     "expected": "-421/280",
+     "ppm": 0
+    }
+   },
+   "cut": {
+    "actual": {
+     "counts": {
+      "upper": 91,
+      "opened": 218,
+      "unique_pair": 331,
+      "unique_program": 25,
+      "strict": 91,
+      "direct": 0,
+      "loss": 150,
+      "reversal": 14,
+      "harm": 133,
+      "bridge": 21,
+      "bridge_hit": 11,
+      "multi": 13,
+      "rare": 9,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 260,
+      "tied": 91
+     },
+     "vs": {
+      "v49": [
+       245,
+       469,
+       246
+      ],
+      "v50": [
+       166,
+       597,
+       197
+      ],
+      "original": [
+       0,
+       960,
+       0
+      ],
+      "pre_at_probe": [
+       89,
+       841,
+       30
+      ],
+      "walk_at_probe": [
+       181,
+       693,
+       86
+      ],
+      "joint_at_probe": [
+       53,
+       840,
+       67
+      ],
+      "anchor_at_probe": [
+       52,
+       839,
+       69
+      ],
+      "switch_strict": [
+       52,
+       839,
+       69
+      ],
+      "read_at_probe": [
+       121,
+       692,
+       147
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       14,
+       133,
+       3
+      ],
+      "walk_at_probe": [
+       46,
+       88,
+       16
+      ],
+      "joint_at_probe": [
+       14,
+       128,
+       8
+      ],
+      "v49": [
+       14,
+       3,
+       133
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        4,
+        "regression",
+        "0_0_0",
+        3,
+        2,
+        1
+       ],
+       [
+        4,
+        "regression",
+        "0_1_0",
+        3,
+        2,
+        1
+       ],
+       [
+        5,
+        "star",
+        "1_0_0",
+        1,
+        1,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        4,
+        "regression",
+        "0_0_0",
+        3,
+        2,
+        1
+       ],
+       [
+        4,
+        "regression",
+        "0_1_0",
+        1,
+        0,
+        1
+       ],
+       [
+        4,
+        "regression",
+        "0_1_0",
+        3,
+        2,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 60,
+     "net": -1,
+     "expected": "-46619/1260",
+     "ppm": 1
+    }
+   },
+   "bare": {
+    "actual": {
+     "counts": {
+      "upper": 84,
+      "opened": 226,
+      "unique_pair": 336,
+      "unique_program": 20,
+      "strict": 84,
+      "direct": 0,
+      "loss": 154,
+      "reversal": 14,
+      "harm": 132,
+      "bridge": 23,
+      "bridge_hit": 11,
+      "multi": 10,
+      "rare": 7,
+      "caught": 0,
+      "default_joint": 1,
+      "default_caught": 0,
+      "aligned": 1,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 259,
+      "tied": 92
+     },
+     "vs": {
+      "v49": [
+       240,
+       487,
+       233
+      ],
+      "v50": [
+       163,
+       608,
+       189
+      ],
+      "original": [
+       0,
+       960,
+       0
+      ],
+      "pre_at_probe": [
+       85,
+       846,
+       29
+      ],
+      "walk_at_probe": [
+       185,
+       690,
+       85
+      ],
+      "joint_at_probe": [
+       50,
+       842,
+       68
+      ],
+      "anchor_at_probe": [
+       49,
+       840,
+       71
+      ],
+      "switch_strict": [
+       49,
+       840,
+       71
+      ],
+      "read_at_probe": [
+       124,
+       696,
+       140
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       16,
+       133,
+       5
+      ],
+      "walk_at_probe": [
+       56,
+       81,
+       17
+      ],
+      "joint_at_probe": [
+       15,
+       129,
+       10
+      ],
+      "v49": [
+       14,
+       8,
+       132
+      ]
+     },
+     "examples": {
+      "aligned": [
+       [
+        5,
+        "bbob",
+        "1_1_0",
+        0,
+        3,
+        2
+       ]
+      ],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        5,
+        "bbob",
+        "1_0_0",
+        2,
+        2,
+        2
+       ],
+       [
+        5,
+        "bbob",
+        "1_1_0",
+        0,
+        2,
+        2
+       ],
+       [
+        5,
+        "bbob",
+        "1_1_0",
+        2,
+        2,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        5,
+        "bbob",
+        "1_1_0",
+        0,
+        3,
+        2
+       ],
+       [
+        4,
+        "regression",
+        "0_0_0",
+        3,
+        2,
+        2
+       ],
+       [
+        4,
+        "regression",
+        "0_1_0",
+        3,
+        2,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 59,
+     "net": 7,
+     "expected": "-2803/90",
+     "ppm": 1
+    }
+   }
+  },
+  "mirror": {
+   "main": {
+    "actual": {
+     "counts": {
+      "upper": 58,
+      "opened": 176,
+      "unique_pair": 265,
+      "unique_program": 31,
+      "strict": 58,
+      "direct": 0,
+      "loss": 107,
+      "reversal": 6,
+      "harm": 99,
+      "bridge": 23,
+      "bridge_hit": 6,
+      "multi": 6,
+      "rare": 0,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 200,
+      "tied": 135
+     },
+     "vs": {
+      "v49": [
+       177,
+       501,
+       218
+      ],
+      "v50": [
+       118,
+       604,
+       174
+      ],
+      "original": [
+       0,
+       896,
+       0
+      ],
+      "pre_at_probe": [
+       71,
+       808,
+       17
+      ],
+      "walk_at_probe": [
+       129,
+       709,
+       58
+      ],
+      "joint_at_probe": [
+       32,
+       822,
+       42
+      ],
+      "anchor_at_probe": [
+       31,
+       825,
+       40
+      ],
+      "switch_strict": [
+       31,
+       825,
+       40
+      ],
+      "read_at_probe": [
+       103,
+       662,
+       131
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       5,
+       96,
+       6
+      ],
+      "walk_at_probe": [
+       23,
+       77,
+       7
+      ],
+      "joint_at_probe": [
+       5,
+       96,
+       6
+      ],
+      "v49": [
+       6,
+       2,
+       99
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        5,
+        "star",
+        "1_0_1",
+        1,
+        0,
+        0
+       ]
+      ],
+      "bridge_hit": [
+       [
+        5,
+        "star",
+        "1_0_1",
+        1,
+        0,
+        0
+       ],
+       [
+        4,
+        "bicluster",
+        "0_0_1",
+        2,
+        1,
+        0
+       ],
+       [
+        4,
+        "maxflow",
+        "0_0_1",
+        0,
+        2,
+        0
+       ]
+      ],
+      "rare": [],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 60,
+     "net": -41,
+     "expected": "-6859/120",
+     "ppm": 42799
+    }
+   },
+   "cut": {
+    "actual": {
+     "counts": {
+      "upper": 85,
+      "opened": 213,
+      "unique_pair": 321,
+      "unique_program": 21,
+      "strict": 85,
+      "direct": 0,
+      "loss": 141,
+      "reversal": 14,
+      "harm": 124,
+      "bridge": 21,
+      "bridge_hit": 11,
+      "multi": 12,
+      "rare": 8,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 258,
+      "tied": 90
+     },
+     "vs": {
+      "v49": [
+       231,
+       426,
+       239
+      ],
+      "v50": [
+       153,
+       548,
+       195
+      ],
+      "original": [
+       0,
+       896,
+       0
+      ],
+      "pre_at_probe": [
+       93,
+       775,
+       28
+      ],
+      "walk_at_probe": [
+       177,
+       639,
+       80
+      ],
+      "joint_at_probe": [
+       56,
+       773,
+       67
+      ],
+      "anchor_at_probe": [
+       55,
+       772,
+       69
+      ],
+      "switch_strict": [
+       55,
+       772,
+       69
+      ],
+      "read_at_probe": [
+       108,
+       647,
+       141
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       12,
+       126,
+       3
+      ],
+      "walk_at_probe": [
+       46,
+       81,
+       14
+      ],
+      "joint_at_probe": [
+       12,
+       121,
+       8
+      ],
+      "v49": [
+       14,
+       3,
+       124
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        5,
+        "star",
+        "1_0_1",
+        1,
+        1,
+        1
+       ],
+       [
+        5,
+        "star",
+        "1_1_1",
+        1,
+        1,
+        1
+       ],
+       [
+        5,
+        "star",
+        "1_1_1",
+        1,
+        3,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        4,
+        "regression",
+        "0_0_1",
+        1,
+        0,
+        1
+       ],
+       [
+        4,
+        "regression",
+        "0_1_1",
+        1,
+        0,
+        1
+       ],
+       [
+        5,
+        "star",
+        "1_0_1",
+        1,
+        1,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 56,
+     "net": -8,
+     "expected": "-20791/504",
+     "ppm": 4
+    }
+   },
+   "bare": {
+    "actual": {
+     "counts": {
+      "upper": 79,
+      "opened": 221,
+      "unique_pair": 327,
+      "unique_program": 17,
+      "strict": 79,
+      "direct": 0,
+      "loss": 143,
+      "reversal": 10,
+      "harm": 124,
+      "bridge": 17,
+      "bridge_hit": 7,
+      "multi": 8,
+      "rare": 4,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 259,
+      "tied": 91
+     },
+     "vs": {
+      "v49": [
+       230,
+       443,
+       223
+      ],
+      "v50": [
+       152,
+       561,
+       183
+      ],
+      "original": [
+       0,
+       896,
+       0
+      ],
+      "pre_at_probe": [
+       87,
+       781,
+       28
+      ],
+      "walk_at_probe": [
+       174,
+       639,
+       83
+      ],
+      "joint_at_probe": [
+       50,
+       776,
+       70
+      ],
+      "anchor_at_probe": [
+       49,
+       775,
+       72
+      ],
+      "switch_strict": [
+       49,
+       775,
+       72
+      ],
+      "read_at_probe": [
+       111,
+       652,
+       133
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       13,
+       125,
+       5
+      ],
+      "walk_at_probe": [
+       47,
+       81,
+       15
+      ],
+      "joint_at_probe": [
+       11,
+       121,
+       11
+      ],
+      "v49": [
+       10,
+       9,
+       124
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        4,
+        "regression",
+        "0_0_1",
+        1,
+        3,
+        2
+       ],
+       [
+        5,
+        "star",
+        "1_1_1",
+        1,
+        3,
+        2
+       ],
+       [
+        4,
+        "bicluster",
+        "0_0_1",
+        2,
+        1,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        4,
+        "coverage",
+        "0_0_1",
+        0,
+        3,
+        2
+       ],
+       [
+        5,
+        "maxflow",
+        "1_0_1",
+        1,
+        1,
+        2
+       ],
+       [
+        5,
+        "maxflow",
+        "1_1_1",
+        1,
+        1,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 56,
+     "net": 7,
+     "expected": "-11389/360",
+     "ppm": 0
+    }
+   }
+  }
+ },
+ "renew51": {
+  "native": {
+   "main": {
+    "actual": {
+     "counts": {
+      "upper": 91,
+      "opened": 146,
+      "unique_pair": 221,
+      "unique_program": 11,
+      "strict": 91,
+      "direct": 0,
+      "loss": 134,
+      "reversal": 17,
+      "harm": 108,
+      "bridge": 16,
+      "bridge_hit": 13,
+      "multi": 3,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 1,
+      "default_caught": 0,
+      "aligned": 1,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 194,
+      "tied": 64
+     },
+     "vs": {
+      "v49": [
+       192,
+       344,
+       184
+      ],
+      "v50": [
+       150,
+       406,
+       164
+      ],
+      "original": [
+       0,
+       720,
+       0
+      ],
+      "pre_at_probe": [
+       71,
+       643,
+       6
+      ],
+      "walk_at_probe": [
+       100,
+       617,
+       3
+      ],
+      "joint_at_probe": [
+       2,
+       715,
+       3
+      ],
+      "anchor_at_probe": [
+       0,
+       718,
+       2
+      ],
+      "switch_strict": [
+       0,
+       718,
+       2
+      ],
+      "read_at_probe": [
+       127,
+       472,
+       121
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       9,
+       121,
+       4
+      ],
+      "walk_at_probe": [
+       35,
+       98,
+       1
+      ],
+      "joint_at_probe": [
+       0,
+       132,
+       2
+      ],
+      "v49": [
+       17,
+       9,
+       108
+      ]
+     },
+     "examples": {
+      "aligned": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_1_0",
+        1,
+        1,
+        0
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "bbob",
+        "0_0_0",
+        2,
+        1,
+        0
+       ],
+       [
+        6,
+        "bicluster",
+        "0_1_0",
+        1,
+        3,
+        0
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        1,
+        0,
+        0
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception": {
+     "counts": {
+      "upper": 49,
+      "opened": 146,
+      "unique_pair": 221,
+      "unique_program": 11,
+      "strict": 49,
+      "direct": 0,
+      "loss": 71,
+      "reversal": 7,
+      "harm": 59,
+      "bridge": 16,
+      "bridge_hit": 6,
+      "multi": 3,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 1,
+      "default_caught": 0,
+      "aligned": 1,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 193,
+      "tied": 72
+     },
+     "vs": {
+      "v49": [
+       152,
+       434,
+       134
+      ],
+      "v50": [
+       116,
+       492,
+       112
+      ],
+      "original": [
+       80,
+       557,
+       83
+      ],
+      "pre_at_probe": [
+       75,
+       622,
+       23
+      ],
+      "walk_at_probe": [
+       126,
+       559,
+       35
+      ],
+      "joint_at_probe": [
+       38,
+       642,
+       40
+      ],
+      "anchor_at_probe": [
+       38,
+       643,
+       39
+      ],
+      "switch_strict": [
+       38,
+       643,
+       39
+      ],
+      "read_at_probe": [
+       91,
+       544,
+       85
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       1,
+       68,
+       2
+      ],
+      "walk_at_probe": [
+       18,
+       51,
+       2
+      ],
+      "joint_at_probe": [
+       0,
+       69,
+       2
+      ],
+      "v49": [
+       7,
+       5,
+       59
+      ]
+     },
+     "examples": {
+      "aligned": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        6,
+        "bicluster",
+        "0_1_0",
+        1,
+        3,
+        0
+       ],
+       [
+        7,
+        "packing",
+        "1_1_0",
+        0,
+        2,
+        0
+       ],
+       [
+        6,
+        "communities",
+        "0_1_0",
+        2,
+        2,
+        0
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_first": {
+     "counts": {
+      "upper": 51,
+      "opened": 146,
+      "unique_pair": 221,
+      "unique_program": 11,
+      "strict": 51,
+      "direct": 0,
+      "loss": 71,
+      "reversal": 9,
+      "harm": 57,
+      "bridge": 16,
+      "bridge_hit": 8,
+      "multi": 3,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 1,
+      "default_caught": 0,
+      "aligned": 1,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 193,
+      "tied": 72
+     },
+     "vs": {
+      "v49": [
+       170,
+       395,
+       155
+      ],
+      "v50": [
+       114,
+       496,
+       110
+      ],
+      "original": [
+       64,
+       604,
+       52
+      ],
+      "pre_at_probe": [
+       77,
+       640,
+       3
+      ],
+      "walk_at_probe": [
+       102,
+       615,
+       3
+      ],
+      "joint_at_probe": [
+       3,
+       716,
+       1
+      ],
+      "anchor_at_probe": [
+       2,
+       718,
+       0
+      ],
+      "switch_strict": [
+       2,
+       718,
+       0
+      ],
+      "read_at_probe": [
+       130,
+       469,
+       121
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       2,
+       69,
+       0
+      ],
+      "walk_at_probe": [
+       19,
+       52,
+       0
+      ],
+      "joint_at_probe": [
+       0,
+       71,
+       0
+      ],
+      "v49": [
+       9,
+       5,
+       57
+      ]
+     },
+     "examples": {
+      "aligned": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_1_0",
+        1,
+        1,
+        0
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "bbob",
+        "0_0_0",
+        2,
+        1,
+        0
+       ],
+       [
+        6,
+        "bicluster",
+        "0_1_0",
+        1,
+        3,
+        0
+       ],
+       [
+        7,
+        "bicluster",
+        "1_1_0",
+        1,
+        1,
+        0
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_last": {
+     "counts": {
+      "upper": 89,
+      "opened": 146,
+      "unique_pair": 221,
+      "unique_program": 11,
+      "strict": 89,
+      "direct": 0,
+      "loss": 134,
+      "reversal": 13,
+      "harm": 112,
+      "bridge": 16,
+      "bridge_hit": 11,
+      "multi": 3,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 1,
+      "default_caught": 0,
+      "aligned": 1,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 194,
+      "tied": 64
+     },
+     "vs": {
+      "v49": [
+       190,
+       353,
+       177
+      ],
+      "v50": [
+       151,
+       411,
+       158
+      ],
+      "original": [
+       42,
+       633,
+       45
+      ],
+      "pre_at_probe": [
+       72,
+       624,
+       24
+      ],
+      "walk_at_probe": [
+       132,
+       545,
+       43
+      ],
+      "joint_at_probe": [
+       42,
+       632,
+       46
+      ],
+      "anchor_at_probe": [
+       41,
+       633,
+       46
+      ],
+      "switch_strict": [
+       41,
+       633,
+       46
+      ],
+      "read_at_probe": [
+       83,
+       557,
+       80
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       9,
+       116,
+       9
+      ],
+      "walk_at_probe": [
+       38,
+       89,
+       7
+      ],
+      "joint_at_probe": [
+       5,
+       121,
+       8
+      ],
+      "v49": [
+       13,
+       9,
+       112
+      ]
+     },
+     "examples": {
+      "aligned": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        6,
+        "bicluster",
+        "0_1_0",
+        1,
+        3,
+        0
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        1,
+        0,
+        0
+       ],
+       [
+        6,
+        "packing",
+        "0_1_0",
+        1,
+        3,
+        0
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "iris",
+        "0_1_0",
+        0,
+        3,
+        0
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 38,
+     "net": 8,
+     "expected": "-553/36",
+     "ppm": 0
+    }
+   },
+   "cut": {
+    "actual": {
+     "counts": {
+      "upper": 101,
+      "opened": 157,
+      "unique_pair": 235,
+      "unique_program": 17,
+      "strict": 101,
+      "direct": 0,
+      "loss": 124,
+      "reversal": 17,
+      "harm": 101,
+      "bridge": 18,
+      "bridge_hit": 13,
+      "multi": 9,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 3,
+      "refresh": 172,
+      "tied": 71
+     },
+     "vs": {
+      "v49": [
+       206,
+       324,
+       190
+      ],
+      "v50": [
+       168,
+       404,
+       148
+      ],
+      "original": [
+       0,
+       720,
+       0
+      ],
+      "pre_at_probe": [
+       51,
+       664,
+       5
+      ],
+      "walk_at_probe": [
+       109,
+       603,
+       8
+      ],
+      "joint_at_probe": [
+       2,
+       715,
+       3
+      ],
+      "anchor_at_probe": [
+       1,
+       717,
+       2
+      ],
+      "switch_strict": [
+       1,
+       717,
+       2
+      ],
+      "read_at_probe": [
+       139,
+       428,
+       153
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       11,
+       111,
+       2
+      ],
+      "walk_at_probe": [
+       35,
+       87,
+       2
+      ],
+      "joint_at_probe": [
+       0,
+       123,
+       1
+      ],
+      "v49": [
+       17,
+       6,
+       101
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_1_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "bbob",
+        "0_0_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "cuts",
+        "0_0_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception": {
+     "counts": {
+      "upper": 65,
+      "opened": 157,
+      "unique_pair": 235,
+      "unique_program": 17,
+      "strict": 65,
+      "direct": 0,
+      "loss": 78,
+      "reversal": 10,
+      "harm": 63,
+      "bridge": 18,
+      "bridge_hit": 6,
+      "multi": 9,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 168,
+      "tied": 73
+     },
+     "vs": {
+      "v49": [
+       177,
+       396,
+       147
+      ],
+      "v50": [
+       147,
+       450,
+       123
+      ],
+      "original": [
+       84,
+       565,
+       71
+      ],
+      "pre_at_probe": [
+       68,
+       630,
+       22
+      ],
+      "walk_at_probe": [
+       149,
+       532,
+       39
+      ],
+      "joint_at_probe": [
+       51,
+       631,
+       38
+      ],
+      "anchor_at_probe": [
+       52,
+       629,
+       39
+      ],
+      "switch_strict": [
+       52,
+       629,
+       39
+      ],
+      "read_at_probe": [
+       103,
+       516,
+       101
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       5,
+       70,
+       3
+      ],
+      "walk_at_probe": [
+       23,
+       49,
+       6
+      ],
+      "joint_at_probe": [
+       2,
+       72,
+       4
+      ],
+      "v49": [
+       10,
+       5,
+       63
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "cuts",
+        "0_0_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_first": {
+     "counts": {
+      "upper": 68,
+      "opened": 157,
+      "unique_pair": 235,
+      "unique_program": 17,
+      "strict": 68,
+      "direct": 0,
+      "loss": 78,
+      "reversal": 11,
+      "harm": 62,
+      "bridge": 18,
+      "bridge_hit": 7,
+      "multi": 9,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 168,
+      "tied": 73
+     },
+     "vs": {
+      "v49": [
+       190,
+       360,
+       170
+      ],
+      "v50": [
+       135,
+       472,
+       113
+      ],
+      "original": [
+       40,
+       637,
+       43
+      ],
+      "pre_at_probe": [
+       47,
+       668,
+       5
+      ],
+      "walk_at_probe": [
+       109,
+       603,
+       8
+      ],
+      "joint_at_probe": [
+       2,
+       715,
+       3
+      ],
+      "anchor_at_probe": [
+       1,
+       717,
+       2
+      ],
+      "switch_strict": [
+       1,
+       717,
+       2
+      ],
+      "read_at_probe": [
+       141,
+       427,
+       152
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       7,
+       69,
+       2
+      ],
+      "walk_at_probe": [
+       21,
+       55,
+       2
+      ],
+      "joint_at_probe": [
+       0,
+       77,
+       1
+      ],
+      "v49": [
+       11,
+       5,
+       62
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "bbob",
+        "0_0_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "cuts",
+        "0_0_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_last": {
+     "counts": {
+      "upper": 96,
+      "opened": 157,
+      "unique_pair": 235,
+      "unique_program": 17,
+      "strict": 96,
+      "direct": 0,
+      "loss": 124,
+      "reversal": 15,
+      "harm": 102,
+      "bridge": 18,
+      "bridge_hit": 11,
+      "multi": 9,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 2,
+      "refresh": 172,
+      "tied": 71
+     },
+     "vs": {
+      "v49": [
+       204,
+       345,
+       171
+      ],
+      "v50": [
+       174,
+       399,
+       147
+      ],
+      "original": [
+       61,
+       617,
+       42
+      ],
+      "pre_at_probe": [
+       72,
+       626,
+       22
+      ],
+      "walk_at_probe": [
+       160,
+       514,
+       46
+      ],
+      "joint_at_probe": [
+       60,
+       618,
+       42
+      ],
+      "anchor_at_probe": [
+       60,
+       618,
+       42
+      ],
+      "switch_strict": [
+       60,
+       618,
+       42
+      ],
+      "read_at_probe": [
+       97,
+       530,
+       93
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       10,
+       109,
+       5
+      ],
+      "walk_at_probe": [
+       41,
+       74,
+       9
+      ],
+      "joint_at_probe": [
+       6,
+       111,
+       7
+      ],
+      "v49": [
+       15,
+       7,
+       102
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "cuts",
+        "0_0_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        1
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 29,
+     "net": 16,
+     "expected": "-7/2",
+     "ppm": 1
+    }
+   },
+   "bare": {
+    "actual": {
+     "counts": {
+      "upper": 99,
+      "opened": 159,
+      "unique_pair": 238,
+      "unique_program": 17,
+      "strict": 99,
+      "direct": 0,
+      "loss": 124,
+      "reversal": 16,
+      "harm": 103,
+      "bridge": 17,
+      "bridge_hit": 12,
+      "multi": 7,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 2,
+      "refresh": 169,
+      "tied": 68
+     },
+     "vs": {
+      "v49": [
+       205,
+       328,
+       187
+      ],
+      "v50": [
+       164,
+       411,
+       145
+      ],
+      "original": [
+       0,
+       720,
+       0
+      ],
+      "pre_at_probe": [
+       47,
+       668,
+       5
+      ],
+      "walk_at_probe": [
+       106,
+       605,
+       9
+      ],
+      "joint_at_probe": [
+       4,
+       714,
+       2
+      ],
+      "anchor_at_probe": [
+       1,
+       717,
+       2
+      ],
+      "switch_strict": [
+       1,
+       717,
+       2
+      ],
+      "read_at_probe": [
+       138,
+       443,
+       139
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       10,
+       113,
+       1
+      ],
+      "walk_at_probe": [
+       37,
+       86,
+       1
+      ],
+      "joint_at_probe": [
+       1,
+       123,
+       0
+      ],
+      "v49": [
+       16,
+       5,
+       103
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        6,
+        "star",
+        "0_0_0",
+        0,
+        2,
+        2
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception": {
+     "counts": {
+      "upper": 62,
+      "opened": 159,
+      "unique_pair": 238,
+      "unique_program": 17,
+      "strict": 62,
+      "direct": 0,
+      "loss": 89,
+      "reversal": 9,
+      "harm": 75,
+      "bridge": 17,
+      "bridge_hit": 6,
+      "multi": 7,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 160,
+      "tied": 69
+     },
+     "vs": {
+      "v49": [
+       171,
+       395,
+       154
+      ],
+      "v50": [
+       135,
+       455,
+       130
+      ],
+      "original": [
+       64,
+       579,
+       77
+      ],
+      "pre_at_probe": [
+       57,
+       633,
+       30
+      ],
+      "walk_at_probe": [
+       137,
+       544,
+       39
+      ],
+      "joint_at_probe": [
+       44,
+       633,
+       43
+      ],
+      "anchor_at_probe": [
+       42,
+       634,
+       44
+      ],
+      "switch_strict": [
+       42,
+       634,
+       44
+      ],
+      "read_at_probe": [
+       95,
+       526,
+       99
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       4,
+       78,
+       7
+      ],
+      "walk_at_probe": [
+       23,
+       58,
+       8
+      ],
+      "joint_at_probe": [
+       3,
+       78,
+       8
+      ],
+      "v49": [
+       9,
+       5,
+       75
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_1_0",
+        0,
+        2,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_first": {
+     "counts": {
+      "upper": 66,
+      "opened": 159,
+      "unique_pair": 238,
+      "unique_program": 17,
+      "strict": 66,
+      "direct": 0,
+      "loss": 89,
+      "reversal": 9,
+      "harm": 75,
+      "bridge": 17,
+      "bridge_hit": 6,
+      "multi": 7,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 160,
+      "tied": 69
+     },
+     "vs": {
+      "v49": [
+       183,
+       360,
+       177
+      ],
+      "v50": [
+       127,
+       472,
+       121
+      ],
+      "original": [
+       31,
+       648,
+       41
+      ],
+      "pre_at_probe": [
+       42,
+       673,
+       5
+      ],
+      "walk_at_probe": [
+       111,
+       602,
+       7
+      ],
+      "joint_at_probe": [
+       4,
+       715,
+       1
+      ],
+      "anchor_at_probe": [
+       1,
+       718,
+       1
+      ],
+      "switch_strict": [
+       1,
+       718,
+       1
+      ],
+      "read_at_probe": [
+       138,
+       442,
+       140
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       9,
+       79,
+       1
+      ],
+      "walk_at_probe": [
+       23,
+       65,
+       1
+      ],
+      "joint_at_probe": [
+       1,
+       88,
+       0
+      ],
+      "v49": [
+       9,
+       5,
+       75
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_1_0",
+        0,
+        2,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_last": {
+     "counts": {
+      "upper": 96,
+      "opened": 159,
+      "unique_pair": 238,
+      "unique_program": 17,
+      "strict": 96,
+      "direct": 0,
+      "loss": 124,
+      "reversal": 15,
+      "harm": 104,
+      "bridge": 17,
+      "bridge_hit": 12,
+      "multi": 7,
+      "rare": 2,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 2,
+      "refresh": 169,
+      "tied": 68
+     },
+     "vs": {
+      "v49": [
+       203,
+       347,
+       170
+      ],
+      "v50": [
+       162,
+       416,
+       142
+      ],
+      "original": [
+       49,
+       621,
+       50
+      ],
+      "pre_at_probe": [
+       58,
+       632,
+       30
+      ],
+      "walk_at_probe": [
+       143,
+       528,
+       49
+      ],
+      "joint_at_probe": [
+       51,
+       619,
+       50
+      ],
+      "anchor_at_probe": [
+       49,
+       620,
+       51
+      ],
+      "switch_strict": [
+       49,
+       620,
+       51
+      ],
+      "read_at_probe": [
+       89,
+       540,
+       91
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       6,
+       110,
+       8
+      ],
+      "walk_at_probe": [
+       37,
+       77,
+       10
+      ],
+      "joint_at_probe": [
+       4,
+       110,
+       10
+      ],
+      "v49": [
+       15,
+       5,
+       104
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        6,
+        "star",
+        "0_0_0",
+        0,
+        2,
+        2
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_0",
+        0,
+        0,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "regression",
+        "0_1_0",
+        2,
+        1,
+        2
+       ],
+       [
+        6,
+        "maxflow",
+        "0_1_0",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 29,
+     "net": 18,
+     "expected": "-3/4",
+     "ppm": 2
+    }
+   }
+  },
+  "mirror": {
+   "main": {
+    "actual": {
+     "counts": {
+      "upper": 72,
+      "opened": 123,
+      "unique_pair": 200,
+      "unique_program": 24,
+      "strict": 72,
+      "direct": 0,
+      "loss": 106,
+      "reversal": 10,
+      "harm": 92,
+      "bridge": 8,
+      "bridge_hit": 5,
+      "multi": 1,
+      "rare": 0,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 171,
+      "tied": 92
+     },
+     "vs": {
+      "v49": [
+       182,
+       321,
+       169
+      ],
+      "v50": [
+       144,
+       380,
+       148
+      ],
+      "original": [
+       0,
+       672,
+       0
+      ],
+      "pre_at_probe": [
+       57,
+       613,
+       2
+      ],
+      "walk_at_probe": [
+       61,
+       606,
+       5
+      ],
+      "joint_at_probe": [
+       3,
+       667,
+       2
+      ],
+      "anchor_at_probe": [
+       1,
+       669,
+       2
+      ],
+      "switch_strict": [
+       1,
+       669,
+       2
+      ],
+      "read_at_probe": [
+       103,
+       438,
+       131
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       3,
+       102,
+       1
+      ],
+      "walk_at_probe": [
+       22,
+       84,
+       0
+      ],
+      "joint_at_probe": [
+       1,
+       104,
+       1
+      ],
+      "v49": [
+       10,
+       4,
+       92
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        6,
+        "packing",
+        "0_1_1",
+        1,
+        3,
+        0
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        0,
+        2,
+        0
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        0
+       ]
+      ],
+      "rare": [],
+      "caught": []
+     }
+    },
+    "exception": {
+     "counts": {
+      "upper": 37,
+      "opened": 123,
+      "unique_pair": 200,
+      "unique_program": 24,
+      "strict": 37,
+      "direct": 0,
+      "loss": 57,
+      "reversal": 5,
+      "harm": 50,
+      "bridge": 8,
+      "bridge_hit": 3,
+      "multi": 1,
+      "rare": 0,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 169,
+      "tied": 96
+     },
+     "vs": {
+      "v49": [
+       140,
+       410,
+       122
+      ],
+      "v50": [
+       113,
+       449,
+       110
+      ],
+      "original": [
+       81,
+       510,
+       81
+      ],
+      "pre_at_probe": [
+       63,
+       574,
+       35
+      ],
+      "walk_at_probe": [
+       102,
+       519,
+       51
+      ],
+      "joint_at_probe": [
+       47,
+       571,
+       54
+      ],
+      "anchor_at_probe": [
+       45,
+       572,
+       55
+      ],
+      "switch_strict": [
+       45,
+       572,
+       55
+      ],
+      "read_at_probe": [
+       64,
+       524,
+       84
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       4,
+       53,
+       0
+      ],
+      "walk_at_probe": [
+       15,
+       41,
+       1
+      ],
+      "joint_at_probe": [
+       5,
+       51,
+       1
+      ],
+      "v49": [
+       5,
+       2,
+       50
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "assignment",
+        "1_1_1",
+        1,
+        2,
+        0
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        0
+       ],
+       [
+        6,
+        "communities",
+        "0_1_1",
+        2,
+        2,
+        0
+       ],
+       [
+        7,
+        "assignment",
+        "1_1_1",
+        1,
+        2,
+        0
+       ]
+      ],
+      "rare": [],
+      "caught": []
+     }
+    },
+    "exception_first": {
+     "counts": {
+      "upper": 43,
+      "opened": 123,
+      "unique_pair": 200,
+      "unique_program": 24,
+      "strict": 43,
+      "direct": 0,
+      "loss": 57,
+      "reversal": 5,
+      "harm": 50,
+      "bridge": 8,
+      "bridge_hit": 2,
+      "multi": 1,
+      "rare": 0,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 0,
+      "refresh": 169,
+      "tied": 96
+     },
+     "vs": {
+      "v49": [
+       172,
+       350,
+       150
+      ],
+      "v50": [
+       120,
+       444,
+       108
+      ],
+      "original": [
+       53,
+       579,
+       40
+      ],
+      "pre_at_probe": [
+       54,
+       616,
+       2
+      ],
+      "walk_at_probe": [
+       78,
+       590,
+       4
+      ],
+      "joint_at_probe": [
+       7,
+       664,
+       1
+      ],
+      "anchor_at_probe": [
+       4,
+       667,
+       1
+      ],
+      "switch_strict": [
+       4,
+       667,
+       1
+      ],
+      "read_at_probe": [
+       121,
+       423,
+       128
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       1,
+       56,
+       0
+      ],
+      "walk_at_probe": [
+       11,
+       46,
+       0
+      ],
+      "joint_at_probe": [
+       1,
+       56,
+       0
+      ],
+      "v49": [
+       5,
+       2,
+       50
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [],
+      "bridge_hit": [
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        0
+       ],
+       [
+        6,
+        "communities",
+        "0_1_1",
+        2,
+        2,
+        0
+       ]
+      ],
+      "rare": [],
+      "caught": []
+     }
+    },
+    "exception_last": {
+     "counts": {
+      "upper": 60,
+      "opened": 123,
+      "unique_pair": 200,
+      "unique_program": 24,
+      "strict": 60,
+      "direct": 0,
+      "loss": 106,
+      "reversal": 10,
+      "harm": 92,
+      "bridge": 8,
+      "bridge_hit": 6,
+      "multi": 1,
+      "rare": 0,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 171,
+      "tied": 92
+     },
+     "vs": {
+      "v49": [
+       180,
+       333,
+       159
+      ],
+      "v50": [
+       136,
+       390,
+       146
+      ],
+      "original": [
+       40,
+       582,
+       50
+      ],
+      "pre_at_probe": [
+       56,
+       591,
+       25
+      ],
+      "walk_at_probe": [
+       95,
+       524,
+       53
+      ],
+      "joint_at_probe": [
+       42,
+       579,
+       51
+      ],
+      "anchor_at_probe": [
+       40,
+       581,
+       51
+      ],
+      "switch_strict": [
+       40,
+       581,
+       51
+      ],
+      "read_at_probe": [
+       54,
+       526,
+       92
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       8,
+       96,
+       2
+      ],
+      "walk_at_probe": [
+       29,
+       74,
+       3
+      ],
+      "joint_at_probe": [
+       8,
+       94,
+       4
+      ],
+      "v49": [
+       10,
+       4,
+       92
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "assignment",
+        "1_1_1",
+        1,
+        2,
+        0
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "packing",
+        "0_1_1",
+        1,
+        3,
+        0
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        0,
+        2,
+        0
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        0
+       ]
+      ],
+      "rare": [],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 23,
+     "net": 13,
+     "expected": "-1/6",
+     "ppm": 17
+    }
+   },
+   "cut": {
+    "actual": {
+     "counts": {
+      "upper": 95,
+      "opened": 150,
+      "unique_pair": 229,
+      "unique_program": 14,
+      "strict": 95,
+      "direct": 0,
+      "loss": 117,
+      "reversal": 14,
+      "harm": 98,
+      "bridge": 16,
+      "bridge_hit": 11,
+      "multi": 7,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 3,
+      "refresh": 171,
+      "tied": 71
+     },
+     "vs": {
+      "v49": [
+       198,
+       285,
+       189
+      ],
+      "v50": [
+       162,
+       361,
+       149
+      ],
+      "original": [
+       0,
+       672,
+       0
+      ],
+      "pre_at_probe": [
+       53,
+       614,
+       5
+      ],
+      "walk_at_probe": [
+       101,
+       563,
+       8
+      ],
+      "joint_at_probe": [
+       3,
+       666,
+       3
+      ],
+      "anchor_at_probe": [
+       1,
+       669,
+       2
+      ],
+      "switch_strict": [
+       1,
+       669,
+       2
+      ],
+      "read_at_probe": [
+       131,
+       386,
+       155
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       11,
+       104,
+       2
+      ],
+      "walk_at_probe": [
+       32,
+       84,
+       1
+      ],
+      "joint_at_probe": [
+       0,
+       116,
+       1
+      ],
+      "v49": [
+       14,
+       5,
+       98
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        2,
+        0,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception": {
+     "counts": {
+      "upper": 61,
+      "opened": 150,
+      "unique_pair": 229,
+      "unique_program": 14,
+      "strict": 61,
+      "direct": 0,
+      "loss": 75,
+      "reversal": 8,
+      "harm": 63,
+      "bridge": 16,
+      "bridge_hit": 5,
+      "multi": 7,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 2,
+      "refresh": 167,
+      "tied": 72
+     },
+     "vs": {
+      "v49": [
+       168,
+       357,
+       147
+      ],
+      "v50": [
+       141,
+       404,
+       127
+      ],
+      "original": [
+       82,
+       517,
+       73
+      ],
+      "pre_at_probe": [
+       70,
+       580,
+       22
+      ],
+      "walk_at_probe": [
+       140,
+       494,
+       38
+      ],
+      "joint_at_probe": [
+       52,
+       583,
+       37
+      ],
+      "anchor_at_probe": [
+       53,
+       581,
+       38
+      ],
+      "switch_strict": [
+       53,
+       581,
+       38
+      ],
+      "read_at_probe": [
+       94,
+       477,
+       101
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       6,
+       67,
+       2
+      ],
+      "walk_at_probe": [
+       22,
+       49,
+       4
+      ],
+      "joint_at_probe": [
+       3,
+       69,
+       3
+      ],
+      "v49": [
+       8,
+       4,
+       63
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "communities",
+        "1_0_1",
+        1,
+        2,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        1
+       ],
+       [
+        7,
+        "communities",
+        "1_0_1",
+        1,
+        2,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_first": {
+     "counts": {
+      "upper": 61,
+      "opened": 150,
+      "unique_pair": 229,
+      "unique_program": 14,
+      "strict": 61,
+      "direct": 0,
+      "loss": 75,
+      "reversal": 7,
+      "harm": 64,
+      "bridge": 16,
+      "bridge_hit": 4,
+      "multi": 7,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 167,
+      "tied": 72
+     },
+     "vs": {
+      "v49": [
+       179,
+       321,
+       172
+      ],
+      "v50": [
+       124,
+       432,
+       116
+      ],
+      "original": [
+       37,
+       589,
+       46
+      ],
+      "pre_at_probe": [
+       49,
+       617,
+       6
+      ],
+      "walk_at_probe": [
+       98,
+       566,
+       8
+      ],
+      "joint_at_probe": [
+       3,
+       666,
+       3
+      ],
+      "anchor_at_probe": [
+       1,
+       669,
+       2
+      ],
+      "switch_strict": [
+       1,
+       669,
+       2
+      ],
+      "read_at_probe": [
+       131,
+       388,
+       153
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       7,
+       66,
+       2
+      ],
+      "walk_at_probe": [
+       18,
+       56,
+       1
+      ],
+      "joint_at_probe": [
+       0,
+       74,
+       1
+      ],
+      "v49": [
+       7,
+       4,
+       64
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        1
+       ],
+       [
+        7,
+        "assignment",
+        "1_1_1",
+        2,
+        3,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_last": {
+     "counts": {
+      "upper": 92,
+      "opened": 150,
+      "unique_pair": 229,
+      "unique_program": 14,
+      "strict": 92,
+      "direct": 0,
+      "loss": 117,
+      "reversal": 14,
+      "harm": 97,
+      "bridge": 16,
+      "bridge_hit": 11,
+      "multi": 7,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 3,
+      "refresh": 171,
+      "tied": 71
+     },
+     "vs": {
+      "v49": [
+       198,
+       307,
+       167
+      ],
+      "v50": [
+       170,
+       357,
+       145
+      ],
+      "original": [
+       61,
+       571,
+       40
+      ],
+      "pre_at_probe": [
+       73,
+       579,
+       20
+      ],
+      "walk_at_probe": [
+       154,
+       473,
+       45
+      ],
+      "joint_at_probe": [
+       60,
+       572,
+       40
+      ],
+      "anchor_at_probe": [
+       60,
+       572,
+       40
+      ],
+      "switch_strict": [
+       60,
+       572,
+       40
+      ],
+      "read_at_probe": [
+       91,
+       486,
+       95
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       11,
+       102,
+       4
+      ],
+      "walk_at_probe": [
+       40,
+       70,
+       7
+      ],
+      "joint_at_probe": [
+       7,
+       104,
+       6
+      ],
+      "v49": [
+       14,
+       6,
+       97
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "communities",
+        "1_0_1",
+        1,
+        2,
+        1
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        1
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        1
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        1
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 25,
+     "net": 9,
+     "expected": "-8",
+     "ppm": 6
+    }
+   },
+   "bare": {
+    "actual": {
+     "counts": {
+      "upper": 98,
+      "opened": 161,
+      "unique_pair": 238,
+      "unique_program": 14,
+      "strict": 98,
+      "direct": 0,
+      "loss": 117,
+      "reversal": 15,
+      "harm": 99,
+      "bridge": 17,
+      "bridge_hit": 12,
+      "multi": 6,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 2,
+      "refresh": 170,
+      "tied": 69
+     },
+     "vs": {
+      "v49": [
+       205,
+       285,
+       182
+      ],
+      "v50": [
+       160,
+       371,
+       141
+      ],
+      "original": [
+       0,
+       672,
+       0
+      ],
+      "pre_at_probe": [
+       53,
+       615,
+       4
+      ],
+      "walk_at_probe": [
+       98,
+       566,
+       8
+      ],
+      "joint_at_probe": [
+       6,
+       664,
+       2
+      ],
+      "anchor_at_probe": [
+       1,
+       669,
+       2
+      ],
+      "switch_strict": [
+       1,
+       669,
+       2
+      ],
+      "read_at_probe": [
+       132,
+       397,
+       143
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       10,
+       106,
+       1
+      ],
+      "walk_at_probe": [
+       32,
+       85,
+       0
+      ],
+      "joint_at_probe": [
+       1,
+       116,
+       0
+      ],
+      "v49": [
+       15,
+       3,
+       99
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "star",
+        "0_0_1",
+        0,
+        2,
+        2
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception": {
+     "counts": {
+      "upper": 62,
+      "opened": 161,
+      "unique_pair": 238,
+      "unique_program": 14,
+      "strict": 62,
+      "direct": 0,
+      "loss": 85,
+      "reversal": 8,
+      "harm": 74,
+      "bridge": 17,
+      "bridge_hit": 6,
+      "multi": 6,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 2,
+      "refresh": 161,
+      "tied": 70
+     },
+     "vs": {
+      "v49": [
+       168,
+       352,
+       152
+      ],
+      "v50": [
+       129,
+       412,
+       131
+      ],
+      "original": [
+       62,
+       529,
+       81
+      ],
+      "pre_at_probe": [
+       58,
+       584,
+       30
+      ],
+      "walk_at_probe": [
+       126,
+       503,
+       43
+      ],
+      "joint_at_probe": [
+       45,
+       582,
+       45
+      ],
+      "anchor_at_probe": [
+       42,
+       583,
+       47
+      ],
+      "switch_strict": [
+       42,
+       583,
+       47
+      ],
+      "read_at_probe": [
+       86,
+       486,
+       100
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       5,
+       75,
+       5
+      ],
+      "walk_at_probe": [
+       21,
+       58,
+       6
+      ],
+      "joint_at_probe": [
+       4,
+       75,
+       6
+      ],
+      "v49": [
+       8,
+       3,
+       74
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ],
+       [
+        7,
+        "communities",
+        "1_0_1",
+        1,
+        2,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        2
+       ],
+       [
+        7,
+        "communities",
+        "1_0_1",
+        1,
+        2,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_first": {
+     "counts": {
+      "upper": 65,
+      "opened": 161,
+      "unique_pair": 238,
+      "unique_program": 14,
+      "strict": 65,
+      "direct": 0,
+      "loss": 85,
+      "reversal": 7,
+      "harm": 75,
+      "bridge": 17,
+      "bridge_hit": 5,
+      "multi": 6,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 1,
+      "refresh": 161,
+      "tied": 70
+     },
+     "vs": {
+      "v49": [
+       182,
+       316,
+       174
+      ],
+      "v50": [
+       121,
+       433,
+       118
+      ],
+      "original": [
+       29,
+       600,
+       43
+      ],
+      "pre_at_probe": [
+       50,
+       618,
+       4
+      ],
+      "walk_at_probe": [
+       99,
+       567,
+       6
+      ],
+      "joint_at_probe": [
+       6,
+       665,
+       1
+      ],
+      "anchor_at_probe": [
+       1,
+       670,
+       1
+      ],
+      "switch_strict": [
+       1,
+       670,
+       1
+      ],
+      "read_at_probe": [
+       132,
+       399,
+       141
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       9,
+       75,
+       1
+      ],
+      "walk_at_probe": [
+       18,
+       67,
+       0
+      ],
+      "joint_at_probe": [
+       1,
+       84,
+       0
+      ],
+      "v49": [
+       7,
+       3,
+       75
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_1_1",
+        0,
+        2,
+        2
+       ],
+       [
+        7,
+        "assignment",
+        "1_1_1",
+        2,
+        3,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "exception_last": {
+     "counts": {
+      "upper": 95,
+      "opened": 161,
+      "unique_pair": 238,
+      "unique_program": 14,
+      "strict": 95,
+      "direct": 0,
+      "loss": 117,
+      "reversal": 15,
+      "harm": 99,
+      "bridge": 17,
+      "bridge_hit": 13,
+      "multi": 6,
+      "rare": 1,
+      "caught": 0,
+      "default_joint": 0,
+      "default_caught": 0,
+      "aligned": 0,
+      "aligned_hit": 0,
+      "hit_and_needed": 3,
+      "refresh": 170,
+      "tied": 69
+     },
+     "vs": {
+      "v49": [
+       204,
+       300,
+       168
+      ],
+      "v50": [
+       158,
+       373,
+       141
+      ],
+      "original": [
+       46,
+       577,
+       49
+      ],
+      "pre_at_probe": [
+       56,
+       589,
+       27
+      ],
+      "walk_at_probe": [
+       135,
+       487,
+       50
+      ],
+      "joint_at_probe": [
+       49,
+       575,
+       48
+      ],
+      "anchor_at_probe": [
+       46,
+       576,
+       50
+      ],
+      "switch_strict": [
+       46,
+       576,
+       50
+      ],
+      "read_at_probe": [
+       84,
+       490,
+       98
+      ]
+     },
+     "losses": {
+      "pre_at_probe": [
+       7,
+       104,
+       6
+      ],
+      "walk_at_probe": [
+       35,
+       74,
+       8
+      ],
+      "joint_at_probe": [
+       5,
+       104,
+       8
+      ],
+      "v49": [
+       15,
+       3,
+       99
+      ]
+     },
+     "examples": {
+      "aligned": [],
+      "hit_and_needed": [
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ],
+       [
+        7,
+        "communities",
+        "1_0_1",
+        1,
+        2,
+        2
+       ]
+      ],
+      "bridge_hit": [
+       [
+        6,
+        "star",
+        "0_0_1",
+        0,
+        2,
+        2
+       ],
+       [
+        7,
+        "bicluster",
+        "1_0_1",
+        0,
+        0,
+        2
+       ],
+       [
+        7,
+        "packing",
+        "1_0_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "rare": [
+       [
+        6,
+        "maxflow",
+        "0_1_1",
+        2,
+        0,
+        2
+       ]
+      ],
+      "caught": []
+     }
+    },
+    "matched": {
+     "changeable": 27,
+     "net": 23,
+     "expected": "71/18",
+     "ppm": 2
+    }
+   }
+  }
+ }
+}
