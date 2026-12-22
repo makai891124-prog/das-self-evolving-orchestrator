@@ -1,0 +1,5808 @@
+{
+ "by_domain": {
+  "assignment": [
+   0,
+   0,
+   3
+  ],
+  "bbob": [
+   0,
+   0,
+   0
+  ],
+  "bicluster": [
+   0,
+   0,
+   2
+  ],
+  "bits": [
+   0,
+   0,
+   1
+  ],
+  "communities": [
+   0,
+   0,
+   1
+  ],
+  "coverage": [
+   0,
+   1,
+   0
+  ],
+  "cuts": [
+   0,
+   0,
+   0
+  ],
+  "iris": [
+   1,
+   0,
+   5
+  ],
+  "maxflow": [
+   5,
+   0,
+   5
+  ],
+  "packing": [
+   1,
+   1,
+   0
+  ],
+  "regression": [
+   0,
+   1,
+   1
+  ],
+  "star": [
+   3,
+   0,
+   2
+  ],
+  "wmodel": [
+   0,
+   0,
+   2
+  ]
+ },
+ "conditions": {
+  "checks": {
+   "bare_failed": 11,
+   "batch0_held": 11,
+   "batch1_failed": 11,
+   "cut_failed": 11,
+   "main_failed": 11,
+   "mirror_failed": 11,
+   "other_domains_failed": 11,
+   "perfect": 11,
+   "start0_failed": 11,
+   "start1_failed": 9,
+   "start1_held": 2,
+   "supported": 449
+  },
+  "distinct_masks": 4,
+  "implications": [
+   {
+    "aliases": [
+     {
+      "column": 131,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_0_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         7
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         3
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         3,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         2,
+         0,
+         3
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         1
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       }
+      }
+     },
+     {
+      "column": 157,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_0_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         7
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         4
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         4,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         2,
+         0,
+         4
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         2
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         3
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         3
+        ]
+       }
+      }
+     },
+     {
+      "column": 158,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_0_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         7
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         3
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         3,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         2,
+         0,
+         3
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         1
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       }
+      }
+     },
+     {
+      "column": 223,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_1_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         6
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         3
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         4,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         3
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         2
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "star",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       }
+      }
+     },
+     {
+      "column": 224,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_0_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         7
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         3,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         2
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         1
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         1
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "star",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "column": 250,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_1_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         6
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         3
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         4,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         3
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         2
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "star",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       }
+      }
+     },
+     {
+      "column": 251,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "communities",
+         "1_0_0",
+         0,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         7
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         2,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "wlt": [
+         3,
+         3,
+         2
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         2
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "regression",
+         "0_1_1",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         0,
+         1
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         0,
+         0,
+         1
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         1
+        ],
+        "wlt": [
+         2,
+         0,
+         1
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "star",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         1
+        ]
+       }
+      }
+     }
+    ],
+    "development": [
+     [
+      "star",
+      "0_0_0",
+      1,
+      1
+     ],
+     [
+      "star",
+      "0_0_0",
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "aliases": [
+     {
+      "column": 159,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "wlt": [
+         1,
+         4,
+         1
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         3,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "cut": {
+        "loss": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "wlt": [
+         1,
+         6,
+         0
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         3,
+         0,
+         2
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "iris",
+         "1_0_1",
+         2,
+         3
+        ],
+        "wlt": [
+         4,
+         0,
+         3
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         2,
+         0,
+         2
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         1,
+         0,
+         0
+        ]
+       }
+      }
+     },
+     {
+      "column": 252,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "wlt": [
+         1,
+         4,
+         1
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         3,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "cut": {
+        "loss": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "wlt": [
+         1,
+         6,
+         0
+        ]
+       },
+       "main": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         3,
+         0,
+         2
+        ]
+       },
+       "mirror": {
+        "loss": null,
+        "witness": [
+         "iris",
+         "1_0_1",
+         2,
+         3
+        ],
+        "wlt": [
+         4,
+         0,
+         3
+        ]
+       },
+       "other_domains": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         0,
+         0,
+         2
+        ]
+       },
+       "start0": {
+        "loss": null,
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         2,
+         0,
+         2
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         1,
+         0,
+         0
+        ]
+       }
+      }
+     }
+    ],
+    "development": [
+     [
+      "maxflow",
+      "0_1_0",
+      0,
+      0
+     ],
+     [
+      "star",
+      "0_0_0",
+      1,
+      1
+     ],
+     [
+      "star",
+      "0_0_0",
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "aliases": [
+     {
+      "column": 254,
+      "sign": -1,
+      "test": {
+       "bare": {
+        "loss": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "wlt": [
+         4,
+         7,
+         12
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         3,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": [
+         "coverage",
+         "1_0_0",
+         2,
+         0
+        ],
+        "witness": [
+         "assignment",
+         "1_1_0",
+         1,
+         2
+        ],
+        "wlt": [
+         1,
+         2,
+         9
+        ]
+       },
+       "cut": {
+        "loss": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "0_0_0",
+         0,
+         0
+        ],
+        "wlt": [
+         5,
+         9,
+         6
+        ]
+       },
+       "main": {
+        "loss": [
+         "coverage",
+         "1_0_0",
+         2,
+         0
+        ],
+        "witness": [
+         "assignment",
+         "1_1_0",
+         1,
+         2
+        ],
+        "wlt": [
+         4,
+         2,
+         9
+        ]
+       },
+       "mirror": {
+        "loss": [
+         "packing",
+         "1_0_1",
+         1,
+         1
+        ],
+        "witness": [
+         "iris",
+         "0_0_1",
+         2,
+         3
+        ],
+        "wlt": [
+         6,
+         2,
+         7
+        ]
+       },
+       "other_domains": {
+        "loss": [
+         "coverage",
+         "1_0_0",
+         2,
+         0
+        ],
+        "witness": [
+         "assignment",
+         "1_1_0",
+         1,
+         2
+        ],
+        "wlt": [
+         2,
+         2,
+         6
+        ]
+       },
+       "start0": {
+        "loss": [
+         "coverage",
+         "1_0_0",
+         2,
+         0
+        ],
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         4,
+         2,
+         3
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         1,
+         2
+        ],
+        "wlt": [
+         0,
+         0,
+         6
+        ]
+       }
+      }
+     }
+    ],
+    "development": [
+     [
+      "packing",
+      "0_0_0",
+      0,
+      3
+     ],
+     [
+      "star",
+      "0_0_0",
+      1,
+      1
+     ],
+     [
+      "star",
+      "0_0_0",
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "aliases": [
+     {
+      "column": 255,
+      "sign": 1,
+      "test": {
+       "bare": {
+        "loss": [
+         "bits",
+         "0_1_0",
+         1,
+         3
+        ],
+        "witness": [
+         "bits",
+         "0_1_0",
+         1,
+         3
+        ],
+        "wlt": [
+         2,
+         6,
+         9
+        ]
+       },
+       "batch0": {
+        "loss": null,
+        "witness": null,
+        "wlt": [
+         4,
+         0,
+         0
+        ]
+       },
+       "batch1": {
+        "loss": [
+         "packing",
+         "1_0_0",
+         1,
+         1
+        ],
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         3,
+         1,
+         9
+        ]
+       },
+       "cut": {
+        "loss": [
+         "iris",
+         "0_0_0",
+         1,
+         0
+        ],
+        "witness": [
+         "coverage",
+         "0_1_0",
+         2,
+         3
+        ],
+        "wlt": [
+         4,
+         7,
+         9
+        ]
+       },
+       "main": {
+        "loss": [
+         "packing",
+         "1_0_0",
+         1,
+         1
+        ],
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         7,
+         1,
+         9
+        ]
+       },
+       "mirror": {
+        "loss": [
+         "packing",
+         "1_0_1",
+         1,
+         1
+        ],
+        "witness": [
+         "bits",
+         "1_0_1",
+         1,
+         1
+        ],
+        "wlt": [
+         7,
+         1,
+         10
+        ]
+       },
+       "other_domains": {
+        "loss": [
+         "packing",
+         "1_0_0",
+         1,
+         1
+        ],
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         1,
+         1,
+         7
+        ]
+       },
+       "start0": {
+        "loss": [
+         "packing",
+         "1_0_0",
+         1,
+         1
+        ],
+        "witness": [
+         "bicluster",
+         "1_0_0",
+         2,
+         0
+        ],
+        "wlt": [
+         5,
+         1,
+         3
+        ]
+       },
+       "start1": {
+        "loss": null,
+        "witness": [
+         "assignment",
+         "1_1_0",
+         2,
+         0
+        ],
+        "wlt": [
+         2,
+         0,
+         6
+        ]
+       }
+      }
+     }
+    ],
+    "development": [
+     [
+      "maxflow",
+      "0_1_0",
+      0,
+      0
+     ],
+     [
+      "packing",
+      "0_0_0",
+      0,
+      3
+     ],
+     [
+      "star",
+      "0_0_0",
+      1,
+      1
+     ],
+     [
+      "star",
+      "0_0_0",
+      2,
+      2
+     ]
+    ]
+   }
+  ],
+  "total": 966
+ },
+ "gate_receipts": [
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -22,
+   "gate52": -19,
+   "idx": [
+    "assignment",
+    "1_1_0",
+    1,
+    2
+   ],
+   "read49": -14,
+   "read52": -16,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -17,
+   "gate52": 0,
+   "idx": [
+    "assignment",
+    "1_1_0",
+    2,
+    0
+   ],
+   "read49": 0,
+   "read52": 0,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -16,
+   "gate52": -14,
+   "idx": [
+    "assignment",
+    "1_1_0",
+    2,
+    2
+   ],
+   "read49": -6,
+   "read52": -13,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -18,
+   "gate52": 0,
+   "idx": [
+    "bicluster",
+    "1_0_0",
+    2,
+    0
+   ],
+   "read49": 0,
+   "read52": -15,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -18,
+   "gate52": -18,
+   "idx": [
+    "bicluster",
+    "1_0_0",
+    2,
+    1
+   ],
+   "read49": 0,
+   "read52": -16,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -21,
+   "gate52": -26,
+   "idx": [
+    "bits",
+    "1_0_0",
+    1,
+    1
+   ],
+   "read49": -5,
+   "read52": -5,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -20,
+   "gate52": 0,
+   "idx": [
+    "communities",
+    "0_0_0",
+    2,
+    1
+   ],
+   "read49": 0,
+   "read52": 15,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -26,
+   "gate52": -13,
+   "idx": [
+    "coverage",
+    "1_0_0",
+    2,
+    0
+   ],
+   "read49": 0,
+   "read52": -11,
+   "val": -1,
+   "vsFF": -1,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -16,
+   "gate52": -18,
+   "idx": [
+    "iris",
+    "0_0_0",
+    2,
+    2
+   ],
+   "read49": 0,
+   "read52": 0,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -18,
+   "gate52": 0,
+   "idx": [
+    "iris",
+    "1_0_0",
+    0,
+    3
+   ],
+   "read49": 5,
+   "read52": -4,
+   "val": 1,
+   "vsFF": 0,
+   "yes": 1
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -17,
+   "gate52": -20,
+   "idx": [
+    "iris",
+    "1_0_0",
+    1,
+    0
+   ],
+   "read49": 0,
+   "read52": 7,
+   "val": 0,
+   "vsFF": 1,
+   "yes": 1
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -17,
+   "gate52": -20,
+   "idx": [
+    "iris",
+    "1_0_0",
+    2,
+    3
+   ],
+   "read49": 3,
+   "read52": 10,
+   "val": 0,
+   "vsFF": 1,
+   "yes": 1
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -21,
+   "gate52": 0,
+   "idx": [
+    "iris",
+    "1_1_0",
+    1,
+    0
+   ],
+   "read49": -3,
+   "read52": 3,
+   "val": 0,
+   "vsFF": 1,
+   "yes": 1
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -17,
+   "gate52": -26,
+   "idx": [
+    "iris",
+    "1_1_0",
+    2,
+    3
+   ],
+   "read49": 7,
+   "read52": 1,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 1
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -22,
+   "gate52": -18,
+   "idx": [
+    "maxflow",
+    "0_0_0",
+    0,
+    2
+   ],
+   "read49": -7,
+   "read52": 0,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -25,
+   "gate52": 0,
+   "idx": [
+    "maxflow",
+    "0_1_0",
+    0,
+    0
+   ],
+   "read49": 0,
+   "read52": 9,
+   "val": 1,
+   "vsFF": 0,
+   "yes": 1
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -23,
+   "gate52": -21,
+   "idx": [
+    "maxflow",
+    "0_1_0",
+    1,
+    0
+   ],
+   "read49": -5,
+   "read52": 0,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": -1,
+   "excluded": 1,
+   "gate49": -23,
+   "gate52": -22,
+   "idx": [
+    "maxflow",
+    "1_0_0",
+    0,
+    0
+   ],
+   "read49": 0,
+   "read52": 0,
+   "val": 1,
+   "vsFF": -1,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -16,
+   "gate52": 0,
+   "idx": [
+    "maxflow",
+    "1_0_0",
+    0,
+    2
+   ],
+   "read49": 0,
+   "read52": -10,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 1
+  },
+  {
+   "d": -1,
+   "excluded": 0,
+   "gate49": -20,
+   "gate52": -23,
+   "idx": [
+    "maxflow",
+    "1_0_0",
+    1,
+    0
+   ],
+   "read49": 0,
+   "read52": 0,
+   "val": 1,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -22,
+   "gate52": 0,
+   "idx": [
+    "maxflow",
+    "1_0_0",
+    1,
+    1
+   ],
+   "read49": 1,
+   "read52": 13,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -27,
+   "gate52": -22,
+   "idx": [
+    "maxflow",
+    "1_0_0",
+    2,
+    0
+   ],
+   "read49": 0,
+   "read52": 5,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -25,
+   "gate52": -21,
+   "idx": [
+    "maxflow",
+    "1_1_0",
+    0,
+    2
+   ],
+   "read49": 0,
+   "read52": 7,
+   "val": 1,
+   "vsFF": 1,
+   "yes": 1
+  },
+  {
+   "d": -1,
+   "excluded": 0,
+   "gate49": -20,
+   "gate52": -23,
+   "idx": [
+    "maxflow",
+    "1_1_0",
+    1,
+    0
+   ],
+   "read49": 0,
+   "read52": 0,
+   "val": 1,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": -1,
+   "excluded": 0,
+   "gate49": -24,
+   "gate52": -27,
+   "idx": [
+    "packing",
+    "0_0_0",
+    0,
+    3
+   ],
+   "read49": 0,
+   "read52": -14,
+   "val": 1,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -20,
+   "gate52": 0,
+   "idx": [
+    "packing",
+    "1_0_0",
+    1,
+    1
+   ],
+   "read49": -8,
+   "read52": -11,
+   "val": -1,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -16,
+   "gate52": 0,
+   "idx": [
+    "regression",
+    "0_0_0",
+    1,
+    0
+   ],
+   "read49": -14,
+   "read52": -8,
+   "val": -1,
+   "vsFF": -1,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -16,
+   "gate52": 0,
+   "idx": [
+    "regression",
+    "1_0_0",
+    0,
+    1
+   ],
+   "read49": 0,
+   "read52": 0,
+   "val": 0,
+   "vsFF": 1,
+   "yes": 1
+  },
+  {
+   "d": 1,
+   "excluded": 0,
+   "gate49": -28,
+   "gate52": 0,
+   "idx": [
+    "star",
+    "0_0_0",
+    1,
+    1
+   ],
+   "read49": 0,
+   "read52": -21,
+   "val": 1,
+   "vsFF": 1,
+   "yes": 1
+  },
+  {
+   "d": -1,
+   "excluded": 0,
+   "gate49": -21,
+   "gate52": -20,
+   "idx": [
+    "star",
+    "0_0_0",
+    2,
+    2
+   ],
+   "read49": -2,
+   "read52": -19,
+   "val": 1,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": -1,
+   "excluded": 1,
+   "gate49": -29,
+   "gate52": 0,
+   "idx": [
+    "star",
+    "0_1_0",
+    1,
+    1
+   ],
+   "read49": -14,
+   "read52": 0,
+   "val": 1,
+   "vsFF": -1,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -22,
+   "gate52": 0,
+   "idx": [
+    "star",
+    "1_1_0",
+    0,
+    3
+   ],
+   "read49": 0,
+   "read52": -6,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -26,
+   "gate52": 7,
+   "idx": [
+    "star",
+    "1_1_0",
+    2,
+    0
+   ],
+   "read49": -4,
+   "read52": -18,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -20,
+   "gate52": -28,
+   "idx": [
+    "wmodel",
+    "1_0_0",
+    1,
+    2
+   ],
+   "read49": -7,
+   "read52": -3,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  },
+  {
+   "d": 0,
+   "excluded": 0,
+   "gate49": -20,
+   "gate52": -28,
+   "idx": [
+    "wmodel",
+    "1_1_0",
+    1,
+    2
+   ],
+   "read49": 0,
+   "read52": -28,
+   "val": 0,
+   "vsFF": 0,
+   "yes": 0
+  }
+ ],
+ "omit_two": [
+  {
+   "net": -1,
+   "omit": [
+    "maxflow",
+    "star"
+   ],
+   "remaining": [
+    2,
+    3,
+    15
+   ]
+  },
+  {
+   "net": 1,
+   "omit": [
+    "iris",
+    "maxflow"
+   ],
+   "remaining": [
+    4,
+    3,
+    12
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "assignment",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    3,
+    14
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "bbob",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "bicluster",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    3,
+    15
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "bits",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    3,
+    16
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "communities",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    3,
+    16
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "cuts",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "maxflow",
+    "packing"
+   ],
+   "remaining": [
+    4,
+    2,
+    17
+   ]
+  },
+  {
+   "net": 2,
+   "omit": [
+    "maxflow",
+    "wmodel"
+   ],
+   "remaining": [
+    5,
+    3,
+    15
+   ]
+  },
+  {
+   "net": 3,
+   "omit": [
+    "coverage",
+    "maxflow"
+   ],
+   "remaining": [
+    5,
+    2,
+    17
+   ]
+  },
+  {
+   "net": 3,
+   "omit": [
+    "iris",
+    "star"
+   ],
+   "remaining": [
+    6,
+    3,
+    15
+   ]
+  },
+  {
+   "net": 3,
+   "omit": [
+    "maxflow",
+    "regression"
+   ],
+   "remaining": [
+    5,
+    2,
+    16
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "assignment",
+    "star"
+   ],
+   "remaining": [
+    7,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "bbob",
+    "star"
+   ],
+   "remaining": [
+    7,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "bicluster",
+    "star"
+   ],
+   "remaining": [
+    7,
+    3,
+    18
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "bits",
+    "star"
+   ],
+   "remaining": [
+    7,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "communities",
+    "star"
+   ],
+   "remaining": [
+    7,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "cuts",
+    "star"
+   ],
+   "remaining": [
+    7,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "packing",
+    "star"
+   ],
+   "remaining": [
+    6,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 4,
+   "omit": [
+    "star",
+    "wmodel"
+   ],
+   "remaining": [
+    7,
+    3,
+    18
+   ]
+  },
+  {
+   "net": 5,
+   "omit": [
+    "coverage",
+    "star"
+   ],
+   "remaining": [
+    7,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 5,
+   "omit": [
+    "regression",
+    "star"
+   ],
+   "remaining": [
+    7,
+    2,
+    19
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "assignment",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    3,
+    14
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "bbob",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "bicluster",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    3,
+    15
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "bits",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    3,
+    16
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "communities",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    3,
+    16
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "cuts",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "iris",
+    "packing"
+   ],
+   "remaining": [
+    8,
+    2,
+    17
+   ]
+  },
+  {
+   "net": 6,
+   "omit": [
+    "iris",
+    "wmodel"
+   ],
+   "remaining": [
+    9,
+    3,
+    15
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "bbob"
+   ],
+   "remaining": [
+    10,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "bicluster"
+   ],
+   "remaining": [
+    10,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "bits"
+   ],
+   "remaining": [
+    10,
+    3,
+    18
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "communities"
+   ],
+   "remaining": [
+    10,
+    3,
+    18
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "cuts"
+   ],
+   "remaining": [
+    10,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    2,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "assignment",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    3,
+    17
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bbob",
+    "bicluster"
+   ],
+   "remaining": [
+    10,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bbob",
+    "bits"
+   ],
+   "remaining": [
+    10,
+    3,
+    21
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bbob",
+    "communities"
+   ],
+   "remaining": [
+    10,
+    3,
+    21
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bbob",
+    "cuts"
+   ],
+   "remaining": [
+    10,
+    3,
+    22
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bbob",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    2,
+    22
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bbob",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bicluster",
+    "bits"
+   ],
+   "remaining": [
+    10,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bicluster",
+    "communities"
+   ],
+   "remaining": [
+    10,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bicluster",
+    "cuts"
+   ],
+   "remaining": [
+    10,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bicluster",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bicluster",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    3,
+    18
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bits",
+    "communities"
+   ],
+   "remaining": [
+    10,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bits",
+    "cuts"
+   ],
+   "remaining": [
+    10,
+    3,
+    21
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bits",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    2,
+    21
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "bits",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "communities",
+    "cuts"
+   ],
+   "remaining": [
+    10,
+    3,
+    21
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "communities",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    2,
+    21
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "communities",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    3,
+    19
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "coverage",
+    "iris"
+   ],
+   "remaining": [
+    9,
+    2,
+    17
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "cuts",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    2,
+    22
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "cuts",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    3,
+    20
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "iris",
+    "regression"
+   ],
+   "remaining": [
+    9,
+    2,
+    16
+   ]
+  },
+  {
+   "net": 7,
+   "omit": [
+    "packing",
+    "wmodel"
+   ],
+   "remaining": [
+    9,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "assignment",
+    "coverage"
+   ],
+   "remaining": [
+    10,
+    2,
+    19
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "assignment",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    2,
+    18
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "bbob",
+    "coverage"
+   ],
+   "remaining": [
+    10,
+    2,
+    22
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "bbob",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    2,
+    21
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "bicluster",
+    "coverage"
+   ],
+   "remaining": [
+    10,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "bicluster",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    2,
+    19
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "bits",
+    "coverage"
+   ],
+   "remaining": [
+    10,
+    2,
+    21
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "bits",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "communities",
+    "coverage"
+   ],
+   "remaining": [
+    10,
+    2,
+    21
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "communities",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "coverage",
+    "cuts"
+   ],
+   "remaining": [
+    10,
+    2,
+    22
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "coverage",
+    "packing"
+   ],
+   "remaining": [
+    9,
+    1,
+    22
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "coverage",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    2,
+    20
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "cuts",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    2,
+    21
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "packing",
+    "regression"
+   ],
+   "remaining": [
+    9,
+    1,
+    21
+   ]
+  },
+  {
+   "net": 8,
+   "omit": [
+    "regression",
+    "wmodel"
+   ],
+   "remaining": [
+    10,
+    2,
+    19
+   ]
+  },
+  {
+   "net": 9,
+   "omit": [
+    "coverage",
+    "regression"
+   ],
+   "remaining": [
+    10,
+    1,
+    21
+   ]
+  }
+ ],
+ "overlap": {
+  "bare": {
+   "by_stage": {
+    "early_early": {
+     "left": [
+      0,
+      0,
+      3
+     ],
+     "n": 3,
+     "right": [
+      0,
+      0,
+      3
+     ]
+    },
+    "early_fixed": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "early_gate": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      1,
+      1
+     ]
+    },
+    "early_inactive": {
+     "left": [
+      0,
+      0,
+      9
+     ],
+     "n": 9,
+     "right": [
+      0,
+      0,
+      9
+     ]
+    },
+    "early_merged": {
+     "left": [
+      0,
+      0,
+      10
+     ],
+     "n": 10,
+     "right": [
+      0,
+      0,
+      10
+     ]
+    },
+    "fixed_early": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "fixed_gate": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      1,
+      1
+     ]
+    },
+    "fixed_inactive": {
+     "left": [
+      0,
+      0,
+      6
+     ],
+     "n": 6,
+     "right": [
+      0,
+      0,
+      6
+     ]
+    },
+    "fixed_merged": {
+     "left": [
+      0,
+      0,
+      11
+     ],
+     "n": 11,
+     "right": [
+      0,
+      0,
+      11
+     ]
+    },
+    "gate_early": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "gate_fixed": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "gate_gate": {
+     "left": [
+      2,
+      1,
+      2
+     ],
+     "n": 5,
+     "right": [
+      0,
+      2,
+      3
+     ]
+    },
+    "gate_inactive": {
+     "left": [
+      3,
+      0,
+      4
+     ],
+     "n": 7,
+     "right": [
+      0,
+      0,
+      7
+     ]
+    },
+    "gate_merged": {
+     "left": [
+      5,
+      2,
+      12
+     ],
+     "n": 19,
+     "right": [
+      0,
+      0,
+      19
+     ]
+    },
+    "inactive_early": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "inactive_fixed": {
+     "left": [
+      0,
+      0,
+      3
+     ],
+     "n": 3,
+     "right": [
+      0,
+      0,
+      3
+     ]
+    },
+    "inactive_gate": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      1,
+      0
+     ]
+    },
+    "inactive_inactive": {
+     "left": [
+      0,
+      0,
+      166
+     ],
+     "n": 166,
+     "right": [
+      0,
+      0,
+      166
+     ]
+    },
+    "inactive_merged": {
+     "left": [
+      0,
+      0,
+      41
+     ],
+     "n": 41,
+     "right": [
+      0,
+      0,
+      41
+     ]
+    },
+    "merged_early": {
+     "left": [
+      0,
+      0,
+      7
+     ],
+     "n": 7,
+     "right": [
+      0,
+      0,
+      7
+     ]
+    },
+    "merged_fixed": {
+     "left": [
+      0,
+      0,
+      13
+     ],
+     "n": 13,
+     "right": [
+      0,
+      0,
+      13
+     ]
+    },
+    "merged_gate": {
+     "left": [
+      0,
+      0,
+      23
+     ],
+     "n": 23,
+     "right": [
+      6,
+      4,
+      13
+     ]
+    },
+    "merged_inactive": {
+     "left": [
+      0,
+      0,
+      45
+     ],
+     "n": 45,
+     "right": [
+      0,
+      0,
+      45
+     ]
+    },
+    "merged_merged": {
+     "left": [
+      0,
+      0,
+      242
+     ],
+     "n": 242,
+     "right": [
+      0,
+      0,
+      242
+     ]
+    }
+   },
+   "intersection": [
+    {
+     "changed_columns": 199,
+     "idx": [
+      "iris",
+      "0_0_0",
+      2,
+      2
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -16,
+      "gate52": -18,
+      "read49": 0,
+      "read52": 0,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -16,
+      "gate52": -19,
+      "read49": 0,
+      "read52": -19,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 186,
+     "idx": [
+      "maxflow",
+      "1_0_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": -1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": 0,
+      "val": 1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": -20,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 219,
+     "idx": [
+      "maxflow",
+      "1_0_0",
+      1,
+      1
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -22,
+      "gate52": 0,
+      "read49": 1,
+      "read52": 13,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -18,
+      "gate52": -26,
+      "read49": 0,
+      "read52": -10,
+      "val": -1,
+      "vsFF": -1,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 191,
+     "idx": [
+      "maxflow",
+      "1_1_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": -1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": 0,
+      "val": 1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -22,
+      "gate52": -23,
+      "read49": 0,
+      "read52": -20,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 87,
+     "idx": [
+      "packing",
+      "1_0_0",
+      1,
+      1
+     ],
+     "left": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": 0,
+      "read49": -8,
+      "read52": -11,
+      "val": -1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": 0,
+      "read49": -5,
+      "read52": -8,
+      "val": -1,
+      "vsFF": 0,
+      "yes": 0
+     }
+    }
+   ]
+  },
+  "cut": {
+   "by_stage": {
+    "early_early": {
+     "left": [
+      0,
+      0,
+      3
+     ],
+     "n": 3,
+     "right": [
+      0,
+      0,
+      3
+     ]
+    },
+    "early_fixed": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "early_gate": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      1,
+      1
+     ]
+    },
+    "early_inactive": {
+     "left": [
+      0,
+      0,
+      10
+     ],
+     "n": 10,
+     "right": [
+      0,
+      0,
+      10
+     ]
+    },
+    "early_merged": {
+     "left": [
+      0,
+      0,
+      10
+     ],
+     "n": 10,
+     "right": [
+      0,
+      0,
+      10
+     ]
+    },
+    "fixed_early": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "fixed_fixed": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "fixed_gate": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      1,
+      0,
+      1
+     ]
+    },
+    "fixed_inactive": {
+     "left": [
+      0,
+      0,
+      6
+     ],
+     "n": 6,
+     "right": [
+      0,
+      0,
+      6
+     ]
+    },
+    "fixed_merged": {
+     "left": [
+      0,
+      0,
+      9
+     ],
+     "n": 9,
+     "right": [
+      0,
+      0,
+      9
+     ]
+    },
+    "gate_early": {
+     "left": [
+      0,
+      0,
+      3
+     ],
+     "n": 3,
+     "right": [
+      0,
+      0,
+      3
+     ]
+    },
+    "gate_fixed": {
+     "left": [
+      1,
+      0,
+      0
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "gate_gate": {
+     "left": [
+      3,
+      1,
+      3
+     ],
+     "n": 7,
+     "right": [
+      0,
+      3,
+      4
+     ]
+    },
+    "gate_inactive": {
+     "left": [
+      3,
+      0,
+      6
+     ],
+     "n": 9,
+     "right": [
+      0,
+      0,
+      9
+     ]
+    },
+    "gate_merged": {
+     "left": [
+      3,
+      2,
+      10
+     ],
+     "n": 15,
+     "right": [
+      0,
+      0,
+      15
+     ]
+    },
+    "inactive_early": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "inactive_fixed": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "inactive_gate": {
+     "left": [
+      0,
+      0,
+      5
+     ],
+     "n": 5,
+     "right": [
+      1,
+      4,
+      0
+     ]
+    },
+    "inactive_inactive": {
+     "left": [
+      0,
+      0,
+      173
+     ],
+     "n": 173,
+     "right": [
+      0,
+      0,
+      173
+     ]
+    },
+    "inactive_merged": {
+     "left": [
+      0,
+      0,
+      32
+     ],
+     "n": 32,
+     "right": [
+      0,
+      0,
+      32
+     ]
+    },
+    "merged_early": {
+     "left": [
+      0,
+      0,
+      7
+     ],
+     "n": 7,
+     "right": [
+      0,
+      0,
+      7
+     ]
+    },
+    "merged_fixed": {
+     "left": [
+      0,
+      0,
+      17
+     ],
+     "n": 17,
+     "right": [
+      0,
+      0,
+      17
+     ]
+    },
+    "merged_gate": {
+     "left": [
+      0,
+      0,
+      23
+     ],
+     "n": 23,
+     "right": [
+      6,
+      4,
+      13
+     ]
+    },
+    "merged_inactive": {
+     "left": [
+      0,
+      0,
+      44
+     ],
+     "n": 44,
+     "right": [
+      0,
+      0,
+      44
+     ]
+    },
+    "merged_merged": {
+     "left": [
+      0,
+      0,
+      239
+     ],
+     "n": 239,
+     "right": [
+      0,
+      0,
+      239
+     ]
+    }
+   },
+   "intersection": [
+    {
+     "changed_columns": 142,
+     "idx": [
+      "iris",
+      "1_0_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -17,
+      "gate52": -20,
+      "read49": 0,
+      "read52": 7,
+      "val": 0,
+      "vsFF": 1,
+      "yes": 1
+     },
+     "right": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -17,
+      "gate52": -27,
+      "read49": -1,
+      "read52": -21,
+      "val": -1,
+      "vsFF": -1,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 186,
+     "idx": [
+      "maxflow",
+      "1_0_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": -1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": 0,
+      "val": 1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": -20,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 219,
+     "idx": [
+      "maxflow",
+      "1_0_0",
+      1,
+      1
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -22,
+      "gate52": 0,
+      "read49": 1,
+      "read52": 13,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -18,
+      "gate52": -26,
+      "read49": 0,
+      "read52": -10,
+      "val": -1,
+      "vsFF": -1,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 180,
+     "idx": [
+      "maxflow",
+      "1_1_0",
+      0,
+      2
+     ],
+     "left": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -25,
+      "gate52": -21,
+      "read49": 0,
+      "read52": 7,
+      "val": 1,
+      "vsFF": 1,
+      "yes": 1
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -23,
+      "gate52": 0,
+      "read49": 0,
+      "read52": -16,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 191,
+     "idx": [
+      "maxflow",
+      "1_1_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": -1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": 0,
+      "val": 1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -22,
+      "gate52": -23,
+      "read49": 0,
+      "read52": -20,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 87,
+     "idx": [
+      "packing",
+      "1_0_0",
+      1,
+      1
+     ],
+     "left": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": 0,
+      "read49": -8,
+      "read52": -11,
+      "val": -1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": 0,
+      "read49": -6,
+      "read52": -9,
+      "val": -1,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 148,
+     "idx": [
+      "star",
+      "1_1_0",
+      0,
+      3
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -22,
+      "gate52": 0,
+      "read49": 0,
+      "read52": -6,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -23,
+      "gate52": 0,
+      "read49": 0,
+      "read52": 0,
+      "val": 0,
+      "vsFF": 1,
+      "yes": 1
+     }
+    }
+   ]
+  },
+  "start": {
+   "by_stage": {
+    "early_early": {
+     "left": [
+      0,
+      0,
+      5
+     ],
+     "n": 5,
+     "right": [
+      0,
+      0,
+      5
+     ]
+    },
+    "early_fixed": {
+     "left": [
+      0,
+      0,
+      4
+     ],
+     "n": 4,
+     "right": [
+      0,
+      0,
+      4
+     ]
+    },
+    "early_gate": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "early_inactive": {
+     "left": [
+      0,
+      0,
+      3
+     ],
+     "n": 3,
+     "right": [
+      0,
+      0,
+      3
+     ]
+    },
+    "early_merged": {
+     "left": [
+      0,
+      0,
+      4
+     ],
+     "n": 4,
+     "right": [
+      0,
+      0,
+      4
+     ]
+    },
+    "fixed_gate": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "fixed_inactive": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "fixed_merged": {
+     "left": [
+      0,
+      0,
+      5
+     ],
+     "n": 5,
+     "right": [
+      0,
+      0,
+      5
+     ]
+    },
+    "gate_early": {
+     "left": [
+      0,
+      0,
+      3
+     ],
+     "n": 3,
+     "right": [
+      0,
+      0,
+      3
+     ]
+    },
+    "gate_gate": {
+     "left": [
+      2,
+      0,
+      4
+     ],
+     "n": 6,
+     "right": [
+      3,
+      0,
+      3
+     ]
+    },
+    "gate_inactive": {
+     "left": [
+      1,
+      1,
+      0
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "gate_merged": {
+     "left": [
+      3,
+      2,
+      6
+     ],
+     "n": 11,
+     "right": [
+      0,
+      0,
+      11
+     ]
+    },
+    "inactive_fixed": {
+     "left": [
+      0,
+      0,
+      2
+     ],
+     "n": 2,
+     "right": [
+      0,
+      0,
+      2
+     ]
+    },
+    "inactive_gate": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "inactive_inactive": {
+     "left": [
+      0,
+      0,
+      87
+     ],
+     "n": 87,
+     "right": [
+      0,
+      0,
+      87
+     ]
+    },
+    "inactive_merged": {
+     "left": [
+      0,
+      0,
+      9
+     ],
+     "n": 9,
+     "right": [
+      0,
+      0,
+      9
+     ]
+    },
+    "merged_early": {
+     "left": [
+      0,
+      0,
+      1
+     ],
+     "n": 1,
+     "right": [
+      0,
+      0,
+      1
+     ]
+    },
+    "merged_fixed": {
+     "left": [
+      0,
+      0,
+      6
+     ],
+     "n": 6,
+     "right": [
+      0,
+      0,
+      6
+     ]
+    },
+    "merged_gate": {
+     "left": [
+      0,
+      0,
+      4
+     ],
+     "n": 4,
+     "right": [
+      1,
+      0,
+      3
+     ]
+    },
+    "merged_inactive": {
+     "left": [
+      0,
+      0,
+      20
+     ],
+     "n": 20,
+     "right": [
+      0,
+      0,
+      20
+     ]
+    },
+    "merged_merged": {
+     "left": [
+      0,
+      0,
+      135
+     ],
+     "n": 135,
+     "right": [
+      0,
+      0,
+      135
+     ]
+    }
+   },
+   "intersection": [
+    {
+     "changed_columns": 199,
+     "idx": [
+      "iris",
+      "1_0_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -17,
+      "gate52": -20,
+      "read49": 0,
+      "read52": 7,
+      "val": 0,
+      "vsFF": 1,
+      "yes": 1
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -21,
+      "gate52": 0,
+      "read49": -3,
+      "read52": 3,
+      "val": 0,
+      "vsFF": 1,
+      "yes": 1
+     }
+    },
+    {
+     "changed_columns": 109,
+     "idx": [
+      "iris",
+      "1_0_0",
+      2,
+      3
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -17,
+      "gate52": -20,
+      "read49": 3,
+      "read52": 10,
+      "val": 0,
+      "vsFF": 1,
+      "yes": 1
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -17,
+      "gate52": -26,
+      "read49": 7,
+      "read52": 1,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 1
+     }
+    },
+    {
+     "changed_columns": 177,
+     "idx": [
+      "maxflow",
+      "1_0_0",
+      0,
+      2
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -16,
+      "gate52": 0,
+      "read49": 0,
+      "read52": -10,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 1
+     },
+     "right": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -25,
+      "gate52": -21,
+      "read49": 0,
+      "read52": 7,
+      "val": 1,
+      "vsFF": 1,
+      "yes": 1
+     }
+    },
+    {
+     "changed_columns": 108,
+     "idx": [
+      "maxflow",
+      "1_0_0",
+      1,
+      0
+     ],
+     "left": {
+      "d": -1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": 0,
+      "val": 1,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": -1,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -23,
+      "read49": 0,
+      "read52": 0,
+      "val": 1,
+      "vsFF": 0,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 178,
+     "idx": [
+      "star",
+      "0_0_0",
+      1,
+      1
+     ],
+     "left": {
+      "d": 1,
+      "excluded": 0,
+      "gate49": -28,
+      "gate52": 0,
+      "read49": 0,
+      "read52": -21,
+      "val": 1,
+      "vsFF": 1,
+      "yes": 1
+     },
+     "right": {
+      "d": -1,
+      "excluded": 1,
+      "gate49": -29,
+      "gate52": 0,
+      "read49": -14,
+      "read52": 0,
+      "val": 1,
+      "vsFF": -1,
+      "yes": 0
+     }
+    },
+    {
+     "changed_columns": 70,
+     "idx": [
+      "wmodel",
+      "1_0_0",
+      1,
+      2
+     ],
+     "left": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -28,
+      "read49": -7,
+      "read52": -3,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     },
+     "right": {
+      "d": 0,
+      "excluded": 0,
+      "gate49": -20,
+      "gate52": -28,
+      "read49": 0,
+      "read52": -28,
+      "val": 0,
+      "vsFF": 0,
+      "yes": 0
+     }
+    }
+   ]
+  }
+ },
+ "profiles": {
+  "bare": {
+   "both_lose_to_FF": 2,
+   "by_improvement": {
+    "0": [
+     4,
+     8,
+     15
+    ],
+    "1": [
+     2,
+     1,
+     3
+    ]
+   },
+   "fixed_if_enabled": [
+    4,
+    5,
+    11
+   ],
+   "gate": [
+    6,
+    9,
+    18
+   ],
+   "outside": [
+    5,
+    6,
+    12
+   ],
+   "permute_same_source_start": {
+    "configurations": 1,
+    "expected": "-3",
+    "groups": 29,
+    "net": -3,
+    "support": [
+     -3,
+     -3
+    ],
+    "upper_mass": "1",
+    "variable": 0
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     1,
+     6,
+     10
+    ],
+    "read49": [
+     2,
+     0,
+     0
+    ],
+    "read52": [
+     2,
+     1,
+     7
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "-1": 1,
+    "0": 4
+   },
+   "reverse_wins_vsFF": [
+    1,
+    1,
+    4
+   ],
+   "sources": {
+    "groups": 21,
+    "mixed": 0,
+    "negative": 7,
+    "net_sign": [
+     6,
+     7,
+     8
+    ],
+    "positive": 6
+   },
+   "stage": {
+    "early": 15,
+    "fixed": 20,
+    "gate": 33,
+    "inactive": 233,
+    "merged": 323
+   },
+   "targets": {
+    "groups": 27,
+    "mixed": 0,
+    "negative": 7,
+    "net_sign": [
+     6,
+     7,
+     14
+    ],
+    "positive": 6
+   },
+   "total": [
+    6,
+    9,
+    609
+   ],
+   "vsFF": [
+    2,
+    9,
+    22
+   ],
+   "vsFL": [
+    2,
+    1,
+    30
+   ],
+   "vsLF": [
+    4,
+    8,
+    21
+   ]
+  },
+  "batch0": {
+   "both_lose_to_FF": 1,
+   "by_improvement": {
+    "0": [
+     3,
+     1,
+     4
+    ],
+    "1": [
+     2,
+     0,
+     0
+    ]
+   },
+   "fixed_if_enabled": [
+    1,
+    1,
+    7
+   ],
+   "gate": [
+    5,
+    1,
+    4
+   ],
+   "outside": [
+    1,
+    1,
+    2
+   ],
+   "permute_same_source_start": {
+    "configurations": 1,
+    "expected": "4",
+    "groups": 10,
+    "net": 4,
+    "support": [
+     4,
+     4
+    ],
+    "upper_mass": "1",
+    "variable": 0
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     2,
+     0,
+     3
+    ],
+    "read49": [
+     0,
+     0,
+     0
+    ],
+    "read52": [
+     2,
+     0,
+     0
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "-1": 1,
+    "0": 3
+   },
+   "reverse_wins_vsFF": [
+    1,
+    1,
+    3
+   ],
+   "sources": {
+    "groups": 8,
+    "mixed": 0,
+    "negative": 1,
+    "net_sign": [
+     4,
+     1,
+     3
+    ],
+    "positive": 4
+   },
+   "stage": {
+    "early": 20,
+    "fixed": 9,
+    "gate": 10,
+    "inactive": 113,
+    "merged": 160
+   },
+   "targets": {
+    "groups": 9,
+    "mixed": 0,
+    "negative": 1,
+    "net_sign": [
+     4,
+     1,
+     4
+    ],
+    "positive": 4
+   },
+   "total": [
+    5,
+    1,
+    306
+   ],
+   "vsFF": [
+    1,
+    2,
+    7
+   ],
+   "vsFL": [
+    2,
+    0,
+    8
+   ],
+   "vsLF": [
+    3,
+    1,
+    6
+   ]
+  },
+  "batch1": {
+   "both_lose_to_FF": 1,
+   "by_improvement": {
+    "0": [
+     3,
+     2,
+     12
+    ],
+    "1": [
+     2,
+     0,
+     6
+    ]
+   },
+   "fixed_if_enabled": [
+    1,
+    1,
+    9
+   ],
+   "gate": [
+    5,
+    2,
+    18
+   ],
+   "outside": [
+    1,
+    2,
+    13
+   ],
+   "permute_same_source_start": {
+    "configurations": 2,
+    "expected": "2",
+    "groups": 21,
+    "net": 3,
+    "support": [
+     1,
+     3
+    ],
+    "upper_mass": "1/2",
+    "variable": 1
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     4,
+     0,
+     9
+    ],
+    "read49": [
+     0,
+     0,
+     0
+    ],
+    "read52": [
+     0,
+     0,
+     4
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "-1": 1,
+    "0": 3
+   },
+   "reverse_wins_vsFF": [
+    1,
+    1,
+    3
+   ],
+   "sources": {
+    "groups": 16,
+    "mixed": 0,
+    "negative": 2,
+    "net_sign": [
+     3,
+     2,
+     11
+    ],
+    "positive": 3
+   },
+   "stage": {
+    "early": 6,
+    "fixed": 11,
+    "gate": 25,
+    "inactive": 100,
+    "merged": 170
+   },
+   "targets": {
+    "groups": 20,
+    "mixed": 0,
+    "negative": 2,
+    "net_sign": [
+     4,
+     2,
+     14
+    ],
+    "positive": 4
+   },
+   "total": [
+    5,
+    2,
+    305
+   ],
+   "vsFF": [
+    5,
+    2,
+    18
+   ],
+   "vsFL": [
+    2,
+    0,
+    23
+   ],
+   "vsLF": [
+    3,
+    2,
+    20
+   ]
+  },
+  "cut": {
+   "both_lose_to_FF": 0,
+   "by_improvement": {
+    "0": [
+     7,
+     11,
+     14
+    ],
+    "1": [
+     1,
+     1,
+     5
+    ]
+   },
+   "fixed_if_enabled": [
+    6,
+    4,
+    12
+   ],
+   "gate": [
+    8,
+    12,
+    19
+   ],
+   "outside": [
+    6,
+    8,
+    10
+   ],
+   "permute_same_source_start": {
+    "configurations": 8,
+    "expected": "-1",
+    "groups": 32,
+    "net": -4,
+    "support": [
+     -4,
+     2
+    ],
+    "upper_mass": "1",
+    "variable": 3
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     4,
+     8,
+     10
+    ],
+    "read49": [
+     1,
+     0,
+     0
+    ],
+    "read52": [
+     3,
+     4,
+     3
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "0": 7
+   },
+   "reverse_wins_vsFF": [
+    1,
+    0,
+    7
+   ],
+   "sources": {
+    "groups": 24,
+    "mixed": 1,
+    "negative": 10,
+    "net_sign": [
+     7,
+     9,
+     8
+    ],
+    "positive": 8
+   },
+   "stage": {
+    "early": 16,
+    "fixed": 22,
+    "gate": 39,
+    "inactive": 242,
+    "merged": 305
+   },
+   "targets": {
+    "groups": 32,
+    "mixed": 0,
+    "negative": 10,
+    "net_sign": [
+     8,
+     10,
+     14
+    ],
+    "positive": 8
+   },
+   "total": [
+    8,
+    12,
+    604
+   ],
+   "vsFF": [
+    5,
+    10,
+    24
+   ],
+   "vsFL": [
+    1,
+    1,
+    37
+   ],
+   "vsLF": [
+    7,
+    11,
+    21
+   ]
+  },
+  "main": {
+   "both_lose_to_FF": 2,
+   "by_improvement": {
+    "0": [
+     6,
+     3,
+     16
+    ],
+    "1": [
+     4,
+     0,
+     6
+    ]
+   },
+   "fixed_if_enabled": [
+    2,
+    2,
+    16
+   ],
+   "gate": [
+    10,
+    3,
+    22
+   ],
+   "outside": [
+    2,
+    3,
+    15
+   ],
+   "permute_same_source_start": {
+    "configurations": 2,
+    "expected": "6",
+    "groups": 31,
+    "net": 7,
+    "support": [
+     5,
+     7
+    ],
+    "upper_mass": "1/2",
+    "variable": 1
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     6,
+     0,
+     12
+    ],
+    "read49": [
+     0,
+     0,
+     0
+    ],
+    "read52": [
+     2,
+     0,
+     4
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "-1": 2,
+    "0": 6
+   },
+   "reverse_wins_vsFF": [
+    2,
+    2,
+    6
+   ],
+   "sources": {
+    "groups": 24,
+    "mixed": 0,
+    "negative": 3,
+    "net_sign": [
+     7,
+     3,
+     14
+    ],
+    "positive": 7
+   },
+   "stage": {
+    "early": 26,
+    "fixed": 20,
+    "gate": 35,
+    "inactive": 213,
+    "merged": 330
+   },
+   "targets": {
+    "groups": 29,
+    "mixed": 0,
+    "negative": 3,
+    "net_sign": [
+     8,
+     3,
+     18
+    ],
+    "positive": 8
+   },
+   "total": [
+    10,
+    3,
+    611
+   ],
+   "vsFF": [
+    6,
+    4,
+    25
+   ],
+   "vsFL": [
+    4,
+    0,
+    31
+   ],
+   "vsLF": [
+    6,
+    3,
+    26
+   ]
+  },
+  "mirror": {
+   "both_lose_to_FF": 1,
+   "by_improvement": {
+    "0": [
+     8,
+     3,
+     11
+    ],
+    "1": [
+     1,
+     1,
+     5
+    ]
+   },
+   "fixed_if_enabled": [
+    2,
+    2,
+    15
+   ],
+   "gate": [
+    9,
+    4,
+    16
+   ],
+   "outside": [
+    5,
+    2,
+    16
+   ],
+   "permute_same_source_start": {
+    "configurations": 2,
+    "expected": "4",
+    "groups": 25,
+    "net": 5,
+    "support": [
+     3,
+     5
+    ],
+    "upper_mass": "1/2",
+    "variable": 1
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     6,
+     2,
+     11
+    ],
+    "read49": [
+     1,
+     0,
+     1
+    ],
+    "read52": [
+     1,
+     0,
+     2
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "0": 8
+   },
+   "reverse_wins_vsFF": [
+    1,
+    0,
+    8
+   ],
+   "sources": {
+    "groups": 21,
+    "mixed": 0,
+    "negative": 4,
+    "net_sign": [
+     7,
+     4,
+     10
+    ],
+    "positive": 7
+   },
+   "stage": {
+    "early": 22,
+    "fixed": 19,
+    "gate": 29,
+    "inactive": 245,
+    "merged": 261
+   },
+   "targets": {
+    "groups": 26,
+    "mixed": 0,
+    "negative": 4,
+    "net_sign": [
+     7,
+     4,
+     15
+    ],
+    "positive": 7
+   },
+   "total": [
+    9,
+    4,
+    563
+   ],
+   "vsFF": [
+    4,
+    4,
+    21
+   ],
+   "vsFL": [
+    1,
+    1,
+    27
+   ],
+   "vsLF": [
+    8,
+    3,
+    18
+   ]
+  },
+  "other_domains": {
+   "both_lose_to_FF": 0,
+   "by_improvement": {
+    "0": [
+     1,
+     3,
+     10
+    ],
+    "1": [
+     1,
+     0,
+     5
+    ]
+   },
+   "fixed_if_enabled": [
+    2,
+    2,
+    12
+   ],
+   "gate": [
+    2,
+    3,
+    15
+   ],
+   "outside": [
+    2,
+    3,
+    15
+   ],
+   "permute_same_source_start": {
+    "configurations": 1,
+    "expected": "-1",
+    "groups": 18,
+    "net": -1,
+    "support": [
+     -1,
+     -1
+    ],
+    "upper_mass": "1",
+    "variable": 0
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     1,
+     0,
+     9
+    ],
+    "read49": [
+     0,
+     0,
+     0
+    ],
+    "read52": [
+     0,
+     0,
+     3
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "0": 2
+   },
+   "reverse_wins_vsFF": [
+    0,
+    0,
+    2
+   ],
+   "sources": {
+    "groups": 15,
+    "mixed": 0,
+    "negative": 3,
+    "net_sign": [
+     2,
+     3,
+     10
+    ],
+    "positive": 2
+   },
+   "stage": {
+    "early": 9,
+    "fixed": 16,
+    "gate": 20,
+    "inactive": 197,
+    "merged": 286
+   },
+   "targets": {
+    "groups": 17,
+    "mixed": 0,
+    "negative": 3,
+    "net_sign": [
+     2,
+     3,
+     12
+    ],
+    "positive": 2
+   },
+   "total": [
+    2,
+    3,
+    523
+   ],
+   "vsFF": [
+    4,
+    2,
+    14
+   ],
+   "vsFL": [
+    1,
+    0,
+    19
+   ],
+   "vsLF": [
+    1,
+    3,
+    16
+   ]
+  },
+  "start0": {
+   "both_lose_to_FF": 1,
+   "by_improvement": {
+    "0": [
+     4,
+     3,
+     9
+    ],
+    "1": [
+     2,
+     0,
+     4
+    ]
+   },
+   "fixed_if_enabled": [
+    2,
+    0,
+    6
+   ],
+   "gate": [
+    6,
+    3,
+    13
+   ],
+   "outside": [
+    2,
+    3,
+    9
+   ],
+   "permute_same_source_start": {
+    "configurations": 2,
+    "expected": "2",
+    "groups": 19,
+    "net": 3,
+    "support": [
+     1,
+     3
+    ],
+    "upper_mass": "1/2",
+    "variable": 1
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     4,
+     0,
+     8
+    ],
+    "read49": [
+     0,
+     0,
+     0
+    ],
+    "read52": [
+     2,
+     0,
+     1
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "-1": 1,
+    "0": 4
+   },
+   "reverse_wins_vsFF": [
+    1,
+    1,
+    4
+   ],
+   "sources": {
+    "groups": 19,
+    "mixed": 0,
+    "negative": 3,
+    "net_sign": [
+     6,
+     3,
+     10
+    ],
+    "positive": 6
+   },
+   "stage": {
+    "early": 17,
+    "fixed": 8,
+    "gate": 22,
+    "inactive": 99,
+    "merged": 166
+   },
+   "targets": {
+    "groups": 22,
+    "mixed": 0,
+    "negative": 3,
+    "net_sign": [
+     6,
+     3,
+     13
+    ],
+    "positive": 6
+   },
+   "total": [
+    6,
+    3,
+    303
+   ],
+   "vsFF": [
+    4,
+    3,
+    15
+   ],
+   "vsFL": [
+    2,
+    0,
+    20
+   ],
+   "vsLF": [
+    4,
+    3,
+    15
+   ]
+  },
+  "start1": {
+   "both_lose_to_FF": 1,
+   "by_improvement": {
+    "0": [
+     2,
+     0,
+     7
+    ],
+    "1": [
+     2,
+     0,
+     2
+    ]
+   },
+   "fixed_if_enabled": [
+    0,
+    2,
+    10
+   ],
+   "gate": [
+    4,
+    0,
+    9
+   ],
+   "outside": [
+    0,
+    0,
+    6
+   ],
+   "permute_same_source_start": {
+    "configurations": 1,
+    "expected": "4",
+    "groups": 12,
+    "net": 4,
+    "support": [
+     4,
+     4
+    ],
+    "upper_mass": "1",
+    "variable": 0
+   },
+   "proxy_at_minus16": {
+    "gate52": [
+     2,
+     0,
+     4
+    ],
+    "read49": [
+     0,
+     0,
+     0
+    ],
+    "read52": [
+     0,
+     0,
+     3
+    ]
+   },
+   "reverse_win_but_not_vsFF": {
+    "-1": 1,
+    "0": 2
+   },
+   "reverse_wins_vsFF": [
+    1,
+    1,
+    2
+   ],
+   "sources": {
+    "groups": 12,
+    "mixed": 0,
+    "negative": 0,
+    "net_sign": [
+     4,
+     0,
+     8
+    ],
+    "positive": 4
+   },
+   "stage": {
+    "early": 9,
+    "fixed": 12,
+    "gate": 13,
+    "inactive": 114,
+    "merged": 164
+   },
+   "targets": {
+    "groups": 13,
+    "mixed": 0,
+    "negative": 0,
+    "net_sign": [
+     4,
+     0,
+     9
+    ],
+    "positive": 4
+   },
+   "total": [
+    4,
+    0,
+    308
+   ],
+   "vsFF": [
+    2,
+    1,
+    10
+   ],
+   "vsFL": [
+    2,
+    0,
+    11
+   ],
+   "vsLF": [
+    2,
+    0,
+    11
+   ]
+  }
+ },
+ "public_manifest": "21360e6125c4ad9833d8a01f66c3c3ec5f779dca20d6f12d22105ace12b341a7"
+}

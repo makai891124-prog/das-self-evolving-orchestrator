@@ -1,0 +1,2141 @@
+[
+ {
+  "n": 2208,
+  "models": {
+   "qualified": [
+    4,
+    10,
+    1,
+    5
+   ],
+   "project": [
+    4,
+    10,
+    1,
+    5
+   ],
+   "reaction": [
+    1,
+    12,
+    4,
+    0
+   ],
+   "model": [
+    1,
+    15,
+    1,
+    0
+   ],
+   "no_model": [
+    4,
+    10,
+    1,
+    5
+   ],
+   "invest": [
+    4,
+    10,
+    1,
+    5
+   ],
+   "exploit": [
+    4,
+    10,
+    1,
+    5
+   ],
+   "induced": [
+    10,
+    8,
+    1,
+    5
+   ],
+   "static_menu": [
+    1,
+    12,
+    4,
+    5
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    10,
+    1,
+    5
+   ],
+   "greedy": [
+    1,
+    10,
+    1,
+    0
+   ],
+   "many": [
+    4,
+    14,
+    7,
+    0
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {},
+  "gate": [
+   86,
+   -20,
+   0
+  ],
+  "audit": {
+   "rows": 1955,
+   "worst": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "pooled": [
+    24,
+    26,
+    15,
+    24
+   ]
+  },
+  "attack": {
+   "adversary": 5,
+   "margin": 17,
+   "remove": [
+    {
+     "domains": [
+      "bicluster",
+      "regression"
+     ],
+     "remaining": 10
+    },
+    {
+     "domains": [
+      "star",
+      "bicluster"
+     ],
+     "remaining": 7
+    },
+    {
+     "domains": [
+      "regression",
+      "cuts"
+     ],
+     "remaining": 3
+    }
+   ],
+   "alias": 1891,
+   "collisions": 0,
+   "examples": []
+  },
+  "old_alias": 2208
+ },
+ {
+  "n": 2208,
+  "models": {
+   "qualified": [
+    0,
+    14,
+    2,
+    0
+   ],
+   "project": [
+    5,
+    5,
+    1,
+    0
+   ],
+   "reaction": [
+    0,
+    14,
+    2,
+    0
+   ],
+   "model": [
+    4,
+    15,
+    1,
+    0
+   ],
+   "no_model": [
+    0,
+    14,
+    2,
+    0
+   ],
+   "invest": [
+    4,
+    0,
+    1,
+    5
+   ],
+   "exploit": [
+    4,
+    0,
+    1,
+    5
+   ],
+   "induced": [
+    14,
+    11,
+    1,
+    5
+   ],
+   "static_menu": [
+    0,
+    14,
+    5,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    0,
+    1,
+    5
+   ],
+   "greedy": [
+    4,
+    2,
+    1,
+    0
+   ],
+   "many": [
+    4,
+    14,
+    3,
+    0
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    -13,
+    12,
+    0
+   ],
+   "project": [
+    -13,
+    12,
+    0
+   ],
+   "reaction": [
+    -5,
+    -9,
+    -13
+   ],
+   "model": [
+    3,
+    1,
+    -2
+   ],
+   "no_model": [
+    -13,
+    12,
+    0
+   ],
+   "invest": [
+    -13,
+    12,
+    0
+   ],
+   "exploit": [
+    -13,
+    12,
+    0
+   ],
+   "induced": [
+    23,
+    63,
+    -151
+   ],
+   "static_menu": [
+    -5,
+    -9,
+    -13
+   ]
+  },
+  "gate": [
+   9,
+   4,
+   0
+  ],
+  "audit": {
+   "rows": 11,
+   "worst": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": 8,
+   "remove": [
+    {
+     "domains": [
+      "star",
+      "maxflow"
+     ],
+     "remaining": 8
+    },
+    {
+     "domains": [
+      "regression",
+      "coverage"
+     ],
+     "remaining": -1
+    },
+    {
+     "domains": [
+      "cuts",
+      "bicluster"
+     ],
+     "remaining": 0
+    }
+   ],
+   "alias": 4048,
+   "collisions": 3,
+   "examples": [
+    [
+     [
+      0,
+      "regression",
+      "0_0_0",
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      "communities",
+      "1_0_1",
+      1,
+      3,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      "star",
+      "0_1_0",
+      2,
+      0,
+      1
+     ],
+     [
+      1,
+      "iris",
+      "1_1_0",
+      1,
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      "maxflow",
+      "1_0_0",
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      "iris",
+      "1_1_1",
+      1,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  "old_alias": 4416
+ },
+ {
+  "n": 1656,
+  "models": {
+   "qualified": [
+    4,
+    5,
+    1,
+    5
+   ],
+   "project": [
+    4,
+    5,
+    1,
+    5
+   ],
+   "reaction": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "model": [
+    1,
+    15,
+    4,
+    0
+   ],
+   "no_model": [
+    4,
+    5,
+    1,
+    5
+   ],
+   "invest": [
+    4,
+    5,
+    1,
+    5
+   ],
+   "exploit": [
+    4,
+    5,
+    1,
+    5
+   ],
+   "induced": [
+    6,
+    11,
+    1,
+    5
+   ],
+   "static_menu": [
+    4,
+    14,
+    6,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    5,
+    1,
+    5
+   ],
+   "greedy": [
+    5,
+    10,
+    4,
+    0
+   ],
+   "many": [
+    4,
+    14,
+    3,
+    0
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    52,
+    -1,
+    -1
+   ],
+   "project": [
+    9,
+    -9,
+    0
+   ],
+   "reaction": [
+    52,
+    -1,
+    -1
+   ],
+   "model": [
+    2,
+    -21,
+    -15
+   ],
+   "no_model": [
+    52,
+    -1,
+    -1
+   ],
+   "invest": [
+    3,
+    -13,
+    -6
+   ],
+   "exploit": [
+    3,
+    -13,
+    -6
+   ],
+   "induced": [
+    26,
+    38,
+    -189
+   ],
+   "static_menu": [
+    4,
+    -1,
+    -1
+   ]
+  },
+  "gate": [
+   28,
+   1,
+   0
+  ],
+  "audit": {
+   "rows": 162,
+   "worst": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "pooled": [
+    20,
+    10,
+    6,
+    20
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": -7,
+   "remove": [
+    {
+     "domains": [
+      "maxflow",
+      "star"
+     ],
+     "remaining": 1
+    },
+    {
+     "domains": [
+      "bicluster",
+      "cuts"
+     ],
+     "remaining": 2
+    },
+    {
+     "domains": [
+      "cuts",
+      "regression"
+     ],
+     "remaining": 3
+    }
+   ],
+   "alias": 5173,
+   "collisions": 12,
+   "examples": [
+    [
+     [
+      0,
+      "iris",
+      "0_1_1",
+      1,
+      3,
+      0
+     ],
+     [
+      1,
+      "iris",
+      "1_1_0",
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      "regression",
+      "0_0_0",
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      "communities",
+      "1_0_1",
+      1,
+      3,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      "bicluster",
+      "1_1_0",
+      2,
+      0,
+      1
+     ],
+     [
+      1,
+      "bicluster",
+      "1_0_1",
+      2,
+      1,
+      0
+     ]
+    ]
+   ]
+  },
+  "old_alias": 6072
+ },
+ {
+  "n": 1656,
+  "models": {
+   "qualified": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "project": [
+    4,
+    10,
+    0,
+    5
+   ],
+   "reaction": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "model": [
+    1,
+    15,
+    4,
+    0
+   ],
+   "no_model": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "invest": [
+    4,
+    14,
+    7,
+    0
+   ],
+   "exploit": [
+    4,
+    14,
+    7,
+    0
+   ],
+   "induced": [
+    6,
+    3,
+    1,
+    5
+   ],
+   "static_menu": [
+    0,
+    14,
+    5,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    14,
+    7,
+    0
+   ],
+   "greedy": [
+    4,
+    14,
+    7,
+    0
+   ],
+   "many": [
+    0,
+    14,
+    3,
+    0
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    -11,
+    -3,
+    -29
+   ],
+   "project": [
+    -11,
+    -3,
+    -29
+   ],
+   "reaction": [
+    7,
+    -1,
+    -1
+   ],
+   "model": [
+    3,
+    19,
+    -2
+   ],
+   "no_model": [
+    -11,
+    -3,
+    -29
+   ],
+   "invest": [
+    -11,
+    -3,
+    -29
+   ],
+   "exploit": [
+    -11,
+    -3,
+    -29
+   ],
+   "induced": [
+    -8,
+    56,
+    -83
+   ],
+   "static_menu": [
+    107,
+    -2,
+    -19
+   ]
+  },
+  "gate": [
+   28,
+   5,
+   0
+  ],
+  "audit": {
+   "rows": 9,
+   "worst": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    0,
+    0,
+    4
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": -12,
+   "remove": [
+    {
+     "domains": [
+      "cuts",
+      "coverage"
+     ],
+     "remaining": -16
+    },
+    {
+     "domains": [
+      "bicluster",
+      "cuts"
+     ],
+     "remaining": 2
+    },
+    {
+     "domains": [
+      "packing",
+      "iris"
+     ],
+     "remaining": -12
+    }
+   ],
+   "alias": 7050,
+   "collisions": 8,
+   "examples": [
+    [
+     [
+      0,
+      "iris",
+      "0_1_1",
+      1,
+      3,
+      0
+     ],
+     [
+      1,
+      "iris",
+      "1_1_0",
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      "bicluster",
+      "1_1_0",
+      2,
+      0,
+      1
+     ],
+     [
+      1,
+      "bicluster",
+      "1_0_1",
+      2,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      "iris",
+      "1_0_0",
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      "iris",
+      "1_0_0",
+      0,
+      1,
+      2
+     ]
+    ]
+   ]
+  },
+  "old_alias": 7728
+ },
+ {
+  "n": 2400,
+  "models": {
+   "qualified": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "project": [
+    4,
+    13,
+    1,
+    0
+   ],
+   "reaction": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "model": [
+    0,
+    15,
+    5,
+    0
+   ],
+   "no_model": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "invest": [
+    4,
+    13,
+    1,
+    0
+   ],
+   "exploit": [
+    1,
+    10,
+    4,
+    0
+   ],
+   "induced": [
+    14,
+    7,
+    1,
+    5
+   ],
+   "static_menu": [
+    0,
+    14,
+    6,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    1,
+    10,
+    4,
+    0
+   ],
+   "greedy": [
+    1,
+    10,
+    4,
+    0
+   ],
+   "many": [
+    7,
+    14,
+    3,
+    4
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    -14,
+    0,
+    0
+   ],
+   "project": [
+    -12,
+    6,
+    -5
+   ],
+   "reaction": [
+    -14,
+    0,
+    0
+   ],
+   "model": [
+    19,
+    0,
+    9
+   ],
+   "no_model": [
+    -14,
+    0,
+    0
+   ],
+   "invest": [
+    213,
+    -5,
+    -2
+   ],
+   "exploit": [
+    213,
+    -5,
+    -2
+   ],
+   "induced": [
+    21,
+    45,
+    -15
+   ],
+   "static_menu": [
+    8,
+    0,
+    0
+   ]
+  },
+  "gate": [
+   41,
+   0,
+   1
+  ],
+  "audit": {
+   "rows": 6646,
+   "worst": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    33,
+    0,
+    4
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": 7,
+   "remove": [
+    {
+     "domains": [
+      "star",
+      "maxflow"
+     ],
+     "remaining": 12
+    },
+    {
+     "domains": [
+      "coverage",
+      "star"
+     ],
+     "remaining": 0
+    },
+    {
+     "domains": [
+      "iris",
+      "packing"
+     ],
+     "remaining": -28
+    }
+   ],
+   "alias": 9249,
+   "collisions": 10,
+   "examples": [
+    [
+     [
+      0,
+      "iris",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     [
+      3,
+      "maxflow",
+      "1_0_0",
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      "regression",
+      "0_0_0",
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      "communities",
+      "1_0_1",
+      1,
+      3,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      "iris",
+      "1_1_0",
+      2,
+      0,
+      0
+     ],
+     [
+      1,
+      "star",
+      "1_0_1",
+      2,
+      1,
+      0
+     ]
+    ]
+   ]
+  },
+  "old_alias": 10128
+ },
+ {
+  "n": 2400,
+  "models": {
+   "qualified": [
+    0,
+    14,
+    5,
+    0
+   ],
+   "project": [
+    4,
+    13,
+    1,
+    0
+   ],
+   "reaction": [
+    0,
+    14,
+    5,
+    0
+   ],
+   "model": [
+    0,
+    15,
+    1,
+    0
+   ],
+   "no_model": [
+    0,
+    14,
+    5,
+    0
+   ],
+   "invest": [
+    4,
+    14,
+    7,
+    0
+   ],
+   "exploit": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "induced": [
+    10,
+    3,
+    1,
+    5
+   ],
+   "static_menu": [
+    0,
+    14,
+    5,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "greedy": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "many": [
+    7,
+    14,
+    3,
+    4
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    -5,
+    -2,
+    -2
+   ],
+   "project": [
+    -4,
+    -3,
+    -14
+   ],
+   "reaction": [
+    -5,
+    -2,
+    -2
+   ],
+   "model": [
+    20,
+    2,
+    2
+   ],
+   "no_model": [
+    -5,
+    -2,
+    -2
+   ],
+   "invest": [
+    -4,
+    -3,
+    -14
+   ],
+   "exploit": [
+    2,
+    13,
+    -13
+   ],
+   "induced": [
+    5,
+    59,
+    -256
+   ],
+   "static_menu": [
+    137,
+    0,
+    0
+   ]
+  },
+  "gate": [
+   3,
+   4,
+   0
+  ],
+  "audit": {
+   "rows": 1919,
+   "worst": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    4,
+    0,
+    0,
+    4
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": 4,
+   "remove": [
+    {
+     "domains": [
+      "star",
+      "maxflow"
+     ],
+     "remaining": 8
+    },
+    {
+     "domains": [
+      "coverage",
+      "star"
+     ],
+     "remaining": -3
+    },
+    {
+     "domains": [
+      "iris",
+      "packing"
+     ],
+     "remaining": -43
+    }
+   ],
+   "alias": 11450,
+   "collisions": 12,
+   "examples": [
+    [
+     [
+      0,
+      "iris",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     [
+      3,
+      "maxflow",
+      "1_0_0",
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      "regression",
+      "0_0_0",
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      "communities",
+      "1_0_1",
+      1,
+      3,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      "iris",
+      "1_1_0",
+      2,
+      0,
+      0
+     ],
+     [
+      1,
+      "star",
+      "1_0_1",
+      2,
+      1,
+      0
+     ]
+    ]
+   ]
+  },
+  "old_alias": 12528
+ },
+ {
+  "n": 1800,
+  "models": {
+   "qualified": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "project": [
+    4,
+    10,
+    1,
+    0
+   ],
+   "reaction": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "model": [
+    0,
+    15,
+    0,
+    1
+   ],
+   "no_model": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "invest": [
+    4,
+    13,
+    1,
+    0
+   ],
+   "exploit": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "induced": [
+    6,
+    3,
+    1,
+    4
+   ],
+   "static_menu": [
+    0,
+    14,
+    5,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "greedy": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "many": [
+    0,
+    10,
+    7,
+    3
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    21,
+    0,
+    0
+   ],
+   "project": [
+    19,
+    1,
+    6
+   ],
+   "reaction": [
+    21,
+    0,
+    0
+   ],
+   "model": [
+    -1,
+    -21,
+    -21
+   ],
+   "no_model": [
+    21,
+    0,
+    0
+   ],
+   "invest": [
+    256,
+    -3,
+    2
+   ],
+   "exploit": [
+    21,
+    1,
+    1
+   ],
+   "induced": [
+    7,
+    32,
+    -94
+   ],
+   "static_menu": [
+    21,
+    0,
+    0
+   ]
+  },
+  "gate": [
+   4,
+   9,
+   0
+  ],
+  "audit": {
+   "rows": 2897,
+   "worst": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": -5,
+   "remove": [
+    {
+     "domains": [
+      "star",
+      "maxflow"
+     ],
+     "remaining": 13
+    },
+    {
+     "domains": [
+      "regression",
+      "maxflow"
+     ],
+     "remaining": -16
+    },
+    {
+     "domains": [
+      "iris",
+      "maxflow"
+     ],
+     "remaining": -32
+    }
+   ],
+   "alias": 13063,
+   "collisions": 14,
+   "examples": [
+    [
+     [
+      0,
+      "bicluster",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     [
+      6,
+      "communities",
+      "0_0_0",
+      2,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      "iris",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     [
+      3,
+      "maxflow",
+      "1_0_0",
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      "regression",
+      "0_0_0",
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      "communities",
+      "1_0_1",
+      1,
+      3,
+      0
+     ]
+    ]
+   ]
+  },
+  "old_alias": 14328
+ },
+ {
+  "n": 1800,
+  "models": {
+   "qualified": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "project": [
+    4,
+    10,
+    1,
+    0
+   ],
+   "reaction": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "model": [
+    0,
+    15,
+    0,
+    1
+   ],
+   "no_model": [
+    0,
+    14,
+    1,
+    0
+   ],
+   "invest": [
+    4,
+    12,
+    1,
+    0
+   ],
+   "exploit": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "induced": [
+    7,
+    4,
+    4,
+    2
+   ],
+   "static_menu": [
+    0,
+    14,
+    5,
+    4
+   ]
+  },
+  "fixed": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "old": {
+   "robust": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fixed": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "greedy": [
+    0,
+    13,
+    1,
+    0
+   ],
+   "many": [
+    7,
+    14,
+    3,
+    4
+   ],
+   "untouched": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "human": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "proposal": [
+    0,
+    15,
+    0,
+    4
+   ],
+   "reserved": [
+    0,
+    0,
+    0,
+    4
+   ],
+   "fresh": [
+    0,
+    14,
+    2,
+    0
+   ]
+  },
+  "pre": {
+   "qualified": [
+    16,
+    0,
+    0
+   ],
+   "project": [
+    22,
+    3,
+    9
+   ],
+   "reaction": [
+    16,
+    0,
+    0
+   ],
+   "model": [
+    -6,
+    10,
+    -6
+   ],
+   "no_model": [
+    16,
+    0,
+    0
+   ],
+   "invest": [
+    21,
+    2,
+    7
+   ],
+   "exploit": [
+    19,
+    3,
+    3
+   ],
+   "induced": [
+    15,
+    26,
+    -68
+   ],
+   "static_menu": [
+    19,
+    0,
+    0
+   ]
+  },
+  "gate": [
+   4,
+   9,
+   0
+  ],
+  "audit": {
+   "rows": 3263,
+   "worst": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pooled": [
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  "attack": {
+   "adversary": 0,
+   "margin": -2,
+   "remove": [
+    {
+     "domains": [
+      "star",
+      "bicluster"
+     ],
+     "remaining": 25
+    },
+    {
+     "domains": [
+      "assignment",
+      "regression"
+     ],
+     "remaining": -15
+    },
+    {
+     "domains": [
+      "iris",
+      "packing"
+     ],
+     "remaining": -39
+    }
+   ],
+   "alias": 14685,
+   "collisions": 17,
+   "examples": [
+    [
+     [
+      0,
+      "bicluster",
+      "0_0_0",
+      1,
+      1,
+      1
+     ],
+     [
+      7,
+      "iris",
+      "1_0_0",
+      2,
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      "bicluster",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     [
+      6,
+      "communities",
+      "0_0_0",
+      2,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      "iris",
+      "0_1_0",
+      0,
+      1,
+      0
+     ],
+     [
+      3,
+      "maxflow",
+      "1_0_0",
+      2,
+      2,
+      2
+     ]
+    ]
+   ]
+  },
+  "old_alias": 16128
+ }
+]
