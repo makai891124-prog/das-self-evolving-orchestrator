@@ -1,0 +1,98 @@
+{
+  "artifacts": {
+    "phase20_29repo_drift_check_sha256": "8e80986280af1abf98dc2306048d1e3d8fadfe6d0bc6331a60323982fbd4d4c8",
+    "phase20_mathpy_q51to60_scope_audit_sha256": "8cabdada0cac2f348df154ec04169e8b4172a307407e833805d94916b9c5e9ac",
+    "phase20_power_sweep_dynamic_consumer_sha256": "abc9eb7c2a52f2e0d975ef6bb1b96757ec60e54bc7bfaa0228a7b70748c6071b"
+  },
+  "cycle": 11,
+  "external_human_peer_review": false,
+  "final_counts": {
+    "critical": 0,
+    "fail": 0,
+    "moderate": 0,
+    "pass": 5
+  },
+  "final_verdict": "5/5 PASS",
+  "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
+  "phase": 20,
+  "points_weight": 0.0,
+  "receipt_sha256": "f2a22803f0450d3358ac4442f793a850c764d318e0d15452bc9f085ee9cc8a95",
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "rounds": {
+    "R1": {
+      "epistemic_manifesto_auditor": {
+        "critical": 0,
+        "minor": 4,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "hygiene_release_auditor": {
+        "critical": 0,
+        "minor": 3,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "lean_kernel_auditor": {
+        "critical": 0,
+        "minor": 3,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "pure_math_breaker": {
+        "critical": 0,
+        "minor": 5,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "python_guards_auditor": {
+        "critical": 0,
+        "minor": 10,
+        "moderate": 2,
+        "verdict": "FAIL"
+      }
+    },
+    "R1_fixes_applied": [
+      "m38_power_crypto_quantum_mathpy_q41to50.py: replaced Theorem 11 tautology & hardcoded scaled contraction with real all_false/all_true Burnside counts, odd/mismatched Thorp length checks, _run_bound scaled check ([1,2]/[2,3], k=1, s=36), _UNSET explicit-None rejection, max_coord_2d/3d metadata, Welch len==4 & SOS nonneg check",
+      "power_sweep_dynamic_consumer_scheduler.py: added strict ValueError guards to _quantile_linear, _paired_bootstrap_ci95, and run_phase20_power_sweep(seeds=...) (reject str/bytes/oversized/blank); computed three_way_splits_disjoint dynamically against use_seeds; tightened proxy mode docstrings",
+      "Persisted results/m38_olean_axiom_sweep.json (484 total, 483 clean, 0 user nonempty, 1 unused ZInt.mk.injEq => [propext])",
+      "Refined IQP per-table unnormalized Parseval=16, mathpy #50 V(x)/Nat/cardinality scope notes, Theorem 9 size-1 computational check note, and Phase 20 leading-hypothesis wording across docs; synced new M38 & v0.16.0 SHA-256 hashes"
+    ],
+    "R2": {
+      "epistemic_manifesto_auditor": {
+        "critical": 0,
+        "minor": 2,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "hygiene_release_auditor": {
+        "critical": 0,
+        "minor": 0,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "lean_kernel_auditor": {
+        "carried_from": "R1",
+        "critical": 0,
+        "minor": 3,
+        "moderate": 0,
+        "reason": "zero .lean edits since R1",
+        "verdict": "PASS"
+      },
+      "pure_math_breaker": {
+        "critical": 0,
+        "minor": 6,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "python_guards_auditor": {
+        "critical": 0,
+        "minor": 4,
+        "moderate": 0,
+        "verdict": "PASS"
+      }
+    }
+  },
+  "scheduler_module": "orchestrator/power_sweep_dynamic_consumer_scheduler.py",
+  "schema": "das.phase20_5agent_adversarial_audit.v1",
+  "toolkit_version": "0.16.0"
+}
