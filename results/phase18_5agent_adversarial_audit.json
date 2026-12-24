@@ -1,5 +1,6 @@
 {
   "cycle": 9,
+  "external_human_peer_review": false,
   "final_verdict": "5/5 PASS (0 Critical, 0 Moderate)",
   "five_agent_status": "PASS",
   "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
@@ -100,11 +101,13 @@
       "verdict": "PASS"
     }
   ],
-  "receipt_sha256": "686f4d369095566b25ea931806c855d05b5191949ef4d5d7eab73d8ac3d90bb1",
+  "receipt_sha256": "f234a842edd771c6fd5a9bd2a00d1302074b6552bcc37ae487aadac0e1fefff0",
   "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
   "schema": "das.phase18_5agent_adversarial_audit.v1",
+  "scope_note": "Joint cross-repo Cycle 9 / Phase 18 5-agent audit record covering M36 v0.14.0 (das-mathpy-universal-toolkit) and Phase 18 scheduler/audits (das-self-evolving-orchestrator).",
   "verified_evidence": {
-    "cpu_unittests": "50/50 OK (test_cev_v2_skyline + test_phase12..18)",
+    "cpu_unittests": "51/51 OK (test_cev_v2_skyline + test_phase12..18); 58/58 OK incl. phase11",
+    "cpu_unittests_O_mode": "51/51 OK (test_cev_v2_skyline + test_phase12..18); 58/58 OK incl. phase11",
     "ledger_head_entry_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
     "ledger_lines": 43,
     "phase18_drift_receipt_sha256": "aabaaa253de9a96d24c5f82aa5016983c4f337bfad0067eb137d72b7a187ce8e",
@@ -114,7 +117,16 @@
     "protected_files_untouched": true,
     "pyc_count": 0,
     "scan_repo_hygiene_clean": true,
-    "test_phase18_O_mode": "5/5 OK",
+    "test_phase18_O_mode": "6/6 OK",
     "theta_0_1_equals_lazy_all_44": true
+  },
+  "wave9_pr_review": {
+    "external_human_peer_review": false,
+    "fixes_applied": [
+      "lifetime_pinning_cone_scheduler.py: capped max_chunk_bytes <= 10**9 before _validate_inputs, dropped unused fs at L443, updated docstring (flush_num == 0 or, literally never fires since cur_bytes <= max_chunk_bytes, intra-chunk chain-depth confound & non-exclusive flush counter caveats), added cone_first=False comment.",
+      "tests/test_phase18_cycle9.py: added AST 0-assert check on scheduler and test module, and test_w9_opt_safety_adversarial_dags_and_receipts with real python -B -O subprocess, oversized middle node cf=True/False, tie_seed determinism, exact theta/pin_max_gap boundaries, dup deps, perm parity, crown-chain p=80/L=200, IntSub/NumPy/10**5000 guards, and rebase_delta/5agent receipt checks.",
+      "PHASE18 doc & README synced (flush_num == 0 or, intra-chunk chain-depth confound & non-exclusive counter note, all_md=749 (incl. overview.pdf), updated phase18_5agent SHA)."
+    ],
+    "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review"
   }
 }
