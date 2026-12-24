@@ -4,14 +4,16 @@ Tests the Cycle 8 hypothesis on `10` deterministic shuffled seeds (`phase18_s01.
 4 canonical DAGs (`100n/200n/500n/1000n` at `cap=12000`):
   1. Fine rational `θ ∈ {0/1, 1/10, 3/20, 1/5, 1/4, 3/10, 1/1}` (exact integer cross-multiplication
      `cur_bytes * flush_den > flush_num * max_chunk_bytes`, zero float64 gating).
-  2. **Lifetime-aware chunk pinning** (`pin_max_gap ∈ {2, 5, 10}`): uses the static DAG
+  2. **Lifetime-aware chunk pinning** (`pin_max_gap ∈ {0, 2, 5, 10}`): uses the static DAG
      reverse-Kahn remaining height `height_memo[u]` (already computed in `adaptive_flush`)
      as a proxy for remaining lifetime span. On an unrelated cone switch, flushes the chunk if
      `cur_bytes * flush_den > flush_num * max_chunk_bytes` OR
      `max(cur_max_h, h_pick) - min(cur_min_h, h_pick) > pin_max_gap`.
-     Also evaluates a `pin_1_4_strict_gap` variant with `pin_max_gap = 0` and `pin_4_4_gap{2,5,10}`
-     (pure lifetime pinning without `θ` byte threshold) so pinning vs byte-threshold effects are
-     cleanly separated!
+     Evaluated pinning variants: `pin_1_4_gap{0,2,5,10}` (`θ = 1/4` plus gap guard) and
+     `pin_1_1_gap{0,2,5,10}` (`θ = 1/1`, i.e. the byte threshold almost never fires, so the gap
+     guard dominates), separating pinning from byte-threshold effects.
+  3. `θ = 0/1` flushes on EVERY unrelated cone switch (including zero-byte chunks), exactly
+     matching `lazy_root_cone_skyline_pack` (Phase 17 Wave-8 zero-byte guard preserved).
 `points_weight == 0.0` strictly preserved.
 """
 
@@ -244,7 +246,7 @@ def lifetime_pinning_cone_skyline_pack(
             and sum(1 for d in dep_map[pick] if d in cur_chunk_set) == 0
             and cone_of[pick] not in cur_chunk_cones
         ):
-            trig_theta = cur_bytes * flush_den > flush_num * max_chunk_bytes
+            trig_theta = flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes
             trig_gap = (
                 pin_max_gap is not None
                 and cur_min_h is not None
@@ -386,6 +388,7 @@ def run_phase18_lifetime_pinning_sweep(max_chunk_bytes: int = 12000) -> Dict[str
 
     all_methods = ["lazy", "packed", "lazy_noflush"] + [v[0] for v in variant_specs]
     shuffled_family_stats: Dict[str, Dict[str, Any]] = {}
+    exact_sums: Dict[Any, Any] = {}
     for fam_name, _ in families:
         sub = [c for c in configs if c["family"] == fam_name and c["mode"] == "shuffled_10seed"]
         fam_stats: Dict[str, Any] = {}
@@ -393,6 +396,7 @@ def run_phase18_lifetime_pinning_sweep(max_chunk_bytes: int = 12000) -> Dict[str
             peaks = [c["metrics"][m]["peak_resident_bytes"] for c in sub]
             chunks = [c["metrics"][m]["chunks"] for c in sub]
             cross = [c["metrics"][m]["cross_chunk_node_edges"] for c in sub]
+            exact_sums[(fam_name, m)] = (sum(peaks), sum(chunks), len(sub))
             fam_stats[m] = {
                 "mean_peak": round(sum(peaks) / len(peaks), 1),
                 "min_peak": min(peaks),
@@ -432,22 +436,24 @@ def run_phase18_lifetime_pinning_sweep(max_chunk_bytes: int = 12000) -> Dict[str
             "strictly_beats_lazy_peak_and_chunks_of_40": both_win,
         }
 
-    # Compute Pareto frontier on each shuffled family (minimizing mean_peak and mean_chunks)
+    # Compute Pareto frontier on each shuffled family (minimizing mean_peak and mean_chunks).
+    # Dominance uses EXACT integer sums (equal sample counts per family), never rounded means.
     pareto: Dict[str, List[str]] = {}
     for fam_name, _ in families:
         fs = shuffled_family_stats[fam_name]
+        ex = {m: exact_sums[(fam_name, m)] for m in all_methods}
         front: List[str] = []
         for m in all_methods:
-            pm, cm = fs[m]["mean_peak"], fs[m]["mean_chunks"]
+            pm, cm, _n = ex[m]
             dominated = any(
-                (fs[o]["mean_peak"] <= pm and fs[o]["mean_chunks"] <= cm)
-                and (fs[o]["mean_peak"] < pm or fs[o]["mean_chunks"] < cm)
+                (ex[o][0] <= pm and ex[o][1] <= cm)
+                and (ex[o][0] < pm or ex[o][1] < cm)
                 for o in all_methods
                 if o != m
             )
             if not dominated:
                 front.append(m)
-        pareto[fam_name] = sorted(front, key=lambda m: (fs[m]["mean_peak"], fs[m]["mean_chunks"], m))
+        pareto[fam_name] = sorted(front, key=lambda m: (ex[m][0], ex[m][1], m))
 
     result: Dict[str, Any] = {
         "schema": "das.phase18_lifetime_pinning_sweep.v1",

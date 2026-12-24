@@ -1,22 +1,120 @@
 {
   "cycle": 9,
-  "five_agent_block_reason": "All 5 R1 auditor subagents (and 5 replacement alternates) failed to start: LLM 'Individual quota reached' (resource_exhausted). No R1 verdicts were produced; 5/5 PASS is NOT claimed.",
-  "five_agent_status": "BLOCKED_PENDING",
-  "interim_verification": "mechanical_self_audit_by_author_agent_not_independent",
-  "mechanical_self_audit": {
+  "final_verdict": "5/5 PASS (0 Critical, 0 Moderate)",
+  "five_agent_status": "PASS",
+  "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
+  "key_r1_fixes": [
+    "lifetime_pinning_cone_scheduler.py: fixed zero-byte flush trigger when flush_num == 0 (verified over 400 random DAGs incl. all-zero-byte: 0 mismatches).",
+    "Pareto frontier now computed from exact integer sums (no float rounding); docstring lists pin_1_4_gap{0,2,5,10}, pin_1_1_gap{0,2,5,10}, and theta=0 note.",
+    "tests/test_phase18_cycle9.py: replaced bare asserts with explicit AssertionError; added zero-byte regression tests.",
+    "PHASE18 doc: packed weakly (Pareto) dominates at 100n; complete beat-lazy lists at 200n/500n/1000n; height_memo marked plausible but untested; #32 withdrawal note corrected (three related manuscripts, not #32 CM paper); #36 title completed.",
+    "Regenerated phase18_29repo_drift_check.json with snapshot_utc and snapshot_note; archived phase18_sweep_rebase_delta.json showing only lazy_noflush changed on rebase."
+  ],
+  "non_blocking_r2_minor_notes": [
+    "lifetime_pinning_cone_scheduler.py:443 unused local variable fs; line 13 says 'almost never fires' (literally never fires since cur_bytes <= max_chunk_bytes).",
+    "phase18_sweep_rebase_delta.json old_receipt_sha256 (9eb133bf...) is pre-rebase history not committed in local git objects."
+  ],
+  "phase": 18,
+  "points_weight": 0.0,
+  "r1_agents": [
+    {
+      "agent_id": "10c994b7fa4493230be31f753be2b4e4",
+      "critical": 0,
+      "minor": 5,
+      "moderate": 1,
+      "role": "C9 Lean Kernel Auditor",
+      "verdict": "FAIL"
+    },
+    {
+      "agent_id": "37bf0f0881a1a01fc92218ddb7a881b0",
+      "critical": 0,
+      "minor": 9,
+      "moderate": 3,
+      "role": "C9 Pure Math Breaker",
+      "verdict": "FAIL"
+    },
+    {
+      "agent_id": "5685bf5f522f059d52beeab17cc3d876",
+      "critical": 0,
+      "minor": 4,
+      "moderate": 2,
+      "role": "C9 Python Guards Auditor",
+      "verdict": "FAIL"
+    },
+    {
+      "agent_id": "255c9c421f5e828b6d85847613595c22",
+      "critical": 0,
+      "minor": 8,
+      "moderate": 3,
+      "role": "C9 Epistemic Auditor",
+      "verdict": "FAIL"
+    },
+    {
+      "agent_id": "f1537be9f4f4691d5242b757de949fe3",
+      "critical": 0,
+      "minor": 3,
+      "moderate": 0,
+      "role": "C9 Hygiene Release Auditor",
+      "verdict": "PASS"
+    }
+  ],
+  "r2_agents": [
+    {
+      "agent_id": "2525a52e5c0d765ba6cb80db13774f4c",
+      "critical": 0,
+      "minor": 4,
+      "moderate": 0,
+      "role": "C9 R2 Lean Kernel Auditor",
+      "verdict": "PASS"
+    },
+    {
+      "agent_id": "3778a349823e5ad418fbb65bf0d0d8b9",
+      "critical": 0,
+      "minor": 5,
+      "moderate": 0,
+      "role": "C9 R2 Pure Math Breaker",
+      "verdict": "PASS"
+    },
+    {
+      "agent_id": "f81e2a3385747363c0d8cd04b9219eb7",
+      "critical": 0,
+      "minor": 4,
+      "moderate": 0,
+      "role": "C9 R2 Python Guards Auditor",
+      "verdict": "PASS"
+    },
+    {
+      "agent_id": "4e4f33c764ea75921b43affc38285f78",
+      "critical": 0,
+      "minor": 5,
+      "moderate": 0,
+      "role": "C9 R2 Epistemic Auditor",
+      "verdict": "PASS"
+    },
+    {
+      "agent_id": "80b50a5234d99c854e5e7c7b342972c3",
+      "critical": 0,
+      "minor": 2,
+      "moderate": 0,
+      "role": "C9 R2 Hygiene Release Auditor",
+      "verdict": "PASS"
+    }
+  ],
+  "receipt_sha256": "686f4d369095566b25ea931806c855d05b5191949ef4d5d7eab73d8ac3d90bb1",
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "schema": "das.phase18_5agent_adversarial_audit.v1",
+  "verified_evidence": {
     "cpu_unittests": "50/50 OK (test_cev_v2_skyline + test_phase12..18)",
     "ledger_head_entry_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
     "ledger_lines": 43,
-    "phase18_sweep_regenerated": "d4c90f47fcc46d4e2801a591949c1001f1329eeb6270002e3ce0102aac62dac7 (was 9eb133bf...; only lazy_noflush comparator stats changed: 1000n mean peak 324,823.4 -> 329,804.4 B; all theta/pin/lazy/packed stats, vs_lazy W/T/L and Pareto frontiers unchanged)",
+    "phase18_drift_receipt_sha256": "aabaaa253de9a96d24c5f82aa5016983c4f337bfad0067eb137d72b7a187ce8e",
+    "phase18_q31to40_receipt_sha256": "7fd74f899b652e6c1b95e18944d925f507ee1eaa8041ca08b01b56ab9e01bb42",
+    "phase18_rebase_delta_receipt_sha256": "a91c5933bb56fb62eeea4455e137af58eb0928d76337301e9e202f6f71e0f253",
+    "phase18_sweep_receipt_sha256": "d4c90f47fcc46d4e2801a591949c1001f1329eeb6270002e3ce0102aac62dac7",
     "protected_files_untouched": true,
     "pyc_count": 0,
-    "rebased_onto_origin_main": "02991c9 (PR #8 merged, incl. Wave 7 deferred-root lazy_noflush & Wave 8 phase17 fixes)",
     "scan_repo_hygiene_clean": true,
+    "test_phase18_O_mode": "5/5 OK",
     "theta_0_1_equals_lazy_all_44": true
-  },
-  "phase": 18,
-  "points_weight": 0.0,
-  "receipt_sha256": "e9bcd01f3512e8394525cf8ce16e920a188bd0753ca2fb9f173d6a4e212b15b7",
-  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
-  "schema": "das.phase18_5agent_adversarial_audit.v1"
+  }
 }
