@@ -1,5 +1,6 @@
 {
   "cycle": 10,
+  "external_human_peer_review": false,
   "final_verdict": "5/5 PASS (0 Critical, 0 Moderate)",
   "five_agent_status": "PASS",
   "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
@@ -102,12 +103,13 @@
       "verdict": "PASS"
     }
   ],
-  "receipt_sha256": "e7e57f1f4e2367023c583eaa1b5541d7963deacbde0814ff25d5644dae024061",
+  "receipt_sha256": "401e46bc5d4b17da14632c6107993703e6d77a6653b213fa3529b8bbbf994f4f",
   "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
   "schema": "das.phase19_5agent_adversarial_audit.v1",
+  "scope_note": "Joint cross-repo Cycle 10 / Phase 19 5-agent audit record covering M37 v0.15.0 + High-School Study Guide (das-mathpy-universal-toolkit) and Phase 19 scheduler/audits (das-self-evolving-orchestrator); some key_r1_fixes refer to sibling toolkit files.",
   "verified_evidence": {
-    "cpu_unittests_O_mode": "54/54 OK (test_cev_v2_skyline + test_phase12..19)",
-    "cpu_unittests_normal": "54/54 OK (test_cev_v2_skyline + test_phase12..19)",
+    "cpu_unittests_O_mode": "56/56 OK (test_cev_v2_skyline + test_phase12..19); 63/63 OK incl. phase11",
+    "cpu_unittests_normal": "56/56 OK (test_cev_v2_skyline + test_phase12..19); 63/63 OK incl. phase11",
     "honest_heldout_selector_gate_pass_count": "0/3 (all 3 passed train, all 3 failed disjoint held-out)",
     "ledger_head_entry_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
     "ledger_lines": 43,
@@ -118,5 +120,19 @@
     "pyc_count": 0,
     "scan_repo_hygiene_clean": true,
     "train_seeds_disjoint_from_heldout": true
+  },
+  "wave9_pr_review": {
+    "external_human_peer_review": false,
+    "fixes_applied": [
+      "Merged origin/main (PR #9 Phase 18 fixes) cleanly resolving README.md.",
+      "orchestrator/adaptive_scale_cone_scheduler.py:59 attributed _validate_inputs to orchestrator.lazy_root_cone_scheduler (delegating DAG checks to wavefront_skyline_scheduler._validate_dag); documented metadata-only feature pass and plan[\"method\"] convention.",
+      "tests/test_phase19_cycle10.py: AST 0-assert check on scheduler and test module; added live run_phase19_adaptive_scale_heldout_sweep(12000) parity, len(q41[\"families\"])==10, len(dr[\"repos\"])==29, 43-line ledger head check, phase19_5agent receipt check, and test_w9_opt_safety_adversarial_dags_and_types with real python -B -O subprocess.",
+      "docs/PHASE19_CYCLE10_M37_ADAPTIVE_SCALE_AND_CYCLE11_PLAN.md: replaced (pre-registered in Cycle 10 plan) with locked-before-held-out wording, qualified zero of the 5 evaluated static theta/pin baselines (noting omitted pin_1_4_gap2 -3,663.5 B on held-out 500n), updated phase19_5agent SHA.",
+      "README.md: qualified zero of the 5 evaluated static theta/pin baselines, all_md=749 (incl. overview.pdf), R1->R2 detail, and updated phase19_5agent SHA."
+    ],
+    "non_blocking_notes": [
+      "phase19_mathpy_q41to50_scope_audit.json retains boilerplate lead line on 10/10 excerpts verbatim to preserve frozen receipt 1c935264cfa9dbf8f3f63056b6cd0650673abad968e7a9cc88b5a5c63bfb52ac."
+    ],
+    "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review"
   }
 }

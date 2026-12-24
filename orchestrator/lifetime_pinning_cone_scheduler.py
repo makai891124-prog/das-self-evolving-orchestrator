@@ -3,15 +3,18 @@
 Tests the Cycle 8 hypothesis on `10` deterministic shuffled seeds (`phase18_s01..s10`) plus
 4 canonical DAGs (`100n/200n/500n/1000n` at `cap=12000`):
   1. Fine rational `θ ∈ {0/1, 1/10, 3/20, 1/5, 1/4, 3/10, 1/1}` (exact integer cross-multiplication
-     `cur_bytes * flush_den > flush_num * max_chunk_bytes`, zero float64 gating).
+     `flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes`, zero float64 gating).
   2. **Lifetime-aware chunk pinning** (`pin_max_gap ∈ {0, 2, 5, 10}`): uses the static DAG
      reverse-Kahn remaining height `height_memo[u]` (already computed in `adaptive_flush`)
      as a proxy for remaining lifetime span. On an unrelated cone switch, flushes the chunk if
-     `cur_bytes * flush_den > flush_num * max_chunk_bytes` OR
+     `flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes` OR
      `max(cur_max_h, h_pick) - min(cur_min_h, h_pick) > pin_max_gap`.
      Evaluated pinning variants: `pin_1_4_gap{0,2,5,10}` (`θ = 1/4` plus gap guard) and
-     `pin_1_1_gap{0,2,5,10}` (`θ = 1/1`, i.e. the byte threshold almost never fires, so the gap
-     guard dominates), separating pinning from byte-threshold effects.
+     `pin_1_1_gap{0,2,5,10}` (`θ = 1/1`, i.e. the byte threshold literally never fires (since
+     `cur_bytes <= max_chunk_bytes`), so the gap guard dominates), separating pinning from
+     byte-threshold effects. Note two measurement caveats: (a) `pin_max_gap` also triggers on
+     intra-chunk chain-depth differences (`pin_1_4_gap0 == pin_1_1_gap0`), and (b) `theta_flushes`
+     and `gap_flushes` are non-exclusive (both increment when both triggers fire simultaneously).
   3. `θ = 0/1` flushes on EVERY unrelated cone switch (including zero-byte chunks), exactly
      matching `lazy_root_cone_skyline_pack` (Phase 17 Wave-8 zero-byte guard preserved).
 `points_weight == 0.0` strictly preserved.
@@ -57,6 +60,7 @@ def lifetime_pinning_cone_skyline_pack(
     tie_seed: str | None = None,
 ) -> Dict[str, Any]:
     """Pack DAG lazily with exact rational flush threshold AND optional lifetime-gap pinning guard."""
+    max_chunk_bytes = _req_exact_int(max_chunk_bytes, "max_chunk_bytes", 1, 10**9)
     nodes, dep_map, rdeps_set, node_size = _validate_inputs(deps, sizes, max_chunk_bytes)
     flush_den = _req_exact_int(flush_den, "flush_den", 1, 1000)
     flush_num = _req_exact_int(flush_num, "flush_num", 0, flush_den)
@@ -224,6 +228,7 @@ def lifetime_pinning_cone_skyline_pack(
                 ),
             )
         else:
+            # cone_first=False defers chunk flush until after choosing `pick` (preferring fitting nodes first).
             pick = max(
                 demand_ready,
                 key=lambda u: (
@@ -440,7 +445,6 @@ def run_phase18_lifetime_pinning_sweep(max_chunk_bytes: int = 12000) -> Dict[str
     # Dominance uses EXACT integer sums (equal sample counts per family), never rounded means.
     pareto: Dict[str, List[str]] = {}
     for fam_name, _ in families:
-        fs = shuffled_family_stats[fam_name]
         ex = {m: exact_sums[(fam_name, m)] for m in all_methods}
         front: List[str] = []
         for m in all_methods:

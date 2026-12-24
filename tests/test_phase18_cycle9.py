@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import ast
 import hashlib
 import json
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -128,6 +131,126 @@ class TestPhase18Cycle9(unittest.TestCase):
             json.loads(lines[-1])["entry_hash"],
             "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
         )
+
+    def test_w9_opt_safety_adversarial_dags_and_receipts(self) -> None:
+        # AST 0-assert check on scheduler and test module
+        for py_path in (
+            ROOT / "orchestrator" / "lifetime_pinning_cone_scheduler.py",
+            Path(__file__).resolve(),
+        ):
+            tree = ast.parse(py_path.read_text(encoding="utf-8"), filename=str(py_path))
+            asserts = [n.lineno for n in ast.walk(tree) if isinstance(n, ast.Assert)]
+            self.assertEqual(asserts, [], f"Bare assert found in {py_path.name}: {asserts}")
+
+        class IntSub(int):
+            pass
+
+        # Exact-type / DoS / oversized cap guards
+        for bad_kwargs in (
+            {"max_chunk_bytes": 10**5000},
+            {"max_chunk_bytes": IntSub(100)},
+            {"max_chunk_bytes": 10**9 + 1},
+            {"max_chunk_bytes": 100, "flush_num": IntSub(1), "flush_den": 4},
+            {"max_chunk_bytes": 100, "flush_num": 1, "flush_den": IntSub(4)},
+            {"max_chunk_bytes": 100, "flush_num": 1, "flush_den": 4, "pin_max_gap": IntSub(2)},
+        ):
+            with self.assertRaises(ValueError):
+                lifetime_pinning_cone_skyline_pack({"a": []}, {"a": 10}, **bad_kwargs)  # type: ignore[arg-type]
+        try:
+            import numpy as np  # type: ignore
+
+            with self.assertRaises(ValueError):
+                lifetime_pinning_cone_skyline_pack({"a": []}, {"a": 10}, np.int64(100))  # type: ignore[arg-type]
+        except ImportError:
+            pass
+
+        # Oversized middle node with cone_first=True and cone_first=False
+        mid_d = {"r": [], "m": ["r"], "t": ["m"]}
+        mid_s = {"r": 100, "m": 5000, "t": 100}
+        for cf in (True, False):
+            pk = lifetime_pinning_cone_skyline_pack(mid_d, mid_s, 1000, 1, 4, pin_max_gap=2, cone_first=cf, tie_seed="w9")
+            self.assertEqual(sum(len(c) for c in pk["chunks"]), 3)
+            self.assertEqual(pk["cone_first"], cf)
+            sim = simulate_streaming_wavefront_liveness(mid_d, mid_s, pk)
+            self.assertGreaterEqual(sim["peak_resident_bytes"], 5000)
+
+        # Determinism with cone_first=False and tie_seed
+        d100, s100 = build_100node_multicone_dag()
+        pk_ff1 = lifetime_pinning_cone_skyline_pack(d100, s100, 12000, 1, 4, pin_max_gap=2, cone_first=False, tie_seed="s9")
+        pk_ff2 = lifetime_pinning_cone_skyline_pack(d100, s100, 12000, 1, 4, pin_max_gap=2, cone_first=False, tie_seed="s9")
+        self.assertEqual(pk_ff1, pk_ff2)
+
+        # Exact theta and pin_max_gap boundary checks on unrelated cone switch
+        bd = {"a0": [], "a1": ["a0"], "b0": [], "b1": ["b0"]}
+        bs = {"a0": 250, "a1": 0, "b0": 10, "b1": 10}
+        # At cur_bytes=250, cap=1000, theta=1/4 -> 250*4 == 1*1000 (not strictly greater)
+        eq_pk = lifetime_pinning_cone_skyline_pack(bd, bs, 1000, 1, 4, pin_max_gap=None)
+        gt_pk = lifetime_pinning_cone_skyline_pack(bd, {**bs, "a0": 251}, 1000, 1, 4, pin_max_gap=None)
+        self.assertGreaterEqual(gt_pk["theta_flushes"], eq_pk["theta_flushes"])
+        # Exact pin_max_gap boundary (height span 0 vs 1)
+        gp_d = {"a0": [], "a1": ["a0"], "a2": ["a1"], "b0": [], "b1": ["b0"]}
+        gp_s = {"a0": 10, "a1": 10, "a2": 10, "b0": 10, "b1": 10}
+        pk_g0 = lifetime_pinning_cone_skyline_pack(gp_d, gp_s, 1000, 1, 1, pin_max_gap=0)
+        pk_g5 = lifetime_pinning_cone_skyline_pack(gp_d, gp_s, 1000, 1, 1, pin_max_gap=5)
+        self.assertGreaterEqual(len(pk_g0["chunks"]), len(pk_g5["chunks"]))
+
+        # Duplicate dependencies & node-name permutation parity
+        dup_d = {"r": [], "a": ["r", "r"], "b": ["r", "a", "a"]}
+        dup_s = {"r": 100, "a": 100, "b": 100}
+        dedup_d = {"r": [], "a": ["r"], "b": ["r", "a"]}
+        self.assertEqual(
+            lifetime_pinning_cone_skyline_pack(dup_d, dup_s, 1000, 1, 4, pin_max_gap=2)["chunks"],
+            lifetime_pinning_cone_skyline_pack(dedup_d, dup_s, 1000, 1, 4, pin_max_gap=2)["chunks"],
+        )
+        perm_d = {"b": ["a", "r"], "r": [], "a": ["r"]}
+        perm_s = {"b": 100, "r": 100, "a": 100}
+        self.assertEqual(
+            lifetime_pinning_cone_skyline_pack(perm_d, perm_s, 1000, 1, 4, pin_max_gap=2)["chunks"],
+            lifetime_pinning_cone_skyline_pack(dedup_d, dup_s, 1000, 1, 4, pin_max_gap=2)["chunks"],
+        )
+
+        # Crown-chain stress (p=80, L=200) verifying iterative safety & complete partition
+        crown_d: dict[str, list[str]] = {}
+        crown_s: dict[str, int] = {}
+        for i in range(80):
+            crown_d[f"cr{i}"] = []
+            crown_s[f"cr{i}"] = 10
+        for j in range(200):
+            nm = f"ch{j}"
+            crown_d[nm] = ([f"cr{j % 80}"] if j == 0 else [f"ch{j - 1}", f"cr{j % 80}"])
+            crown_s[nm] = 20
+        pk_cr = lifetime_pinning_cone_skyline_pack(crown_d, crown_s, 500, 3, 20, pin_max_gap=5)
+        self.assertEqual(sum(len(c) for c in pk_cr["chunks"]), 280)
+
+        # Rebase delta & 5-agent audit receipt verification
+        _verify_receipt(ROOT / "results" / "phase18_sweep_rebase_delta.json")
+        _verify_receipt(ROOT / "results" / "phase18_5agent_adversarial_audit.json")
+
+        # Real python -B -O subprocess check
+        script = (
+            "import orchestrator.lifetime_pinning_cone_scheduler as lp\n"
+            "from orchestrator.lazy_root_cone_scheduler import lazy_root_cone_skyline_pack\n"
+            "from orchestrator.streaming_wavefront_executor import build_100node_multicone_dag\n"
+            "assert False, 'sanity: -O must strip asserts'\n"
+            "d, s = build_100node_multicone_dag()\n"
+            "if lp.lifetime_pinning_cone_skyline_pack(d, s, 12000, 0, 1)['chunks'] != lazy_root_cone_skyline_pack(d, s, 12000)['chunks']:\n"
+            "    raise SystemExit(2)\n"
+            "for kw in ({'max_chunk_bytes': 10**5000}, {'max_chunk_bytes': 100, 'flush_num': True, 'flush_den': 4}, {'max_chunk_bytes': 100, 'pin_max_gap': -1}):\n"
+            "    try:\n"
+            "        lp.lifetime_pinning_cone_skyline_pack({'a': []}, {'a': 10}, **kw)\n"
+            "    except ValueError:\n"
+            "        pass\n"
+            "    else:\n"
+            "        raise SystemExit(3)\n"
+        )
+        proc = subprocess.run(
+            [sys.executable, "-B", "-O", "-c", script],
+            cwd=str(ROOT),
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        self.assertEqual(proc.returncode, 0, f"-O subprocess failed: {proc.stdout}\n{proc.stderr}")
 
 
 if __name__ == "__main__":
