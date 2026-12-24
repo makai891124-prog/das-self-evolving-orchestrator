@@ -1,0 +1,125 @@
+{
+  "artifacts": {
+    "phase20_29repo_drift_check_sha256": "8e80986280af1abf98dc2306048d1e3d8fadfe6d0bc6331a60323982fbd4d4c8",
+    "phase20_mathpy_q51to60_scope_audit_sha256": "f8a539ee36bbaa62b9db8d53dfc829a5ba79e3a36d23e62ed099c189c2b6eeb8",
+    "phase20_power_sweep_dynamic_consumer_sha256": "abc9eb7c2a52f2e0d975ef6bb1b96757ec60e54bc7bfaa0228a7b70748c6071b"
+  },
+  "cycle": 11,
+  "external_human_peer_review": false,
+  "final_counts": {
+    "critical": 0,
+    "fail": 0,
+    "moderate": 0,
+    "pass": 5
+  },
+  "final_verdict": "5/5 PASS",
+  "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
+  "phase": 20,
+  "points_weight": 0.0,
+  "receipt_sha256": "1b6647e97f0e2cf9e33c1c3debfd24401040f3721873c2eba8d09466fd359fc8",
+  "review_type": "automated_same_model_5agent_adversarial_review_not_external_human_peer_review",
+  "rounds": {
+    "R1": {
+      "epistemic_manifesto_auditor": {
+        "critical": 0,
+        "minor": 4,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "hygiene_release_auditor": {
+        "critical": 0,
+        "minor": 3,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "lean_kernel_auditor": {
+        "critical": 0,
+        "minor": 3,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "pure_math_breaker": {
+        "critical": 0,
+        "minor": 5,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "python_guards_auditor": {
+        "critical": 0,
+        "minor": 10,
+        "moderate": 2,
+        "verdict": "FAIL"
+      }
+    },
+    "R1_fixes_applied": [
+      "m38_power_crypto_quantum_mathpy_q41to50.py: replaced Theorem 11 tautology & hardcoded scaled contraction with real all_false/all_true Burnside counts, odd/mismatched Thorp length checks, _run_bound scaled check ([1,2]/[2,3], k=1, s=36), _UNSET explicit-None rejection, max_coord_2d/3d metadata, Welch len==4 & SOS nonneg check",
+      "power_sweep_dynamic_consumer_scheduler.py: added strict ValueError guards to _quantile_linear, _paired_bootstrap_ci95, and run_phase20_power_sweep(seeds=...) (reject str/bytes/oversized/blank); computed three_way_splits_disjoint dynamically against use_seeds; tightened proxy mode docstrings",
+      "Persisted results/m38_olean_axiom_sweep.json (484 total, 483 clean, 0 user nonempty, 1 unused ZInt.mk.injEq => [propext])",
+      "Refined IQP per-table unnormalized Parseval=16, mathpy #50 V(x)/Nat/cardinality scope notes, Theorem 9 size-1 computational check note, and Phase 20 leading-hypothesis wording across docs; synced new M38 & v0.16.0 SHA-256 hashes"
+    ],
+    "R2": {
+      "epistemic_manifesto_auditor": {
+        "critical": 0,
+        "minor": 2,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "hygiene_release_auditor": {
+        "critical": 0,
+        "minor": 0,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "lean_kernel_auditor": {
+        "carried_from": "R1",
+        "critical": 0,
+        "minor": 3,
+        "moderate": 0,
+        "reason": "zero .lean edits since R1",
+        "verdict": "PASS"
+      },
+      "pure_math_breaker": {
+        "critical": 0,
+        "minor": 6,
+        "moderate": 0,
+        "verdict": "PASS"
+      },
+      "python_guards_auditor": {
+        "critical": 0,
+        "minor": 4,
+        "moderate": 0,
+        "verdict": "PASS"
+      }
+    }
+  },
+  "scheduler_module": "orchestrator/power_sweep_dynamic_consumer_scheduler.py",
+  "schema": "das.phase20_5agent_adversarial_audit.v1",
+  "scope_note": "Automated same-model 5-agent adversarial review of Phase 20 artifacts and PR #11 merge onto Wave 9 main; not external human peer review. Live power-sweep receipt abc9eb7c... is preserved bit-for-bit.",
+  "toolkit_version": "0.16.0",
+  "verified_evidence": {
+    "ledger_lines": 43,
+    "ledger_tail_entry_hash": "99463478ed1ed588fc29c46d961ef21ee46cf665aa62c414d173d51222f1b1f6",
+    "phase10_to_20_excl_phase11_O_mode": "61/61 OK",
+    "phase10_to_20_excl_phase11_normal": "61/61 OK",
+    "phase10_to_20_incl_phase11_O_mode": "68/68 OK",
+    "phase10_to_20_incl_phase11_normal": "68/68 OK",
+    "power_sweep_live_repro_sha256": "abc9eb7c2a52f2e0d975ef6bb1b96757ec60e54bc7bfaa0228a7b70748c6071b"
+  },
+  "wave10_pr_review": {
+    "base_retargeted_to": "main (908bdba9f6377003eced8ddf9fd59107e340514d)",
+    "scheduler_fixes_receipt_preserving": [
+      "M1: gated evict_saved_flushes increment inside would_flush (0 false saves at theta=1/1)",
+      "M2: honored cone_first=False in dyn_consumer_t1_4 fallback branch",
+      "M3: added _paired_bootstrap_ci95_exact sorting exact integer totals; gated prereg_gate on exact hi_total < 0 to avoid rounded -0.0 false negatives",
+      "OverflowError/DoS/sortedness: capped _quantile_linear & _paired_bootstrap_ci95 len<=10000 and elem in [-10**18,10**18], required non-decreasing order, single division by den",
+      "L3: required non-empty trimmed tie_seed (len<=256) and updated dyn_consumer_disjoint docstring"
+    ],
+    "statistical_and_doc_caveats": [
+      "Matched static theta_1_4 (+6,161.2 B) beats all three non-nested theta=1/4 dynamic proxies overall; dyn_consumer_t1_4 has 75/2/123 (37.9% non-tie vs pin_1_1_gap2 37.0%, sign-test p=7.95e-4 favoring lazy, +259.5 cross-edges on 1000n)",
+      "Bootstrap floor hi_idx=9749 vs 9750 shifts CI upper by 0.19-2.41 B across policies without altering 0/9 FAIL verdict",
+      "Overall raw-byte pooling is unstratified across DAG scales (50 configs each); 0/9 FAIL holds under stratified, seed-clustered, and binomial sign tests",
+      "phase20_29repo_drift_check.json snapshot_utc=2026-12-24T07:51:13Z was captured mid-Wave-9 prior to PR #11 merge",
+      "phase20_mathpy_q51to60_scope_audit.json scope_excerpts refreshed from real ## Scope paragraphs (LF doc_sha256 verified, <=240 chars)"
+    ]
+  }
+}
