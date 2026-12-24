@@ -1,0 +1,426 @@
+{
+  "contents_all_md_pdf_links": 749,
+  "contents_preprints_pdf_count": 748,
+  "cycle": 9,
+  "families": [
+    {
+      "base_toolkit_mapping": [
+        "M09",
+        "M14"
+      ],
+      "doc": "lean/docs/020.md",
+      "doc_bytes": 1048,
+      "doc_lines": 15,
+      "doc_sha256": "c8a12f6f4c351e1c5b9ab413acc7bb20afdbf3ba5ceaa354e2edc47dc6ac3bc7",
+      "family_id": "020",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/manuscript.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 31,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The formalized result proves positive-density power-free values for every integer polynomial $f$ irreducible over $\\mathbb Q$ of degree $d\\ge4$. Put $k=d-2$ and assume no prime $k$th power divides every value of $f$. Then the number of\u2026"
+      ],
+      "title_line": "Squarefree quartics and power-free polynomial values",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M09",
+        "M10",
+        "M11"
+      ],
+      "doc": "lean/docs/032.md",
+      "doc_bytes": 1808,
+      "doc_lines": 21,
+      "doc_sha256": "14165b08face95c3497cb67370cc01705bd887ef87c53c1a692e0463b2e171e2",
+      "family_id": "032",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 32,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The formalization proves that every rational Hodge class on a complex CM abelian variety is algebraic. For a smooth integral projective group scheme $X$ over $\\mathbb C$ with the stated complex-multiplication data and every $p\\ge0$, each\u2026",
+        "The complex-multiplication hypothesis is expressed on geometric rational $H^1$: it is a finite direct sum of rank-one vector spaces over CM number fields, and their diagonal action preserves the holomorphic Hodge filtration under the\u2026"
+      ],
+      "title_line": "The rational Hodge conjecture for CM abelian varieties",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M01"
+      ],
+      "doc": "lean/docs/137.md",
+      "doc_bytes": 1317,
+      "doc_lines": 17,
+      "doc_sha256": "f42fe0a6e7e9ce242c5402f1fa24d5e0715d85658c62291c70a2cde5aaa4bac0",
+      "family_id": "137",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026/article.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 33,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The formalization gives two-fifths-power space simulation of a fixed deterministic machine with one writable tape and finitely many read-only input heads. Heads move at most one cell per step, initial contents are independent of the time\u2026",
+        "A second simulator needs no time cap: on an input that halts at time $t$, it returns the halted outcome using $O((t+2)^{2/5}(\\log(t+2))^C)$ space. Simulation time is unrestricted. General multitape simulation, hierarchy consequences, and\u2026"
+      ],
+      "title_line": "One-tape time simulation in two-fifths-power space",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M02"
+      ],
+      "doc": "lean/docs/173.md",
+      "doc_bytes": 920,
+      "doc_lines": 15,
+      "doc_sha256": "c377bf61fe64db99f7edf87402ff402bed8c57ffed0a1663ee610e62a276e5a3",
+      "family_id": "173",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/A-proof-of-Seymours-second-neighborhood-conjecture-September-23-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 34,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "Seymour's second-neighborhood conjecture asserts that every nonempty finite oriented graph has a vertex with at least as many second out-neighbors as first out-neighbors. The formalized result proves this assertion, where the second\u2026"
+      ],
+      "title_line": "Seymour\u2019s second-neighborhood conjecture",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M05"
+      ],
+      "doc": "lean/docs/323.md",
+      "doc_bytes": 1144,
+      "doc_lines": 17,
+      "doc_sha256": "25cc6d32d52d42acd9c8e1aa6e4817abfedfee737f839695d682a2c1778eb4e9",
+      "family_id": "323",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/Relative-independence-of-the-separable-quotient-problem-September-23-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 35,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The separable quotient problem asks whether every infinite-dimensional Banach space has an infinite-dimensional separable quotient. The linked formalization proves the negative direction under the continuum hypothesis: over both the real\u2026",
+        "This is the conditional counterexample direction. The positive consistency direction and the paper's full relative-independence conclusions are outside the selected statement."
+      ],
+      "title_line": "Independence of the separable quotient problem",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M02",
+        "M04",
+        "M09",
+        "M11"
+      ],
+      "doc": "lean/docs/353.md",
+      "doc_bytes": 1197,
+      "doc_lines": 17,
+      "doc_sha256": "0296c67be6ab5fdc8f75ab2aa20812817ecd44258d36d8a96d1ae2d2bb3f7ae5",
+      "family_id": "353",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/main.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 36,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The formalization proves the Euclidean-complete affine Bernstein theorem for graph dimensions $3\\le n\\le9$. If a smooth function on a nonempty open convex domain has positive-definite Hessian, satisfies the affine maximal equation, and\u2026",
+        "The paper's extension to immersed hypersurfaces without an initial graph assumption is outside this selected statement."
+      ],
+      "title_line": "Affine Bernstein rigidity through dimension nine and a smooth dimension-ten counterexample",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M16"
+      ],
+      "doc": "lean/docs/367.md",
+      "doc_bytes": 1081,
+      "doc_lines": 17,
+      "doc_sha256": "ad770d8f4449129cb95ad6c1b0b248e033f85e97cbcdcc20c25842a14e40d4fb",
+      "family_id": "367",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 37,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The paper identifies seven as the critical dimension for nonflat one-homogeneous global minimizers of the one-phase Bernoulli problem. The linked formalization proves the existence side: in dimension seven there is a nonzero\u2026",
+        "The flatness classification in dimensions at most six and the resulting regularity and singular-set bounds are outside this selected statement."
+      ],
+      "title_line": "The critical dimension for the one-phase Bernoulli problem",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M01",
+        "M11",
+        "M16"
+      ],
+      "doc": "lean/docs/372.md",
+      "doc_bytes": 1004,
+      "doc_lines": 15,
+      "doc_sha256": "5c6a8e21366181a580d561cfdc50d32306ac2f428ea487084db21bc5d603e3d6",
+      "family_id": "372",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026/article.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 38,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The formalization proves global uniqueness in the three-dimensional static isotropic elasticity inverse problem. On a bounded connected smooth domain, let two pairs of smooth real Lam\u00e9 moduli satisfy $\\mu>0$ and $3\\lambda+2\\mu>0$ on the\u2026"
+      ],
+      "title_line": "Global uniqueness in smooth isotropic elasticity",
+      "unique_pdf_count": 1
+    },
+    {
+      "base_toolkit_mapping": [
+        "M11",
+        "M14"
+      ],
+      "doc": "lean/docs/003.md",
+      "doc_bytes": 1911,
+      "doc_lines": 25,
+      "doc_sha256": "41e52ed718260e6feb1db218f8e97287e703cb63c6f16e6c36f5563e6e2395ce",
+      "family_id": "003",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 2
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf"
+        },
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 39,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The quasi-Riemann hypothesis asks for a fixed zero-free half-plane $\\Re s>\\theta$ with $\\theta<1$. The formalization gives $\\theta=7/8$ for the Riemann zeta function and every Dirichlet $L$-function, uniformly over all positive moduli and\u2026",
+        "The principal-character poles at $s=1$ are excluded in the Dirichlet and Hecke statements. The paper's later applications are not included."
+      ],
+      "title_line": "The quasi-Riemann hypothesis",
+      "unique_pdf_count": 2
+    },
+    {
+      "base_toolkit_mapping": [
+        "M05",
+        "M09",
+        "M11"
+      ],
+      "doc": "lean/docs/049.md",
+      "doc_bytes": 2200,
+      "doc_lines": 22,
+      "doc_sha256": "8435f8f960425976c5f2060bb9a528216c3ed3c8e67c4f3b3944270d95661861",
+      "family_id": "049",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 2
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/A-stable-coordinate-that-is-not-a-coordinate-in-four-variables-October-5-2026/stable-coordinate-four-variables.pdf"
+        },
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/An-explicit-noncoordinate-polynomial-with-affine-three-space-zero-fibre-September-24-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 40,
+      "queued_for": [
+        "M37 (Cycle 10 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The stable coordinate conjecture predicts that a polynomial that becomes a coordinate after adjoining variables was already a coordinate. The formalization gives an explicit degree-five polynomial in four complex variables that becomes a\u2026",
+        "The Abhyankar\u2013Sathaye conjecture predicts that a polynomial defining an affine-space quotient must be an ambient coordinate. For every $n\\ge4$, the formalized counterexample gives $F\\in\\mathbb C[x_1,\\ldots,x_n]$ with quotient $\\mathbb\u2026"
+      ],
+      "title_line": "A stable-coordinate counterexample in four variables",
+      "unique_pdf_count": 2
+    }
+  ],
+  "family_count": 10,
+  "mathpy_commit": "eeea77e048669beec288e19728f15686a17872ba",
+  "mathpy_repo": "makai891124-prog/mathpy",
+  "matrix_counts": {
+    "--": 0,
+    "-C": 4,
+    "Y-": 0,
+    "YC": 8
+  },
+  "overview_pdf_diff": [
+    "overview.pdf"
+  ],
+  "phase": 18,
+  "points_weight": 0.0,
+  "queue_slice": "31-40 (next 10 non-top30 sorted by comparator, scope-qualifier, pdf_count, family_id)",
+  "receipt_sha256": "7fd74f899b652e6c1b95e18944d925f507ee1eaa8041ca08b01b56ab9e01bb42",
+  "schema": "das.phase18_mathpy_q31to40_scope_audit.v1",
+  "unique_pdf_count": 12,
+  "yaml_pdf_count": 199
+}

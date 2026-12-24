@@ -1,0 +1,88 @@
+{
+  "changed_family_method_entries": {
+    "1000node_16cone": {
+      "lazy_noflush": {
+        "new": {
+          "max_peak": 381530,
+          "mean_chunks": 136.7,
+          "mean_cross": 1029.8,
+          "mean_peak": 329804.4,
+          "min_peak": 295668
+        },
+        "old": {
+          "max_peak": 356869,
+          "mean_chunks": 136.7,
+          "mean_cross": 1038.1,
+          "mean_peak": 324823.4,
+          "min_peak": 283162
+        }
+      }
+    },
+    "100node_5cone": {
+      "lazy_noflush": {
+        "new": {
+          "max_peak": 90625,
+          "mean_chunks": 15.0,
+          "mean_cross": 114.0,
+          "mean_peak": 82681.6,
+          "min_peak": 67539
+        },
+        "old": {
+          "max_peak": 91079,
+          "mean_chunks": 15.0,
+          "mean_cross": 111.1,
+          "mean_peak": 86525.1,
+          "min_peak": 77768
+        }
+      }
+    },
+    "200node_8cone": {
+      "lazy_noflush": {
+        "new": {
+          "max_peak": 147382,
+          "mean_chunks": 30.7,
+          "mean_cross": 224.1,
+          "mean_peak": 138670.1,
+          "min_peak": 115736
+        },
+        "old": {
+          "max_peak": 159049,
+          "mean_chunks": 30.7,
+          "mean_cross": 223.9,
+          "mean_peak": 143831.2,
+          "min_peak": 126210
+        }
+      }
+    },
+    "500node_12cone": {
+      "lazy_noflush": {
+        "new": {
+          "max_peak": 271532,
+          "mean_chunks": 68.1,
+          "mean_cross": 559.1,
+          "mean_peak": 252585.3,
+          "min_peak": 228367
+        },
+        "old": {
+          "max_peak": 264319,
+          "mean_chunks": 68.0,
+          "mean_cross": 550.8,
+          "mean_peak": 248179.6,
+          "min_peak": 227490
+        }
+      }
+    }
+  },
+  "cycle": 9,
+  "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
+  "new_receipt_sha256": "d4c90f47fcc46d4e2801a591949c1001f1329eeb6270002e3ce0102aac62dac7",
+  "old_receipt_sha256": "9eb133bf7092524d7110824367c7e5b18dd597b5bbc9549d751f2973a1776553",
+  "pareto_frontier_shuffled_identical": true,
+  "phase": 18,
+  "points_weight": 0.0,
+  "reason": "Rebase onto origin/main 02991c9 (Wave 7 deferred-root lazy_noflush comparator change).",
+  "receipt_sha256": "a91c5933bb56fb62eeea4455e137af58eb0928d76337301e9e202f6f71e0f253",
+  "schema": "das.phase18_sweep_rebase_delta.v1",
+  "unchanged_family_method_entries": 68,
+  "vs_lazy_shuffled_40_identical": true
+}
