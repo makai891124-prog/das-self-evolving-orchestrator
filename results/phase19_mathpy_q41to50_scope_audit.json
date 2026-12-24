@@ -1,0 +1,389 @@
+{
+  "contents_all_md_pdf_links": 749,
+  "contents_preprints_pdf_count": 748,
+  "cycle": 10,
+  "families": [
+    {
+      "doc": "lean/docs/383.md",
+      "doc_bytes": 5211,
+      "doc_lines": 36,
+      "doc_sha256": "efd54b3d954716cce5e3d9d98b8c755f35125f9f3f8de86f54cc1289140f31ea",
+      "family_id": "383",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": true,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 3
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+        },
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 41,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "For every real $\\varepsilon>0$, Lean gives an explicit bound $c\\le K_\\varepsilon\\mathrm{rad}(abc)^{1+\\varepsilon}$ for coprime positive integers with $a+b=c$. The least possible $K_\\varepsilon$ is attained below an explicit cutoff. For r\u2026"
+      ],
+      "title_line": "Diophantine problems",
+      "unique_pdf_count": 3
+    },
+    {
+      "doc": "lean/docs/005.md",
+      "doc_bytes": 600,
+      "doc_lines": 15,
+      "doc_sha256": "37dc6d183e395184ebfb3bf0f570603ab06e6640e7bda9cac9fa02736089f764",
+      "family_id": "005",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 42,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The formalization proves that Catalan's constant $G=\\sum_{j=0}^{\\infty}(-1)^j/(2j+1)^2$ is irrational. This is the mathematical assertion in the paper's title."
+      ],
+      "title_line": "Irrationality of Catalan\u2019s constant",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/007.md",
+      "doc_bytes": 1331,
+      "doc_lines": 18,
+      "doc_sha256": "0ad2938aa412b0521890c05327e30567c815e781a9381b8c5ede9bf0553d3397",
+      "family_id": "007",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 43,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The formalization proves ordinary two-point cancellation for multiplicative functions. For the Liouville function on every fixed pair of nonproportional affine forms, the correlation sum up to $X$ is $O(X/(\\log X)^c)$ for an absolute $c>\u2026"
+      ],
+      "title_line": "Ordinary two-point correlations and the corrected Elliott conjecture",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/008.md",
+      "doc_bytes": 953,
+      "doc_lines": 17,
+      "doc_sha256": "45829bd7e8ea32a33fe881d5168307b2cd03dd50f4a5b34f0659f1211a6622e0",
+      "family_id": "008",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 44,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The Deligne\u2013Drinfeld conjecture predicts that the rational Grothendieck\u2013Teichm\u00fcller Lie algebra is freely generated by one element in each odd weight $3,5,7,\\ldots$. The formalization establishes this for the rational solution space of a\u2026"
+      ],
+      "title_line": "The Deligne\u2013Drinfeld conjecture",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/012.md",
+      "doc_bytes": 933,
+      "doc_lines": 17,
+      "doc_sha256": "8d35d76e45f9ce263f96f9b8f5560330ca73f3eba93a08d7c6060dfed1758bcb",
+      "family_id": "012",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 45,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "Let $P^+(n)$ be the largest prime factor of $n$. The formalization proves the joint Dickman law in ordinary natural density: for every $0<a,b<1$, the density of integers satisfying $P^+(n)\\le n^a$ and $P^+(n+1)\\le n^b$ tends to $\\rho(1/a\u2026"
+      ],
+      "title_line": "Independent largest prime factors of consecutive integers",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/013.md",
+      "doc_bytes": 1071,
+      "doc_lines": 16,
+      "doc_sha256": "989f16a964977adea6adc59698fa9db64b32bb1f6ace870314370cd16847f5a1",
+      "family_id": "013",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 46,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The formalization proves Ostmann's inverse Goldbach conjecture. For any two sets $A,B$ of nonnegative integers, each containing at least two elements, the symmetric difference between their sumset $A+B$ and the set of primes is infinite.\u2026"
+      ],
+      "title_line": "Ostmann\u2019s inverse Goldbach conjecture",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/015.md",
+      "doc_bytes": 1014,
+      "doc_lines": 15,
+      "doc_sha256": "2eb9097c27c5ff8603aab35c72e7dd5830e45f2d3b4ff7af224c55aabc3615a0",
+      "family_id": "015",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type-September-24-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 47,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "The formalization proves equidistribution of volume-weighted torus packets for totally real number fields of every fixed prime degree at least five. For any sequence of full lattices whose multiplier-order discriminants tend to infinity,\u2026"
+      ],
+      "title_line": "Torus-packet equidistribution in prime, quartic, and sextic degrees",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/021.md",
+      "doc_bytes": 1051,
+      "doc_lines": 16,
+      "doc_sha256": "506a0d11753aa56926eb456406fcf975c17c0e604c3248c2500485825860f7a6",
+      "family_id": "021",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 0,
+        "Y-": 0,
+        "YC": 1
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": true,
+          "matrix_code": "YC",
+          "path": "preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 48,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "Let $h(k)$ be the least interval length that guarantees an integer coprime to any prescribed positive modulus with at most $k$ distinct prime factors. The formalization proves the paper's strengthened Jacobsthal bound $h(k)\\le Ck^2/(\\log\u2026"
+      ],
+      "title_line": "A quadratic bound for Jacobsthal\u2019s function",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/023.md",
+      "doc_bytes": 1020,
+      "doc_lines": 15,
+      "doc_sha256": "48a67baa24c21e0e5992470280925a9205c8776fd2d621732ba44aa9d34554be",
+      "family_id": "023",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/paper.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 49,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "Patterson's first-moment conjecture concerns the average of normalized cubic Gauss sums over primary Eisenstein primes. The formalization proves the sharp-cutoff asymptotic with main term $\\frac65c_*X^{5/6}/\\log X$, where $c_*=(2\\pi)^{2/\u2026"
+      ],
+      "title_line": "Patterson's first moment for cubic Gauss sums",
+      "unique_pdf_count": 1
+    },
+    {
+      "doc": "lean/docs/024.md",
+      "doc_bytes": 1415,
+      "doc_lines": 18,
+      "doc_sha256": "13056416c388c8fac013d201ead954e5bcd521f542220b989d569b64eadbdd40",
+      "family_id": "024",
+      "formalized_in": [],
+      "has_comparator_links": true,
+      "has_scope_qualifier": false,
+      "matrix_counts": {
+        "--": 0,
+        "-C": 1,
+        "Y-": 0,
+        "YC": 0
+      },
+      "pdfs": [
+        {
+          "in_contents": true,
+          "in_yaml": false,
+          "matrix_code": "-C",
+          "path": "preprints/An-asymptotic-formula-for-the-number-of-totients-September-25-2026/An-asymptotic-formula-for-the-number-of-totients-September-25-2026.pdf"
+        }
+      ],
+      "points_weight": 0.0,
+      "queue_rank": 50,
+      "queued_for": [
+        "M38 (Cycle 11 candidate \u2014 subject to scope review)"
+      ],
+      "scope_excerpts": [
+        "The following describes the scope of the Lean formalization related to the following accompanying paper(s):",
+        "Let $V(x)$ count the distinct values of Euler's totient function up to $x$. The formalization constructs the paper's explicit positive main term from finite arithmetic approximants and proves that their ratio tends to one. In particular,\u2026"
+      ],
+      "title_line": "An asymptotic formula for the number of totients",
+      "unique_pdf_count": 1
+    }
+  ],
+  "family_count": 10,
+  "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
+  "mathpy_commit": "eeea77e048669beec288e19728f15686a17872ba",
+  "mathpy_repo": "makai891124-prog/mathpy",
+  "matrix_counts": {
+    "--": 0,
+    "-C": 7,
+    "Y-": 0,
+    "YC": 5
+  },
+  "overview_pdf_diff": [
+    "overview.pdf"
+  ],
+  "phase": 19,
+  "points_weight": 0.0,
+  "queue_slice": "41-50 (next 10 non-top40 sorted by comparator, scope-qualifier, pdf_count, family_id)",
+  "receipt_sha256": "1c935264cfa9dbf8f3f63056b6cd0650673abad968e7a9cc88b5a5c63bfb52ac",
+  "schema": "das.phase19_mathpy_q41to50_scope_audit.v1",
+  "unique_pdf_count": 12,
+  "yaml_pdf_count": 199
+}

@@ -1,0 +1,3827 @@
+{
+  "cycle": 10,
+  "hash_convention": "sha256(json.dumps(payload_without_receipt_sha256, sort_keys=True))",
+  "heldout_evaluation": {
+    "config_count": 44,
+    "configs": [
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 21,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 65827
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 107,
+            "peak_resident_bytes": 78546
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79694
+          },
+          "pin_1_1_gap2": {
+            "chunks": 17,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 78503
+          },
+          "pin_1_4_gap0": {
+            "chunks": 21,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 65827
+          },
+          "pin_1_4_gap5": {
+            "chunks": 18,
+            "cross_chunk_node_edges": 89,
+            "peak_resident_bytes": 81055
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 100762
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 100762
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 100762
+          },
+          "theta_1_10": {
+            "chunks": 21,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 65827
+          },
+          "theta_3_20": {
+            "chunks": 19,
+            "cross_chunk_node_edges": 88,
+            "peak_resident_bytes": 81055
+          }
+        },
+        "mode": "canonical",
+        "seed": null
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 131,
+            "peak_resident_bytes": 80423
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 88030
+          },
+          "pin_1_1_gap2": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "pin_1_4_gap0": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "pin_1_4_gap5": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "theta_1_10": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79626
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s11"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 86538
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 134,
+            "peak_resident_bytes": 81645
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 100,
+            "peak_resident_bytes": 101165
+          },
+          "pin_1_1_gap2": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 86538
+          },
+          "pin_1_4_gap0": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 86538
+          },
+          "pin_1_4_gap5": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 86538
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 89744
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 89744
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 89744
+          },
+          "theta_1_10": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 86538
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 90,
+            "peak_resident_bytes": 86538
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s12"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 110,
+            "peak_resident_bytes": 67725
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 99,
+            "peak_resident_bytes": 67010
+          },
+          "pin_1_1_gap2": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "pin_1_4_gap0": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "pin_1_4_gap5": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "theta_1_10": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77496
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s13"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 80508
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 116,
+            "peak_resident_bytes": 89643
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 79327
+          },
+          "pin_1_1_gap2": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 80508
+          },
+          "pin_1_4_gap0": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 80508
+          },
+          "pin_1_4_gap5": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 80508
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 91357
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 91357
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 91357
+          },
+          "theta_1_10": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 80508
+          },
+          "theta_3_20": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 80508
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s14"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 110,
+            "peak_resident_bytes": 80046
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 100,
+            "peak_resident_bytes": 88147
+          },
+          "pin_1_1_gap2": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "pin_1_4_gap0": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "pin_1_4_gap5": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "theta_1_10": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80046
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s15"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 17,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 79671
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 131,
+            "peak_resident_bytes": 80423
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 88030
+          },
+          "pin_1_1_gap2": {
+            "chunks": 17,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 79671
+          },
+          "pin_1_4_gap0": {
+            "chunks": 17,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 79671
+          },
+          "pin_1_4_gap5": {
+            "chunks": 17,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 79671
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80265
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80265
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 97,
+            "peak_resident_bytes": 80265
+          },
+          "theta_1_10": {
+            "chunks": 17,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 79671
+          },
+          "theta_3_20": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 79209
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s16"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77040
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 113,
+            "peak_resident_bytes": 80159
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 87891
+          },
+          "pin_1_1_gap2": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77040
+          },
+          "pin_1_4_gap0": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77040
+          },
+          "pin_1_4_gap5": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77040
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 78967
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 78967
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 78967
+          },
+          "theta_1_10": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77040
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 91,
+            "peak_resident_bytes": 77040
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s17"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 88594
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 108,
+            "peak_resident_bytes": 90307
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 96,
+            "peak_resident_bytes": 98854
+          },
+          "pin_1_1_gap2": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 88594
+          },
+          "pin_1_4_gap0": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 88594
+          },
+          "pin_1_4_gap5": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 88594
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 89489
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 89489
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 93,
+            "peak_resident_bytes": 89489
+          },
+          "theta_1_10": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 88594
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 88594
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s18"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 86220
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 110,
+            "peak_resident_bytes": 90449
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 98,
+            "peak_resident_bytes": 98973
+          },
+          "pin_1_1_gap2": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 86220
+          },
+          "pin_1_4_gap0": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 86220
+          },
+          "pin_1_4_gap5": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 86220
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 100794
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 100794
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 95,
+            "peak_resident_bytes": 100794
+          },
+          "theta_1_10": {
+            "chunks": 16,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 86220
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 94,
+            "peak_resident_bytes": 87668
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s19"
+      },
+      {
+        "family": "100node_5cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "lazy_noflush": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 99,
+            "peak_resident_bytes": 90592
+          },
+          "packed": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 92,
+            "peak_resident_bytes": 98188
+          },
+          "pin_1_1_gap2": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "pin_1_4_gap0": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "pin_1_4_gap5": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "sel_fitted_4tier": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "sel_mono_joint": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "sel_mono_theta": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "theta_1_10": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          },
+          "theta_3_20": {
+            "chunks": 15,
+            "cross_chunk_node_edges": 86,
+            "peak_resident_bytes": 99757
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s20"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 41,
+            "cross_chunk_node_edges": 178,
+            "peak_resident_bytes": 141364
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 220,
+            "peak_resident_bytes": 123099
+          },
+          "packed": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 213,
+            "peak_resident_bytes": 138673
+          },
+          "pin_1_1_gap2": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 145579
+          },
+          "pin_1_4_gap0": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 177,
+            "peak_resident_bytes": 149563
+          },
+          "pin_1_4_gap5": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 143457
+          },
+          "sel_fitted_4tier": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 145579
+          },
+          "sel_mono_joint": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 145579
+          },
+          "sel_mono_theta": {
+            "chunks": 41,
+            "cross_chunk_node_edges": 178,
+            "peak_resident_bytes": 141364
+          },
+          "theta_1_10": {
+            "chunks": 41,
+            "cross_chunk_node_edges": 178,
+            "peak_resident_bytes": 141364
+          },
+          "theta_3_20": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 177,
+            "peak_resident_bytes": 149563
+          }
+        },
+        "mode": "canonical",
+        "seed": null
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 234,
+            "peak_resident_bytes": 146234
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 210,
+            "peak_resident_bytes": 133835
+          },
+          "pin_1_1_gap2": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "pin_1_4_gap0": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "pin_1_4_gap5": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "sel_fitted_4tier": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "sel_mono_joint": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "sel_mono_theta": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "theta_1_10": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 198,
+            "peak_resident_bytes": 124739
+          },
+          "theta_3_20": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 123303
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s11"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 40,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 140357
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 237,
+            "peak_resident_bytes": 136189
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 203,
+            "peak_resident_bytes": 147669
+          },
+          "pin_1_1_gap2": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 191,
+            "peak_resident_bytes": 141648
+          },
+          "pin_1_4_gap0": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 143134
+          },
+          "pin_1_4_gap5": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 191,
+            "peak_resident_bytes": 141648
+          },
+          "sel_fitted_4tier": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 191,
+            "peak_resident_bytes": 141648
+          },
+          "sel_mono_joint": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 191,
+            "peak_resident_bytes": 141648
+          },
+          "sel_mono_theta": {
+            "chunks": 40,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 140357
+          },
+          "theta_1_10": {
+            "chunks": 40,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 140357
+          },
+          "theta_3_20": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 192,
+            "peak_resident_bytes": 134250
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s12"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 199,
+            "peak_resident_bytes": 121195
+          },
+          "lazy_noflush": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 215,
+            "peak_resident_bytes": 125410
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 206,
+            "peak_resident_bytes": 147659
+          },
+          "pin_1_1_gap2": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 123310
+          },
+          "pin_1_4_gap0": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 199,
+            "peak_resident_bytes": 121195
+          },
+          "pin_1_4_gap5": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 123310
+          },
+          "sel_fitted_4tier": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 123310
+          },
+          "sel_mono_joint": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 123310
+          },
+          "sel_mono_theta": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 123310
+          },
+          "theta_1_10": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 123310
+          },
+          "theta_3_20": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 196,
+            "peak_resident_bytes": 125103
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s13"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 206,
+            "peak_resident_bytes": 113334
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 191,
+            "peak_resident_bytes": 100746
+          },
+          "pin_1_1_gap2": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "pin_1_4_gap0": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "pin_1_4_gap5": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 189,
+            "peak_resident_bytes": 122610
+          },
+          "sel_fitted_4tier": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "sel_mono_joint": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "sel_mono_theta": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "theta_1_10": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 122610
+          },
+          "theta_3_20": {
+            "chunks": 32,
+            "cross_chunk_node_edges": 186,
+            "peak_resident_bytes": 132164
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s14"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 218,
+            "peak_resident_bytes": 114496
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 210,
+            "peak_resident_bytes": 111516
+          },
+          "pin_1_1_gap2": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "pin_1_4_gap0": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "pin_1_4_gap5": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "sel_fitted_4tier": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "sel_mono_joint": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "sel_mono_theta": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "theta_1_10": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 107127
+          },
+          "theta_3_20": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 184,
+            "peak_resident_bytes": 109376
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s15"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 106725
+          },
+          "lazy_noflush": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 215,
+            "peak_resident_bytes": 126732
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 200,
+            "peak_resident_bytes": 136395
+          },
+          "pin_1_1_gap2": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 107373
+          },
+          "pin_1_4_gap0": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 106725
+          },
+          "pin_1_4_gap5": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 107373
+          },
+          "sel_fitted_4tier": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 107373
+          },
+          "sel_mono_joint": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 107373
+          },
+          "sel_mono_theta": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 106725
+          },
+          "theta_1_10": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 106725
+          },
+          "theta_3_20": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 107373
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s16"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 182,
+            "peak_resident_bytes": 106962
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 213,
+            "peak_resident_bytes": 142990
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 186,
+            "peak_resident_bytes": 131241
+          },
+          "pin_1_1_gap2": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 115941
+          },
+          "pin_1_4_gap0": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 182,
+            "peak_resident_bytes": 112623
+          },
+          "pin_1_4_gap5": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 186,
+            "peak_resident_bytes": 103693
+          },
+          "sel_fitted_4tier": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 115941
+          },
+          "sel_mono_joint": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 183,
+            "peak_resident_bytes": 115941
+          },
+          "sel_mono_theta": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 182,
+            "peak_resident_bytes": 106962
+          },
+          "theta_1_10": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 182,
+            "peak_resident_bytes": 106962
+          },
+          "theta_3_20": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 186,
+            "peak_resident_bytes": 98032
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s17"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "lazy_noflush": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 220,
+            "peak_resident_bytes": 134410
+          },
+          "packed": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 199,
+            "peak_resident_bytes": 146137
+          },
+          "pin_1_1_gap2": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "pin_1_4_gap0": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "pin_1_4_gap5": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "sel_fitted_4tier": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "sel_mono_joint": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "sel_mono_theta": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "theta_1_10": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          },
+          "theta_3_20": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 202,
+            "peak_resident_bytes": 100935
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s18"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "lazy_noflush": {
+            "chunks": 31,
+            "cross_chunk_node_edges": 240,
+            "peak_resident_bytes": 144150
+          },
+          "packed": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 193,
+            "peak_resident_bytes": 157795
+          },
+          "pin_1_1_gap2": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "pin_1_4_gap0": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "pin_1_4_gap5": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "sel_fitted_4tier": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "sel_mono_joint": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "sel_mono_theta": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "theta_1_10": {
+            "chunks": 36,
+            "cross_chunk_node_edges": 188,
+            "peak_resident_bytes": 110043
+          },
+          "theta_3_20": {
+            "chunks": 34,
+            "cross_chunk_node_edges": 189,
+            "peak_resident_bytes": 110343
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s19"
+      },
+      {
+        "family": "200node_8cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 140247
+          },
+          "lazy_noflush": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 223,
+            "peak_resident_bytes": 135826
+          },
+          "packed": {
+            "chunks": 30,
+            "cross_chunk_node_edges": 199,
+            "peak_resident_bytes": 136202
+          },
+          "pin_1_1_gap2": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 140247
+          },
+          "pin_1_4_gap0": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 140247
+          },
+          "pin_1_4_gap5": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 189,
+            "peak_resident_bytes": 140247
+          },
+          "sel_fitted_4tier": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 140247
+          },
+          "sel_mono_joint": {
+            "chunks": 33,
+            "cross_chunk_node_edges": 190,
+            "peak_resident_bytes": 140247
+          },
+          "sel_mono_theta": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 140247
+          },
+          "theta_1_10": {
+            "chunks": 37,
+            "cross_chunk_node_edges": 187,
+            "peak_resident_bytes": 140247
+          },
+          "theta_3_20": {
+            "chunks": 35,
+            "cross_chunk_node_edges": 189,
+            "peak_resident_bytes": 141899
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s20"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 94,
+            "cross_chunk_node_edges": 459,
+            "peak_resident_bytes": 266436
+          },
+          "lazy_noflush": {
+            "chunks": 69,
+            "cross_chunk_node_edges": 496,
+            "peak_resident_bytes": 250643
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 503,
+            "peak_resident_bytes": 264464
+          },
+          "pin_1_1_gap2": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 464,
+            "peak_resident_bytes": 220918
+          },
+          "pin_1_4_gap0": {
+            "chunks": 93,
+            "cross_chunk_node_edges": 459,
+            "peak_resident_bytes": 266436
+          },
+          "pin_1_4_gap5": {
+            "chunks": 84,
+            "cross_chunk_node_edges": 459,
+            "peak_resident_bytes": 236915
+          },
+          "sel_fitted_4tier": {
+            "chunks": 93,
+            "cross_chunk_node_edges": 459,
+            "peak_resident_bytes": 266436
+          },
+          "sel_mono_joint": {
+            "chunks": 93,
+            "cross_chunk_node_edges": 459,
+            "peak_resident_bytes": 266436
+          },
+          "sel_mono_theta": {
+            "chunks": 88,
+            "cross_chunk_node_edges": 458,
+            "peak_resident_bytes": 236230
+          },
+          "theta_1_10": {
+            "chunks": 88,
+            "cross_chunk_node_edges": 458,
+            "peak_resident_bytes": 236230
+          },
+          "theta_3_20": {
+            "chunks": 87,
+            "cross_chunk_node_edges": 458,
+            "peak_resident_bytes": 236230
+          }
+        },
+        "mode": "canonical",
+        "seed": null
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 539,
+            "peak_resident_bytes": 249816
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 498,
+            "peak_resident_bytes": 249779
+          },
+          "pin_1_1_gap2": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "pin_1_4_gap0": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "pin_1_4_gap5": {
+            "chunks": 75,
+            "cross_chunk_node_edges": 466,
+            "peak_resident_bytes": 256503
+          },
+          "sel_fitted_4tier": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "sel_mono_joint": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "sel_mono_theta": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "theta_1_10": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 245741
+          },
+          "theta_3_20": {
+            "chunks": 75,
+            "cross_chunk_node_edges": 466,
+            "peak_resident_bytes": 256503
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s11"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 485,
+            "peak_resident_bytes": 233349
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 541,
+            "peak_resident_bytes": 250521
+          },
+          "packed": {
+            "chunks": 69,
+            "cross_chunk_node_edges": 513,
+            "peak_resident_bytes": 235705
+          },
+          "pin_1_1_gap2": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 486,
+            "peak_resident_bytes": 218576
+          },
+          "pin_1_4_gap0": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 485,
+            "peak_resident_bytes": 233349
+          },
+          "pin_1_4_gap5": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 482,
+            "peak_resident_bytes": 218576
+          },
+          "sel_fitted_4tier": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 485,
+            "peak_resident_bytes": 233349
+          },
+          "sel_mono_joint": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 485,
+            "peak_resident_bytes": 233349
+          },
+          "sel_mono_theta": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 486,
+            "peak_resident_bytes": 224760
+          },
+          "theta_1_10": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 486,
+            "peak_resident_bytes": 224760
+          },
+          "theta_3_20": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 483,
+            "peak_resident_bytes": 224760
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s12"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 473,
+            "peak_resident_bytes": 192226
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 521,
+            "peak_resident_bytes": 229031
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 491,
+            "peak_resident_bytes": 205932
+          },
+          "pin_1_1_gap2": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 203246
+          },
+          "pin_1_4_gap0": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 192226
+          },
+          "pin_1_4_gap5": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 201831
+          },
+          "sel_fitted_4tier": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 192226
+          },
+          "sel_mono_joint": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 192226
+          },
+          "sel_mono_theta": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 478,
+            "peak_resident_bytes": 189491
+          },
+          "theta_1_10": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 478,
+            "peak_resident_bytes": 189491
+          },
+          "theta_3_20": {
+            "chunks": 73,
+            "cross_chunk_node_edges": 481,
+            "peak_resident_bytes": 199654
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s13"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 468,
+            "peak_resident_bytes": 208154
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 558,
+            "peak_resident_bytes": 241659
+          },
+          "packed": {
+            "chunks": 69,
+            "cross_chunk_node_edges": 498,
+            "peak_resident_bytes": 257981
+          },
+          "pin_1_1_gap2": {
+            "chunks": 74,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 205869
+          },
+          "pin_1_4_gap0": {
+            "chunks": 74,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 211664
+          },
+          "pin_1_4_gap5": {
+            "chunks": 74,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 211664
+          },
+          "sel_fitted_4tier": {
+            "chunks": 74,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 211664
+          },
+          "sel_mono_joint": {
+            "chunks": 74,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 211664
+          },
+          "sel_mono_theta": {
+            "chunks": 75,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 210456
+          },
+          "theta_1_10": {
+            "chunks": 75,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 210456
+          },
+          "theta_3_20": {
+            "chunks": 73,
+            "cross_chunk_node_edges": 466,
+            "peak_resident_bytes": 211957
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s14"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 456,
+            "peak_resident_bytes": 210883
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 527,
+            "peak_resident_bytes": 274825
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 491,
+            "peak_resident_bytes": 247928
+          },
+          "pin_1_1_gap2": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 458,
+            "peak_resident_bytes": 201131
+          },
+          "pin_1_4_gap0": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 456,
+            "peak_resident_bytes": 210883
+          },
+          "pin_1_4_gap5": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 458,
+            "peak_resident_bytes": 201131
+          },
+          "sel_fitted_4tier": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 456,
+            "peak_resident_bytes": 210883
+          },
+          "sel_mono_joint": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 456,
+            "peak_resident_bytes": 210883
+          },
+          "sel_mono_theta": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 463,
+            "peak_resident_bytes": 205937
+          },
+          "theta_1_10": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 463,
+            "peak_resident_bytes": 205937
+          },
+          "theta_3_20": {
+            "chunks": 73,
+            "cross_chunk_node_edges": 461,
+            "peak_resident_bytes": 232850
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s15"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 82,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 209050
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 537,
+            "peak_resident_bytes": 228457
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 495,
+            "peak_resident_bytes": 260026
+          },
+          "pin_1_1_gap2": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 468,
+            "peak_resident_bytes": 213451
+          },
+          "pin_1_4_gap0": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 468,
+            "peak_resident_bytes": 209168
+          },
+          "pin_1_4_gap5": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 469,
+            "peak_resident_bytes": 209016
+          },
+          "sel_fitted_4tier": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 468,
+            "peak_resident_bytes": 209168
+          },
+          "sel_mono_joint": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 468,
+            "peak_resident_bytes": 209168
+          },
+          "sel_mono_theta": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 206857
+          },
+          "theta_1_10": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 206857
+          },
+          "theta_3_20": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 468,
+            "peak_resident_bytes": 206125
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s16"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 82,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 235473
+          },
+          "lazy_noflush": {
+            "chunks": 69,
+            "cross_chunk_node_edges": 526,
+            "peak_resident_bytes": 247696
+          },
+          "packed": {
+            "chunks": 69,
+            "cross_chunk_node_edges": 492,
+            "peak_resident_bytes": 202088
+          },
+          "pin_1_1_gap2": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 467,
+            "peak_resident_bytes": 244896
+          },
+          "pin_1_4_gap0": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 473,
+            "peak_resident_bytes": 235473
+          },
+          "pin_1_4_gap5": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 469,
+            "peak_resident_bytes": 223741
+          },
+          "sel_fitted_4tier": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 473,
+            "peak_resident_bytes": 235473
+          },
+          "sel_mono_joint": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 473,
+            "peak_resident_bytes": 235473
+          },
+          "sel_mono_theta": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 473,
+            "peak_resident_bytes": 225874
+          },
+          "theta_1_10": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 473,
+            "peak_resident_bytes": 225874
+          },
+          "theta_3_20": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 223741
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s17"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 200128
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 513,
+            "peak_resident_bytes": 230097
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 498,
+            "peak_resident_bytes": 216432
+          },
+          "pin_1_1_gap2": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 465,
+            "peak_resident_bytes": 203580
+          },
+          "pin_1_4_gap0": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 200128
+          },
+          "pin_1_4_gap5": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 465,
+            "peak_resident_bytes": 203580
+          },
+          "sel_fitted_4tier": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 200128
+          },
+          "sel_mono_joint": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 200128
+          },
+          "sel_mono_theta": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 200128
+          },
+          "theta_1_10": {
+            "chunks": 79,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 200128
+          },
+          "theta_3_20": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 190249
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s18"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 244723
+          },
+          "lazy_noflush": {
+            "chunks": 69,
+            "cross_chunk_node_edges": 527,
+            "peak_resident_bytes": 239482
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 507,
+            "peak_resident_bytes": 228114
+          },
+          "pin_1_1_gap2": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 233483
+          },
+          "pin_1_4_gap0": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 244723
+          },
+          "pin_1_4_gap5": {
+            "chunks": 76,
+            "cross_chunk_node_edges": 480,
+            "peak_resident_bytes": 232573
+          },
+          "sel_fitted_4tier": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 244723
+          },
+          "sel_mono_joint": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 244723
+          },
+          "sel_mono_theta": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 236621
+          },
+          "theta_1_10": {
+            "chunks": 80,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 236621
+          },
+          "theta_3_20": {
+            "chunks": 75,
+            "cross_chunk_node_edges": 480,
+            "peak_resident_bytes": 232573
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s19"
+      },
+      {
+        "family": "500node_12cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 220737
+          },
+          "lazy_noflush": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 568,
+            "peak_resident_bytes": 252564
+          },
+          "packed": {
+            "chunks": 68,
+            "cross_chunk_node_edges": 502,
+            "peak_resident_bytes": 240851
+          },
+          "pin_1_1_gap2": {
+            "chunks": 81,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 215923
+          },
+          "pin_1_4_gap0": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 220737
+          },
+          "pin_1_4_gap5": {
+            "chunks": 77,
+            "cross_chunk_node_edges": 474,
+            "peak_resident_bytes": 240527
+          },
+          "sel_fitted_4tier": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 220737
+          },
+          "sel_mono_joint": {
+            "chunks": 83,
+            "cross_chunk_node_edges": 470,
+            "peak_resident_bytes": 220737
+          },
+          "sel_mono_theta": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 236004
+          },
+          "theta_1_10": {
+            "chunks": 78,
+            "cross_chunk_node_edges": 472,
+            "peak_resident_bytes": 236004
+          },
+          "theta_3_20": {
+            "chunks": 75,
+            "cross_chunk_node_edges": 471,
+            "peak_resident_bytes": 234750
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s20"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 165,
+            "cross_chunk_node_edges": 851,
+            "peak_resident_bytes": 334619
+          },
+          "lazy_noflush": {
+            "chunks": 138,
+            "cross_chunk_node_edges": 938,
+            "peak_resident_bytes": 319877
+          },
+          "packed": {
+            "chunks": 135,
+            "cross_chunk_node_edges": 943,
+            "peak_resident_bytes": 323472
+          },
+          "pin_1_1_gap2": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 873,
+            "peak_resident_bytes": 310186
+          },
+          "pin_1_4_gap0": {
+            "chunks": 159,
+            "cross_chunk_node_edges": 863,
+            "peak_resident_bytes": 316561
+          },
+          "pin_1_4_gap5": {
+            "chunks": 162,
+            "cross_chunk_node_edges": 867,
+            "peak_resident_bytes": 321205
+          },
+          "sel_fitted_4tier": {
+            "chunks": 163,
+            "cross_chunk_node_edges": 860,
+            "peak_resident_bytes": 330201
+          },
+          "sel_mono_joint": {
+            "chunks": 159,
+            "cross_chunk_node_edges": 863,
+            "peak_resident_bytes": 316561
+          },
+          "sel_mono_theta": {
+            "chunks": 164,
+            "cross_chunk_node_edges": 855,
+            "peak_resident_bytes": 316166
+          },
+          "theta_1_10": {
+            "chunks": 164,
+            "cross_chunk_node_edges": 855,
+            "peak_resident_bytes": 316166
+          },
+          "theta_3_20": {
+            "chunks": 163,
+            "cross_chunk_node_edges": 860,
+            "peak_resident_bytes": 330201
+          }
+        },
+        "mode": "canonical",
+        "seed": null
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 899,
+            "peak_resident_bytes": 297307
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1067,
+            "peak_resident_bytes": 323094
+          },
+          "packed": {
+            "chunks": 136,
+            "cross_chunk_node_edges": 934,
+            "peak_resident_bytes": 305930
+          },
+          "pin_1_1_gap2": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 896,
+            "peak_resident_bytes": 300990
+          },
+          "pin_1_4_gap0": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 899,
+            "peak_resident_bytes": 298474
+          },
+          "pin_1_4_gap5": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 895,
+            "peak_resident_bytes": 301770
+          },
+          "sel_fitted_4tier": {
+            "chunks": 144,
+            "cross_chunk_node_edges": 898,
+            "peak_resident_bytes": 306296
+          },
+          "sel_mono_joint": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 899,
+            "peak_resident_bytes": 298474
+          },
+          "sel_mono_theta": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 900,
+            "peak_resident_bytes": 301719
+          },
+          "theta_1_10": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 900,
+            "peak_resident_bytes": 301719
+          },
+          "theta_3_20": {
+            "chunks": 144,
+            "cross_chunk_node_edges": 898,
+            "peak_resident_bytes": 306296
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s11"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 891,
+            "peak_resident_bytes": 311176
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 986,
+            "peak_resident_bytes": 320218
+          },
+          "packed": {
+            "chunks": 138,
+            "cross_chunk_node_edges": 940,
+            "peak_resident_bytes": 341896
+          },
+          "pin_1_1_gap2": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 888,
+            "peak_resident_bytes": 294914
+          },
+          "pin_1_4_gap0": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 887,
+            "peak_resident_bytes": 296002
+          },
+          "pin_1_4_gap5": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 895,
+            "peak_resident_bytes": 299524
+          },
+          "sel_fitted_4tier": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 901,
+            "peak_resident_bytes": 309761
+          },
+          "sel_mono_joint": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 887,
+            "peak_resident_bytes": 296002
+          },
+          "sel_mono_theta": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 310663
+          },
+          "theta_1_10": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 310663
+          },
+          "theta_3_20": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 901,
+            "peak_resident_bytes": 309761
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s12"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 294725
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1054,
+            "peak_resident_bytes": 296397
+          },
+          "packed": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 941,
+            "peak_resident_bytes": 238621
+          },
+          "pin_1_1_gap2": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 909,
+            "peak_resident_bytes": 315681
+          },
+          "pin_1_4_gap0": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 294725
+          },
+          "pin_1_4_gap5": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 904,
+            "peak_resident_bytes": 304951
+          },
+          "sel_fitted_4tier": {
+            "chunks": 144,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 299969
+          },
+          "sel_mono_joint": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 294725
+          },
+          "sel_mono_theta": {
+            "chunks": 145,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 299969
+          },
+          "theta_1_10": {
+            "chunks": 145,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 299969
+          },
+          "theta_3_20": {
+            "chunks": 144,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 299969
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s13"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 156,
+            "cross_chunk_node_edges": 902,
+            "peak_resident_bytes": 295871
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1042,
+            "peak_resident_bytes": 386878
+          },
+          "packed": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 943,
+            "peak_resident_bytes": 350174
+          },
+          "pin_1_1_gap2": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 307150
+          },
+          "pin_1_4_gap0": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 289840
+          },
+          "pin_1_4_gap5": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 900,
+            "peak_resident_bytes": 312638
+          },
+          "sel_fitted_4tier": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 904,
+            "peak_resident_bytes": 287410
+          },
+          "sel_mono_joint": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 289840
+          },
+          "sel_mono_theta": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 896,
+            "peak_resident_bytes": 288511
+          },
+          "theta_1_10": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 896,
+            "peak_resident_bytes": 288511
+          },
+          "theta_3_20": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 904,
+            "peak_resident_bytes": 287410
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s14"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 155,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 274396
+          },
+          "lazy_noflush": {
+            "chunks": 136,
+            "cross_chunk_node_edges": 998,
+            "peak_resident_bytes": 332273
+          },
+          "packed": {
+            "chunks": 138,
+            "cross_chunk_node_edges": 920,
+            "peak_resident_bytes": 281897
+          },
+          "pin_1_1_gap2": {
+            "chunks": 157,
+            "cross_chunk_node_edges": 889,
+            "peak_resident_bytes": 283727
+          },
+          "pin_1_4_gap0": {
+            "chunks": 158,
+            "cross_chunk_node_edges": 888,
+            "peak_resident_bytes": 284319
+          },
+          "pin_1_4_gap5": {
+            "chunks": 156,
+            "cross_chunk_node_edges": 889,
+            "peak_resident_bytes": 283727
+          },
+          "sel_fitted_4tier": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 887,
+            "peak_resident_bytes": 281760
+          },
+          "sel_mono_joint": {
+            "chunks": 158,
+            "cross_chunk_node_edges": 888,
+            "peak_resident_bytes": 284319
+          },
+          "sel_mono_theta": {
+            "chunks": 153,
+            "cross_chunk_node_edges": 882,
+            "peak_resident_bytes": 283537
+          },
+          "theta_1_10": {
+            "chunks": 153,
+            "cross_chunk_node_edges": 882,
+            "peak_resident_bytes": 283537
+          },
+          "theta_3_20": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 887,
+            "peak_resident_bytes": 281760
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s15"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 155,
+            "cross_chunk_node_edges": 893,
+            "peak_resident_bytes": 278099
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1073,
+            "peak_resident_bytes": 286668
+          },
+          "packed": {
+            "chunks": 138,
+            "cross_chunk_node_edges": 930,
+            "peak_resident_bytes": 251402
+          },
+          "pin_1_1_gap2": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 890,
+            "peak_resident_bytes": 279782
+          },
+          "pin_1_4_gap0": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 889,
+            "peak_resident_bytes": 278834
+          },
+          "pin_1_4_gap5": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 887,
+            "peak_resident_bytes": 278834
+          },
+          "sel_fitted_4tier": {
+            "chunks": 147,
+            "cross_chunk_node_edges": 898,
+            "peak_resident_bytes": 309827
+          },
+          "sel_mono_joint": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 889,
+            "peak_resident_bytes": 278834
+          },
+          "sel_mono_theta": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 896,
+            "peak_resident_bytes": 285784
+          },
+          "theta_1_10": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 896,
+            "peak_resident_bytes": 285784
+          },
+          "theta_3_20": {
+            "chunks": 147,
+            "cross_chunk_node_edges": 898,
+            "peak_resident_bytes": 309827
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s16"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 156,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 297112
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1028,
+            "peak_resident_bytes": 329678
+          },
+          "packed": {
+            "chunks": 138,
+            "cross_chunk_node_edges": 925,
+            "peak_resident_bytes": 262223
+          },
+          "pin_1_1_gap2": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 304127
+          },
+          "pin_1_4_gap0": {
+            "chunks": 155,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 297112
+          },
+          "pin_1_4_gap5": {
+            "chunks": 152,
+            "cross_chunk_node_edges": 886,
+            "peak_resident_bytes": 305425
+          },
+          "sel_fitted_4tier": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 891,
+            "peak_resident_bytes": 309146
+          },
+          "sel_mono_joint": {
+            "chunks": 155,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 297112
+          },
+          "sel_mono_theta": {
+            "chunks": 153,
+            "cross_chunk_node_edges": 884,
+            "peak_resident_bytes": 302380
+          },
+          "theta_1_10": {
+            "chunks": 153,
+            "cross_chunk_node_edges": 884,
+            "peak_resident_bytes": 302380
+          },
+          "theta_3_20": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 891,
+            "peak_resident_bytes": 309146
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s17"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 157,
+            "cross_chunk_node_edges": 881,
+            "peak_resident_bytes": 262244
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 998,
+            "peak_resident_bytes": 320641
+          },
+          "packed": {
+            "chunks": 138,
+            "cross_chunk_node_edges": 925,
+            "peak_resident_bytes": 316465
+          },
+          "pin_1_1_gap2": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 877,
+            "peak_resident_bytes": 264804
+          },
+          "pin_1_4_gap0": {
+            "chunks": 155,
+            "cross_chunk_node_edges": 880,
+            "peak_resident_bytes": 262903
+          },
+          "pin_1_4_gap5": {
+            "chunks": 153,
+            "cross_chunk_node_edges": 877,
+            "peak_resident_bytes": 264804
+          },
+          "sel_fitted_4tier": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 262784
+          },
+          "sel_mono_joint": {
+            "chunks": 155,
+            "cross_chunk_node_edges": 880,
+            "peak_resident_bytes": 262903
+          },
+          "sel_mono_theta": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 879,
+            "peak_resident_bytes": 262980
+          },
+          "theta_1_10": {
+            "chunks": 150,
+            "cross_chunk_node_edges": 879,
+            "peak_resident_bytes": 262980
+          },
+          "theta_3_20": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 885,
+            "peak_resident_bytes": 262784
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s18"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 871,
+            "peak_resident_bytes": 282949
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1019,
+            "peak_resident_bytes": 321043
+          },
+          "packed": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 927,
+            "peak_resident_bytes": 328560
+          },
+          "pin_1_1_gap2": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 869,
+            "peak_resident_bytes": 290731
+          },
+          "pin_1_4_gap0": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 869,
+            "peak_resident_bytes": 290731
+          },
+          "pin_1_4_gap5": {
+            "chunks": 147,
+            "cross_chunk_node_edges": 867,
+            "peak_resident_bytes": 298832
+          },
+          "sel_fitted_4tier": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 871,
+            "peak_resident_bytes": 297874
+          },
+          "sel_mono_joint": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 869,
+            "peak_resident_bytes": 290731
+          },
+          "sel_mono_theta": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 868,
+            "peak_resident_bytes": 284794
+          },
+          "theta_1_10": {
+            "chunks": 151,
+            "cross_chunk_node_edges": 868,
+            "peak_resident_bytes": 284794
+          },
+          "theta_3_20": {
+            "chunks": 148,
+            "cross_chunk_node_edges": 871,
+            "peak_resident_bytes": 297874
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s19"
+      },
+      {
+        "family": "1000node_16cone",
+        "metrics": {
+          "lazy": {
+            "chunks": 159,
+            "cross_chunk_node_edges": 894,
+            "peak_resident_bytes": 311304
+          },
+          "lazy_noflush": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 1044,
+            "peak_resident_bytes": 308475
+          },
+          "packed": {
+            "chunks": 137,
+            "cross_chunk_node_edges": 949,
+            "peak_resident_bytes": 321489
+          },
+          "pin_1_1_gap2": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 895,
+            "peak_resident_bytes": 321985
+          },
+          "pin_1_4_gap0": {
+            "chunks": 156,
+            "cross_chunk_node_edges": 895,
+            "peak_resident_bytes": 321985
+          },
+          "pin_1_4_gap5": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 896,
+            "peak_resident_bytes": 321985
+          },
+          "sel_fitted_4tier": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 323885
+          },
+          "sel_mono_joint": {
+            "chunks": 156,
+            "cross_chunk_node_edges": 895,
+            "peak_resident_bytes": 321985
+          },
+          "sel_mono_theta": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 313110
+          },
+          "theta_1_10": {
+            "chunks": 154,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 313110
+          },
+          "theta_3_20": {
+            "chunks": 149,
+            "cross_chunk_node_edges": 897,
+            "peak_resident_bytes": 323885
+          }
+        },
+        "mode": "shuffled_10seed",
+        "seed": "phase19_s20"
+      }
+    ],
+    "pareto_frontier_shuffled": {
+      "1000node_16cone": [
+        "lazy",
+        "pin_1_4_gap0",
+        "sel_mono_joint",
+        "sel_mono_theta",
+        "theta_1_10",
+        "sel_fitted_4tier",
+        "theta_3_20",
+        "packed",
+        "lazy_noflush"
+      ],
+      "100node_5cone": [
+        "lazy_noflush"
+      ],
+      "200node_8cone": [
+        "lazy",
+        "pin_1_4_gap5",
+        "theta_3_20",
+        "lazy_noflush"
+      ],
+      "500node_12cone": [
+        "sel_mono_theta",
+        "theta_1_10",
+        "pin_1_4_gap5",
+        "theta_3_20",
+        "packed",
+        "lazy_noflush"
+      ]
+    },
+    "seeds": [
+      "phase19_s11",
+      "phase19_s12",
+      "phase19_s13",
+      "phase19_s14",
+      "phase19_s15",
+      "phase19_s16",
+      "phase19_s17",
+      "phase19_s18",
+      "phase19_s19",
+      "phase19_s20"
+    ],
+    "selector_gate": {
+      "sel_fitted_4tier": {
+        "all_4_scales_mean_peak_le_lazy": false,
+        "chunks_le_lazy_40_of_40": true,
+        "passes_joint_success_criterion": false,
+        "per_scale": {
+          "1000node_16cone": {
+            "mean_chunks_delta": -7.7,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 8352.9,
+            "mean_peak_le_lazy": false
+          },
+          "100node_5cone": {
+            "mean_chunks_delta": -0.5,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 3204.5,
+            "mean_peak_le_lazy": false
+          },
+          "200node_8cone": {
+            "mean_chunks_delta": -1.4,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 1303.3,
+            "mean_peak_le_lazy": false
+          },
+          "500node_12cone": {
+            "mean_chunks_delta": -0.6,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 362.8,
+            "mean_peak_le_lazy": false
+          }
+        }
+      },
+      "sel_mono_joint": {
+        "all_4_scales_mean_peak_le_lazy": false,
+        "chunks_le_lazy_40_of_40": false,
+        "passes_joint_success_criterion": false,
+        "per_scale": {
+          "1000node_16cone": {
+            "mean_chunks_delta": -1.6,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 974.2,
+            "mean_peak_le_lazy": false
+          },
+          "100node_5cone": {
+            "mean_chunks_delta": -0.5,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 3204.5,
+            "mean_peak_le_lazy": false
+          },
+          "200node_8cone": {
+            "mean_chunks_delta": -1.4,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 1303.3,
+            "mean_peak_le_lazy": false
+          },
+          "500node_12cone": {
+            "mean_chunks_delta": -0.6,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 362.8,
+            "mean_peak_le_lazy": false
+          }
+        }
+      },
+      "sel_mono_theta": {
+        "all_4_scales_mean_peak_le_lazy": false,
+        "chunks_le_lazy_40_of_40": true,
+        "passes_joint_success_criterion": false,
+        "per_scale": {
+          "1000node_16cone": {
+            "mean_chunks_delta": -4.5,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 2826.4,
+            "mean_peak_le_lazy": false
+          },
+          "100node_5cone": {
+            "mean_chunks_delta": -0.5,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 3204.5,
+            "mean_peak_le_lazy": false
+          },
+          "200node_8cone": {
+            "mean_chunks_delta": -0.1,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 211.5,
+            "mean_peak_le_lazy": false
+          },
+          "500node_12cone": {
+            "mean_chunks_delta": -2.2,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -1859.5,
+            "mean_peak_le_lazy": true
+          }
+        }
+      }
+    },
+    "shuffled_config_count": 40,
+    "shuffled_family_stats": {
+      "1000node_16cone": {
+        "lazy": {
+          "max_peak": 311304,
+          "mean_chunks": 155.2,
+          "mean_cross": 889.8,
+          "mean_peak": 290518.3,
+          "min_peak": 262244
+        },
+        "lazy_noflush": {
+          "max_peak": 386878,
+          "mean_chunks": 136.9,
+          "mean_cross": 1030.9,
+          "mean_peak": 322536.5,
+          "min_peak": 286668
+        },
+        "packed": {
+          "max_peak": 350174,
+          "mean_chunks": 137.4,
+          "mean_cross": 933.4,
+          "mean_peak": 299865.7,
+          "min_peak": 238621
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 321985,
+          "mean_chunks": 152.4,
+          "mean_cross": 889.5,
+          "mean_peak": 296389.1,
+          "min_peak": 264804
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 321985,
+          "mean_chunks": 153.6,
+          "mean_cross": 888.6,
+          "mean_peak": 291492.5,
+          "min_peak": 262903
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 321985,
+          "mean_chunks": 151.3,
+          "mean_cross": 889.6,
+          "mean_peak": 297249.0,
+          "min_peak": 264804
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 323885,
+          "mean_chunks": 147.5,
+          "mean_cross": 892.6,
+          "mean_peak": 298871.2,
+          "min_peak": 262784
+        },
+        "sel_mono_joint": {
+          "max_peak": 321985,
+          "mean_chunks": 153.6,
+          "mean_cross": 888.6,
+          "mean_peak": 291492.5,
+          "min_peak": 262903
+        },
+        "sel_mono_theta": {
+          "max_peak": 313110,
+          "mean_chunks": 150.7,
+          "mean_cross": 889.0,
+          "mean_peak": 293344.7,
+          "min_peak": 262980
+        },
+        "theta_1_10": {
+          "max_peak": 313110,
+          "mean_chunks": 150.7,
+          "mean_cross": 889.0,
+          "mean_peak": 293344.7,
+          "min_peak": 262980
+        },
+        "theta_3_20": {
+          "max_peak": 323885,
+          "mean_chunks": 147.5,
+          "mean_cross": 892.6,
+          "mean_peak": 298871.2,
+          "min_peak": 262784
+        }
+      },
+      "100node_5cone": {
+        "lazy": {
+          "max_peak": 99757,
+          "mean_chunks": 15.5,
+          "mean_cross": 92.6,
+          "mean_peak": 83549.6,
+          "min_peak": 77040
+        },
+        "lazy_noflush": {
+          "max_peak": 90592,
+          "mean_chunks": 15.0,
+          "mean_cross": 116.2,
+          "mean_peak": 83141.2,
+          "min_peak": 67725
+        },
+        "packed": {
+          "max_peak": 101165,
+          "mean_chunks": 15.0,
+          "mean_cross": 96.3,
+          "mean_peak": 89561.5,
+          "min_peak": 67010
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 99757,
+          "mean_chunks": 15.5,
+          "mean_cross": 92.6,
+          "mean_peak": 83549.6,
+          "min_peak": 77040
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 99757,
+          "mean_chunks": 15.5,
+          "mean_cross": 92.6,
+          "mean_peak": 83549.6,
+          "min_peak": 77040
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 99757,
+          "mean_chunks": 15.5,
+          "mean_cross": 92.6,
+          "mean_peak": 83549.6,
+          "min_peak": 77040
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 100794,
+          "mean_chunks": 15.0,
+          "mean_cross": 93.9,
+          "mean_peak": 86754.1,
+          "min_peak": 77496
+        },
+        "sel_mono_joint": {
+          "max_peak": 100794,
+          "mean_chunks": 15.0,
+          "mean_cross": 93.9,
+          "mean_peak": 86754.1,
+          "min_peak": 77496
+        },
+        "sel_mono_theta": {
+          "max_peak": 100794,
+          "mean_chunks": 15.0,
+          "mean_cross": 93.9,
+          "mean_peak": 86754.1,
+          "min_peak": 77496
+        },
+        "theta_1_10": {
+          "max_peak": 99757,
+          "mean_chunks": 15.5,
+          "mean_cross": 92.6,
+          "mean_peak": 83549.6,
+          "min_peak": 77040
+        },
+        "theta_3_20": {
+          "max_peak": 99757,
+          "mean_chunks": 15.2,
+          "mean_cross": 92.8,
+          "mean_peak": 83648.2,
+          "min_peak": 77040
+        }
+      },
+      "200node_8cone": {
+        "lazy": {
+          "max_peak": 140357,
+          "mean_chunks": 35.8,
+          "mean_cross": 191.0,
+          "mean_peak": 118094.0,
+          "min_peak": 100935
+        },
+        "lazy_noflush": {
+          "max_peak": 146234,
+          "mean_chunks": 30.6,
+          "mean_cross": 222.1,
+          "mean_peak": 131977.1,
+          "min_peak": 113334
+        },
+        "packed": {
+          "max_peak": 157795,
+          "mean_chunks": 30.8,
+          "mean_cross": 199.7,
+          "mean_peak": 134919.5,
+          "min_peak": 100746
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 141648,
+          "mean_chunks": 34.4,
+          "mean_cross": 191.6,
+          "mean_peak": 119397.3,
+          "min_peak": 100935
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 143134,
+          "mean_chunks": 35.4,
+          "mean_cross": 191.0,
+          "mean_peak": 118937.8,
+          "min_peak": 100935
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 141648,
+          "mean_chunks": 34.6,
+          "mean_cross": 192.0,
+          "mean_peak": 118172.5,
+          "min_peak": 100935
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 141648,
+          "mean_chunks": 34.4,
+          "mean_cross": 191.6,
+          "mean_peak": 119397.3,
+          "min_peak": 100935
+        },
+        "sel_mono_joint": {
+          "max_peak": 141648,
+          "mean_chunks": 34.4,
+          "mean_cross": 191.6,
+          "mean_peak": 119397.3,
+          "min_peak": 100935
+        },
+        "sel_mono_theta": {
+          "max_peak": 140357,
+          "mean_chunks": 35.7,
+          "mean_cross": 191.1,
+          "mean_peak": 118305.5,
+          "min_peak": 100935
+        },
+        "theta_1_10": {
+          "max_peak": 140357,
+          "mean_chunks": 35.7,
+          "mean_cross": 191.1,
+          "mean_peak": 118305.5,
+          "min_peak": 100935
+        },
+        "theta_3_20": {
+          "max_peak": 141899,
+          "mean_chunks": 34.0,
+          "mean_cross": 191.0,
+          "mean_peak": 118277.8,
+          "min_peak": 98032
+        }
+      },
+      "500node_12cone": {
+        "lazy": {
+          "max_peak": 245741,
+          "mean_chunks": 80.3,
+          "mean_cross": 470.9,
+          "mean_peak": 220046.4,
+          "min_peak": 192226
+        },
+        "lazy_noflush": {
+          "max_peak": 274825,
+          "mean_chunks": 68.2,
+          "mean_cross": 535.7,
+          "mean_peak": 244414.8,
+          "min_peak": 228457
+        },
+        "packed": {
+          "max_peak": 260026,
+          "mean_chunks": 68.3,
+          "mean_cross": 498.5,
+          "mean_peak": 234483.6,
+          "min_peak": 202088
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 245741,
+          "mean_chunks": 78.1,
+          "mean_cross": 470.0,
+          "mean_peak": 218589.6,
+          "min_peak": 201131
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 245741,
+          "mean_chunks": 79.7,
+          "mean_cross": 470.6,
+          "mean_peak": 220409.2,
+          "min_peak": 192226
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 256503,
+          "mean_chunks": 76.7,
+          "mean_cross": 470.4,
+          "mean_peak": 219914.2,
+          "min_peak": 201131
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 245741,
+          "mean_chunks": 79.7,
+          "mean_cross": 470.6,
+          "mean_peak": 220409.2,
+          "min_peak": 192226
+        },
+        "sel_mono_joint": {
+          "max_peak": 245741,
+          "mean_chunks": 79.7,
+          "mean_cross": 470.6,
+          "mean_peak": 220409.2,
+          "min_peak": 192226
+        },
+        "sel_mono_theta": {
+          "max_peak": 245741,
+          "mean_chunks": 78.1,
+          "mean_cross": 472.4,
+          "mean_peak": 218186.9,
+          "min_peak": 189491
+        },
+        "theta_1_10": {
+          "max_peak": 245741,
+          "mean_chunks": 78.1,
+          "mean_cross": 472.4,
+          "mean_peak": 218186.9,
+          "min_peak": 189491
+        },
+        "theta_3_20": {
+          "max_peak": 256503,
+          "mean_chunks": 75.2,
+          "mean_cross": 471.8,
+          "mean_peak": 221316.2,
+          "min_peak": 190249
+        }
+      }
+    },
+    "split": "heldout_phase19_s11_to_s20",
+    "vs_lazy_shuffled_40": {
+      "lazy_noflush": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 34,
+        "peak_losses_of_40": 31,
+        "peak_ties_of_40": 1,
+        "peak_wins_of_40": 8,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 5
+      },
+      "packed": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 34,
+        "peak_losses_of_40": 30,
+        "peak_ties_of_40": 0,
+        "peak_wins_of_40": 10,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 8
+      },
+      "pin_1_1_gap2": {
+        "chunks_le_lazy_of_40": 39,
+        "chunks_lt_lazy_of_40": 24,
+        "peak_losses_of_40": 17,
+        "peak_ties_of_40": 17,
+        "peak_wins_of_40": 6,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 6
+      },
+      "pin_1_4_gap0": {
+        "chunks_le_lazy_of_40": 39,
+        "chunks_lt_lazy_of_40": 15,
+        "peak_losses_of_40": 10,
+        "peak_ties_of_40": 28,
+        "peak_wins_of_40": 2,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 2
+      },
+      "pin_1_4_gap5": {
+        "chunks_le_lazy_of_40": 39,
+        "chunks_lt_lazy_of_40": 25,
+        "peak_losses_of_40": 17,
+        "peak_ties_of_40": 16,
+        "peak_wins_of_40": 7,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 7
+      },
+      "sel_fitted_4tier": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 24,
+        "peak_losses_of_40": 20,
+        "peak_ties_of_40": 18,
+        "peak_wins_of_40": 2,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 2
+      },
+      "sel_mono_joint": {
+        "chunks_le_lazy_of_40": 39,
+        "chunks_lt_lazy_of_40": 23,
+        "peak_losses_of_40": 18,
+        "peak_ties_of_40": 20,
+        "peak_wins_of_40": 2,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 2
+      },
+      "sel_mono_theta": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 23,
+        "peak_losses_of_40": 17,
+        "peak_ties_of_40": 15,
+        "peak_wins_of_40": 8,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 8
+      },
+      "theta_1_10": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 19,
+        "peak_losses_of_40": 11,
+        "peak_ties_of_40": 21,
+        "peak_wins_of_40": 8,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 8
+      },
+      "theta_3_20": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 31,
+        "peak_losses_of_40": 20,
+        "peak_ties_of_40": 9,
+        "peak_wins_of_40": 11,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 10
+      }
+    }
+  },
+  "max_chunk_bytes": 12000,
+  "phase": 19,
+  "points_weight": 0.0,
+  "receipt_sha256": "e3aee30b390ef2eeab72f582c25d9047b594d07bba3ca5e18ca528d5d461017a",
+  "rule_tables": {
+    "sel_fitted_4tier": "N<=150:(1,1,None); 150<N<=350:(1,1,2); 350<N<=750:(1,4,0); N>750:(3,20,None)",
+    "sel_mono_joint": "N<=150:(1,1,None); 150<N<=350:(1,1,2); N>350:(1,4,0)",
+    "sel_mono_theta": "N<=150:(1,1,None); N>150:(1,10,None)"
+  },
+  "schema": "das.phase19_adaptive_scale_heldout_sweep.v1",
+  "train_seeds_disjoint_from_heldout": true,
+  "train_summary": {
+    "config_count": 44,
+    "pareto_frontier_shuffled": {
+      "1000node_16cone": [
+        "sel_fitted_4tier",
+        "theta_3_20",
+        "packed",
+        "lazy_noflush"
+      ],
+      "100node_5cone": [
+        "packed"
+      ],
+      "200node_8cone": [
+        "pin_1_1_gap2",
+        "sel_fitted_4tier",
+        "sel_mono_joint",
+        "theta_3_20",
+        "packed"
+      ],
+      "500node_12cone": [
+        "pin_1_4_gap0",
+        "sel_fitted_4tier",
+        "sel_mono_joint",
+        "sel_mono_theta",
+        "theta_1_10",
+        "pin_1_4_gap5",
+        "theta_3_20",
+        "packed"
+      ]
+    },
+    "seeds": [
+      "phase18_s01",
+      "phase18_s02",
+      "phase18_s03",
+      "phase18_s04",
+      "phase18_s05",
+      "phase18_s06",
+      "phase18_s07",
+      "phase18_s08",
+      "phase18_s09",
+      "phase18_s10"
+    ],
+    "selector_gate": {
+      "sel_fitted_4tier": {
+        "all_4_scales_mean_peak_le_lazy": true,
+        "chunks_le_lazy_40_of_40": true,
+        "passes_joint_success_criterion": true,
+        "per_scale": {
+          "1000node_16cone": {
+            "mean_chunks_delta": -8.0,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -5097.8,
+            "mean_peak_le_lazy": true
+          },
+          "100node_5cone": {
+            "mean_chunks_delta": -0.3,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -288.6,
+            "mean_peak_le_lazy": true
+          },
+          "200node_8cone": {
+            "mean_chunks_delta": -1.5,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -560.3,
+            "mean_peak_le_lazy": true
+          },
+          "500node_12cone": {
+            "mean_chunks_delta": -1.2,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -539.1,
+            "mean_peak_le_lazy": true
+          }
+        }
+      },
+      "sel_mono_joint": {
+        "all_4_scales_mean_peak_le_lazy": true,
+        "chunks_le_lazy_40_of_40": true,
+        "passes_joint_success_criterion": true,
+        "per_scale": {
+          "1000node_16cone": {
+            "mean_chunks_delta": -1.4,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -2376.4,
+            "mean_peak_le_lazy": true
+          },
+          "100node_5cone": {
+            "mean_chunks_delta": -0.3,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -288.6,
+            "mean_peak_le_lazy": true
+          },
+          "200node_8cone": {
+            "mean_chunks_delta": -1.5,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -560.3,
+            "mean_peak_le_lazy": true
+          },
+          "500node_12cone": {
+            "mean_chunks_delta": -1.2,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -539.1,
+            "mean_peak_le_lazy": true
+          }
+        }
+      },
+      "sel_mono_theta": {
+        "all_4_scales_mean_peak_le_lazy": true,
+        "chunks_le_lazy_40_of_40": true,
+        "passes_joint_success_criterion": true,
+        "per_scale": {
+          "1000node_16cone": {
+            "mean_chunks_delta": -4.2,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -4178.9,
+            "mean_peak_le_lazy": true
+          },
+          "100node_5cone": {
+            "mean_chunks_delta": -0.3,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -288.6,
+            "mean_peak_le_lazy": true
+          },
+          "200node_8cone": {
+            "mean_chunks_delta": 0.0,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": 0.0,
+            "mean_peak_le_lazy": true
+          },
+          "500node_12cone": {
+            "mean_chunks_delta": -2.8,
+            "mean_chunks_le_lazy": true,
+            "mean_peak_delta_bytes": -89.3,
+            "mean_peak_le_lazy": true
+          }
+        }
+      }
+    },
+    "shuffled_config_count": 40,
+    "shuffled_family_stats": {
+      "1000node_16cone": {
+        "lazy": {
+          "max_peak": 352207,
+          "mean_chunks": 154.0,
+          "mean_cross": 887.6,
+          "mean_peak": 300024.8,
+          "min_peak": 264525
+        },
+        "lazy_noflush": {
+          "max_peak": 381530,
+          "mean_chunks": 136.7,
+          "mean_cross": 1029.8,
+          "mean_peak": 329804.4,
+          "min_peak": 295668
+        },
+        "packed": {
+          "max_peak": 361979,
+          "mean_chunks": 137.0,
+          "mean_cross": 936.5,
+          "mean_peak": 316971.2,
+          "min_peak": 274544
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 359667,
+          "mean_chunks": 151.6,
+          "mean_cross": 887.1,
+          "mean_peak": 304320.4,
+          "min_peak": 270618
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 351805,
+          "mean_chunks": 152.6,
+          "mean_cross": 887.0,
+          "mean_peak": 297648.4,
+          "min_peak": 256406
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 343365,
+          "mean_chunks": 151.1,
+          "mean_cross": 888.2,
+          "mean_peak": 296435.1,
+          "min_peak": 256549
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 327554,
+          "mean_chunks": 146.0,
+          "mean_cross": 888.6,
+          "mean_peak": 294927.0,
+          "min_peak": 260400
+        },
+        "sel_mono_joint": {
+          "max_peak": 351805,
+          "mean_chunks": 152.6,
+          "mean_cross": 887.0,
+          "mean_peak": 297648.4,
+          "min_peak": 256406
+        },
+        "sel_mono_theta": {
+          "max_peak": 319087,
+          "mean_chunks": 149.8,
+          "mean_cross": 888.0,
+          "mean_peak": 295845.9,
+          "min_peak": 270618
+        },
+        "theta_1_10": {
+          "max_peak": 319087,
+          "mean_chunks": 149.8,
+          "mean_cross": 888.0,
+          "mean_peak": 295845.9,
+          "min_peak": 270618
+        },
+        "theta_3_20": {
+          "max_peak": 327554,
+          "mean_chunks": 146.0,
+          "mean_cross": 888.6,
+          "mean_peak": 294927.0,
+          "min_peak": 260400
+        }
+      },
+      "100node_5cone": {
+        "lazy": {
+          "max_peak": 99198,
+          "mean_chunks": 15.3,
+          "mean_cross": 91.8,
+          "mean_peak": 84075.6,
+          "min_peak": 75187
+        },
+        "lazy_noflush": {
+          "max_peak": 90625,
+          "mean_chunks": 15.0,
+          "mean_cross": 114.0,
+          "mean_peak": 82681.6,
+          "min_peak": 67539
+        },
+        "packed": {
+          "max_peak": 101196,
+          "mean_chunks": 15.0,
+          "mean_cross": 97.6,
+          "mean_peak": 82413.5,
+          "min_peak": 67355
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 99198,
+          "mean_chunks": 15.3,
+          "mean_cross": 91.8,
+          "mean_peak": 84075.6,
+          "min_peak": 75187
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 99198,
+          "mean_chunks": 15.3,
+          "mean_cross": 91.8,
+          "mean_peak": 84075.6,
+          "min_peak": 75187
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 99198,
+          "mean_chunks": 15.3,
+          "mean_cross": 91.8,
+          "mean_peak": 84075.6,
+          "min_peak": 75187
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 99198,
+          "mean_chunks": 15.0,
+          "mean_cross": 93.3,
+          "mean_peak": 83787.0,
+          "min_peak": 68316
+        },
+        "sel_mono_joint": {
+          "max_peak": 99198,
+          "mean_chunks": 15.0,
+          "mean_cross": 93.3,
+          "mean_peak": 83787.0,
+          "min_peak": 68316
+        },
+        "sel_mono_theta": {
+          "max_peak": 99198,
+          "mean_chunks": 15.0,
+          "mean_cross": 93.3,
+          "mean_peak": 83787.0,
+          "min_peak": 68316
+        },
+        "theta_1_10": {
+          "max_peak": 99198,
+          "mean_chunks": 15.3,
+          "mean_cross": 91.8,
+          "mean_peak": 84075.6,
+          "min_peak": 75187
+        },
+        "theta_3_20": {
+          "max_peak": 99198,
+          "mean_chunks": 15.3,
+          "mean_cross": 91.8,
+          "mean_peak": 84075.6,
+          "min_peak": 75187
+        }
+      },
+      "200node_8cone": {
+        "lazy": {
+          "max_peak": 147840,
+          "mean_chunks": 35.2,
+          "mean_cross": 192.7,
+          "mean_peak": 120151.9,
+          "min_peak": 98063
+        },
+        "lazy_noflush": {
+          "max_peak": 147382,
+          "mean_chunks": 30.7,
+          "mean_cross": 224.1,
+          "mean_peak": 138670.1,
+          "min_peak": 115736
+        },
+        "packed": {
+          "max_peak": 148117,
+          "mean_chunks": 30.7,
+          "mean_cross": 202.2,
+          "mean_peak": 132484.9,
+          "min_peak": 113302
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 144312,
+          "mean_chunks": 33.7,
+          "mean_cross": 193.8,
+          "mean_peak": 119591.6,
+          "min_peak": 98063
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 147840,
+          "mean_chunks": 35.1,
+          "mean_cross": 192.7,
+          "mean_peak": 120417.4,
+          "min_peak": 98063
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 145660,
+          "mean_chunks": 34.4,
+          "mean_cross": 193.1,
+          "mean_peak": 120479.2,
+          "min_peak": 98063
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 144312,
+          "mean_chunks": 33.7,
+          "mean_cross": 193.8,
+          "mean_peak": 119591.6,
+          "min_peak": 98063
+        },
+        "sel_mono_joint": {
+          "max_peak": 144312,
+          "mean_chunks": 33.7,
+          "mean_cross": 193.8,
+          "mean_peak": 119591.6,
+          "min_peak": 98063
+        },
+        "sel_mono_theta": {
+          "max_peak": 147840,
+          "mean_chunks": 35.2,
+          "mean_cross": 192.7,
+          "mean_peak": 120151.9,
+          "min_peak": 98063
+        },
+        "theta_1_10": {
+          "max_peak": 147840,
+          "mean_chunks": 35.2,
+          "mean_cross": 192.7,
+          "mean_peak": 120151.9,
+          "min_peak": 98063
+        },
+        "theta_3_20": {
+          "max_peak": 146889,
+          "mean_chunks": 33.5,
+          "mean_cross": 192.3,
+          "mean_peak": 121644.5,
+          "min_peak": 103525
+        }
+      },
+      "500node_12cone": {
+        "lazy": {
+          "max_peak": 256882,
+          "mean_chunks": 81.0,
+          "mean_cross": 472.6,
+          "mean_peak": 233422.5,
+          "min_peak": 215272
+        },
+        "lazy_noflush": {
+          "max_peak": 271532,
+          "mean_chunks": 68.1,
+          "mean_cross": 559.1,
+          "mean_peak": 252585.3,
+          "min_peak": 228367
+        },
+        "packed": {
+          "max_peak": 264442,
+          "mean_chunks": 67.9,
+          "mean_cross": 501.4,
+          "mean_peak": 242378.5,
+          "min_peak": 204142
+        },
+        "pin_1_1_gap2": {
+          "max_peak": 266232,
+          "mean_chunks": 77.7,
+          "mean_cross": 471.7,
+          "mean_peak": 235711.1,
+          "min_peak": 210493
+        },
+        "pin_1_4_gap0": {
+          "max_peak": 256882,
+          "mean_chunks": 79.8,
+          "mean_cross": 472.0,
+          "mean_peak": 232883.4,
+          "min_peak": 207082
+        },
+        "pin_1_4_gap5": {
+          "max_peak": 261852,
+          "mean_chunks": 76.5,
+          "mean_cross": 474.7,
+          "mean_peak": 235452.1,
+          "min_peak": 212003
+        },
+        "sel_fitted_4tier": {
+          "max_peak": 256882,
+          "mean_chunks": 79.8,
+          "mean_cross": 472.0,
+          "mean_peak": 232883.4,
+          "min_peak": 207082
+        },
+        "sel_mono_joint": {
+          "max_peak": 256882,
+          "mean_chunks": 79.8,
+          "mean_cross": 472.0,
+          "mean_peak": 232883.4,
+          "min_peak": 207082
+        },
+        "sel_mono_theta": {
+          "max_peak": 260541,
+          "mean_chunks": 78.2,
+          "mean_cross": 472.1,
+          "mean_peak": 233333.2,
+          "min_peak": 213853
+        },
+        "theta_1_10": {
+          "max_peak": 260541,
+          "mean_chunks": 78.2,
+          "mean_cross": 472.1,
+          "mean_peak": 233333.2,
+          "min_peak": 213853
+        },
+        "theta_3_20": {
+          "max_peak": 265273,
+          "mean_chunks": 74.5,
+          "mean_cross": 472.3,
+          "mean_peak": 235512.4,
+          "min_peak": 210957
+        }
+      }
+    },
+    "split": "train_phase18_s01_to_s10",
+    "vs_lazy_shuffled_40": {
+      "lazy_noflush": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 33,
+        "peak_losses_of_40": 28,
+        "peak_ties_of_40": 0,
+        "peak_wins_of_40": 12,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 7
+      },
+      "packed": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 33,
+        "peak_losses_of_40": 25,
+        "peak_ties_of_40": 0,
+        "peak_wins_of_40": 15,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 11
+      },
+      "pin_1_1_gap2": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 25,
+        "peak_losses_of_40": 11,
+        "peak_ties_of_40": 19,
+        "peak_wins_of_40": 10,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 10
+      },
+      "pin_1_4_gap0": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 14,
+        "peak_losses_of_40": 6,
+        "peak_ties_of_40": 28,
+        "peak_wins_of_40": 6,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 6
+      },
+      "pin_1_4_gap5": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 25,
+        "peak_losses_of_40": 12,
+        "peak_ties_of_40": 16,
+        "peak_wins_of_40": 12,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 12
+      },
+      "sel_fitted_4tier": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 25,
+        "peak_losses_of_40": 9,
+        "peak_ties_of_40": 19,
+        "peak_wins_of_40": 12,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 12
+      },
+      "sel_mono_joint": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 23,
+        "peak_losses_of_40": 7,
+        "peak_ties_of_40": 23,
+        "peak_wins_of_40": 10,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 10
+      },
+      "sel_mono_theta": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 23,
+        "peak_losses_of_40": 10,
+        "peak_ties_of_40": 20,
+        "peak_wins_of_40": 10,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 10
+      },
+      "theta_1_10": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 20,
+        "peak_losses_of_40": 8,
+        "peak_ties_of_40": 24,
+        "peak_wins_of_40": 8,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 8
+      },
+      "theta_3_20": {
+        "chunks_le_lazy_of_40": 40,
+        "chunks_lt_lazy_of_40": 29,
+        "peak_losses_of_40": 16,
+        "peak_ties_of_40": 12,
+        "peak_wins_of_40": 12,
+        "strictly_beats_lazy_peak_and_chunks_of_40": 12
+      }
+    }
+  }
+}
