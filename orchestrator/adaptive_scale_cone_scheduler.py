@@ -56,7 +56,12 @@ def extract_dag_scale_features(
     """Extract deterministic integer-only DAG scale features (no float64).
 
     Delegates input validation (acyclicity, exact-int node sizes, max_chunk_bytes)
-    and edge dedup/normalization to `_validate_inputs` from the streaming executor.
+    and edge dedup/normalization to `_validate_inputs` from
+    `orchestrator.lazy_root_cone_scheduler` (which delegates DAG checks to
+    `wavefront_skyline_scheduler._validate_dag`). Note: `adaptive_scale_cone_skyline_pack`
+    performs a metadata-only feature extraction pass before calling the base packer,
+    keeping `plan["method"]` as the base packer's parameter tag while recording
+    `plan["rule_name"]` separately.
     """
     max_chunk_bytes = _req_exact_int(max_chunk_bytes, "max_chunk_bytes", 1, 10**9)
     nodes, dep_map, rdeps_set, node_size = _validate_inputs(deps, sizes, max_chunk_bytes)

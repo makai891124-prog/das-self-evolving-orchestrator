@@ -21,12 +21,13 @@ Dynamic consumer-zero proxy modes (all integer-only, zero float64 policy gating,
 - `dyn_consumer_disjoint`: cone-first (`cone_of[u] == active_cone` primary, `evict_bytes` secondary
   tie-breaker); on unrelated cone switch, computes `open_unshared` (live nodes in current chunk
   with zero remaining *direct* unscheduled consumers in `cone(pick)`) and flushes when
-  `open_unshared * flush_den > flush_num * max_chunk_bytes`.
+  `flush_num == 0 or open_unshared * flush_den > flush_num * max_chunk_bytes`.
 - `dyn_consumer_t1_4`: global evict-first scan over all fitting ready nodes whenever any fitting
   node has `evict_bytes > 0` (breaking stalled cone locks to drop live bytes immediately); falls
-  back to cone-first when no immediate fitting eviction exists (note: after a capacity flush on an
-  empty chunk, uses `_eviction_count` tie-breaking without re-running the global scan); flushes on
-  unrelated cone switch under `θ = 1/4` unless `evict_bytes(pick) > 0`.
+  back to cone-first (or fitting-first when `cone_first=False`) when no immediate fitting eviction
+  exists (note: after a capacity flush on an empty chunk, uses `_eviction_count` tie-breaking
+  without re-running the global scan); flushes on unrelated cone switch under `θ = 1/4` unless
+  `evict_bytes(pick) > 0`.
 
 `points_weight == 0.0` strictly preserved.
 """
@@ -104,8 +105,8 @@ def dynamic_consumer_cone_skyline_pack(
     if tie_seed is not None:
         if type(tie_seed) is not str:
             raise ValueError("tie_seed must be str or None")
-        if len(tie_seed) > 256:
-            raise ValueError("tie_seed length must be <= 256")
+        if not (1 <= len(tie_seed) <= 256) or tie_seed != tie_seed.strip():
+            raise ValueError("tie_seed must be a non-empty trimmed str of len <= 256")
 
     if not nodes:
         return {
@@ -256,23 +257,39 @@ def dynamic_consumer_cone_skyline_pack(
                     ),
                 )
             else:
-                fitting = [u for u in demand_ready if cur_bytes + node_size[u] <= max_chunk_bytes]
-                if cur_chunk and not fitting:
-                    _finish_chunk()
-                    fitting = demand_ready
-                elif not cur_chunk and not fitting:
-                    fitting = demand_ready
-                pick = max(
-                    fitting,
-                    key=lambda u: (
-                        1 if cone_of[u] == active_cone else 0,
-                        sum(1 for d in dep_map[u] if d in cur_chunk_set),
-                        _eviction_count(u),
-                        -sum(1 for nxt in rdeps[u] if not (cone_desc_mask[nxt] & active_bit)),
-                        height_memo[u],
-                        _tie_key(u),
-                    ),
-                )
+                if cone_first:
+                    fitting = [u for u in demand_ready if cur_bytes + node_size[u] <= max_chunk_bytes]
+                    if cur_chunk and not fitting:
+                        _finish_chunk()
+                        fitting = demand_ready
+                    elif not cur_chunk and not fitting:
+                        fitting = demand_ready
+                    pick = max(
+                        fitting,
+                        key=lambda u: (
+                            1 if cone_of[u] == active_cone else 0,
+                            sum(1 for d in dep_map[u] if d in cur_chunk_set),
+                            _eviction_count(u),
+                            -sum(1 for nxt in rdeps[u] if not (cone_desc_mask[nxt] & active_bit)),
+                            height_memo[u],
+                            _tie_key(u),
+                        ),
+                    )
+                else:
+                    pick = max(
+                        demand_ready,
+                        key=lambda u: (
+                            1 if (not cur_chunk or cur_bytes + node_size[u] <= max_chunk_bytes) else 0,
+                            1 if cone_of[u] == active_cone else 0,
+                            sum(1 for d in dep_map[u] if d in cur_chunk_set),
+                            _eviction_count(u),
+                            -sum(1 for nxt in rdeps[u] if not (cone_desc_mask[nxt] & active_bit)),
+                            height_memo[u],
+                            _tie_key(u),
+                        ),
+                    )
+                    if cur_chunk and cur_bytes + node_size[pick] > max_chunk_bytes:
+                        _finish_chunk()
         else:
             if cone_first:
                 fitting = [u for u in demand_ready if cur_bytes + node_size[u] <= max_chunk_bytes]
@@ -327,11 +344,13 @@ def dynamic_consumer_cone_skyline_pack(
                     consumer_flushes += 1
                     _finish_chunk()
             else:
-                if pick_evict > 0:
-                    evict_saved_flushes += 1
-                elif flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes:
-                    consumer_flushes += 1
-                    _finish_chunk()
+                would_flush = flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes
+                if would_flush:
+                    if pick_evict > 0:
+                        evict_saved_flushes += 1
+                    else:
+                        consumer_flushes += 1
+                        _finish_chunk()
 
         if not cur_chunk and node_size[pick] > max_chunk_bytes:
             chunks.append([pick])
@@ -387,10 +406,14 @@ def dynamic_consumer_cone_skyline_pack(
 
 
 def _quantile_linear(sorted_vals: Sequence[int], num: int, den: int) -> float:
-    if type(sorted_vals) not in (list, tuple) or not sorted_vals:
-        raise ValueError("sorted_vals must be a non-empty list/tuple of exact ints")
+    if type(sorted_vals) not in (list, tuple) or not (1 <= len(sorted_vals) <= 10000):
+        raise ValueError("sorted_vals must be a non-empty list/tuple (len <= 10000) of exact ints")
+    prev: int | None = None
     for i, x in enumerate(sorted_vals):
-        _req_exact_int(x, f"sorted_vals[{i}]")
+        xi = _req_exact_int(x, f"sorted_vals[{i}]", -(10**18), 10**18)
+        if prev is not None and xi < prev:
+            raise ValueError("sorted_vals must be sorted in non-decreasing order")
+        prev = xi
     den = _req_exact_int(den, "den", 1, 10**6)
     num = _req_exact_int(num, "num", 0, den)
     n = len(sorted_vals)
@@ -399,36 +422,37 @@ def _quantile_linear(sorted_vals: Sequence[int], num: int, den: int) -> float:
     rem = pos % den
     if rem == 0 or lo + 1 >= n:
         return float(sorted_vals[lo])
-    return round(sorted_vals[lo] + (sorted_vals[lo + 1] - sorted_vals[lo]) * (rem / den), 2)
+    num_interp = sorted_vals[lo] * den + (sorted_vals[lo + 1] - sorted_vals[lo]) * rem
+    return round(num_interp / den, 2)
 
 
-def _paired_bootstrap_ci95(
+def _paired_bootstrap_ci95_exact(
     diffs: Sequence[int],
     n_resamples: int = 10000,
     seed: int = 20261224,
-) -> Dict[str, Any]:
-    """Deterministic paired bootstrap 95% CI for mean(policy - lazy) using exact integer sums."""
-    if type(diffs) not in (list, tuple) or not diffs:
-        raise ValueError("diffs must be a non-empty list/tuple of exact ints")
+) -> Tuple[Dict[str, Any], int]:
+    """Deterministic paired bootstrap 95% CI returning (public_dict, exact_hi_total)."""
+    if type(diffs) not in (list, tuple) or not (1 <= len(diffs) <= 10000):
+        raise ValueError("diffs must be a non-empty list/tuple (len <= 10000) of exact ints")
     for i, d in enumerate(diffs):
-        _req_exact_int(d, f"diffs[{i}]")
+        _req_exact_int(d, f"diffs[{i}]", -(10**18), 10**18)
     n_resamples = _req_exact_int(n_resamples, "n_resamples", 1, 100000)
     seed = _req_exact_int(seed, "seed", 0, 2**63 - 1)
     n = len(diffs)
     rng = random.Random(seed)
-    means: List[float] = []
-    # Draw sums of n indices with replacement; exact int sum divided once by n.
+    totals: List[int] = []
+    # Draw sums of n indices with replacement; sort exact ints and divide once by n.
     for _ in range(n_resamples):
         total = 0
         for _j in range(n):
             total += diffs[rng.randrange(n)]
-        means.append(total / n)
-    means.sort()
+        totals.append(total)
+    totals.sort()
     lo_idx = int(0.025 * (n_resamples - 1))
     hi_idx = int(0.975 * (n_resamples - 1))
     s = sorted(diffs)
     exact_sum = sum(diffs)
-    return {
+    public_dict: Dict[str, Any] = {
         "n": n,
         "sum_diff": exact_sum,
         "mean_diff": round(exact_sum / n, 2),
@@ -438,11 +462,22 @@ def _paired_bootstrap_ci95(
         "p75_diff": _quantile_linear(s, 3, 4),
         "p90_diff": _quantile_linear(s, 9, 10),
         "max_diff": s[-1],
-        "ci95_lower": round(means[lo_idx], 2),
-        "ci95_upper": round(means[hi_idx], 2),
+        "ci95_lower": round(totals[lo_idx] / n, 2),
+        "ci95_upper": round(totals[hi_idx] / n, 2),
         "resamples": n_resamples,
         "bootstrap_seed": seed,
     }
+    return public_dict, totals[hi_idx]
+
+
+def _paired_bootstrap_ci95(
+    diffs: Sequence[int],
+    n_resamples: int = 10000,
+    seed: int = 20261224,
+) -> Dict[str, Any]:
+    """Deterministic paired bootstrap 95% CI for mean(policy - lazy) using exact integer sums."""
+    public_dict, _ = _paired_bootstrap_ci95_exact(diffs, n_resamples=n_resamples, seed=seed)
+    return public_dict
 
 
 def _eval_variant(deps: Mapping[str, List[str]], sizes: Mapping[str, int], plan: Mapping[str, Any]) -> Dict[str, int]:
@@ -536,6 +571,7 @@ def run_phase20_power_sweep(
     n_seeds = len(use_seeds)
     n_total = n_seeds * len(families)
     per_scale_summary: Dict[str, Dict[str, Any]] = {}
+    per_scale_hi_total: Dict[Tuple[str, str], int] = {}
     overall_vs_lazy: Dict[str, Any] = {}
     prereg_gate: Dict[str, Any] = {}
 
@@ -568,7 +604,8 @@ def run_phase20_power_sweep(
                 ch_le = sum(1 for r in rows if r[p]["chunks"] <= r["lazy"]["chunks"])
                 ch_lt = sum(1 for r in rows if r[p]["chunks"] < r["lazy"]["chunks"])
                 seed_offset = int(hashlib.sha256(f"{fam_name}:{p}".encode("utf-8")).hexdigest()[:8], 16)
-                boot = _paired_bootstrap_ci95(peak_diffs, n_resamples=n_resamples, seed=20261224 + (seed_offset % 100000))
+                boot, hi_total = _paired_bootstrap_ci95_exact(peak_diffs, n_resamples=n_resamples, seed=20261224 + (seed_offset % 100000))
+                per_scale_hi_total[(fam_name, p)] = hi_total
                 entry["vs_lazy"] = {
                     "wins": wins,
                     "ties": ties,
@@ -602,7 +639,7 @@ def run_phase20_power_sweep(
                 if dp < 0 and r[p]["chunks"] < r["lazy"]["chunks"]:
                     both_win += 1
         seed_offset = int(hashlib.sha256(f"overall:{p}".encode("utf-8")).hexdigest()[:8], 16)
-        boot_all = _paired_bootstrap_ci95(all_diffs, n_resamples=n_resamples, seed=20261224 + (seed_offset % 100000))
+        boot_all, hi_total_all = _paired_bootstrap_ci95_exact(all_diffs, n_resamples=n_resamples, seed=20261224 + (seed_offset % 100000))
         overall_vs_lazy[p] = {
             "total_configs": n_total,
             "wins": wins,
@@ -614,7 +651,7 @@ def run_phase20_power_sweep(
             "peak_diff_bootstrap": boot_all,
         }
         scale_ci_neg = {
-            fam: per_scale_summary[fam][p]["vs_lazy"]["peak_diff_bootstrap"]["ci95_upper"] < 0
+            fam: per_scale_hi_total[(fam, p)] < 0
             for fam, _ in families
         }
         scale_ch_ok = {
@@ -622,12 +659,12 @@ def run_phase20_power_sweep(
             for fam, _ in families
         }
         prereg_gate[p] = {
-            "overall_ci95_upper_lt_0": boot_all["ci95_upper"] < 0,
+            "overall_ci95_upper_lt_0": hi_total_all < 0,
             "overall_chunks_le_ok": ch_le >= overall_chunk_threshold,
             "per_scale_ci95_upper_lt_0": scale_ci_neg,
             "per_scale_chunks_le_ok": scale_ch_ok,
             "passes_prereg_gate": (
-                boot_all["ci95_upper"] < 0
+                hi_total_all < 0
                 and ch_le >= overall_chunk_threshold
                 and all(scale_ci_neg.values())
                 and all(scale_ch_ok.values())

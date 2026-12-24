@@ -5,12 +5,12 @@
 - **`mathpy@eeea77e0` queue `#31–#40` audit** (`sort_keys=True`, excl. `receipt_sha256`): [`results/phase18_mathpy_q31to40_scope_audit.json`](../results/phase18_mathpy_q31to40_scope_audit.json) (`yaml_pdf_count: 199`, `contents_preprints_pdf_count: 748`, `contents_all_md_pdf_links: 749` = `748` + `overview.pdf`, `12` PDFs: `8 YC / 4 -C / 0 Y- / 0 --`, `points_weight == 0.0`, `receipt_sha256`: `7fd74f899b652e6c1b95e18944d925f507ee1eaa8041ca08b01b56ab9e01bb42`)
 - **29/29 GitHub repo drift check** (`sort_keys=True`, excl. `receipt_sha256`): [`results/phase18_29repo_drift_check.json`](../results/phase18_29repo_drift_check.json) (`29/29` checked, `drifted: ['das-mathpy-universal-toolkit', 'das-self-evolving-orchestrator']`, `points_weight == 0.0`, `receipt_sha256`: `aabaaa253de9a96d24c5f82aa5016983c4f337bfad0067eb137d72b7a187ce8e`)
 - **Pre/post-rebase sweep delta** (`sort_keys=True`, excl. `receipt_sha256`): [`results/phase18_sweep_rebase_delta.json`](../results/phase18_sweep_rebase_delta.json) (`old`: `9eb133bf7092524d7110824367c7e5b18dd597b5bbc9549d751f2973a1776553` → `new`: `d4c90f47fcc46d4e2801a591949c1001f1329eeb6270002e3ce0102aac62dac7`, `receipt_sha256`: `a91c5933bb56fb62eeea4455e137af58eb0928d76337301e9e202f6f71e0f253`, only `lazy_noflush` changed)
-- **5-agent adversarial review**: **`5/5 PASS`** (`0 Critical, 0 Moderate`; R1 `1/5 PASS, 4/5 FAIL` → all fixes applied → R2 `5/5 PASS`: Lean `0/0/4`, Math `0/0/5`, Python `0/0/4`, Epistemic `0/0/5`, Hygiene `0/0/2` — [`results/phase18_5agent_adversarial_audit.json`](../results/phase18_5agent_adversarial_audit.json) `686f4d369095566b25ea931806c855d05b5191949ef4d5d7eab73d8ac3d90bb1`; automated same-model AI review, not external human peer review).
+- **5-agent adversarial review**: **`5/5 PASS`** (`0 Critical, 0 Moderate`; R1 `1/5 PASS, 4/5 FAIL` → all fixes applied → R2 `5/5 PASS` + Wave 9 PR review fixes, `51/51 OK` excl. `phase11` / `58/58 OK` incl. `phase11` normal & `-O`: Lean `0/0/4`, Math `0/0/5`, Python `0/0/4`, Epistemic `0/0/5`, Hygiene `0/0/2` — [`results/phase18_5agent_adversarial_audit.json`](../results/phase18_5agent_adversarial_audit.json) `f234a842edd771c6fd5a9bd2a00d1302074b6552bcc37ae487aadac0e1fefff0`; automated same-model AI review, not external human peer review).
 
 ## 1. Controlled 10-Seed (`phase18_s01..s10`) Fine `θ` + Lifetime-Pinning Sweep (`cap = 12000`)
 
 Exact integer flush trigger on unrelated cone switch:
-`cur_bytes * flush_den > flush_num * max_chunk_bytes` **OR** `max(cur_max_h, h_pick) - min(cur_min_h, h_pick) > pin_max_gap`.
+`flush_num == 0 or cur_bytes * flush_den > flush_num * max_chunk_bytes` **OR** `max(cur_max_h, h_pick) - min(cur_min_h, h_pick) > pin_max_gap`.
 
 ### 1.1 `1000node_16cone` 10-Seed Shuffled Means (All 18 Methods)
 
@@ -49,7 +49,7 @@ Exact integer flush trigger on unrelated cone switch:
    - `theta_1_10`: `8` wins / `24` ties / `8` losses (`chunks ≤ lazy`: **`40/40`**; BOTH: `8/40`).
 4. **Honest Negative Findings**:
    - No single static `(θ, Δ)` wins at every DAG scale or every seed (`theta_3_20` loses `16/40` individual configs to `lazy`, and is `+1,492.6` B on `200n` and `+2,089.9` B on `500n`).
-   - Pure `pin_1_1_gap{2,5,10}` (no `θ` byte cap) is dominated on `1000n` by `theta_3_20`; a *plausible but untested* explanation is that static `height_memo` measures the longest graph path to a sink rather than the true post-schedule consumer death time (Phase 19 will ablate this).
+   - Pure `pin_1_1_gap{2,5,10}` (no `θ` byte cap) is dominated on `1000n` by `theta_3_20`; a *plausible but untested* explanation is that static `height_memo` measures the longest graph path to a sink rather than the true post-schedule consumer death time (Phase 19 will ablate this). Note two measurement caveats: (a) `pin_max_gap` also triggers on intra-chunk chain-depth differences (`pin_1_4_gap0 == pin_1_1_gap0`), and (b) `theta_flushes` and `gap_flushes` are non-exclusive (both increment when both triggers fire simultaneously).
 
 ## 2. `mathpy@eeea77e0` Queue `#31–#40` Scope Audit (`points_weight == 0.0`)
 
